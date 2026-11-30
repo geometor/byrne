@@ -1,0 +1,16 @@
+Folio 0133 (p. 99)
+==================
+
+.. rubric:: BOOK III. PROP. XVII. THEOR.
+
+For in :byrne-tri:`red/blue/black` and :byrne-tri:`red/blue/black`
+
+:byrne-line:`red solid-dotted` = :byrne-line:`black solid-dotted` , :byrne-angle:`blue` common,
+
+and :byrne-line:`red dotted` = :byrne-line:`black dashed` ,
+
+:byrne-op:`therefore` (B. 1. pr. 4.) :byrne-angle:`yellow` = :byrne-angle:`yellow` = a right angle,
+
+:byrne-op:`therefore` :byrne-line:`blue solid` is a tangent to :byrne-circle:`red solid` .
+
+Q. E. D.

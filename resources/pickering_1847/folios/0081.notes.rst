@@ -1,0 +1,13 @@
+Folio 0081 Notes (p. 47)
+========================
+
+- **Printed Page & Header**: Page ``47`` (recto); running header ``BOOK I. PROP. XLVI. PROB.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **U** (followed by upright capitals ``PON``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Large upper-right open four-color square constructed upon a horizontal **black solid** base, with **blue solid** left side, **red solid** top side, and **yellow solid** right side. Each interior corner holds a filled right-angle quadrant in a contrasting primary/black ink: **black** (top-left), **blue** (top-right), **yellow** (bottom-left), and **red** (bottom-right).
+- **Inline Symbol Conventions**:
+  - Two miniature four-color reproductions of the constructed square—preserving all four colored sides and all four filled corner quadrants—appear inline in ``In [sq]`` and ``and ∴ [sq] is a square.`` (transcribed cleanly via ``:byrne-sq:`black outline```).
+  - Writes out ``a right angle`` in prose rather than using Byrne's right-angle quadrant operator.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſtraight``, ``conſtruct`` (with ``ct`` ligature), ``ſquare`` (twice), ``conſt.`` (twice), ``ſides``, and ``muſt`` (modernized to ``s``); ``meeting`` is hyphenated ``meet- / ing``.
+  - Cites ``(def. 27.)`` for the definition of a square (following Byrne's 1847 numbering of Book I definitions) and concludes with ``Q. E. D.`` despite the heading ``PROB.``
+  - Registration is remarkably sharp across all four passes, even in the miniature inline square woodblocks, with light verso embossing/show-through visible inside the open white square center.

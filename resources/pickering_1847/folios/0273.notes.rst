@@ -1,0 +1,25 @@
+Folio 0273 Notes (p. 239)
+=========================
+
+- **Printed Page & Header**: ``239`` (Leaf 273, offset ``-34``); running header ``BOOK VI. PROP. XVIII. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``O`` (followed by ``N``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Two stacked pentagon figures on the right, each triangulated into three filled triangles (left ``yellow``, central ``blue``, right ``red``):
+
+    - **Upper pentagon (given figure)**: bottom base ``black dotted``, left slanted outer edge thin ``black solid``, top edge thin ``yellow solid``, internal diagonal between yellow and blue triangles ``red dashed``, internal diagonal between blue and red triangles ``yellow dotted``; vertex angles marked primarily with hollow colored-arc outline wedges (``red outline`` and ``blue outline`` in yellow triangle; ``black+red`` inner-black/red-arc and ``black outline`` in blue triangle; ``yellow outline`` at bottom and ``red+yellow`` at top in red triangle).
+    - **Lower pentagon (constructed similar figure)**: bottom base thick ``black solid``, left slanted outer edge ``blue solid``, top edge ``blue dotted``, internal diagonals ``red solid`` and ``yellow solid``; vertex angles marked with corresponding filled wedges (``red``, ``blue``, ``red+black``, ``black``, ``yellow``, ``yellow+red``).
+
+  - Inline glyphs: composite three-triangle pentagon woodblocks (represented inline by ``yellow filled`` + ``blue filled`` + ``red filled`` triangles); thick ``black solid`` vs. thin ``black solid`` lines (the bottom two proportions distinguish the constructed base as a thick ``black solid`` rule from the given figure's left side as a thin ``black solid`` rule); ``blue solid``, ``red solid``, ``black dotted``, ``red dashed``, and ``yellow dotted`` lines; filled vs. outline single-color angles and composite ``black+red`` / ``red+black`` and ``yellow+red`` / ``red+yellow`` angle wedges; two filled ``yellow`` triangles (constructed vs. given).
+
+- **Registration & Print Notes**:
+
+  - Small foxing spot above the initial ``O`` near the top margin.
+  - Complex four-color registration in both pentagon diagrams is remarkably tight, with crisp separation of the dashed red and dotted yellow diagonals across the blue/yellow and blue/red seams.
+  - Long ``ſ`` appears in ``ſtraight``, ``ſimilar``, ``ſimilarly``, ``Reſolve``, ``conſtruction``, ``ſince``; ``ct`` ligature in ``construct``, ``rectilinear``, ``construction`` (modernized in transcription).
+  - Proposition XVIII continues onto Folio 0274 (p. 240).
+
+- **Pickering 1847 Errata**:
+
+  - **Header erratum**: Running header prints ``THEOR.`` instead of ``PROB.``, even though Proposition XVIII (*to construct a rectilinear figure similar to a given one*) is a construction problem.
+  - Note that on the ``again at the extremities of [red solid] make`` line, the printed ``black+red`` vs. ``red+black`` composite angle blocks visually invert the inner/outer fill order between the upper and lower diagrams; similarly, the final pair ``yellow+red = red+yellow`` contrasts the solid-yellow/red-rimmed constructed angle against the red-centered/yellow-rimmed given angle.

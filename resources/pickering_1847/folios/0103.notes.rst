@@ -1,0 +1,29 @@
+Folio 0103 Notes (p. 69)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``69`` (top right, recto; italic numerals).
+- **Running Header**: ``BOOK II.   PROP. XIII.   THEOR.`` (italic capitals).
+- **Continuation**: Completes Book II Proposition XIII begun on Folio 0102 (p. 68), finishing the first case (interior perpendicular) and proving the second case (exterior perpendicular).
+- **Long-s Typography**: Long ``ſ`` in ``ſuppoſe`` (modernized to ``suppose`` in ``0103.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **No Main Diagram**: Uses inline colored line equations referencing the ``FIRST,`` and ``SECOND.`` diagrams on facing verso p. 68.
+- **Inline Glyphs**:
+  - Squared and unsquared bars in blue solid, red solid, yellow solid, black solid, black dotted, and black solid-dotted.
+  - Byrne less-than operator ``⊐`` (``:byrne-op:`` ``lt``), centered dot ``·``, and therefore ``∴``.
+
+Registration & Print Notes
+--------------------------
+
+- Clean four-color registration throughout; faint amber foxing spot on the right margin near ``without the`` and slight show-through from verso p. 70 across the lower third.
+- **Editorial note**: Byrne treats the two cases (perpendicular falling within and without the triangle) and omits the standard Euclidean third case (when the perpendicular coincides with a side of a right-angled triangle).
+
+Pickering 1847 Errata
+---------------------
+
+- **Omitted punctuation**: ``Next suppose...`` omits a comma after ``Next``; ``add to each [yellow]² then`` omits a comma after ``then``.

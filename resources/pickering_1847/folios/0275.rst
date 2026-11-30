@@ -1,0 +1,19 @@
+Folio 0275 (p. 241)
+===================
+
+.. rubric:: BOOK VI. PROP. XIX. THEOR.
+
+SIMILAR *triangles* ( :byrne-tri:`yellow filled` *and* :byrne-tri:`red filled` :byrne-tri:`blue filled` ) *are to one another in the duplicate ratio of their homologous sides.*
+
+Let :byrne-angle:`black` and :byrne-angle:`red` be equal angles, and :byrne-line:`black solid-dotted` and :byrne-line:`blue solid` homologous sides of the similar triangles :byrne-tri:`yellow filled` and :byrne-tri:`red filled` :byrne-tri:`blue filled` and on :byrne-line:`black solid-dotted` the greater of these lines take :byrne-line:`black dotted` a third proportional, so that
+
+| :byrne-line:`black solid-dotted` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black dotted` ;
+| draw :byrne-line:`yellow dotted` .
+
+| :byrne-line:`black solid-dotted` : :byrne-line:`yellow solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`red solid`
+| (B. 6. pr. 4);
+
+| :byrne-op:`therefore` :byrne-line:`black solid-dotted` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red solid`
+| (B. 5. pr. 16, alt.),
+| but :byrne-line:`black solid-dotted` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black dotted` (const.),
+| :byrne-op:`therefore` :byrne-line:`blue solid` : :byrne-line:`black dotted` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red solid` conse-

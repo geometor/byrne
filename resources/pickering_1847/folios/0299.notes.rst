@@ -1,0 +1,17 @@
+Folio 0299 Notes (p. 265)
+=========================
+
+- **Printed Page & Header**: ``265`` (Leaf 299, offset ``-34``); running header ``BOOK VI. PROP. B. THEOR.``; gathering signature ``M M`` at bottom center.
+- **Layout & Color Register**:
+
+  - Brief four-equation conclusion of Book VI Proposition B in the upper third of the leaf (no main diagram—refers back to Folio 0298 / p. 264).
+  - Inline glyphs: ``blue solid``, ``black solid``, ``yellow solid``, ``yellow solid-dotted`` (printed solid-left/dotted-right here, reversed from dotted-left/solid-right on p. 264), ``yellow dotted``, ``red dotted``, and ``red solid`` lines; ``yellow solid squared``; operators ``∴`` and ``×``.
+
+- **Registration & Print Notes**:
+
+  - Large blank lower two-thirds with two minor pale foxing spots on the right side and faint show-through from verso (p. 266).
+  - Clean four-color registration across all inline rules.
+
+- **Pickering 1847 Errata**:
+
+  - None observed.

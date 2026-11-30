@@ -40,7 +40,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_version_and_palette() -> None:
-    assert __version__ == "0.2.1"
+    assert __version__ == "0.3.0"
     assert set(BYRNE_COLORS.keys()) == {"red", "blue", "yellow", "black"}
     assert get_color_spec("RED").name == "red"
     assert get_color_spec("ink").name == "black"
@@ -319,7 +319,7 @@ def test_separate_book_and_proposition_pages() -> None:
 
 def test_100_percent_monotonic_folio_coverage() -> None:
     codex_dir = REPO_ROOT / "docsrc" / "coloured_euclid"
-    folio_re = re.compile(r"^:folio:\s*(\d{4})\s*$", re.MULTILINE)
+    folio_re = re.compile(r"^:folios?:\s*\d{4}\b", re.MULTILINE)
     dir_folio_re = re.compile(r"^\.\.\s+folio::\s*(\d{4})\b", re.MULTILINE)
     checked = 0
     for rst_path in sorted(codex_dir.rglob("*.rst")):
@@ -327,10 +327,10 @@ def test_100_percent_monotonic_folio_coverage() -> None:
         if rel.startswith("people/"):
             continue
         text = rst_path.read_text(encoding="utf-8")
-        assert folio_re.search(text), f"Missing 4-digit :folio: header in {rel}"
-        assert dir_folio_re.search(text), f"Missing 4-digit .. folio:: directive in {rel}"
+        assert folio_re.search(text), f"Missing 4-digit :folios: header in {rel}"
+        assert not dir_folio_re.search(text), f"Inline .. folio:: directive remains in {rel}"
         checked += 1
-    assert checked >= 420
+    assert checked >= 640
 
 
 def test_polychrome_rgb_plates_and_paired_svgs() -> None:

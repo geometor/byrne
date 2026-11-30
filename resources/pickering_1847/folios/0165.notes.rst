@@ -1,0 +1,12 @@
+Folio 0165 Notes (p. 131)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK IV. PROP. VI. PROB.* centered in italic capitals; page ``131`` at top right.
+- **Content**: Book IV, Proposition VI (Problem) — inscribing a square in a given circle.
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning three lines at top left.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top right): Red-outlined circle divided by two perpendicular diameters rendered as four distinct radii: red dotted (left), blue dotted (right), black dotted (top), and black solid (bottom). The inscribed square sits in diamond orientation with four distinct solid sides: black (upper left), red (upper right), blue (lower right), and yellow (lower left). Right-angle wedges appear in solid yellow (top vertex), solid black (right vertex), solid blue (center upper-left quadrant), and solid red (center upper-right quadrant).
+  - **Inline four-color diamond square**: Occurs three times in the text (lines 5, 16, 18) as a tilted square outlined in four distinct colors matching the diagram (black upper-left, red upper-right, blue lower-right, yellow lower-left); encoded as ``:byrne-sq:`black outline``` within the valid single-color square role grammar.
+  - **Inline symbols**: Red circle, four solid colored sides, three dotted radii (red, black, blue), yellow and black right-angle wedges, blue and red central quadrants, and Byrne's ``⊥``, ``∴``, ``∥`` operators.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``inſcribe``, ``ſquare``, ``ſince``, ``ſemicircle``, ``becauſe``, ``conſt.``, ``ſides``, ``inſcribed``). Clean four-color registration; very faint rectangular show-through around the main diagram from the following verso (p. 132).
+- **Errata**: Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

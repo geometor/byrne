@@ -1,0 +1,21 @@
+Folio 0041 (p. 7)
+=================
+
+.. rubric:: BOOK I. PROP. VII. THEOR.
+
+ON *the same base* ( :byrne-line:`black solid` ), *and on the same side of it there cannot be two triangles having their conterminous sides* ( :byrne-line:`red solid` *and* :byrne-line:`red solid` , :byrne-line:`blue solid` *and* :byrne-line:`blue solid` ) *at both extremities of the base, equal to each other.*
+
+When two triangles stand on the same base, and on the same side of it, the vertex of the one shall either fall outside of the other triangle, or within it; or, lastly, on one of its sides.
+
+| If it be possible let the two triangles be constructed so that
+|   { :byrne-line:`red solid` = :byrne-line:`red solid`
+|   { :byrne-line:`blue solid` = :byrne-line:`blue solid` }, then
+| draw :byrne-line:`black dotted` and,
+| :byrne-angle:`red+black` = :byrne-angle:`blue` (pr. 5.)
+| :byrne-op:`therefore` :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`blue` and
+| :byrne-op:`therefore` :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`blue+yellow` }
+| but (pr. 5.) :byrne-angle:`red` = :byrne-angle:`blue+yellow` } which is absurd,
+
+therefore the two triangles cannot have their conterminous sides equal at both extremities of the base.
+
+| Q. E. D.

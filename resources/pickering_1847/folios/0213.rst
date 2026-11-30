@@ -1,0 +1,19 @@
+Folio 0213 (p. 179)
+===================
+
+.. rubric:: BOOK V. PROP. XV. THEOR.
+
+*Magnitudes have the same ratio to one another which their equimultiples have.*
+
+| Let :byrne-mag:`red circle` and :byrne-mag:`yellow square` be two magnitudes;
+| then, :byrne-mag:`red circle` : :byrne-mag:`yellow square` :byrne-op:`prop` :math:`M'` :byrne-mag:`red circle` : :math:`M'` :byrne-mag:`yellow square`.
+
+| For :byrne-mag:`red circle` : :byrne-mag:`yellow square` = :byrne-mag:`red circle` : :byrne-mag:`yellow square`
+| = :byrne-mag:`red circle` : :byrne-mag:`yellow square`
+| = :byrne-mag:`red circle` : :byrne-mag:`yellow square`
+| :byrne-op:`therefore` :byrne-mag:`red circle` : :byrne-mag:`yellow square` :byrne-op:`prop` 4 :byrne-mag:`red circle` : 4 :byrne-mag:`yellow square`. (B. 5. pr. 12).
+
+| And as the same reasoning is generally applicable, we have
+| :byrne-mag:`red circle` : :byrne-mag:`yellow square` :byrne-op:`prop` :math:`M'` :byrne-mag:`red circle` : :math:`M'` :byrne-mag:`yellow square`.
+
+:byrne-op:`therefore` Magnitudes have the same ratio, &c.

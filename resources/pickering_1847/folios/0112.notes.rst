@@ -1,0 +1,28 @@
+Folio 0112 Notes (p. 78)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``78`` (top left, verso).
+- **Running Header**: ``BOOK III.   PROP. V.   THEOR.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``interſect``, ``ſame``, ``Suppoſe``, ``poſſible``, ``interſecting``, ``ſuch``, ``ſuppoſed``, ``abſurd``; ``ct`` ligature in ``interſect``, ``interſecting`` (modernized to ``s`` in ``0112.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` set to the right of the diagram, opening ``IF two circles...``.
+- **Main Diagram** (upper left): Two intersecting circles — left circle outlined in solid blue, right circle outlined in solid red — with a vertical solid yellow line from their supposed common centre to the upper intersection point, and a nearly horizontal line running leftwards from the same centre to both circumferences (black solid to the red circle, black dotted from the red circle to the blue circle).
+- **Inline Glyphs**:
+  - Custom interlocking miniature two-circle glyph (blue circle overlapping red circle) in the enunciation.
+  - Yellow solid, black solid, and black solid-dotted line bars; operator ``∴``.
+
+Registration & Print Notes
+--------------------------
+
+- Exceptionally sharp, clean registration across all four color forms (blue, red, yellow, black); minor stray black speck above the ``r`` of ``circles`` in the enunciation.
+
+Pickering 1847 Errata
+---------------------
+
+- None observed on this folio.

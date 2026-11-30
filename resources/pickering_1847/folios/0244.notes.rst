@@ -1,0 +1,16 @@
+Folio 0244 Notes (p. 210)
+=========================
+
+- **Printed Page & Running Header**: Page ``210`` (``Leaf 0244 - 34 = 210``), header ``BOOK V. PROP. K. THEOR.`` (final page of Book V, concluding Proposition K and adding Byrne's bibliographic footnote to his 1841 *Doctrine of Proportion*).
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: Eleven centered algebraic fraction and ratio lines followed by a thin horizontal rule and a two-line footnote marked with a three-asterisk asterism (``⁂``). Preserves the six-series visual partition from pp. 208–209:
+
+  - ``A, B, C, D`` in **red** Roman capitals.
+  - ``O, P, Q, R, S, T, V, W, X, Y`` in **yellow** Roman capitals (on line 1, ``S`` and ``T`` print noticeably darker/grey-brown compared to the clean yellow of ``O, Q, V, X, P, R, W, Y`` and line 5's ``S, T``).
+  - *``a, b, c, d, e, f, g``* in **blue** italic lowercase.
+  - *``h, k, l, m, n, p``* in **black** italic lowercase.
+  - ``a, b, c, d``, ``e, f, g``, and ``h, k, m, n, s`` in **black** upright Roman lowercase.
+  - Large bold black ``×`` separates factored fractions on line 4; smaller ``×`` appears inside products (and is omitted in ``ef / fg`` on line 9).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*composition*); the small-type footnote below the rule uses modern short ``s`` (*expositions*, *published*) and small/full capitals for ``WILLIAMS``. Noticeable ink/registration blemishes occur on the blue italic pass: ``a × b / b × c`` on line 5 is over-inked/darkened with a clipped ``c``, and ``c × d / d × e`` on line 7 shows slight double-impression/smearing, with ``g`` in the denominator slightly bruised. The upright ``e`` in ``e/g`` (line 10) is lightly worn. Mild foxing appears in the left margin and lower right.
+- **Pickering 1847 Errata**: No mathematical errors; minor inking/color defects on line 1 (``S`` and ``T`` printed dark/muddy instead of bright yellow) and slight double-strike/over-inking on blue italic letters in lines 5 and 7.

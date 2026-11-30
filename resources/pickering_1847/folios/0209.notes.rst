@@ -1,0 +1,16 @@
+Folio 0209 Notes (p. 175)
+=========================
+
+- **Printed page / header**: Printed page ``175`` (recto, Leaf 209; ``209 - 34 = 175``). Running header: ``BOOK V. PROP. XI. THEOR.`` (italic capitals). Complete proposition on a single page with generous blank lower third.
+- **Book V magnitude symbol legend** (six distinct tokens for three ratios):
+  - :byrne-mag:`blue diamond` — first magnitude (solid blue vertical lozenge/diamond).
+  - :byrne-mag:`blue square` — second magnitude (solid blue square).
+  - :byrne-mag:`red circle` — third magnitude (solid red circle).
+  - :byrne-mag:`yellow shield` — fourth magnitude (solid yellow pointed heraldic shield).
+  - :byrne-tri:`black filled` — fifth magnitude (small solid black upright triangle).
+  - :byrne-mag:`black circle` — sixth magnitude (small solid black circle/dot).
+- **Equimultiple scalars & operators**: Upright roman ``M``, italic lowercase ``m``; heavy black ``=`` between equal ratios throughout; Oughtred/Barrow inequalities consistently punctuated ``⊏, =, or ⊐`` (``gt``, ``=``, ``lt``). Parenthetical citation: ``(B. 5. def. 5)``.
+- **Initial & typography**: Opens with a floral woodcut historiated drop-cap ``R`` in a double-ruled black square frame, followed by upright roman capitals ``ATIOS`` and italic enunciation with long ``ſ`` (``ſame``); long ``ſ`` also in closing line ``ſame`` (modernized to ``s`` in ``0209.rst``).
+- **Pickering 1847 quirks / errata**:
+  - In line 1, the blue square appears significantly darker/more heavily inked than subsequent blue squares, and the small black circle shows a tiny white pinhole ink void at its centre (solid black on all later lines).
+  - Slight vertical baseline variation on the blue diamond and red circle symbols; crisp registration overall.

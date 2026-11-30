@@ -1,0 +1,21 @@
+Folio 0228 Notes (p. 194)
+=========================
+
+- **Printed page / header**: Printed page ``194`` (verso, Leaf 228; ``228 - 34 = 194``). Running header: ``BOOK V. PROP. XXII. THEOR.`` (italic capitals). Second and concluding page of Prop. XXII (*Ex æquali*; begun on p. 193 / Folio 0227).
+- **Book V magnitude symbol legend**:
+
+  - **Three-magnitude case** (top section, carried from p. 193):
+
+    - First triad: :byrne-mag:`red shield` (1st), :byrne-mag:`blue diamond` (2nd, horizontal blue diamond), :byrne-mag:`yellow square` (3rd).
+    - Second triad: :byrne-mag:`red diamond` (4th, vertical red diamond), :byrne-mag:`blue pentagon` (5th, blue-outlined upward teardrop/shield), :byrne-mag:`yellow circle` (6th).
+
+  - **Four-magnitude induction case** (lower section, eight distinct tokens colour-paired across the two quadruples):
+
+    - First quadruple: :byrne-mag:`blue shield` (1st, solid blue pointed shield), :byrne-mag:`black diamond` (2nd, solid black horizontal diamond), :byrne-mag:`yellow square` (3rd, solid yellow square), :byrne-mag:`red diamond` (4th, solid red vertical diamond).
+    - Second quadruple: :byrne-mag:`blue pentagon` (5th, blue-outlined upward teardrop/shield), :byrne-mag:`black circle` (6th, solid black circle), :byrne-rect:`yellow filled` (7th, solid yellow horizontal bar/rectangle), :byrne-tri:`red filled` (8th, solid red wide flat-base triangle).
+- **Equimultiple scalars & operators**: Upright roman ``M`` and ``N``, italic lowercase ``m``; consistent ``::`` (``byrne-op`` ``prop``) and Oughtred/Barrow ``⊏, =, or ⊐`` (``gt``, ``=``, ``lt``). Citations: ``by (B. 5. pr. 20);`` and ``(def. 5).``.
+- **Typography & registration**: Long ``ſ`` appears in ``ſame``, ``ſay``, ``ſhall``, ``becauſe``, ``caſe``, ``firſt``, ``ſo`` (modernized to ``s`` in ``0228.rst``). Crisp four-colour registration across all eight tokens of the four-magnitude induction step.
+- **Pickering 1847 quirks / errata**:
+  - Line 4 omits a trailing comma after ``N [yellow square]`` before ``then will`` on line 5.
+  - Line 5 prints ``by (B. 5. pr. 20);`` (placing the preposition ``by`` outside the parentheses) and line 6 abbreviates the fifth definition as ``(def. 5).`` without ``B. 5.``.
+  - Notice that Prop. XXII concludes on p. 194 (Folio 0228), so Prop. XXIII begins on the next leaf (p. 195 / Folio 0229, outside this worker's assigned range ``0193..0228``).

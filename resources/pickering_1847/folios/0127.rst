@@ -1,0 +1,24 @@
+Folio 0127 (p. 93)
+==================
+
+.. rubric:: BOOK III. PROP. XIV. THEOR.
+
+:byrne-op:`therefore` :byrne-line:`black dotted squared` = :byrne-line:`blue dotted squared` ,
+
+:byrne-op:`therefore` :byrne-line:`black dotted` = :byrne-line:`blue dotted` .
+
+Also, if the lines :byrne-line:`red solid-dotted` and :byrne-line:`yellow solid-dotted` be equally distant from the centre; that is to say, if the perpendiculars :byrne-line:`black dotted` and :byrne-line:`blue dotted` be given equal, then
+
+:byrne-line:`red solid-dotted` = :byrne-line:`yellow solid-dotted` .
+
+For, as in the preceding case,
+
+:byrne-line:`blue dotted squared` + :byrne-line:`yellow solid squared` = :byrne-line:`red solid squared` + :byrne-line:`black dashed squared` ;
+
+but :byrne-line:`blue dotted squared` = :byrne-line:`black dotted squared` :
+
+:byrne-op:`therefore` :byrne-line:`yellow solid squared` = :byrne-line:`red solid squared` , and the doubles of these
+
+:byrne-line:`yellow solid-dotted` and :byrne-line:`red solid-dotted` are also equal.
+
+Q. E. D.

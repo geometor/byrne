@@ -1,0 +1,32 @@
+Folio 0118 Notes (p. 84)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``84`` (top left, verso).
+- **Running Header**: ``BOOK III.   PROP. VIII.   THEOR.`` (italic capitals).
+- **Continuation**: Completes Part ``III.`` of Book III Proposition VIII begun on Folio 0117 (p. 83; overall proposition spans pp. 82–84).
+- **Long-s Typography**: Long ``ſ`` in ``alſo``, ``abſurd``, ``ſame``, ``muſt``, ``ſide``, ``theſe``, ``leſs``, ``paſſing`` (modernized to ``s`` in ``0118.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **No Main Diagram**: Uses two tall slender three-color outline triangles, two acute angle wedges, and colored line bars referring to the Part III diagram on facing recto p. 83.
+- **Inline Glyphs**:
+  - First triangle (left): black solid vertical left side, red dotted upper-right side, and composite black dotted + red solid lower-right side.
+  - Second triangle (right): blue dotted upper-left side, black solid vertical right side, and blue solid lower-left side.
+  - Acute ``blue`` and ``yellow`` wedges.
+  - Solid, dotted/dashed, and bicolor dotted-solid bars in red, blue, black, and yellow; operators ``⊏`` and ``∴``.
+
+Registration & Print Notes
+--------------------------
+
+- Clean four-color registration across the miniature triangles and inline rules; minor pale ink speck immediately after ``they are`` at the end of line 8.
+- Light show-through from recto p. 83 visible in the lower-left margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Mixed dot/dash weights**: ``blue dotted`` is typeset with short dashes in lines 1 and 7, and with fine closely spaced dots in lines 6 and 8.
+- **Omitted concave-circumference case**: Although the Part III enunciation on p. 83 covers lines *"whether falling on the concave or convex circumference"*, the demonstration proves the convex case without repeating the analogous argument for the concave circumference.

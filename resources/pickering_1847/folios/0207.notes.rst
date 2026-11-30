@@ -1,0 +1,14 @@
+Folio 0207 Notes (p. 173)
+=========================
+
+- **Printed page / header**: Printed page ``173`` (recto, Leaf 207; ``207 - 34 = 173``). Running header: ``BOOK V. PROP. IX. THEOR.`` (italic capitals). Complete proposition plus alternative algebraic proof on a single leaf.
+- **Book V magnitude symbol legend**:
+  - :byrne-mag:`blue diamond` — first compared magnitude (solid blue vertical lozenge/diamond); corresponds to pale-blue ``B`` in the algebraic alternative proof below.
+  - :byrne-mag:`yellow square` — common ("same") magnitude (solid yellow square); corresponds to yellow ``A`` in the algebraic alternative proof below.
+  - :byrne-mag:`red circle` — second compared magnitude (solid red circle); corresponds to red ``C`` in the algebraic alternative proof below.
+- **Operators**: Uses ``::`` (``byrne-op`` ``prop``) in the symbolic Euclidean proof and heavy ``=`` in the algebraic alternative proof; Oughtred/Barrow ``⊏`` (``byrne-op`` ``gt``) for greater than. Parenthetical citations: ``(B. 5. pr. 8),`` and ``(invert.)``.
+- **Initial & typography**: Opens with a floral woodcut historiated drop-cap ``M`` in a double-ruled black square frame, followed by upright roman capitals ``AGNITUDES`` and italic enunciation with long ``ſ`` (``ſame``, ``thoſe``). Long ``ſ`` appears throughout body text (``abſurd``, ``hypotheſis``, ``ſame``, ``ſhown``, ``firſt``, ``caſe``, ``otherwiſe``, ``theſe``, ``muſt``), modernized to ``s`` in ``0207.rst``.
+- **Pickering 1847 quirks / errata**:
+  - Weak/broken ink impression on the final fraction ``C/A`` (red ``C``, missing/faint vinculum bar, pale broken yellow ``A``) at the right end of the penultimate line.
+  - In the alternative proof, the prose reads ``therefore the denominator of these fractions are equal`` (singular ``denominator`` paired with plural ``are``) and omits ``is`` in ``and the numerator of one equal to the numerator of the other``.
+  - Notice that in the alternative proof the two cases appear in reverse order relative to the Euclidean proof above (common antecedent ``A : B = A : C`` first, then common consequent ``B : A = C : A``).

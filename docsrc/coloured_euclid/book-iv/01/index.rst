@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition IV.1 — Placing a Chord Equal to a Given Line
 :folio: 0159
+:folios: 0159
 :page: 125
 
 .. _byrne-iv-1:
-
-.. folio:: 0159
-   :page: 125
 
 Proposition IV.1 — Placing a Chord Equal to a Given Line
 ========================================================
@@ -18,6 +16,33 @@ Proposition IV.1 — Placing a Chord Equal to a Given Line
 .. rubric:: Book IV, Proposition I. Problem (*Pickering p. 125*)
 
 In a given circle :byrne-circle:`yellow` to place a straight line, equal to a given straight line (:byrne-line:`blue solid`), not greater than the diameter of the circle.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *IN a given circle* :byrne-circle:`yellow` *to place a straight line, equal to a given straight line* (:byrne-line:`blue solid`), *not greater than the diameter of the circle.*
+
+   Draw :byrne-line:`red solid-dotted`, the diameter of :byrne-circle:`yellow`;
+
+   and if :byrne-line:`red solid-dotted` = :byrne-line:`blue solid`, then the problem is solved.
+
+   But if :byrne-line:`red solid-dotted` be not equal to :byrne-line:`blue solid`,
+
+   :byrne-line:`red solid-dotted` :byrne-op:`gt` :byrne-line:`blue solid` (hyp.);
+
+   make :byrne-line:`red dotted` = :byrne-line:`blue solid` (B. 1. pr. 3.) with :byrne-line:`red dashed` as radius,
+
+   describe :byrne-circle:`blue`, cutting :byrne-circle:`yellow`, and
+
+   draw :byrne-line:`yellow solid`, which is the line required.
+
+   For :byrne-line:`yellow solid` = :byrne-line:`red dotted` = :byrne-line:`blue solid`
+
+   (B. 1. def. 15. const.)
+
+   Q\. E\. D\.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +58,5 @@ See :ref:`Commentary on Proposition IV.1 <byrne-iv-1-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

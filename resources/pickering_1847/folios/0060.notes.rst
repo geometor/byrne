@@ -1,0 +1,15 @@
+Folio 0060 Notes (p. 26)
+========================
+
+- **Printed Page & Header**: Page ``26`` (verso); running header ``BOOK I. PROP. XXVI. THEOR.`` in italic capitals. Proposition XXVI spans two pages (pp. 26–27); Case I begins here and concludes on p. 27 alongside Case II.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, positioned upper right beside the italic enunciation.
+- **Diagrams & 4-Color Register**: Two stacked diagram pairs on the upper left, labeled in small caps ``Case I.`` and ``Case II.``:
+  - *Case I (upper pair)*: Left triangle has **red** left side, **black** right side, **blue** base, filled **yellow** (lower-left) and **red** (lower-right) angles, and a hollow **black** arc at the top apex. Right triangle has a split **red solid** (lower) / **red dotted** (upper) left side, **black** right side, **blue** base, an interior **yellow** line from the cut point to the lower-right vertex, filled **yellow** lower-left angle, composite **black+blue** lower-right angle, and hollow **black** apex arc.
+  - *Case II (lower pair)*: Left triangle has **red** left side, **black** right side, **blue** base, and filled **yellow** / **red** base angles. Right triangle has **red** left side, **black** right side, split **blue solid** / **blue dotted** base, an interior **yellow** line from the apex to the base cut point, and filled **yellow** (lower-left), **black** (interior left of yellow), and **red** (lower-right) angles.
+- **Inline Symbol Conventions**:
+  - In the enunciation, the second pair of equal angles is printed ``[red] = [black+blue]``, matching Case I's composite lower-right angle.
+  - The two inline triangle glyphs in ``In [tri] and [tri] we have`` are scaled to reflect the larger given triangle (``red/black/blue``) and the smaller constructed sub-triangle (``red/yellow/blue``).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``re- / ſpectively`` (twice, with ``ct`` ligatures), ``ſide``, ``ſimilarly``, ``reſpect`` (with ``ct`` ligature), ``ſides``, and ``poſſible`` (modernized to ``s``).
+  - On line 1 of ``CASE I.``, the first **blue** solid rule after ``Let`` shows a small ink void / break near its right end (clearly intended as a solid blue line matching Case I's solid blue bases and line 8's ``[blue solid] = [blue solid]``).
+  - Registration is sharp across all four colors, with crisp alignment of the ``black+blue`` composite sector and red dotted extension.

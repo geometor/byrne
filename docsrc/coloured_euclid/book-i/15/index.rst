@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition I.15 — Equality of Vertical Angles
 :folio: 0049
+:folios: 0049
 :page: 15
 :featured_image: /_static/figures/i15.svg
 
 .. _byrne-i-15:
-
-.. folio:: 0049
-   :page: 15
 
 Proposition I.15 — Equality of Vertical Angles
 ==============================================
@@ -49,4 +47,5 @@ See :ref:`Commentary on Proposition I.15 <byrne-i-15-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

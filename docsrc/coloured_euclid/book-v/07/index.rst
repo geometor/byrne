@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition V.7 — Equal Magnitudes Have Same Ratio to the Same
 :folio: 0199
+:folios: 0199
 :page: 165
 
 .. _byrne-v-7:
-
-.. folio:: 0199
-   :page: 165
 
 Proposition V.7 — Equal Magnitudes Have Same Ratio to the Same
 ==============================================================
@@ -18,6 +16,31 @@ Proposition V.7 — Equal Magnitudes Have Same Ratio to the Same
 .. rubric:: Book V, Proposition VII. Theorem (*Pickering p. 165*)
 
 Equal magnitudes have the same ratio to the same magnitude, and the same has the same ratio to equal magnitudes.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *Equal magnitudes have the same ratio to the same magnitude, and the same has the same ratio to equal magnitudes.*
+
+   | Let :byrne-mag:`red circle` = :byrne-mag:`blue diamond` and :byrne-mag:`yellow square` any other magnitude;
+   | then :byrne-mag:`red circle` : :byrne-mag:`yellow square` = :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` and :byrne-mag:`yellow square` : :byrne-mag:`red circle` = :byrne-mag:`yellow square` : :byrne-mag:`blue diamond`.
+
+   Because :byrne-mag:`red circle` = :byrne-mag:`blue diamond`,
+
+   :byrne-op:`therefore` :math:`M` :byrne-mag:`red circle` = :math:`M` :byrne-mag:`blue diamond`;
+
+   | :byrne-op:`therefore` if :math:`M` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`m` :byrne-mag:`yellow square`, then
+   | :math:`M` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`m` :byrne-mag:`yellow square`,
+   | and :byrne-op:`therefore` :byrne-mag:`red circle` : :byrne-mag:`yellow square` = :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` (B. 5. def. 5).
+
+   | From the foregoing reasoning it is evident that,
+   | if :math:`m` :byrne-mag:`yellow square` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`M` :byrne-mag:`red circle`, then
+   | :math:`m` :byrne-mag:`yellow square` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`M` :byrne-mag:`blue diamond`
+   | :byrne-op:`therefore` :byrne-mag:`yellow square` : :byrne-mag:`red circle` = :byrne-mag:`yellow square` : :byrne-mag:`blue diamond` (B. 5. def. 5).
+
+   :byrne-op:`therefore` Equal magnitudes, &c.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +56,5 @@ See :ref:`Commentary on Proposition V.7 <byrne-v-7-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,15 @@
+Folio 0214 Notes (p. 180)
+=========================
+
+- **Printed page / header**: Printed page ``180`` (verso, Leaf 214; ``214 - 34 = 180``). Running header: ``BOOK V. DEFINITION XIII.`` (italic capitals), followed by centered roman capitals ``DEFINITION XIII.``. Placed immediately before Prop. XVI (*alternando*) on p. 181.
+- **Book V magnitude symbol legend**:
+  - :byrne-mag:`yellow circle` — first magnitude (solid yellow circle).
+  - :byrne-mag:`black diamond` — second magnitude (solid black vertical lozenge/diamond).
+  - :byrne-mag:`red shield` — third magnitude (solid red pointed heraldic shield).
+  - :byrne-mag:`blue square` — fourth magnitude (solid blue square).
+- **Operators**: Uses ``::`` (``byrne-op`` ``prop``) for both proportions.
+- **Typography & registration**: No historiated initial; opens with ``THE`` in cap + small caps. Long ``ſ`` appears throughout (``uſed``, ``firſt``, ``ſame``, ``ſecond``, ``ſhown``, ``propoſition``, ``neceſſary``, ``muſt``, ``ſimilitude``, ``ſuch``, ``caſes``, ``ſurfaces``, ``ſolids``, ``ſtudent``, ``ſurface``, ``ſolid``, ``ſtand``, ``conſequent``), modernized to ``s`` in ``0214.rst``. Clean four-colour register across yellow, black, red, and blue emblems; lower third of leaf is blank.
+- **Pickering 1847 quirks / errata**:
+  - Spelling inconsistency in the second paragraph: ``homogeneous`` (with ``e``) on line 2 versus ``heterogenous`` (omitting ``e``) on line 7.
+  - Notice quotation marks with thin internal spaces in ``“ permutando”`` and ``“ alternando”``.
+  - Slight upward baseline shift on the red shield in the inline list of paragraph 2.

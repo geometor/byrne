@@ -1,0 +1,10 @@
+Folio 0162 Notes (p. 128)
+=========================
+
+- **Printed Page / Header**: Page ``128`` top left; running header *BOOK IV. PROP. III. PROB.* centered in italic capitals.
+- **Content**: Book IV, Proposition III (Problem), page 2 of 2 (continuation from p. 127) — demonstration completing the circumscription of a triangle equiangular to a given triangle.
+- **Visual Layout & Color Register**:
+  - Proof-only page (no main diagram; refers back to the diagrams on facing recto p. 127).
+  - **Inline symbols**: Two distinct orientations of solid black right-angle quadrants, solid red acute angle wedges (two orientations), obtuse solid yellow angle wedges (two orientations), Byrne's black bisected-semicircle two-right-angles symbol (``:byrne-op:`two-right-angles```), composite straight-angle semicircle ``yellow+red``, paired black-outlined hollow angle wedges, paired sharp composite ``red+blue`` apex angle wedges, and ``∴`` operators.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``conſt.``, ``ſame``, ``demonſtrated``, ``circumſcribed``). Subtle white pinhole ink void in the first solid black right-angle wedge on line 1. Notice slight dark/overlapping registration band along the shared radial seam of the two composite ``red+blue`` apex wedges where red and blue inks overprint slightly. Faint show-through from p. 127 on left side of page.
+- **Errata**: Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

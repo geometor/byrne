@@ -1,0 +1,18 @@
+Folio 0103 (p. 69)
+==================
+
+.. rubric:: BOOK II. PROP. XIII. THEOR. — 69
+
+| and :byrne-op:`therefore` :byrne-line:`blue solid squared` :byrne-op:`lt` :byrne-line:`black solid-dotted squared` + :byrne-line:`red solid squared` by
+| 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid` .
+
+| Next suppose the perpendicular to fall without the
+| triangle, then (pr. 7, B. 2.)
+| :byrne-line:`black solid-dotted squared` + :byrne-line:`black solid squared` = 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid` + :byrne-line:`black dotted squared` ,
+| add to each :byrne-line:`yellow solid squared` then
+| :byrne-line:`black solid-dotted squared` + :byrne-line:`yellow solid squared` + :byrne-line:`black solid squared` = 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid`
+| + :byrne-line:`black dotted squared` + :byrne-line:`yellow solid squared` :byrne-op:`therefore` (pr. 47, B. I.),
+| :byrne-line:`red solid squared` + :byrne-line:`black solid squared` = 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid` + :byrne-line:`blue solid squared` ,
+| :byrne-op:`therefore` :byrne-line:`blue solid squared` :byrne-op:`lt` :byrne-line:`red solid squared` + :byrne-line:`black solid squared` by 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid` .
+
+Q. E. D.

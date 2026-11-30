@@ -1,0 +1,14 @@
+Folio 0215 Notes (p. 181)
+=========================
+
+- **Printed page / header**: Printed page ``181`` (recto, Leaf 215; ``215 - 34 = 181``). Running header: ``BOOK V. PROP. XVI. THEOR.`` (italic capitals). Complete proposition (*Alternando*) on a single page.
+- **Book V magnitude symbol legend**:
+  - :byrne-mag:`red shield` — first magnitude (solid red pointed heraldic shield).
+  - :byrne-mag:`black shield` — second magnitude (black-outlined U-shaped shield with unshaded white interior).
+  - :byrne-mag:`yellow square` — third magnitude (solid yellow square).
+  - :byrne-mag:`blue diamond` — fourth magnitude (solid blue vertical lozenge/diamond).
+- **Equimultiple scalars & operators**: Upright roman ``M``, italic lowercase ``m``; consistent double-colon ``::`` (``byrne-op`` ``prop``) for all proportions on this page; Oughtred/Barrow ``⊏, =, or ⊐`` (``gt``, ``=``, ``lt``).
+- **Initial & typography**: Opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by ``F`` and italic enunciation with long ``ſ`` (``ſame``, ``alſo``); long ``ſ`` also in body text (``alſo``, ``ſame``), modernized to ``s`` in ``0215.rst``. Clean four-colour registration; subtle show-through from p. 182 and tiny paper specks in the lower-right margin.
+- **Pickering 1847 quirks / errata**:
+  - **Citation misprint on line 5 of the proof**: prints ``(B. 5. pr. 14),`` for the transitivity step ``∴ M [red shield] : M [black shield] :: m [yellow square] : m [blue diamond]``, where **Book V, Prop. 11** (transitivity of equality of ratios) is logically required; ``(B. 5. pr. 14);`` is then cited correctly two lines below.
+  - Note also that the magnitude emblem set here (red shield, black-outlined U-shield, yellow square, blue diamond) differs from the emblem set used in Definition XIII on the facing verso p. 180 (yellow circle, black diamond, red shield, blue square).

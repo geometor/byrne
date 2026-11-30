@@ -1,0 +1,15 @@
+Folio 0146 Notes (p. 112)
+=========================
+
+- **Printed Page & Running Header**: Page `112` (Leaf 146; `146 - 34 = 112`, verso). Running header: `BOOK III. PROP. XXVIII. THEOR.` Complete single-page proposition.
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** (same block as pp. 87, 89, 100, 101, 109, 111) opening *IN equal circles...*.
+- **Diagrams & Color Register**:
+  - Left column displays two stacked equal circles:
+
+    - Upper circle: **yellow solid** major arc and **blue solid** minor bottom arc cut off by a **red solid** chord; central triangle formed by **black solid** (left) and **blue solid** (right) radii with a **red filled** central angle.
+    - Lower circle: **black solid** major arc and **red solid** minor bottom arc cut off by a **red dotted** chord; central triangle formed by **black dotted** (left) and **blue dotted** (right) radii with a **yellow filled** central angle.
+
+  - **Inline arc glyphs**: The minor subtended arcs are printed as shallow concave-up bowls (**blue solid** = **red solid**), while the complementary major arcs on the final equation line are printed as tall inverted-U horseshoes (**yellow solid** = **black solid**), both encoded with ``:byrne-arc:``.
+  - Minor compositor rule shift: the dotted radii of the lower circle are set dotted in the construction (`black dotted`, `blue dotted`) and short-dashed (`black dashed`, `blue dashed`) in the equality line below.
+- **Typography & Citations**: Long `ſ` modernized to `s` (*becauſe*, *alſo*). Uses *"arches"* for arcs (as on p. 111). Citations: `(hyp.)`, `(B. 3. pr. 26.)`, `(ax. 3.)` (note that Byrne leaves `(B. 1. pr. 8.)` unstated on the SSS central-angle equality step).
+- **Registration & Print Quality**: Crisp four-color presswork; slight white horizontal ink-skip across the middle of the **red filled** central angle in the upper circle. No mathematical errata.

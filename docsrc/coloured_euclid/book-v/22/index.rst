@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition V.22 — Ex Aequali (Equality of Distance)
 :folio: 0227
+:folios: 0227, 0228
 :page: 193
 
 .. _byrne-v-22:
-
-.. folio:: 0227
-   :page: 193
 
 Proposition V.22 — Ex Aequali (Equality of Distance)
 ====================================================
@@ -18,7 +16,6 @@ Proposition V.22 — Ex Aequali (Equality of Distance)
 .. rubric:: Book V, Proposition XXII. Theorem (*Pickering p. 193* · ``G.282``)
 
 *If there be any number of magnitudes, and as many others, which, taken two and two in order, have the same ratio; the first shall have to the last of the first magnitudes the same ratio which the first of the others has to the last of the same.*
-
 
 .. picture:: /_static/figures/v22.svg
    :alt: Book V Proposition 22 — Chiswick Press colored magnitude tableau for Ex Aequali.
@@ -40,9 +37,6 @@ Proposition V.22 — Ex Aequali (Equality of Distance)
 
    :math:`M \cdot` :byrne-mag:`red shield` : :math:`m \cdot` :byrne-mag:`blue diamond` :byrne-op:`prop` :math:`M \cdot` :byrne-mag:`red pentagon` : :math:`m \cdot` :byrne-mag:`black shield`, and :math:`m \cdot` :byrne-mag:`blue diamond` : :math:`N \cdot` :byrne-mag:`yellow square` :byrne-op:`prop` :math:`m \cdot` :byrne-mag:`black shield` : :math:`N \cdot` :byrne-mag:`yellow circle` (:just:`V.4`).
 
-.. folio:: 0228
-   :page: 194
-
 .. container:: byrne-eq-block
 
    By ``V.20``, according as :math:`M \cdot` :byrne-mag:`red shield` is :byrne-op:`gt`, ``=``, or :byrne-op:`lt` :math:`N \cdot` :byrne-mag:`yellow square`, so is :math:`M \cdot` :byrne-mag:`red pentagon` :byrne-op:`gt`, ``=``, or :byrne-op:`lt` :math:`N \cdot` :byrne-mag:`yellow circle`;
@@ -56,4 +50,5 @@ See :ref:`Commentary on Proposition V.22 <byrne-v-22-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

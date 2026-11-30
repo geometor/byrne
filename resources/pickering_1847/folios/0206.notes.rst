@@ -1,0 +1,9 @@
+Folio 0206 Notes (p. 172)
+=========================
+
+- **Printed page / header**: Printed page ``172`` (verso, Leaf 206; ``206 - 34 = 172``). Running header: ``BOOK V. PROP. VIII. THEOR.`` (italic capitals). Final page of the numerical and pedagogical scholium to Prop. VIII, completing the sentence begun at the bottom of p. 171.
+- **Book V magnitude symbol legend**: Monochrome black letterpress only; no coloured Book V magnitude emblems appear on this page. Instead, Byrne temporarily uses upright Roman capital letters ``A``, ``B``, ``C``, ``D`` in stacked fractions (``A/B``, ``C/D``) to express the arithmetical criterion for greater, equal, and less ratio.
+- **Typography & registration**: Long ``ſ`` appears extensively throughout (``ſhown``, ``leſs``, ``exiſts``, ``ſaid``, ``ſame``, ``ſtudent``, ``ſhould``, ``underſtand``, ``propoſition``, ``propoſitions``, ``ſtrongly``, ``ſlowly``, ``reaſon``, ``ſtep``, ``againſt``, ``miſchievous``, ``ſyſtem``, ``theſe``, ``inſtructions``, ``uſually``, ``preſent``, ``conſiderable``, ``proſecuting``, ``ſtudy``), modernized to ``s`` in ``0206.rst``. Clean monochrome impression with lower third of leaf blank and faint show-through from p. 173.
+- **Pickering 1847 quirks / errata**:
+  - Notable authorial note from Byrne advising the student to re-read Book V up to Prop. VIII slowly rather than relying on rote memory ("guarding against the mischievous system of depending wholly on the memory").
+  - Punctuation: thin space before colon/em-dash in ``as follows :—`` and before semicolon in ``to D ;``.

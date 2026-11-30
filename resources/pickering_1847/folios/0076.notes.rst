@@ -1,0 +1,12 @@
+Folio 0076 Notes (p. 42)
+========================
+
+- **Printed Page & Header**: Page ``42`` (verso); running header ``BOOK I. PROP. XLI. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, placed upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Striking upper-left area diagram between a **black solid** base and a **black dotted** upper parallel line. A left-leaning parallelogram is split along a **red solid** diagonal into a lower-left **blue** filled triangle and an upper-right **yellow** filled triangle. Overlapping it on the same base is a right-leaning triangle extending to the right end of the upper parallel, partitioned into three colored zones: bottom **blue** triangle, middle **yellow** wedge, and upper-right **red** wing.
+- **Inline Symbol Conventions**:
+  - Three distinct silhouette woodblocks appear inline: the diagonally split **yellow/blue** parallelogram (transcribed as ``:byrne-rect:`yellow filled```), the pure **blue** diagonal half-triangle (``:byrne-tri:`blue filled```), and the three-color **blue+yellow+red** given triangle (``:byrne-tri:`red filled```).
+  - The upper parallel is dotted in the main diagram and slightly dash-dotted inline (``black dotted``).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſame`` (twice) and ``baſe`` (modernized to ``s``); ``parallelogram`` is hyphenated ``paral- / lelogram``.
+  - Registration is crisp across all four inks, with tight multi-color seams inside the small tri-color inline triangle silhouettes; light brown foxing spots appear near the left and lower-right margins along with faint show-through from p. 41.

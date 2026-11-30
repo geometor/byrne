@@ -1,0 +1,35 @@
+Folio 0091 Notes (p. 57)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``57`` (top right, recto).
+- **Running Header**: ``BOOK II.   PROP. IV.   THEOR.`` (italic capitals).
+- **Signature Mark**: Gathering signature ``I`` printed at bottom center.
+- **Continuation**: Completes the demonstration of Book II Proposition IV begun on Folio 0090 (p. 56).
+- **Long-s Typography**: Long ``ſ`` in ``ſquare``, ``ſame``, ``reaſons`` (modernized to ``s`` in ``0091.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **No Main Diagram**: Uses inline color-printed miniature figures referring directly to the main diagram on facing verso p. 56.
+- **Inline Glyphs**:
+  - Diagonal half-filled squares: large blue upper-left half-filled square (blue outline, unshaded lower-right triangle) and smaller red upper-left half-filled square (red outline, unshaded lower-right triangle).
+  - Horizontal solid yellow complement rectangle and vertical solid yellow complement rectangle shown equal in line 3.
+  - Miniature 2×2 assembled whole square on the left of line 4 (upper-left horizontal yellow rectangle, upper-right red half-filled square, lower-left blue half-filled square, lower-right vertical yellow rectangle).
+  - Bicolor blue-red squared line, blue squared line, red squared line, and blue/red solid lines.
+  - Operators: therefore (``∴``) and centered dot (``·``).
+
+Registration & Print Notes
+--------------------------
+
+- Tight three-color registration on the miniature assembled 2×2 square in line 4.
+- Light/broken ink impression on the opening parenthesis and ``p`` of ``(pr. 43, b. I.)``.
+- Faint show-through from verso p. 58 in the lower half of the page.
+
+Pickering 1847 Errata
+---------------------
+
+- **Lowercase book abbreviation**: Line 3 prints ``(pr. 43, b. I.)`` with a lowercase ``b.`` instead of capital ``B.``.
+- **Mixed citation punctuation**: Line 1 uses a period before the book number (``(prs. 6, 29, 34. B. I.)``) while line 3 uses a comma (``(pr. 43, b. I.)``).

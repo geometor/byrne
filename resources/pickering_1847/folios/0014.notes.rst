@@ -1,0 +1,11 @@
+Folio 0014 Notes (p. x)
+=======================
+
+- **Printed page / header**: Verso page numbered ``x`` (top left), centered italic running header ``INTRODUCTION.``.
+- **Layout & colour register**: Continues the sentence begun at the foot of p. ix, followed by a numbered list (items 1–6) expressing six properties of the right triangle ABC in conventional verbal-letter notation, and then the first three corresponding colour-symbolic demonstrations (items 1–3) printed in four colours (black letterpress + red, yellow, and blue inline angle woodblocks).
+- **Inline symbols & colour blocks**:
+  - Item 1: Red acute angle wedge + yellow right-angle wedge + blue acute angle wedge = ``2`` yellow right-angle wedge = black bisected-semicircle symbol for two right angles.
+  - Item 2: Red acute angle wedge + blue acute angle wedge = yellow right-angle wedge.
+  - Item 3: Yellow right-angle wedge ``⊏`` (Byrne’s open-right square-bracket symbol for *greater than*) red acute angle wedge ``or ⊏`` blue acute angle wedge.
+  - Notice that Byrne’s angle wedges mirror the exact geometric orientation of angles A, B, and C from the right-triangle plate on p. ix.
+- **Typography & quirks**: Archival long ``ſ`` in ``expreſs``, ``leſs``, ``ſquare``, ``ſum``, ``ſquares``, ``ſame``, ``expreſsed`` (modernized to ``s`` in body text). Note Byrne’s uninflected plural verb ``equal`` in items 1 and 2 (``added to ..., equal twice ...`` / ``equal the yellow angle``), preserved diplomatically.

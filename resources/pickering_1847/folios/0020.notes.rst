@@ -1,0 +1,13 @@
+Folio 0020 Notes (p. xvi)
+=========================
+
+- **Printed page / header**: Verso page numbered ``xvi`` (top left), centered italic running header ``INTRODUCTION.``.
+- **Layout & colour register**: Upper half completes the four-colour symbolic demonstration of Book I, Prop. 5 begun on p. xv (ending with right-aligned ``Q. E. D.``). Lower half introduces the contrasting traditional verbal-and-letter proof under the centered italic subheading *By annexing Letters to the Diagram.*, running onto p. xvii.
+- **Inline symbols & colour blocks**:
+  - Line 1: Solid **blue** line = solid **blue** line.
+  - Line 2: **Red** acute angle = **red** acute angle (mirror-oriented).
+  - Line 3: ``∴`` followed by two mirror-oriented composite exterior-angle wedges, each uniting a filled **yellow** sector with an adjacent unfilled white sector outlined in **black** (representing the full external base angles ``CBD`` and ``BCE``; encoded with ``:byrne-angle:`yellow+black```).
+  - Line 4: Filled **yellow** sub-angle = filled **yellow** sub-angle.
+  - Line 5: Composite **blue** + **yellow** split wedge = composite **blue** + **yellow** split wedge.
+  - Line 6: ``∴`` filled **blue** internal base angle = filled **blue** internal base angle.
+- **Typography & quirks**: Archival long ``ſ`` throughout prose (modernized to ``s``) and ``ct`` ligatures (``connected``, ``respectively``). ``LET`` at the start of the lettered proof is set in small capitals (``L`` full cap, ``ET`` small caps). Note minor inconsistency in citation punctuation: ``(B. 1. pr. 4).`` and ``(B. 1. pr. 3).`` place the period outside the closing parenthesis, whereas ``(B. 1. pr. 4.)`` in paragraph 2 places it inside.

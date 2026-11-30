@@ -1,0 +1,20 @@
+Folio 0267 (p. 233)
+===================
+
+.. rubric:: BOOK VI. PROP. XIV. THEOR.
+
+| :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`blue solid`
+| (B. 6. pr. 1.)
+
+The same construction remaining :
+
+| :byrne-line:`red solid` : :byrne-line:`black solid` :byrne-op:`prop` {
+|     :byrne-rect:`yellow filled` : :byrne-rect:`red filled` (B. 6. pr. 1.)
+|     :byrne-line:`yellow solid` : :byrne-line:`blue solid` (hyp.)
+|     :byrne-rect:`blue filled` : :byrne-rect:`red filled` (B. 6. pr. 1.)
+| }
+
+| :byrne-op:`therefore` :byrne-rect:`yellow filled` : :byrne-rect:`red filled` :byrne-op:`prop` :byrne-rect:`blue filled` : :byrne-rect:`red filled` (B. 5. pr. 11.)
+| and :byrne-op:`therefore` :byrne-rect:`yellow filled` = :byrne-rect:`blue filled` (B. 5. pr. 9).
+
+Q. E. D.

@@ -1,0 +1,26 @@
+Folio 0105 (p. 71)
+==================
+
+.. rubric:: BOOK III. DEFINITIONS.
+
+BOOK III.
+---------
+
+DEFINITIONS.
+~~~~~~~~~~~~
+
+I.
+
+EQUAL circles are those whose diameters are equal.
+
+II.
+
+A right line is said to touch a circle when it meets the circle, and being produced does not cut it.
+
+III.
+
+Circles are said to touch one another which meet but do not cut one another.
+
+IV.
+
+Right lines are said to be equally distant from the centre of a circle when the perpendiculars drawn to them from the centre are equal.

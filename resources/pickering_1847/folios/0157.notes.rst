@@ -1,0 +1,13 @@
+Folio 0157 Notes (p. 123)
+=========================
+
+- **Printed Page / Header**: Page ``123`` centered at top above an ornamental Chiswick Press black arabesque/fleuron woodcut headpiece; section headings ``BOOK IV.`` and ``DEFINITIONS.`` centered below.
+- **Content**: Book IV, Definitions I–IV (inscribed rectilinear figure, circumscribed figure, rectilinear figure inscribed in a circle, rectilinear figure circumscribed about a circle).
+- **Woodblock Initial**: Definition I opens with a square black criblé/floral woodcut drop-cap initial ``A`` (spanning four text lines).
+- **Visual Layout & Color Register**:
+  - **Def. I diagram** (right of text): Black-outlined irregular convex quadrilateral enclosing a solid red inscribed quadrilateral whose four vertices touch the four sides of the black outer quadrilateral.
+  - **Def. II**: Text only, set full-width without diagram.
+  - **Def. III diagram** (right of text): Black-outlined circle enclosing a red-outlined inscribed quadrilateral (diamond orientation) with four solid red interior angle wedges meeting the black circumference at the vertices.
+  - **Def. IV diagram** (right of text): Solid red square containing an unstroked white inscribed circle tangent to all four sides, leaving four solid red corner spandrels.
+- **Typography & Print Notes**: Long ``ſ`` appears throughout (``ſaid``, ``inſcribed``, ``ſides``, ``deſcribed``, ``circumſcribed``, ``paſs``) and is modernized to ``s`` in the transcription. Opening words are set in small capitals (``RECTILINEAR``, ``FIGURE``). Minor broken type in the ``e`` of ``the`` (line 4 of Def. I). Slight ink bleed/spread along the edges of the solid red blocks in Def. I and Def. IV; clean registration between black and red passes in Def. I and Def. III.
+- **Errata**: None noted on p. 123.

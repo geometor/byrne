@@ -1,0 +1,26 @@
+Folio 0203 (p. 169)
+===================
+
+.. rubric:: BOOK V. PROP. VIII. THEOR.
+
+*Of unequal magnitudes the greater has a greater ratio to the same than the less has: and the same magnitude has a greater ratio to the less than it has to the greater.*
+
+| Let :byrne-mag:`red square` :byrne-tri:`black filled` and :byrne-mag:`yellow square` be two unequal magnitudes,
+| and :byrne-mag:`blue circle` any other.
+
+We shall first prove that :byrne-mag:`red square` :byrne-tri:`black filled` which is the greater of the two unequal magnitudes, has a greater ratio to :byrne-mag:`blue circle` than :byrne-mag:`yellow square`, the less, has to :byrne-mag:`blue circle`;
+
+| that is, :byrne-mag:`red square` :byrne-tri:`black filled` : :byrne-mag:`blue circle` :byrne-op:`gt` :byrne-mag:`yellow square` : :byrne-mag:`blue circle`;
+| take :math:`M'` :byrne-mag:`red square` :byrne-tri:`black filled`, :math:`m'` :byrne-mag:`blue circle`, :math:`M'` :byrne-mag:`yellow square`, and :math:`m'` :byrne-mag:`blue circle`;
+| such, that :math:`M'` :byrne-tri:`black filled` and :math:`M'` :byrne-mag:`red square` shall be each :byrne-op:`gt` :byrne-mag:`blue circle`;
+| also take :math:`m'` :byrne-mag:`blue circle` the least multiple of :byrne-mag:`blue circle`,
+| which will make :math:`m'` :byrne-mag:`blue circle` :byrne-op:`gt` :math:`M'` :byrne-mag:`yellow square` = :math:`M'` :byrne-mag:`red square`;
+| :byrne-op:`therefore` :math:`M'` :byrne-mag:`yellow square` is not :byrne-op:`gt` :math:`m'` :byrne-mag:`blue circle`,
+| but :math:`M'` :byrne-mag:`red square` :byrne-tri:`black filled` is :byrne-op:`gt` :math:`m'` :byrne-mag:`blue circle`, for,
+| as :math:`m'` :byrne-mag:`blue circle` is the first multiple which first becomes :byrne-op:`gt` :math:`M'` :byrne-mag:`red square`,
+| than (:math:`m'` minus 1) :byrne-mag:`blue circle` or :math:`m'` :byrne-mag:`blue circle` minus :byrne-mag:`blue circle` is not :byrne-op:`gt` :math:`M'` :byrne-mag:`red square`,
+| and :byrne-mag:`blue circle` is not :byrne-op:`gt` :math:`M'` :byrne-tri:`black filled`,
+
+| :byrne-op:`therefore` :math:`m'` :byrne-mag:`blue circle` minus :byrne-mag:`blue circle` + :byrne-mag:`blue circle` must be :byrne-op:`lt` :math:`M'` :byrne-mag:`red square` + :math:`M'` :byrne-tri:`black filled`;
+| that is, :math:`m'` :byrne-mag:`blue circle` must be :byrne-op:`lt` :math:`M'` :byrne-mag:`red square` :byrne-tri:`black filled`;
+| :byrne-op:`therefore` :math:`M'` :byrne-mag:`red square` :byrne-tri:`black filled` is :byrne-op:`gt` :math:`m'` :byrne-mag:`blue circle`; but it has been shown above that

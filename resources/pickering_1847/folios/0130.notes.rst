@@ -1,0 +1,16 @@
+Folio 0130 Notes (p. 96)
+========================
+
+- **Printed Page & Running Header**: Page `96` (Leaf 130; `130 - 34 = 96`, verso). Running header: `BOOK III. PROP. XVI. THEOR.` Begins Book III, Proposition XVI (Part II and Corollary continue on Folio 0131, p. 97).
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **T** (same block as p. 94) opening *THE straight line...*.
+- **Diagram & Color Register**:
+  - Upper-left diagram: **blue solid** circle with vertical diameter split at the centre into upper **yellow dotted** radius and lower **black solid** radius, and horizontal **yellow solid** tangent at the lower extremity.
+  - Left side (Part I): **red solid** hypothetical chord, **blue solid** radius to its upper endpoint, **yellow filled** angle at the point of contact, and **black filled** base angle at the circumference.
+  - Right side (Part II, demonstrated on p. 97): **red dotted** oblique line from the point of contact continuing outward as **black dotted**, met by a perpendicular from the centre drawn **blue dotted** inside the circle and **black dotted** outside the circle, with a banded **black** right-angle sector (white inner triangle, black outer arc band) at their intersection; at the bottom contact point, the right angle is subdivided into a **blue filled** upper sector and a narrow **red filled** lower wedge adjacent to the yellow tangent.
+  - Note: in the enunciation, Byrne refers to **black solid** as the "diameter" even though only the lower radius is drawn black solid (the upper half of the diameter is yellow dotted); similarly the red dotted line of the diagram is set inline as **red dashed** in the enunciation.
+- **Typography & Operators**:
+  - Long `ſ` modernized to `s` (*ſtraight*, *poſſible*, *becauſe*, *abſurd*).
+  - Introduces Byrne's quadrant right-angle symbol (`right-angle`) in `but [yellow angle] = [right-angle] (hyp.)`.
+  - Centered subheading `PART I` printed without a trailing period.
+  - Citations: `(B. 1. pr. 5.),`, `(B. 1. pr. 17.)`, `(hyp.),`.
+- **Registration & Print Quality**: Crisp four-color presswork; slight overlap of the red wedge onto the yellow tangent at the bottom contact point, and a tiny ink speck above the black solid line in `Then, because...`. No textual errata.

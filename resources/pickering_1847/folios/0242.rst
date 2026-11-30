@@ -1,0 +1,24 @@
+Folio 0242 (p. 208)
+===================
+
+.. rubric:: BOOK V. PROP. K. THEOR.
+
+*IF there be any number of ratios, and any number of other ratios, such that the ratio which is compounded of ratios, which are the same to the first ratios, each to each, is the same to the ratio which is compounded of ratios, which are the same, each to each, to the last ratios—and if one of the first ratios, or the ratio which is compounded of ratios, which are the same to several of the first ratios, each to each, be the same to one of the last ratios, or to the ratio which is compounded of ratios, which are the same, each to each, to several of the last ratios—then the remaining ratio of the first; or, if there be more than one, the ratio which is compounded of ratios, which are the same, each to each, to the remaining ratios of the first, shall be the same to the remaining ratio of the last; or, if there be more than one, to the ratio which is compounded of ratios, which are the same, each to each, to these remaining ratios.*
+
+.. note::
+
+   Framed magnitude table:
+
+   | h   k m n s
+   | A B, C D, E F, G H, K L, M N,   *a b c d e f g*
+   | O P, Q R, S T, V W, X Y,   *h k l m n p*
+   | a b c d   e f g
+
+Let A : B, C : D, E : F, G : H, K : L, M : N, be the first ratios, and O : P, Q : R, S : T, V : W, X : Y, the other ratios;
+
+| and let A : B = *a* : *b*,
+| C : D = *b* : *c*,
+| E : F = *c* : *d*,
+| G : H = *d* : *e*,
+| K : L = *e* : *f*,
+| M : N = *f* : *g*.

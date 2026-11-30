@@ -1,0 +1,27 @@
+Folio 0061 (p. 27)
+==================
+
+.. rubric:: BOOK I. PROP. XXVI. THEOR.
+
+| but :byrne-angle:`red` = :byrne-angle:`black+blue` (hyp.)
+| and therefore :byrne-angle:`black` = :byrne-angle:`black+blue` , which is absurd;
+| hence neither of the sides :byrne-line:`red solid` and :byrne-line:`red solid-dotted` is
+| greater than the other; and :byrne-op:`therefore` they are equal;
+| :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black solid` , and :byrne-angle:`black outline` = :byrne-angle:`black outline` , (pr. 4.).
+
+CASE II.
+
+| Again, let :byrne-line:`red solid` = :byrne-line:`red solid` , which lie opposite
+| the equal angles :byrne-angle:`red` and :byrne-angle:`red` . If it be possible, let
+| :byrne-line:`blue solid-dotted` :byrne-op:`gt` :byrne-line:`blue solid` , then take :byrne-line:`blue solid` = :byrne-line:`blue solid` ,
+| draw :byrne-line:`yellow solid` .
+
+| Then in :byrne-tri:`red/black/blue` and :byrne-tri:`red/yellow/blue` we have :byrne-line:`red solid` = :byrne-line:`red solid` ,
+| :byrne-line:`blue solid` = :byrne-line:`blue solid` and :byrne-angle:`yellow` = :byrne-angle:`yellow` ,
+| :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`black` (pr. 4.)
+| but :byrne-angle:`red` = :byrne-angle:`red` (hyp.)
+| :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`red` which is absurd (pr. 16.).
+
+Consequently, neither of the sides :byrne-line:`blue solid` or :byrne-line:`blue solid-dotted` is greater than the other, hence they must be equal. It follows (by pr. 4.) that the triangles are equal in all respects.
+
+Q. E. D.

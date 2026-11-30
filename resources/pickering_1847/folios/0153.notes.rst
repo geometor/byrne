@@ -1,0 +1,14 @@
+Folio 0153 Notes (p. 119)
+=========================
+
+- **Printed Page & Running Header**: Page `119` (Leaf 153; `153 - 34 = 119`, recto). Running header: `BOOK III. PROP. XXXIV. PROB.` Complete single-page proposition.
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **T** opening *TO cut off from a given circle...*.
+- **Diagram & Color Register**:
+  - Upper-right primary diagram: minimalist modernist composition—**blue solid** circle tangent at the bottom to a horizontal **red solid** line, cut by an oblique **black solid** chord rising from the point of contact to ~2 o'clock.
+  - The obtuse tangent-chord angle on the left is filled solid **blue**; the cut-off minor circular segment on the right is filled solid **yellow**.
+  - Inline glyphs include the obtuse **red filled** given angle, obtuse **blue filled** constructed angle, and two diagonally tilted miniature **yellow filled** circular segment glyphs matching the cut-off segment (encoded via ``:byrne-arc:`yellow solid```).
+- **Pickering 1847 Errata & Editorial Notes**:
+  - **Closing formula**: Prints `Q. E. D.` rather than `Q. E. F.` despite the `PROB.` running header.
+  - **Implicit concluding transitivity**: Stops at `but [blue angle] = [red angle] (const.)` without printing the concluding `∴ angle in [yellow segment] = [red angle]` line. Also note the minor pronoun slip in `Because [red solid] is a tangent, and [black solid] cuts it,` ("it" meaning the circle rather than the tangent).
+  - Long `ſ` modernized to `s` (*ſegment*, *ſhall*, *Becauſe*, *conſt.*). Citations: `(B. 3. pr. 17.),`, `(B. 3. pr. 32.),`, `(const.)`.
+- **Registration & Print Quality**: Exceptionally clean, vibrant four-color presswork with saturated yellow and blue fills and crisp black chord boundaries.

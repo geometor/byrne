@@ -1,0 +1,13 @@
+Folio 0253 Notes (p. 219)
+=========================
+
+- **Printed Page & Running Header**: Page ``219`` (``Leaf 0253 - 34 = 219``), header ``BOOK VI. PROP. IV. THEOR.`` (concluding recto page of Book VI, Proposition 4).
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: Pure inline-line proportion deduction occupying the upper two-thirds of the leaf (no repeated diagram; refers to p. 218), using all four Chiswick Press inks:
+
+  - **Solid segments (smaller triangle & parallelogram side)**: :byrne-line:`yellow solid`, :byrne-line:`red solid`, :byrne-line:`black solid`, :byrne-line:`blue solid`.
+  - **Dashed segments (larger triangle)**: :byrne-line:`red dashed`, :byrne-line:`black dashed`, :byrne-line:`blue dashed`.
+  - Operators: ``=``, ``:``, and ``::`` (:byrne-op:`prop`); concludes with right-aligned ``Q. E. D.``.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*since*, *shown*, *sides*, *those*, *opposite*); ``æ`` ligature preserved in upright Roman ``ex æquali,``. Four-color registration is clean and well-aligned; faint ghosting from p. 220 shows through across the blank lower third.
+- **Pickering 1847 Errata**: None observed on p. 219.

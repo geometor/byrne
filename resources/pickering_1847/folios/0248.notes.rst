@@ -1,0 +1,20 @@
+Folio 0248 Notes (p. 214)
+=========================
+
+- **Printed Page & Running Header**: Page ``214`` (``Leaf 0248 - 34 = 214``), header ``BOOK VI. PROP. II. THEOR.`` (opening verso page of Book VI, Proposition 2, covering the full enunciation and Part I).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink (upper right column) opening *IF a straight line...* (same Chiswick Press ``I`` block used throughout Book V).
+- **Layout & Color Register**: Three multi-color geometric diagrams occupy the upper-left and center columns, depicting all three configurations of a parallel cutting two sides of a triangle (internally at left, produced beyond the base at top center, and produced beyond the vertex at lower center), sharing a single 8-segment visual register:
+
+  - :byrne-line:`black solid` — the parallel transversal line.
+  - :byrne-line:`black dashed` — the triangle base parallel to it.
+  - :byrne-line:`yellow solid` and :byrne-line:`red dashed` — proportional segments of the first side.
+  - :byrne-line:`yellow dashed` and :byrne-line:`blue dashed` — proportional segments of the second side.
+  - :byrne-line:`red solid` and :byrne-line:`blue solid` — crossing auxiliary diagonals joining vertices to transversal endpoints.
+  - **Inline 3-side colored triangle glyphs (Part I)**:
+
+    - :byrne-tri:`yellow/red/black` — inverted right-like triangle with top horizontal **black solid** edge, left vertical **yellow solid** edge, and diagonal **red solid** hypotenuse.
+    - :byrne-tri:`blue/yellow/black` — inverted obtuse/scalene triangle with top horizontal **black solid** edge, left diagonal **blue solid** edge, and right **yellow dashed** edge.
+    - :byrne-tri:`red/blue/black` — upright triangle with bottom horizontal **black solid** base, left vertical **red dashed** side, and right diagonal **blue dashed** hypotenuse.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*straight*, *side*, *shall*, *sides*, *segments*). Four-color woodcut registration is remarkably tight on both the three diagrams and the miniature multi-color inline triangles; the ``∴`` before the ``(B. 5. pr. 7)`` line has a lightly inked top dot, and ``(B.5.pr.7);`` is set tightly to fit the right margin.
+- **Pickering 1847 Errata / Structural Notes**: No color errors. Note that Part I compresses the symmetric step (:byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` :: :byrne-line:`yellow dashed` : :byrne-line:`blue dashed`) before citing ``(B. 5. pr. 11).``, and prints terminal periods after both the final :byrne-line:`blue dashed` and ``(B. 5. pr. 11).``.

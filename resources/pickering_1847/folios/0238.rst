@@ -1,0 +1,16 @@
+Folio 0238 (p. 204)
+===================
+
+.. rubric:: BOOK V. PROP. F. THEOR.
+
+Then the ratio which is compounded of the ratios of A : B, B : C, C : D, D : E, or the ratio of A : E, is the same as the ratio compounded of the ratios of K : L, H : K, G : H, F : G, or the ratio of F : L.
+
+| For :math:`\frac{\mathrm{A}}{\mathrm{B}} = \frac{\mathrm{K}}{\mathrm{L}}` ,
+| :math:`\frac{\mathrm{B}}{\mathrm{C}} = \frac{\mathrm{H}}{\mathrm{K}}` ,
+| :math:`\frac{\mathrm{C}}{\mathrm{D}} = \frac{\mathrm{G}}{\mathrm{H}}` ,
+| and :math:`\frac{\mathrm{D}}{\mathrm{E}} = \frac{\mathrm{F}}{\mathrm{G}}` ;
+| :byrne-op:`therefore` :math:`\frac{\mathrm{A} \times \mathrm{B} \times \mathrm{C} \times \mathrm{D}}{\mathrm{B} \times \mathrm{C} \times \mathrm{D} \times \mathrm{E}} = \frac{\mathrm{K} \times \mathrm{H} \times \mathrm{G} \times \mathrm{F}}{\mathrm{L} \times \mathrm{K} \times \mathrm{H} \times \mathrm{G}}` ,
+| and :byrne-op:`therefore` :math:`\frac{\mathrm{A}}{\mathrm{E}} = \frac{\mathrm{F}}{\mathrm{L}}` ,
+| or the ratio of A : E is the same as the ratio of F : L.
+
+:byrne-op:`therefore` Ratios which are compounded, &c.

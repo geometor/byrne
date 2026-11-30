@@ -1,0 +1,12 @@
+Folio 0140 Notes (p. 106)
+=========================
+
+- **Printed Page & Running Header**: Page `106` (Leaf 140; `140 - 34 = 106`, verso). Running header: `BOOK III. PROP. XXIII. THEOR.` Complete single-page proposition.
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **U** opening *UPON the same straight line...*.
+- **Diagram & Color Register**:
+  - Upper-left primary diagram: shared horizontal **black solid** base chord supporting two circular segments on the same side—an outer **blue solid** major segment and an inner **red solid** minor segment.
+  - A **red solid** secant rises from the right base vertex cutting both arcs, met from the left base vertex by a **yellow solid** chord (to the blue arc) and a **blue solid** chord (to the red arc).
+  - Two filled angles along the red secant: **blue filled** inscribed angle in the outer segment and **yellow filled** inscribed/exterior angle in the inner segment.
+  - **Inline miniature segment glyphs**: In the construction (`let two similar segments ... and ... be constructed;`), Byrne prints two miniature closed circular segments—a deeper **blue solid** arc on a **black solid** base and a shallower **red solid** arc on a **black solid** base (represented via ``:byrne-arc:`blue solid``` and ``:byrne-arc:`red solid```).
+- **Typography & Citations**: Long `ſ` modernized to `s` (*ſame*, *ſtraight*, *ſide*, *ſimilar*, *ſegments*, *conſtructed*, *poſſible*, *Becauſe*, *abſurd*). Citations: `(B. 3. def. 10.),` and `(B. 1. pr. 16.)`.
+- **Registration & Print Quality**: Exceptionally bold and well-registered four-color diagram; slight ink wear on the crossbar of `t` in `but` (line 7). No mathematical errata.

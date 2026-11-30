@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition IV.5 — Circumcircle of a Triangle
 :folio: 0164
+:folios: 0164
 :page: 130
 
 .. _byrne-iv-5:
-
-.. folio:: 0164
-   :page: 130
 
 Proposition IV.5 — Circumcircle of a Triangle
 =============================================
@@ -18,6 +16,35 @@ Proposition IV.5 — Circumcircle of a Triangle
 .. rubric:: Book IV, Proposition V. Problem (*Pickering p. 130*)
 
 To describe a circle about a given triangle.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *TO describe a circle about a given triangle.*
+
+   Make :byrne-line:`blue solid` = :byrne-line:`blue dotted` and :byrne-line:`red solid` = :byrne-line:`red dotted` (B. 1. pr. 10.)
+
+   From the points of bisection draw :byrne-line:`yellow solid` and :byrne-line:`yellow dotted` :byrne-op:`perp` :byrne-line:`blue solid` and :byrne-line:`red solid` respectively (B. 1. pr. 11.), and from their point of concourse draw :byrne-line:`black solid`, :byrne-line:`black dotted` and :byrne-line:`black solid` and describe a circle with any one of them, and it will be the circle required.
+
+   In :byrne-tri:`blue/yellow/black` and :byrne-tri:`blue/black/yellow`
+
+   :byrne-line:`blue dotted` = :byrne-line:`blue solid` (const.),
+
+   :byrne-line:`yellow solid` common,
+
+   :byrne-angle:`black` = :byrne-angle:`red` (const.),
+
+   :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black dotted` (B. 1. pr. 4.).
+
+   In like manner it may be shown that
+
+   :byrne-line:`black solid` = :byrne-line:`black dotted`.
+
+   :byrne-op:`therefore` :byrne-line:`black dotted` = :byrne-line:`black solid` = :byrne-line:`black solid`; and therefore a circle described from the concourse of these three lines with any one of them as a radius will circumscribe the given triangle.
+
+   Q\. E\. D\.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +60,5 @@ See :ref:`Commentary on Proposition IV.5 <byrne-iv-5-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

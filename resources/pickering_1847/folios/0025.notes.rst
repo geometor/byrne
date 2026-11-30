@@ -1,0 +1,15 @@
+Folio 0025 Notes (p. xxi)
+=========================
+
+- **Printed page / header**: Recto page numbered ``xxi`` (top right), centered italic running header ``BOOK I. DEFINITIONS.``.
+- **Layout & colour register**: Nine definitions (``XXIV.`` through ``XXXII.``) with centered Roman numerals and eight right-aligned outline woodblock diagrams (every definition except ``XXVI.``, which runs full width without a diagram), printed in four colours (black, red, blue, yellow).
+- **Diagrams**:
+  - **Def. XXIV (equilateral triangle)**: Three-colour outline triangle — left side **red**, right side **yellow**, horizontal base **blue**.
+  - **Def. XXV (isosceles triangle)**: Two-colour outline triangle — both equal lateral sides **red**, horizontal base **blue**.
+  - **Def. XXVII (right-angled triangle)**: Three-colour outline triangle — hypotenuse **yellow**, bottom horizontal leg **red**, right vertical leg **blue**.
+  - **Def. XXVIII (obtuse-angled triangle)**: Three-colour outline triangle — longest upper-left side **blue**, right side **yellow**, short horizontal base **red** (obtuse vertex at lower right).
+  - **Def. XXIX (acute-angled triangle)**: Three-colour outline triangle — upper side **yellow**, lower side **blue**, right side **red**.
+  - **Def. XXX (square)**: Four-colour outline square — top **black**, right **yellow**, bottom **red**, left **blue**.
+  - **Def. XXXI (rhombus)**: Four-colour outline rhombus slanting rightward — top **black**, right **yellow**, bottom **red**, left **blue**.
+  - **Def. XXXII (oblong)**: Two-colour outline horizontal rectangle — equal top and bottom sides **blue**, equal left and right vertical ends **red**.
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text). Note crisp separate-colour hairline corner joins on the square, rhombus, and oblong (slight tiny gaps at corners where different colour blocks meet).

@@ -1,0 +1,32 @@
+Folio 0120 Notes (p. 86)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``86`` (top left, verso).
+- **Running Header**: ``BOOK III.   PROP. X.   THEOR.`` (italic capitals).
+- **Long-s, Ligatures & Archaic Spelling**: Long ``ſ`` in ``interſect``, ``poſſible``, ``interſection``, ``ſame``, ``aſſumed``, ``ſhewn``, ``abſurd``; ``ct`` ligature in ``interſect``, ``interſection`` (modernized to ``s`` in ``0120.rst``, preserving ``shewn``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``O`` to the right of the upper diagram, opening ``ONE circle...`` (with Roman capitals ``NE`` followed by italic text).
+- **Two Main *Reductio* Diagrams** (left column, depicting geometrically impossible three-point circle intersections):
+  - **Upper Diagram** (centre of blue curve *within* red curve, illustrating ``B. 3. pr. 7``): Crossed red and blue oval loops intersecting at multiple points, with three radii from the blue centre to three intersections: black solid (up), yellow solid (right), and blue solid (down).
+  - **Lower Diagram** (centre of blue curve *without* red curve, illustrating ``B. 3. pr. 8``): Upper solid red circle and lower solid blue circle indented with an inward dimple at its top rim so it cuts the red circle in three points, with three radii rising from the blue centre: yellow solid (left), black solid (centre vertical), and blue solid (right).
+- **Inline Glyphs**:
+  - Blue solid and red solid circle outlines.
+  - Black solid, yellow solid, and blue solid line bars; operator ``∴``.
+
+Registration & Print Notes
+--------------------------
+
+- Crisp color registration across both impossible-intersection figures and all inline circles/bars.
+- Light/broken ink impression on the final ``t`` of ``cannot`` in the enunciation (looks partially clipped) and a tiny stray black speck below ``two.``.
+
+Pickering 1847 Errata
+---------------------
+
+- **Missing period in citation**: ``(B. 3. prs. 7, 8) ;`` omits the period after ``8``.
+- **Implicit third case**: The proof cites ``(B. 3. prs. 7, 8)`` for interior and exterior centres (depicted in the two stacked diagrams) without separately mentioning the boundary case where the centre of the blue circle lies directly on the circumference of the red circle.

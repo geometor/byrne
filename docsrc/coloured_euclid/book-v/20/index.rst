@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition V.20 — Ex Aequali Order Preservation (Three Magnitudes)
 :folio: 0224
+:folios: 0224
 :page: 190
 
 .. _byrne-v-20:
-
-.. folio:: 0224
-   :page: 190
 
 Proposition V.20 — Ex Aequali Order Preservation (Three Magnitudes)
 ===================================================================
@@ -18,6 +16,29 @@ Proposition V.20 — Ex Aequali Order Preservation (Three Magnitudes)
 .. rubric:: Book V, Proposition XX. Theorem (*Pickering p. 190*)
 
 If there be three magnitudes, and other three, which, taken two and two, have the same ratio; then, if the first be greater than the third, the fourth shall be greater than the sixth; and if equal, equal; and if less, less.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *If there be three magnitudes, and other three, which, taken two and two, have the same ratio; then, if the first be greater than the third, the fourth shall be greater than the sixth; and if equal, equal; and if less, less.*
+
+   | Let :byrne-mag:`blue shield`, :byrne-mag:`red shield`, :byrne-mag:`yellow square`, be the first three magnitudes,
+   | and :byrne-mag:`blue diamond`, :byrne-mag:`red diamond`, :byrne-mag:`yellow circle`, be the other three,
+   | such that :byrne-mag:`blue shield` : :byrne-mag:`red shield` :byrne-op:`prop` :byrne-mag:`blue diamond` : :byrne-mag:`red diamond`, and :byrne-mag:`red shield` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`yellow circle`.
+
+   | Then, if :byrne-mag:`blue shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :byrne-mag:`yellow square`, then will :byrne-mag:`blue diamond` :byrne-op:`gt`, =,
+   | or :byrne-op:`lt` :byrne-mag:`yellow circle`.
+
+   | From the hypothesis, by alternando, we have
+   | :byrne-mag:`blue shield` : :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`red shield` : :byrne-mag:`red diamond`,
+   | and :byrne-mag:`red shield` : :byrne-mag:`red diamond` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`yellow circle`;
+   | :byrne-op:`therefore` :byrne-mag:`blue shield` : :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`yellow circle` (B. 5. pr. 11);
+   | :byrne-op:`therefore` if :byrne-mag:`blue shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :byrne-mag:`yellow square`, then will :byrne-mag:`blue diamond` :byrne-op:`gt`, =,
+   | or :byrne-op:`lt` :byrne-mag:`yellow circle` (B. 5. pr. 14).
+
+   :byrne-op:`therefore` If there be three magnitudes, &c.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +54,5 @@ See :ref:`Commentary on Proposition V.20 <byrne-v-20-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

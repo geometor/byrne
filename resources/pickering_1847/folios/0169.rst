@@ -1,0 +1,24 @@
+Folio 0169 (p. 135)
+===================
+
+.. rubric:: BOOK IV. PROP. X. PROB. — 135
+
+*TO construct an isosceles triangle, in which each of the angles at the base shall be double of the vertical angle.*
+
+Take any straight line :byrne-line:`black solid-dotted` and divide it so that
+
+:byrne-line:`black solid-dotted` :byrne-op:`rect-by` :byrne-line:`black dotted` = :byrne-line:`black solid squared`
+
+(B. 2. pr. 11.)
+
+With :byrne-line:`black solid-dotted` as radius, describe :byrne-circle:`red` and place in it from the extremity of the radius, :byrne-line:`blue solid` = :byrne-line:`black solid`, (B. 4. pr. 1); draw :byrne-line:`yellow solid`.
+
+Then :byrne-tri:`yellow/blue/black` is the required triangle.
+
+For, draw :byrne-line:`red solid` and describe :byrne-circle:`blue` about :byrne-tri:`yellow/red/black` (B. 4. pr. 5.)
+
+Since :byrne-line:`black solid-dotted` :byrne-op:`rect-by` :byrne-line:`black dotted` = :byrne-line:`black solid squared` = :byrne-line:`blue solid squared`,
+
+:byrne-op:`therefore` :byrne-line:`blue solid` is a tangent to :byrne-circle:`blue` (B. 3. pr. 37.)
+
+:byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`black outline` (B. 3. pr. 32),

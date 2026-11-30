@@ -1,0 +1,16 @@
+Folio 0256 Notes (p. 222)
+=========================
+
+- **Printed Page & Running Header**: Page ``222`` (``Leaf 0256 - 34 = 222``), header ``BOOK VI. PROP. VI. THEOR.`` (opening verso page of Book VI, Proposition 6—SAS triangle similarity).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink (upper right column) followed by Roman ``F`` and italicized enunciation.
+- **Layout & Color Register**: Main four-color diagram at upper left shares the three-triangle layout of p. 220, refining the upper solid triangle so all three of its angles are printed as hollow colored arc-bands:
+
+  - **Upper solid triangle** (2nd inline :byrne-tri:`red/blue/black` in enunciation and line 2 of proof): solid sides :byrne-line:`red solid`, :byrne-line:`blue solid`, :byrne-line:`black solid`; hollow arc-band angles :byrne-angle:`yellow outline` (apex), :byrne-angle:`blue outline` (left), :byrne-angle:`red outline` (right).
+  - **Smaller dashed triangle** (1st inline :byrne-tri:`red/blue/black` in enunciation, printed with dotted/dashed sides): :byrne-line:`red dashed`, :byrne-line:`blue dashed`, :byrne-line:`black dashed`; upright filled angles :byrne-angle:`yellow`, :byrne-angle:`blue`, :byrne-angle:`red`.
+  - **Inverted auxiliary triangle**: shared base :byrne-line:`black solid`, sides :byrne-line:`yellow solid` and :byrne-line:`yellow dashed`; downward filled angles :byrne-angle:`blue`, :byrne-angle:`red`, :byrne-angle:`black`.
+  - As on p. 220, inline :byrne-angle:`red` = :byrne-angle:`red` and :byrne-angle:`blue` = :byrne-angle:`blue` distinguish the two congruent angles strictly by downward vs upright wedge orientation.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*sides*, *shall*, *those*, *subtend*, *consequently*). Crisp four-color registration throughout; a tiny ink speck sits above-left of ``(B. 5. pr. 11),``.
+- **Pickering 1847 Errata**:
+
+  - Line 5 of the proof prints ``(B. 1. pr. 32), and two triangles being equiangular,`` omitting the definite article ``the`` before ``two triangles`` (preserved verbatim).

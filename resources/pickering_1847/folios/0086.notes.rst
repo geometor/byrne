@@ -1,0 +1,34 @@
+Folio 0086 Notes (p. 52)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``52`` (top left, verso).
+- **Running Header**: ``BOOK II.   DEFINITIONS.`` (italic capitals).
+- **Heading**: ``DEFINITION II.``
+- **Long-s Typography**: Printed with long ``ſ`` in ``compoſed`` (modernized to ``composed`` in ``0086.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodblock initial ``I`` set to the right of the diagram, opening ``IN a parallelogram``.
+- **Main Diagram** (left): Oblique parallelogram divided into four sub-parallelograms by lines parallel to the sides meeting on the white diagonal line (running from lower-left to upper-right):
+  - Lower-left parallelogram about the diagonal: solid blue filled.
+  - Upper-right parallelogram about the diagonal: solid red filled.
+  - Upper-left and lower-right complements: solid yellow filled.
+- **Inline Gnomon Figures** (bottom center): Two custom composite color-printed L-shaped gnomon figures:
+  1. Blue parallelogram fused with the upper and right yellow complements (transcribed with composite ``:byrne-rect:`` tokens).
+  2. Red parallelogram fused with the left and lower yellow complements (transcribed with composite ``:byrne-rect:`` tokens).
+
+Registration & Print Notes
+--------------------------
+
+- Color registration between blue, yellow, and red blocks is tight, with minimal overlap hairlines along the interior shared edges and a crisp uninked diagonal hairline through the blue and red parallelograms.
+- Faint print show-through from recto p. 51 (blue rectangle and closing lines) visible in the paper margins.
+- Light worn inking on the hook of ``f`` in ``of`` (line 3: ``of one of the paral-``).
+
+Pickering 1847 Errata
+---------------------
+
+- None observed on this folio.

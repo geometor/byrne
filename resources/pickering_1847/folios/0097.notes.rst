@@ -1,0 +1,40 @@
+Folio 0097 Notes (p. 63)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``63`` (top right, recto; italic numerals).
+- **Running Header**: ``BOOK II.   PROP. IX.   THEOR.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``alſo``, ``ſquares``, ``ſection``; ``ct`` ligature in ``section`` (modernized to ``s`` in ``0097.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` on the left, opening ``IF a straight line...``.
+- **Main Diagram** (upper right): Large right-angled isosceles triangle on the three-segment base (blue solid left half, yellow solid central segment between section points, red solid right unequal part):
+  - Vertical altitude at midpoint: blue solid (lower) + blue dotted (upper).
+  - Left sloping leg: black dotted.
+  - Right sloping leg: upper portion (apex to horizontal bar) black dotted + black solid; lower portion (horizontal bar to right base vertex) yellow dotted.
+  - Interior vertical at unequal point: red dotted (lower) + red solid (upper).
+  - Interior horizontal bar (between altitude and right slope): double-ruled black solid immediately above yellow solid.
+  - Oblique chord from left base vertex to right end of horizontal bar: solid black.
+  - Colored angle wedges: yellow at bottom-left (bisected by the black chord); yellow (left) and red (right) meeting at the apex to form a right angle; red above the horizontal bar; black below the horizontal bar; blue at bottom-right.
+- **Inline Glyphs**:
+  - Subtle grouping spacing in the enunciation's two tricolor bars (``blue`` | ``yellow+red`` for equal halves; ``blue+yellow`` | ``red`` for unequal parts).
+  - Dual-colored stacked horizontal glyph (black solid over yellow solid) in the construction and ``hence`` line.
+  - Oriented yellow, blue, black, red, and split composite ``yellow+red`` angle wedges.
+  - Nested curly braces in the Pythagorean deduction citing ``(pr. 47, B. I.)``.
+
+Registration & Print Notes
+--------------------------
+
+- Very fine registration across four colors, dotted lines, and the double-ruled black-over-yellow horizontal bar.
+- Faint show-through from verso p. 64 visible near the left margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Color-form erratum in angle equality line 2**: Prints ``[blue angle] = [black angle] (pr. 5, B. I.) = half a right angle.`` instead of equating the blue bottom-right angle to the **red** right-half apex angle (whose right-angle sum with the yellow left-half apex angle is immediately inferred in the very next line, ``∴ [yellow+red] = a right angle.``). Both wedges share the same vertical-left orientation, and the press inked the second wedge in black rather than red.
+- **Right slope color discrepancy in ``Draw``**: The second line in ``Draw`` prints thick black dots followed by fine black dots/dashes, whereas the lower section of the right sloping side in the main diagram is printed in yellow dots.
+- **Implied ``+`` in nested brace**: In the lower inner brace of the Pythagorean step, the sum of ``[black dotted]²`` and ``[black dotted][black solid]²`` omits an explicit ``+`` operator between the upper and lower branches.

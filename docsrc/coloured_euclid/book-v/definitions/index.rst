@@ -4,12 +4,10 @@
 :type: definitions
 :title: Book V Definitions I–IV (Part, Multiple & Ratio)
 :folio: 0179
+:folios: 0179
 :page: 145
 
 .. _byrne-v-defs:
-
-.. folio:: 0179
-   :page: 145
 
 Book V Definitions I–IV (Part, Multiple & Ratio)
 ================================================
@@ -28,4 +26,5 @@ See :ref:`Commentary <byrne-v-defs-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

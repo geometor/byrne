@@ -1,0 +1,19 @@
+Folio 0215 (p. 181)
+===================
+
+.. rubric:: BOOK V. PROP. XVI. THEOR.
+
+*If four magnitudes of the same kind be proportionals, they are also proportionals when taken alternately.*
+
+Let :byrne-mag:`red shield` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`blue diamond`, then :byrne-mag:`red shield` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`black shield` : :byrne-mag:`blue diamond`.
+
+| For :math:`M` :byrne-mag:`red shield` : :math:`M` :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`red shield` : :byrne-mag:`black shield` (B. 5. pr. 15),
+| and :math:`M` :byrne-mag:`red shield` : :math:`M` :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`blue diamond` (hyp.) and (B. 5. pr. 11);
+| also :math:`m` :byrne-mag:`yellow square` : :math:`m` :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`blue diamond` (B. 5. pr. 15);
+| :byrne-op:`therefore` :math:`M` :byrne-mag:`red shield` : :math:`M` :byrne-mag:`black shield` :byrne-op:`prop` :math:`m` :byrne-mag:`yellow square` : :math:`m` :byrne-mag:`blue diamond` (B. 5. pr. 14),
+| and :byrne-op:`therefore` if :math:`M` :byrne-mag:`red shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m` :byrne-mag:`yellow square`,
+| then will :math:`M` :byrne-mag:`black shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m` :byrne-mag:`blue diamond` (B. 5. pr. 14);
+| therefore, by the fifth definition,
+| :byrne-mag:`red shield` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`black shield` : :byrne-mag:`blue diamond`.
+
+:byrne-op:`therefore` If four magnitudes of the same kind, &c.

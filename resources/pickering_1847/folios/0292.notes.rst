@@ -1,0 +1,29 @@
+Folio 0292 Notes (p. 258)
+=========================
+
+- **Printed Page & Header**: ``258`` (Leaf 292, offset ``-34``); running header ``BOOK VI. PROP. XXX. PROB.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``T`` (followed by ``O``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-left golden-section square-and-rectangle figure:
+
+    - Upper square on the given line ``red solid-dotted`` (horizontal midline split into longer left ``red solid`` and shorter right ``red dotted``), bounded on the left by ``blue solid`` and subdivided vertically into a wide left ``yellow`` filled rectangle and a narrow right ``blue`` filled rectangle.
+    - Lower unfilled white square attached beneath the ``yellow`` rectangle (square on the greater segment ``red solid``), bounded on the left by ``blue dotted`` (downward extension of ``blue solid``), on top by ``red solid``, on the right by ``black solid``, and on the bottom by ``yellow solid``.
+
+  - Inline glyphs:
+
+    - Composite square (``yellow`` + ``blue`` vertical bands, encoded via ``:byrne-rect:`yellow filled` :byrne-rect:`blue filled```).
+    - Composite tall left rectangle (``yellow`` upper + unfilled white lower square, encoded via ``:byrne-rect:`yellow filled` :byrne-sq:`black outline```).
+    - Standalone ``yellow`` filled rectangle and narrow ``blue`` filled rectangle.
+    - Standalone four-color miniature square (``red solid`` top, ``black solid`` right, ``yellow solid`` bottom, ``blue dotted`` left, encoded via ``:byrne-sq:`black outline```).
+    - Line tokens: ``red solid-dotted``, ``red solid``, ``red dotted`` (printing slightly dashed on the last two lines), ``blue solid-dotted``, ``blue solid``, ``blue dotted``, ``black solid``, and ``yellow solid``; squared notation (``^2``) on ``red solid-dotted`` and ``red solid``; operators ``×``, ``∥``, ``∴``, ``::``.
+
+- **Registration & Print Notes**:
+
+  - Self-contained single-page proposition with fine four-color alignment, notably in the miniature four-color-edged square glyph (``red``/``black``/``yellow``/``blue dotted``).
+  - Long ``ſ`` appears in ``ſtraight``, ``deſcribe``, ``ſquare``, ``ſo``, ``theſe`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - Closes a problem (``PROB.``) with ``Q. E. D.`` rather than ``Q. E. F.``.
+  - Omits explicit citation ``(B. 6. pr. 17)`` when transitioning from ``red solid^2 = red solid-dotted × red dotted`` to the proportion ``red solid-dotted : red solid :: red solid : red dotted``.

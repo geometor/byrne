@@ -1,0 +1,26 @@
+Folio 0159 (p. 125)
+===================
+
+.. rubric:: BOOK IV. PROP. I. PROB. — 125
+
+*IN a given circle* :byrne-circle:`yellow` *to place a straight line, equal to a given straight line* (:byrne-line:`blue solid`), *not greater than the diameter of the circle.*
+
+Draw :byrne-line:`red solid-dotted`, the diameter of :byrne-circle:`yellow`;
+
+and if :byrne-line:`red solid-dotted` = :byrne-line:`blue solid`, then the problem is solved.
+
+But if :byrne-line:`red solid-dotted` be not equal to :byrne-line:`blue solid`,
+
+:byrne-line:`red solid-dotted` :byrne-op:`gt` :byrne-line:`blue solid` (hyp.);
+
+make :byrne-line:`red dotted` = :byrne-line:`blue solid` (B. 1. pr. 3.) with :byrne-line:`red dashed` as radius,
+
+describe :byrne-circle:`blue`, cutting :byrne-circle:`yellow`, and
+
+draw :byrne-line:`yellow solid`, which is the line required.
+
+For :byrne-line:`yellow solid` = :byrne-line:`red dotted` = :byrne-line:`blue solid`
+
+(B. 1. def. 15. const.)
+
+Q\. E\. D\.

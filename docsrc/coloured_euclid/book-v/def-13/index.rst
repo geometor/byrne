@@ -4,12 +4,10 @@
 :type: definitions
 :title: Book V Definition XIII — Permutando (Alternando)
 :folio: 0214
+:folios: 0214
 :page: 180
 
 .. _byrne-v-def-13:
-
-.. folio:: 0214
-   :page: 180
 
 Book V Definition XIII — Permutando (Alternando)
 ================================================
@@ -25,4 +23,5 @@ See :ref:`Commentary <byrne-v-def-13-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

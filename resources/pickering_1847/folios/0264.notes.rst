@@ -1,0 +1,15 @@
+Folio 0264 Notes (p. 230)
+=========================
+
+- **Printed Page & Running Header**: Page ``230`` (``Leaf 0264 - 34 = 230``), header ``BOOK VI. PROP. XII. PROB.`` (complete single-page construction and proof of Book VI, Proposition 12).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``T`` in black ink (upper right column) followed by Roman ``O`` and italicized enunciation.
+- **Layout & Color Register**: Crisp four-color triangle plate at upper left; the three given dashed lines appear inline in vertically stacked curly-brace tuples rather than drawn beside the plate, and stroke weight distinguishes the two solid black lines:
+
+  - **Three given lines (dashed, stacked proportionally in braces)**: :byrne-line:`blue dashed` (shortest, top), :byrne-line:`red dashed` (longest, middle), and :byrne-line:`yellow dashed` (medium, bottom).
+  - **Constructed equal copies (solid, matching lengths)**: :byrne-line:`blue solid`, :byrne-line:`red solid`, and :byrne-line:`yellow solid`, combined in the opening construction as two-color compound segments (:byrne-line:`blue solid` joined to :byrne-line:`red solid`, and :byrne-line:`yellow solid` joined to thick :byrne-line:`black solid`).
+  - **Thin vs thick black solid lines**: inner transversal is **thin** :byrne-line:`black solid` (construction lines 6–7), parallel to :byrne-line:`black dashed`; the required fourth proportional on the horizontal base is **thick** :byrne-line:`black solid` (lines 2, 9, 11, 14).
+  - **Tuple-equality notation**: ``but { blue dashed / red dashed / yellow dashed } = { blue solid / red solid / yellow solid } (const.);`` stacks all three dashed-to-solid equalities simultaneously inside matching curly braces.
+  - Concludes with right-aligned ``Q. E. D.`` (despite being a ``PROB.``).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*also*, *const.*). Four-color registration is crisp overall, except for a ~1 pt downward vertical offset of the thick black half relative to the yellow half in the compound line on construction line 2. A soft brown foxing spot sits above ``O`` of ``TO`` in the upper-right margin.
+- **Pickering 1847 Errata**: None observed on p. 230.

@@ -1,0 +1,13 @@
+Folio 0138 Notes (p. 104)
+=========================
+
+- **Printed Page & Running Header**: Page `104` (Leaf 138; `138 - 34 = 104`, verso). Running header: `BOOK III. PROP. XXI. THEOR.` Complete single-page proposition covering both cases (`FIGURE I.` and `FIGURE II.`).
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **T** (same block as pp. 94, 96, 98, 102) opening *THE angles...*.
+- **Diagrams & Color Register (Two Figures)**:
+  - **FIGURE I.** (upper left): **blue solid** circle with horizontal **black dotted** chord defining a major upper segment; thin black chords form two inscribed angles (**red filled** on left, **blue filled** on right), while **blue solid** and **red solid** radii enclose the obtuse **yellow filled** central angle.
+  - **FIGURE II.** (lower left): **red solid** circle with horizontal **black dotted** chord defining an upper minor segment (or semicircle). A **blue solid** diameter descends from the left vertex, and a **red solid** chord joins the right vertex to the bottom extremity of the blue diameter, splitting the two inscribed angles into **yellow+red** and **blue+black**. The two lower arcs subtended by these pairs of sub-angles are shaded as solid circular segments (**blue filled** on lower left, **yellow filled** on lower right).
+- **Pickering 1847 Errata & Typography**:
+  - **Misplaced equals sign in `FIGURE I.`**: Line 3 prints `[yellow angle] = twice [red angle] or twice = [blue angle]` with an extraneous/misplaced `=` after `or twice` (intended: `or = twice [blue angle]` or `or twice [blue angle]`).
+  - **Worn type in `FIGURE II.`**: In `or less` (line 1 of `FIGURE II.`), the `r` of `or` and the ascender of `l` in `less` are lightly inked/chipped.
+  - Long `ſ` modernized to `s` (*ſame*, *ſegment*, *ſemicircle*, *leſs*, *alſo*, *caſe*). Citations: `(B. 3. pr. 20.);` and `(case 1.)`.
+- **Registration & Print Quality**: Bold, saturated four-color registration, especially striking in `FIGURE II.` where the solid blue and yellow circular segments anchor the diagram visually.

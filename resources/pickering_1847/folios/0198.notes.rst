@@ -1,0 +1,17 @@
+Folio 0198 Notes (p. 164)
+=========================
+
+- **Printed page / header**: Printed page ``164`` (verso, Leaf 198; ``198 - 34 = 164``). Running header: ``BOOK V. PROP. D. THEOR.`` (italic capitals). Second and final page of Prop. D, concluding the sentence begun at the bottom of p. 163.
+- **Book V magnitude symbol legend** (carried directly from p. 163):
+  - :byrne-mag:`yellow circle` — triangular triad of three solid yellow circles (multiple magnitude).
+  - :byrne-mag:`black square` — single solid black square (part/unit magnitude).
+  - :byrne-mag:`red diamond` — 2×2 quad-cluster of four solid red vertical diamonds (multiple magnitude).
+  - :byrne-mag:`blue shield` — single solid blue pointed heraldic shield (part/unit magnitude).
+  - :byrne-mag:`red shield` — triangular triad of three red-outlined rounded shield/dome shapes (auxiliary equal to the yellow triad).
+  - :byrne-mag:`black diamond` — 2×2 quad-cluster of four black-outlined rounded teardrop/diamond shapes (equimultiple of the blue shield).
+- **Typography & registration**: Long ``ſ`` appears in ``conſt.``, ``ſame``, ``alſo``, ``ſhall``, ``Inverſely``, ``caſe``, ``firſt``, ``ſecond`` (modernized to ``s`` in ``0198.rst``). Clean four-colour registration; faint stray ink specks to the right of the blue shield on lines 3 and 11, and a faint dot above the comma in ``that is,`` on line 12 (resembling a faint semicolon or ink fleck).
+- **Pickering 1847 quirks / errata**:
+  - Line 6 omits the verb ``be``: ``and also [black square] a part of [yellow triad];``.
+  - Line 8 prints ``Inversely (B. 5.),`` omitting ``pr. B.`` (the reference is to Book V, Prop. B, printed on p. 159).
+  - Notice line 2 uses ``(B. 5. pr. A.)`` with a trailing period after ``A``, whereas p. 163 printed ``(B. 5. pr. 4)`` without a period after ``4``.
+  - On line 11, there is no comma after ``of [blue shield]`` before ``that is,`` on line 12.

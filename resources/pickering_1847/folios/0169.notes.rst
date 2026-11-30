@@ -1,0 +1,11 @@
+Folio 0169 Notes (p. 135)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK IV. PROP. X. PROB.* centered in italic capitals; page ``135`` at top right.
+- **Content**: Book IV, Proposition X (Problem), page 1 of 2 (continues on p. 136) — constructing the 36°–72°–72° golden isosceles triangle (each base angle double the vertical angle).
+- **Woodblock Initial**: Square black floral woodcut initial ``T`` spanning three lines at top left.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top right): Large red-outlined circle with horizontal radius divided in extreme and mean ratio into black solid (left, mean part) and black dotted (right, extreme part); solid yellow upper radius; solid blue chord (= black solid part) closing the golden isosceles triangle; solid red chord joining the upper vertex to the golden-section division point; smaller blue-outlined circle circumscribed about the left sub-triangle (yellow, red, black solid). Angle wedges: black-outlined hollow 36° vertical angle at the center, composite ``black+yellow`` 72° upper base angle, solid blue 72° angle at the division point, and solid red 72° lower-right base angle.
+  - **Inline symbols**: Red and blue circles, black solid-dotted whole radius, black solid/dotted parts, blue solid, yellow solid, red solid, squared segments (``black solid squared``, ``blue solid squared``), Byrne's ``×`` rectangle operator (``:byrne-op:`rect-by```), three-color miniature triangles (``yellow/blue/black`` with solid-dotted black base; ``yellow/red/black`` with solid black base), solid yellow wedge, black-outlined hollow wedge, and ``∴``.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``conſtruct``, ``iſoſceles``, ``baſe``, ``ſhall``, ``ſtraight``, ``ſo``, ``deſcribe``). Two faint historical graphite pencil crosses (``+``) appear in the left margin of this copy beside the two extreme-and-mean-ratio equations. Notice slight ink faintness in the superscript ``2`` on the blue solid squared line. Crisp four-color registration.
+- **Errata**: None noted on p. 135 (proposition concludes on p. 136).

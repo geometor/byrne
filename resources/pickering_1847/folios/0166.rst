@@ -1,0 +1,28 @@
+Folio 0166 (p. 132)
+===================
+
+.. rubric:: 132 — BOOK IV. PROP. VII. PROB.
+
+*ABOUT a given circle* :byrne-circle:`blue` *to circumscribe a square.*
+
+Draw two diameters of the given circle perpendicular to each other, and through their extremities draw :byrne-line:`blue solid`, :byrne-line:`red solid`, :byrne-line:`black solid`, and :byrne-line:`yellow solid` tangents to the circle;
+
+and :byrne-sq:`black outline` is a square.
+
+:byrne-angle:`yellow` = :byrne-op:`right-angle` a right angle, (B. 3. pr. 18.)
+
+also :byrne-angle:`black` = :byrne-op:`right-angle` (const.),
+
+:byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`blue dotted`; in the same manner it can be demonstrated that :byrne-line:`black solid` :byrne-op:`parallel` :byrne-line:`blue dotted`, and also that :byrne-line:`red solid` and :byrne-line:`yellow solid` :byrne-op:`parallel` :byrne-line:`red dotted`;
+
+:byrne-op:`therefore` :byrne-sq:`black outline` is a parallelogram, and
+
+because :byrne-angle:`yellow` = :byrne-angle:`red` = :byrne-angle:`red` = :byrne-angle:`red` = :byrne-angle:`red`
+
+they are all right angles (B. 1. pr. 34):
+
+it is also evident that :byrne-line:`blue solid`, :byrne-line:`red solid`, :byrne-line:`black solid` and :byrne-line:`yellow solid` are equal.
+
+:byrne-op:`therefore` :byrne-sq:`black outline` is a square.
+
+Q\. E\. D\.

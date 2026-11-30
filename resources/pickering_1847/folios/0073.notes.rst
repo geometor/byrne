@@ -1,0 +1,14 @@
+Folio 0073 Notes (p. 39)
+========================
+
+- **Printed Page & Header**: Page ``39`` (recto); running header ``BOOK I. PROP. XXXVIII. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **T** (followed by upright capitals ``RIANGLES``) in a double-ruled frame (same block as p. 38), placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-right graphic composition between two horizontal **black dotted** parallel lines, showing two diagonally split parallelograms on equal **black solid** bases:
+  - *Left parallelogram*: **red** filled upright triangle (with **blue solid** right side) completed by an inverted **yellow** filled triangle bounded on the left by a **blue dotted** parallel.
+  - *Right parallelogram*: **blue** filled upright triangle (with **red solid** left side) completed by an inverted **black** filled triangle bounded on the right by a **red dotted** parallel.
+- **Inline Symbol Conventions**:
+  - A 2-line right curly brace ``}`` links the two ``pr. 31.`` parallel constructions.
+  - The two completed parallelograms appear in lines 3–5 as diagonally split two-tone silhouettes (**yellow/red** left-leaning parallelogram and **blue/black** right-leaning parallelogram), transcribed cleanly as ``:byrne-rect:`red filled``` and ``:byrne-rect:`blue filled``` to maintain clear 1-to-1 correspondence with their constituent ``red`` and ``blue`` half-triangles.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``baſes`` and ``ſame`` (modernized to ``s``).
+  - Registration is superlative across all four colors, with razor-sharp diagonal seams in both the diagram and the two-tone inline parallelogram blocks; minor foxing spots appear near the right margin.

@@ -1,0 +1,24 @@
+Folio 0199 (p. 165)
+===================
+
+.. rubric:: BOOK V. PROP. VII. THEOR
+
+*Equal magnitudes have the same ratio to the same magnitude, and the same has the same ratio to equal magnitudes.*
+
+| Let :byrne-mag:`red circle` = :byrne-mag:`blue diamond` and :byrne-mag:`yellow square` any other magnitude;
+| then :byrne-mag:`red circle` : :byrne-mag:`yellow square` = :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` and :byrne-mag:`yellow square` : :byrne-mag:`red circle` = :byrne-mag:`yellow square` : :byrne-mag:`blue diamond`.
+
+Because :byrne-mag:`red circle` = :byrne-mag:`blue diamond`,
+
+:byrne-op:`therefore` :math:`M` :byrne-mag:`red circle` = :math:`M` :byrne-mag:`blue diamond`;
+
+| :byrne-op:`therefore` if :math:`M` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`m` :byrne-mag:`yellow square`, then
+| :math:`M` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`m` :byrne-mag:`yellow square`,
+| and :byrne-op:`therefore` :byrne-mag:`red circle` : :byrne-mag:`yellow square` = :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` (B. 5. def. 5).
+
+| From the foregoing reasoning it is evident that,
+| if :math:`m` :byrne-mag:`yellow square` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`M` :byrne-mag:`red circle`, then
+| :math:`m` :byrne-mag:`yellow square` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`M` :byrne-mag:`blue diamond`
+| :byrne-op:`therefore` :byrne-mag:`yellow square` : :byrne-mag:`red circle` = :byrne-mag:`yellow square` : :byrne-mag:`blue diamond` (B. 5. def. 5).
+
+:byrne-op:`therefore` Equal magnitudes, &c.

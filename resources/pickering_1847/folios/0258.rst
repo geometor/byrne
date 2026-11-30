@@ -1,0 +1,17 @@
+Folio 0258 (p. 224)
+===================
+
+.. rubric:: BOOK VI. PROP. VII. THEOR.
+
+.. note::
+
+   Main diagram (upper left): Large solid triangle with sides :byrne-line:`black solid` (left), :byrne-line:`red solid` (right), :byrne-line:`yellow solid` (base), divided by an interior cut :byrne-line:`blue solid` from the bottom-right vertex to the left side—marked with angles :byrne-angle:`blue` (apex), :byrne-angle:`red` (bottom left), :byrne-angle:`yellow` (upper side of cut) and :byrne-angle:`red` (lower side of cut), and at the bottom-right vertex an upper hollow :byrne-angle:`black outline` arc-band (between red and blue) plus a lower filled :byrne-angle:`black` wedge (between blue and yellow). Beside it stands a smaller dashed triangle with sides :byrne-line:`blue dashed` (left), :byrne-line:`red dashed` (right), :byrne-line:`yellow dashed` (base), and three hollow arc-band angles :byrne-angle:`yellow outline` (apex), :byrne-angle:`red outline` (bottom left), and :byrne-angle:`blue outline` (bottom right).
+
+IF *two triangles* ( :byrne-tri:`black/red/yellow` *and* :byrne-tri:`blue/red/yellow` ) *have one angle in each equal* ( :byrne-angle:`yellow outline` *equal to* :byrne-angle:`blue` ), *the sides about two other angles proportional* ( :byrne-line:`red solid` : :byrne-line:`yellow solid` :byrne-op:`prop` :byrne-line:`red dashed` : :byrne-line:`yellow dashed` ), *and each of the remaining angles* ( :byrne-angle:`red` *and* :byrne-angle:`red outline` ) *either less or not less than a right angle, the triangles are equiangular, and those angles are equal about which the sides are proportional.*
+
+First let it be assumed that the angles :byrne-angle:`red` and :byrne-angle:`red outline` are each less than a right angle: then if it be supposed that :byrne-angle:`black outline` and :byrne-angle:`blue outline` contained by the proportional sides, are not equal, let :byrne-angle:`black outline` be the greater, and make
+
+| :byrne-angle:`black outline` = :byrne-angle:`blue outline` .
+
+| Because :byrne-angle:`blue` = :byrne-angle:`yellow outline` (hyp.), and :byrne-angle:`black outline` = :byrne-angle:`blue outline` (const.)
+| :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`red outline` (B. 1. pr. 32);

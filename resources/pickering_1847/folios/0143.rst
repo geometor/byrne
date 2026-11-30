@@ -1,0 +1,26 @@
+Folio 0143 (p. 109)
+===================
+
+.. rubric:: BOOK III. PROP. XXVI. THEOR.
+
+*In equal circles* :byrne-circle:`blue solid` *and* :byrne-circle:`red solid` , *the arcs* :byrne-arc:`black solid` , :byrne-arc:`black solid` *on which stand equal angles, whether at the centre or circumference, are equal.*
+
+First, let :byrne-angle:`yellow` = :byrne-angle:`black` at the centre,
+
+draw :byrne-line:`black solid` and :byrne-line:`black dotted` .
+
+Then since :byrne-circle:`blue solid` = :byrne-circle:`red solid` ,
+
+:byrne-tri:`blue/red/black` and :byrne-tri:`blue/red/black` have
+
+:byrne-line:`blue solid` = :byrne-line:`red solid` = :byrne-line:`blue dotted` = :byrne-line:`red dotted` ,
+
+and :byrne-angle:`yellow` = :byrne-angle:`black` ,
+
+:byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black dashed` (B. 1. pr. 4.).
+
+But :byrne-angle:`red` = :byrne-angle:`blue` (B. 3. pr. 20.);
+
+:byrne-op:`therefore` :byrne-arc:`blue solid` and :byrne-arc:`red solid` are similar (B. 3. def. 10.);
+
+they are also equal (B. 3. pr. 24.)

@@ -1,0 +1,8 @@
+Folio 0030 Notes (p. xxvi)
+==========================
+
+- **Printed page / header**: Verso page numbered ``xxvi`` (top left), centered italic running header ``BOOK I. ELUCIDATIONS.``.
+- **Layout & colour register**: Monochrome black letterpress; fourteen short definitional paragraphs classifying the logical parts of Euclidean geometry (*postulates*, *Axioms*, *Propositions*, *Problem*, *solution*, *demonstration*, *Theorem*, *Corollary*, *Scholium*, and *Lemma*).
+- **Typography & quirks**:
+  - Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``restriction``, ``object``, ``constructed``).
+  - Spelling ``plain Geometry`` (with capital ``G``) retained diplomatically on line 1.

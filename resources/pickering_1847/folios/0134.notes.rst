@@ -1,0 +1,12 @@
+Folio 0134 Notes (p. 100)
+=========================
+
+- **Printed Page & Running Header**: Page `100` (Leaf 134; `134 - 34 = 100`, verso). Running header: `BOOK III. PROP. XVIII. THEOR.` Complete single-page proposition.
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** (same block as pp. 87, 89) opening *IF a right line...*.
+- **Diagram & Color Register**:
+  - Left-side primary diagram: **yellow solid** circle with a vertical **blue dotted** tangent touching at the rightmost point and extending upward.
+  - Horizontal **blue solid** radius drawn from the centre to the point of contact, with a **red filled** angle sector in the upper-left corner at the contact point.
+  - Oblique hypothetical perpendicular from the centre to the tangent: **red solid** inside the circle continuing outside as **red dotted**, with a **yellow filled** angle wedge at its intersection with the blue dotted tangent.
+  - Inline symbols consistently use **blue dotted**, **blue solid**, **red solid**, **red solid-dotted**, **yellow filled** angle, **red filled** angle, and Byrne's quadrant right-angle operator (`right-angle`).
+- **Typography & Citations**: Long `ſ` modernized to `s` (*ſtraight*, *poſſible*, *becauſe*, *abſurd*, *ſame*, *demonſtrated*). Citations: `(B. 1. pr. 17.)` and `(B. 1. pr. 19.);`.
+- **Registration & Print Quality**: Exceptionally crisp four-color registration and balanced page composition; slight vertical overhang of the blue dotted tangent extending above the woodblock initial level. No errata.

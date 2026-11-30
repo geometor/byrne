@@ -1,0 +1,22 @@
+Folio 0268 (p. 234)
+===================
+
+.. rubric:: BOOK VI. PROP. XV. THEOR.
+
+I.
+
+EQUAL *triangles, which have one angle in each equal* ( :byrne-angle:`blue` = :byrne-angle:`red` ), *have the sides about the equal angles reciprocally proportional* ( :byrne-line:`blue solid` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` ).
+
+II.
+
+*And two triangles which have an angle of the one equal to an angle of the other, and the sides about the equal angles reciprocally proportional, are equal.*
+
+I.
+
+Let the triangles be so placed that the equal angles :byrne-angle:`blue` and :byrne-angle:`red` may be vertically opposite, that is to say, so that :byrne-line:`blue solid` and :byrne-line:`black solid` may be in the same straight line. Whence also :byrne-line:`red solid` and :byrne-line:`yellow solid` must be in the same straight line. (B. 1. pr. 14.)
+
+Draw :byrne-line:`black dashed` , then
+
+| :byrne-line:`blue solid` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-tri:`red filled` : :byrne-tri:`blue filled` (B. 6. pr. 1.)
+|     :byrne-op:`prop` :byrne-tri:`yellow filled` : :byrne-tri:`blue filled` (B. 5. pr. 7.)
+|     :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` (B. 6. pr. 1.)

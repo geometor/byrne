@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.12 — Perpendicular from an External Point
 :folio: 0046
+:folios: 0046
 :page: 12
 
 .. _byrne-i-12:
-
-.. folio:: 0046
-   :page: 12
 
 Proposition I.12 — Perpendicular from an External Point
 =======================================================
@@ -18,6 +16,28 @@ Proposition I.12 — Perpendicular from an External Point
 .. rubric:: Book I, Proposition XII. Problem (*Pickering p. 12*)
 
 To draw a straight line perpendicular to a given indefinite straight line ((black and yellow line)) from a given (point (blue-red-blue vertex)) without.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   To draw a straight line perpendicular to a given indefinite straight line ( :byrne-line:`black solid` :byrne-line:`yellow solid` ) from a given (point :byrne-angle:`blue outline` :byrne-line:`red solid` ) without.
+
+   | With the given point :byrne-angle:`blue outline` :byrne-line:`red solid` as centre, at one side of the line, and any distance :byrne-line:`black solid` capable of extending to the other side, describe :byrne-arc:`red solid` ,
+
+   | Make :byrne-line:`black solid` = :byrne-line:`yellow solid` (pr. 10.)
+   | draw :byrne-line:`blue solid` , :byrne-line:`blue solid` and :byrne-line:`red solid` .
+   | then :byrne-line:`red solid` :byrne-op:`perp` :byrne-line:`black solid` :byrne-line:`yellow solid` .
+
+   | For (pr. 8.) since :byrne-line:`black solid` = :byrne-line:`yellow solid` (const.)
+   | :byrne-line:`red solid` common to both,
+   | and :byrne-line:`blue solid` = :byrne-line:`blue solid` (def. 15.)
+
+   | :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`blue` , and
+   | :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`perp` :byrne-line:`black solid` :byrne-line:`yellow solid` (def. 10.).
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +53,5 @@ See :ref:`Commentary on Proposition I.12 <byrne-i-12-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,32 @@
+Folio 0113 Notes (p. 79)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``79`` (top right, recto; italic numerals).
+- **Running Header**: ``BOOK III.   PROP. VI.   THEOR.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſame``, ``poſſible``, ``ſuch``, ``ſuppoſed``, ``abſurd``, ``aſſumed``, ``demonſtrated``; ``ct`` ligature in ``contact`` (modernized to ``s`` in ``0113.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` on the left, opening ``IF two circles...``.
+- **Main Diagram** (upper right): Large solid red circle containing a smaller solid black circle internally tangent at its top:
+  - Nearly vertical solid yellow radius from the supposed common centre to the upper point of internal contact.
+  - Downward-right radial line from the supposed common centre crossing both circles: blue dotted inside the black circle + blue solid from the black circumference to the red circumference.
+- **Inline Glyphs**:
+  - Miniature internally tangent circles (black circle nestled inside the top of a red circle) in the enunciation.
+  - Yellow solid, blue solid, blue dotted (rendered as short dashes when standalone, finer dots when combined with solid blue), and blue dotted-then-solid bars; operator ``∴``.
+
+Registration & Print Notes
+--------------------------
+
+- Clean four-color registration; note the slight hand-drawn/woodcut rightward tilt of the vertical yellow line in the main diagram.
+- Very light show-through of verso p. 80 visible in the lower right half.
+
+Pickering 1847 Errata
+---------------------
+
+- **Solid vs. dotted-solid mismatch in construction**: The setup line prints ``draw [blue solid] cutting both circles`` as a plain solid blue bar rather than the ``blue dotted + blue solid`` composite drawn in the diagram and used in the demonstration lines immediately below.
+- **Slight dash-weight inconsistency**: The inner blue radius is printed with six short blue dashes when standalone (lines 1 and 3) but with finer dots when prefixed to the solid blue segment (lines 2 and 3).

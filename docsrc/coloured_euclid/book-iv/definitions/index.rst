@@ -4,12 +4,10 @@
 :type: definitions
 :title: Book IV Definitions (I–VII)
 :folio: 0157
+:folios: 0157, 0158
 :page: 123
 
 .. _byrne-iv-defs:
-
-.. folio:: 0157
-   :page: 123
 
 Book IV Definitions (I–VII)
 ===========================
@@ -26,9 +24,6 @@ Book IV Definitions (I–VII)
 
 * **Definitions I–II (p. 123):** A rectilineal figure is *inscribed in* another when each angular point of the inscribed figure lies on a side of the other; and conversely *circumscribed about* it.
 
-.. folio:: 0158
-   :page: 124
-
 * **Definitions III–VII (p. 124):** A rectilineal figure is *inscribed in* a circle when each angular point is on the circumference; a circle is *inscribed in* or *circumscribed about* a rectilineal figure; and a straight line is *fitted into* (*applied in*) a circle when its extremities lie on the circumference.
 
 ----
@@ -38,4 +33,5 @@ See :ref:`Commentary <byrne-iv-defs-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,15 @@
+Folio 0246 Notes (p. 212)
+=========================
+
+- **Printed Page & Running Header**: Page ``212`` (``Leaf 0246 - 34 = 212``), header ``BOOK VI. PROP. I. THEOR.`` (opening verso page of Book VI, Proposition 1).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``T`` in black ink (upper right column) followed by Roman capitals ``RIANGLES`` and italicized remainder of the enunciation.
+- **Layout & Color Register**: Iconic four-color striped fan diagram occupies the upper left, paired with tall narrow inline colored triangle glyphs and miniature striped-fan woodcuts in the proof text:
+
+  - **Main diagram (left to right along one straight baseline)**: 5 equal-base sub-triangles alternating solid **black** and white (3 black, 2 white) forming left equimultiples; central solid **red** triangle resting on a **blue** horizontal base; adjacent solid **blue** triangle resting on a **red** horizontal base; and 4 equal-base sub-triangles alternating white and solid **yellow** (2 white, 2 yellow) forming right equimultiples (total 6-fold left multiple and 5-fold right multiple).
+  - **Color-contrast pairing**: Byrne deliberately assigns the **blue** base line to the **red** triangle and the **red** base line to the **blue** triangle so each base segment stays visually legible against its triangle fill.
+  - **Inline miniature fan woodcuts**: Both occurrences of :byrne-tri:`black/red/black` in the lower half print a miniature 6-wedge black/white/red striped triangle (3 black, 2 white, 1 red, exact miniature of the left half of the main plate). The standalone :byrne-tri:`red filled` and :byrne-tri:`blue filled` inline glyphs are tall acute red and blue wedges matching the central triangles of the main diagram.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*same*, *bases*, *straight*, *successively*, *since*, *base*, *respectively*). Four-color woodblock registration is tight across the main plate and inline miniature fans, with a hairline gap visible between the blue fill and its red base edge. Tiny stray ink specks appear in the left margin beside ``Produce`` and ``The triangles``.
+- **Pickering 1847 Errata / Type Wear**:
+
+  - The middle numeral ``1`` in the running folio ``212`` at top left is broken/damaged or substituted with a curved mark (resembling ``2)2``).

@@ -1,0 +1,17 @@
+Folio 0234 Notes (p. 200)
+=========================
+
+- **Printed Page & Running Header**: Page ``200`` (``Leaf 0234 - 34 = 200``), header ``BOOK V. DEFINITION X.`` (beginning of Byrne's post-Prop. XXV Book V supplement on Definitions X–XI and Propositions A–K).
+- **Woodblock Initial**: None (uses small-caps opening ``WHEN`` in both Definition X and Definition XI).
+- **Layout & Color Register**: No geometric plates or Book V shape tokens; instead, Byrne prints **color-coded Roman letters and italic algebraic terms** directly in four-color letterpress:
+
+  - **Definition X (first example)**: ``A`` in red (except where mis-inked black; see Errata), ``B`` in yellow, ``C`` in blue.
+  - **Definition X (descending geometric progression)**: ``ar²`` in red, ``ar`` in yellow, ``a`` in blue; fraction bars, ``=``, ``r²``, and ``r`` in black.
+  - **Definition X (ascending geometric progression)**: ``a`` in red, ``ar`` in yellow, ``ar²`` in blue; fraction bars, ``=``, ``1/r²``, and ``1/r`` in black.
+  - **Definition XI**: ``A`` in red, ``B`` in yellow, ``C`` in blue, ``D`` in black.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*first*, *said*, *second*, *square*, *seen*, *so*, *increasing*, *still*). Note the original distinction between *continual proportionals* (Def. XI text) and *continued proportionals* (examples). Yellow ink impression is very weak on fine Caslon type—particularly the denominator ``B`` in ``A/B`` under Def. X (nearly invisible) and the yellow ``ar`` in the first algebraic row—and shows slight greenish-olive tinting in the second algebraic example. Fraction bars and colored numerators/denominators align well vertically.
+- **Pickering 1847 Errata**:
+
+  1. In Definition X's example (``that is, A : B :: B : C``) and the numerator of ``A/C``, the letter ``A`` is printed in **black** ink instead of the red ink used for ``A`` everywhere else on the page (four-color forme mis-assignment).
+  2. The yellow denominator ``B`` in ``or A/C = the square of A/B.`` is severely under-inked, leaving only a faint trace below the vinculum.

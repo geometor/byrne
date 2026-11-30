@@ -1,0 +1,24 @@
+Folio 0281 Notes (p. 247)
+=========================
+
+- **Printed Page & Header**: ``247`` (Leaf 281, offset ``-34``); running header ``BOOK VI. PROP. XXII. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``I`` (followed by ``F``) opening Part I of the enunciation.
+- **Diagram & Color Register**:
+
+  - Two rows of similar figures and third-proportional segments on the upper right:
+
+    - Top row: smaller ``yellow`` filled triangle on a ``black solid`` base; larger similar ``red`` filled triangle on a ``blue solid`` base; horizontal ``blue dotted`` third-proportional segment.
+    - Second row: smaller ``blue`` filled irregular hexagon on a ``red solid`` bottom edge; larger similar hollow ``black``-outlined irregular hexagon on a ``yellow solid`` bottom edge; horizontal ``red dotted`` third-proportional segment.
+
+  - Inline glyphs: ``black``, ``blue``, ``red``, and ``yellow`` solid lines; ``blue dotted`` and ``red dotted`` third-proportional lines (the ``blue`` broken line prints slightly more dashed on the ``ex æquali`` line); ``yellow`` and ``red`` filled triangles; miniature ``blue`` filled hexagon and hollow ``black``-outlined hexagon (encoded via ``:byrne-sq:`blue filled``` and ``:byrne-sq:`black outline```).
+
+- **Registration & Print Notes**:
+
+  - Clean four-color registration; minor foxing specks in the bottom right margin.
+  - Long ``ſ`` appears in ``ſtraight``, ``ſimilar``, ``ſimilarly``, ``alſo``, ``deſcribed``, ``ſince``, ``conſt.``; ``ct`` ligature in ``rectilinear``; ``æ`` ligature in ``ex æquali`` (modernized long ``ſ`` and ``ct`` in transcription).
+  - Proposition XXII continues onto Folio 0282 (p. 248).
+
+- **Pickering 1847 Errata**:
+
+  - Note loose wording in Part II (``four similar rectilinear figures`` rather than two pairs of similar rectilinear figures, though Byrne's own diagram properly shows a pair of triangles and a pair of hexagons).
+  - Minor punctuation: ``(const.)`` ends without a comma or semicolon before ``∴ ex æquali,``.

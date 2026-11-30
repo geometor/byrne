@@ -1,0 +1,20 @@
+Folio 0036 Notes (p. 2)
+=======================
+
+- **Printed page / header**: Verso page numbered ``2`` (top left), centered italic running header ``BOOK I. PROP. II. PROB.``.
+- **Drop-cap & enunciation**: Four-line square black-ground floral woodcut drop-cap ``F`` followed by roman ``ROM`` and italic enunciation to the right of the main diagram. The given point is indicated visually by a parenthetical bi-coloured horizontal bar where a **red** segment abuts a **blue** segment (denoting their junction point), and the given finite straight line by a parenthetical solid **black** segment.
+- **Main diagram (upper left — Book I, Prop. 2)**:
+  - Four-colour woodblock showing an outer solid **red** circle and an inner solid **blue** circle (nearly tangent internally at the lower end of the yellow extension).
+  - Given finite straight line: solid **black** radius extending leftward from the centre of the blue circle.
+  - Joining segment from the centre of the blue circle to the given point: **black dotted** diagonal line.
+  - Equilateral triangle constructed on the dotted line: two solid **red** sides and the **black dotted** base.
+  - Downward continuation of the left red side to the circumferences: solid **yellow** radius of the blue circle.
+  - Rightward continuation of the top red side from the given point to the red circumference: solid **blue** segment (the constructed equal line).
+- **Inline coloured symbols**:
+  - Dotted **black** line; miniature equilateral triangle with two solid **red** sides and a **black dotted** base (encoded as ``:byrne-tri:`red/red/black```).
+  - Two bespoke circle-with-radius woodblocks: a solid **blue** circle with an interior leftward **black** radius, and a solid **red** circle with an interior downward compound **red** + **yellow** radius (encoded via ``:byrne-circle:`blue solid``` and ``:byrne-circle:`red solid```).
+  - Compound collinear segments rendered as abutting **yellow** + **red** and **red** + **blue** horizontal bars.
+- **Pickering 1847 quirks**:
+  - Prints ``Q. E. D.`` on a Problem (``PROP. II. PROB.``).
+  - Omits the preposition ``to`` in the concluding line: ``is equal the given line`` (retained diplomatically).
+  - Archival long ``ſ`` in ``ſtraight``, ``poſt.``, ``deſcribe``, ``conſt.`` (modernized to ``s`` in body text).

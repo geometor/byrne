@@ -1,0 +1,24 @@
+Folio 0298 Notes (p. 264)
+=========================
+
+- **Printed Page & Header**: ``264`` (Leaf 298, offset ``-34``); running header ``BOOK VI. PROP. B. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``I`` (followed by ``F``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-left circumcircle diagram:
+
+    - ``yellow solid`` circumcircle enclosing the main triangle with ``blue solid`` left side, ``black solid`` right side, and horizontal base split into ``red dotted`` (left) and ``red solid`` (right).
+    - Internal angle bisector ``yellow solid`` (splitting the apex angle into filled ``red`` left and filled ``blue`` right wedges) produced as ``yellow dotted`` down to the circumference; auxiliary ``blue dotted`` chord connects that point to the right base vertex.
+    - Inscribed equal angles: filled ``yellow`` wedge at the left base vertex and filled ``black`` wedge at the lower circumference vertex.
+
+  - Inline glyphs: ``yellow solid`` circle; three miniature three-side-colored outline triangles—main triangle (``blue`` / ``black`` / ``red dotted+solid``, encoded ``:byrne-tri:`blue/black/red```), left sub-triangle (``blue`` / ``yellow`` / ``red dotted``, encoded ``:byrne-tri:`blue/yellow/red```), and extended right triangle (``yellow solid-dotted`` / ``black`` / ``blue dotted``, encoded ``:byrne-tri:`yellow/black/blue```); ``red``, ``blue``, ``yellow``, and ``black`` filled angles; ``yellow solid``, ``yellow solid-dotted``, ``blue solid``, ``blue dotted``, ``black solid``, ``red dotted``, and ``red solid`` lines; ``yellow solid squared``; operators ``×``, ``∴``, ``::``.
+
+- **Registration & Print Notes**:
+
+  - Clean four-color registration; one small pale foxing dot in the left margin beneath the circle.
+  - Long ``ſ`` appears in ``biſected``, ``ſtraight``, ``likewiſe``, ``baſe``, ``ſides``, ``ſegments``, ``ſquare``, ``biſects``, ``ſhall``, ``deſcribe``; ``ct`` ligature in ``bisected``, ``rectangle``, ``bisects`` (modernized in transcription).
+  - Proposition B continues onto Folio 0299 (p. 265).
+
+- **Pickering 1847 Errata**:
+
+  - None observed on this page.

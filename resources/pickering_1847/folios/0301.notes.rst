@@ -1,0 +1,25 @@
+Folio 0301 Notes (p. 267)
+=========================
+
+- **Printed Page & Header**: ``267`` (Leaf 301, offset ``-34``); running header ``BOOK VI. PROP. D. THEOR.`` (Ptolemy's Theorem).
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``T`` (followed by small-caps ``HE``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-right Ptolemy cyclic-quadrilateral diagram:
+
+    - ``red solid`` circumcircle enclosing an inscribed quadrilateral with four distinct side tokens: ``black dotted`` (left), ``yellow solid`` (top), ``black solid`` (right), and ``blue dotted`` (bottom).
+    - Diagonals: ``red solid-dotted`` (lower-left ``red dotted`` + upper-right ``red solid``) and ``blue solid`` (top-left to bottom-right).
+    - Auxiliary segment ``yellow dotted`` drawn from the top-left vertex to the ``red dotted`` / ``red solid`` junction on the first diagonal, splitting the top-left vertex into three adjacent filled angle wedges: ``blue`` (left), ``black`` (middle), and ``red`` (right).
+    - Inscribed angles on arcs: filled ``yellow`` wedge at bottom-right and hollow-apex ``blue``-banded outline wedge at top-right (standing on ``black dotted``); hollow-apex ``yellow``-banded outline wedge at bottom-left and hollow-apex ``red``-banded outline wedge at bottom-right (standing on ``yellow solid``, used on p. 268).
+
+  - Inline glyphs: miniature four-sided cyclic quadrilateral woodblock preserving all four colored edges (``black dotted``, ``yellow solid``, ``black solid``, ``blue dotted``—encoded via ``:byrne-rect:`black outline```); ``red solid`` circle; ``red solid-dotted`` (printed dotted-left/solid-right), ``red solid``, ``blue solid``, ``blue dotted``, ``black dotted``, ``black solid``, and ``yellow solid`` lines; ``blue``, ``red``, and ``yellow`` filled angles, composite ``blue+black`` and ``black+red`` angles, and ``blue outline`` (hollow-apex blue-banded) angle; operators ``×``, ``∴``, ``::``.
+
+- **Registration & Print Notes**:
+
+  - Crisp four-color block registration across the complex circular diagram; one tiny stray black ink speck appears above the inline quadrilateral glyph.
+  - Long ``ſ`` appears in ``inſcribed``, ``oppoſite``, ``ſides``, ``becauſe``, ``conſt.``; ``ct`` ligature in ``rectangle``, ``rectangles`` (modernized in transcription).
+  - Proposition D concludes on the final folio, Folio 0302 (p. 268).
+
+- **Pickering 1847 Errata**:
+
+  - None observed on this page.

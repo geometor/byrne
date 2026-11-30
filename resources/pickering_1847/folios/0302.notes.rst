@@ -1,0 +1,18 @@
+Folio 0302 Notes (p. 268)
+=========================
+
+- **Printed Page & Header**: ``268`` (Leaf 302, offset ``-34``); running header ``BOOK VI. PROP. D. THEOR.``; final printed content leaf of the volume.
+- **Layout & Color Register**:
+
+  - Conclusion of Book VI Proposition D (Ptolemy's Theorem) in the upper third of the page (no main diagram—refers back to Folio 0301 / p. 267), followed by centered ``THE END.`` in the lower half, and a thin horizontal rule above the Chiswick Press colophon ``CHISWICK: PRINTED BY C. WHITTINGHAM.`` at the foot.
+  - Inline glyphs: hollow-apex ``yellow``-banded and ``red``-banded outline angle wedges (``:byrne-angle:`yellow outline```, ``:byrne-angle:`red outline```); ``black dotted``, ``red dotted``, ``blue solid``, ``black solid``, ``red solid``, ``yellow solid``, ``blue dotted``, and ``red solid-dotted`` (printed dotted-left/solid-right) lines; operators ``∴``, ``::``, ``×``.
+
+- **Registration & Print Notes**:
+
+  - Faint show-through of the Ptolemy circle diagram from Folio 0301 (p. 267) on the left side.
+  - Slight downward shift of the ``yellow`` arc inside the ``yellow outline`` angle on line 1; clean registration on the remaining four-color rules.
+  - Small archival pencil mark (``5-``) visible in the lower-right margin beside the colophon rule, and light foxing spots in the lower-left blank area.
+
+- **Pickering 1847 Errata**:
+
+  - **Missing closing parenthesis**: The very last citation of the entire book prints ``(B. 2. pr. 1.`` without its closing parenthesis ``)``.

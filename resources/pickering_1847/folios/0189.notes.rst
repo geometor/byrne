@@ -1,0 +1,20 @@
+Folio 0189 Notes (p. 155)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK V. PROP. IV. THEOR.* centered in italic capitals; page ``155`` at top right.
+- **Content**: Book V, Proposition IV (Theorem) — if four magnitudes are proportionals, then any equimultiples of the first and third have the same ratio as any equimultiples of the second and fourth (illustrated with multipliers ``3`` and ``2`` together with general ``M`` and ``m``).
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning four lines at the start of the enunciation.
+- **Visual Layout & Color Register (Book V Magnitude Emblems)**:
+  - Permutes the color assignments of the four standard Book V emblem shapes relative to Definition V (pp. 151–154):
+
+    1. **First**: Solid yellow circle (``:byrne-mag:`yellow circle```).
+    2. **Second**: Solid black square (``:byrne-mag:`black square```).
+    3. **Third**: Solid red diamond (``:byrne-mag:`red diamond```).
+    4. **Fourth**: Solid blue shield (``:byrne-mag:`blue shield```).
+
+  - Combines concrete multipliers (``3``, ``2``), general multipliers (Roman ``M``, italic ``m``), proportion operator ``∷`` (``:byrne-op:`prop```), and trichotomy symbols ``⊏, =, or ⊐``.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``firſt``, ``ſame``, ``ſecond``, ``ſhall``, ``ſame``, ``reaſoning``). Crisp four-color impression; slight ink fleck above the ``3`` in ``(B. 5, pr. 3.)``. Closes with ``∴ If the first four magnitudes, &c.`` (no ``Q. E. D.``).
+- **Errata (Pickering 1847)**:
+  1. Paragraph 2, line 3 prints ``are equimultiples of 2 [black square] and 2 [blue shield];`` — erroneous extraneous ``2``s (by B. 5, pr. 3, ``m`` times ``2 [black square]`` and ``m`` times ``2 [blue shield]`` are equimultiples of ``[black square]`` and ``[blue shield]``, as stated in paragraph 1). Also omits ``times`` in ``and m 2 [blue shield]``.
+  2. Paragraph 3 omits ``and`` before ``any other equimultiple of the second and fourth.``
+  3. Closing line prints ``∴ If the first four magnitudes, &c.`` — omitting ``of`` from ``If the first of four magnitudes``.

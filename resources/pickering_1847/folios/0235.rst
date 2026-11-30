@@ -1,0 +1,32 @@
+Folio 0235 (p. 201)
+===================
+
+.. rubric:: BOOK V. DEFINITION XI.
+
+This definition will be better understood, and applied to a greater number of magnitudes than four that are continued proportionals, as follows:—
+
+| Let :math:`ar^3` , :math:`ar^2` , :math:`ar` , :math:`a` , be four magnitudes in continued proportion, that is, :math:`ar^3` : :math:`ar^2` :byrne-op:`prop` :math:`ar^2` : :math:`ar` :byrne-op:`prop` :math:`ar` : :math:`a` ,
+| then :math:`\frac{ar^3}{a} = r^3 =` the cube of :math:`\frac{ar^3}{ar^2} = r` .
+
+| Or, let :math:`ar^5` , :math:`ar^4` , :math:`ar^3` , :math:`ar^2` , :math:`ar` , :math:`a` , be six magnitudes in proportion, that is
+| :math:`ar^5` : :math:`ar^4` :byrne-op:`prop` :math:`ar^4` : :math:`ar^3` :byrne-op:`prop` :math:`ar^3` : :math:`ar^2` :byrne-op:`prop` :math:`ar^2` : :math:`ar` :byrne-op:`prop` :math:`ar` : :math:`a` ,
+| then the ratio :math:`\frac{ar^5}{a} = r^5 =` the fifth power of :math:`\frac{ar^5}{ar^4} = r` .
+
+| Or, let :math:`a` , :math:`ar` , :math:`ar^2` , :math:`ar^3` , :math:`ar^4` , be five magnitudes in continued proportion; then :math:`\frac{a}{ar^4} = \frac{1}{r^4} =` the fourth power of :math:`\frac{a}{ar} = \frac{1}{r}` .
+
+DEFINITION A.
+-------------
+
+To know a compound ratio:—
+
+When there are any number of magnitudes of the same kind, the first is said to have to the last of them the ratio compounded of the ratio which the first has to the second, and of the ratio which the second has to the third, and of the ratio which the third has to the fourth; and so on, unto the last magnitude.
+
+.. note::
+
+   Framed magnitude table (right inset):
+
+   | A B C D
+   | E F G H K L
+   | M N
+
+For example, if A, B, C, D, be four magnitudes of the same kind, the first A is said to have to the last D the ratio compounded of the ratio of A to B, and of the ratio of B to C, and of the ratio of C to D ; or, the ratio of

@@ -1,4 +1,5 @@
 :folio: 0011
+:folios: 0011
 :page: vii
 :type: summary
 :title: Foundations Summary
@@ -8,9 +9,6 @@
 
 Foundations Summary: Foundations & Ocular Grammar
 =================================================
-
-.. folio:: 0011
-   :page: vii
 
 .. rubric:: Executive Synthesis of Byrne's Preliminary Apparatus (pp. vii–xxix)
 

@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition II.12 — Obtuse-Triangle Law of Cosines
 :folio: 0101
+:folios: 0101
 :page: 67
 
 .. _byrne-ii-12:
-
-.. folio:: 0101
-   :page: 67
 
 Proposition II.12 — Obtuse-Triangle Law of Cosines
 ==================================================
@@ -18,6 +16,29 @@ Proposition II.12 — Obtuse-Triangle Law of Cosines
 .. rubric:: Book II, Proposition XII. Theorem (*Pickering p. 67*)
 
 IN any obtuse angled triangle, the square of the side subtending the obtuse angle exceeds the sum of the squares of the sides containing the obtuse angle, by twice the rectangle contained by either of these sides and the produced parts of the same from the obtuse angle to the perpendicular let fall on it from the opposite acute angle. :byrne-line:`blue solid squared` ⊐ :byrne-line:`black solid squared` + :byrne-line:`red solid squared` by 2 :byrne-line:`black solid` · (black-dotted line).
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *IN any obtuse angled triangle, the square of the side subtending the obtuse angle exceeds the sum of the squares of the sides containing the obtuse angle, by twice the rectangle contained by either of these sides and the produced parts of the same from the obtuse angle to the perpendicular let fall on it from the opposite acute angle.*
+
+   | :byrne-line:`blue solid squared` :byrne-op:`gt` :byrne-line:`black solid squared` + :byrne-line:`red solid squared` by
+   | 2 :byrne-line:`black solid` · :byrne-line:`black dotted` .
+
+   | By pr. 4, B. 2.
+   | :byrne-line:`black solid-dotted squared` = :byrne-line:`black solid squared` + :byrne-line:`black dotted squared` + 2 :byrne-line:`black solid` · :byrne-line:`black dotted` :
+   | add :byrne-line:`yellow solid squared` to both
+   | :byrne-line:`black solid-dotted squared` + :byrne-line:`yellow solid squared` = :byrne-line:`blue solid squared` (pr. 47, B. I.)
+   | = 2 · :byrne-line:`black solid` · :byrne-line:`black dotted` + :byrne-line:`black solid squared` + { :byrne-line:`black dotted squared` } or
+   |                                                                                                   { :byrne-line:`yellow solid squared` }
+   | + :byrne-line:`red solid squared` (pr. 47, B. I.). Therefore,
+   | :byrne-line:`blue solid squared` = 2 · :byrne-line:`black solid` · :byrne-line:`black dotted` + :byrne-line:`black solid squared` +
+   | :byrne-line:`red solid squared` : hence :byrne-line:`blue solid squared` :byrne-op:`gt` :byrne-line:`red solid squared` + :byrne-line:`black solid squared`
+   | by 2 · :byrne-line:`black solid` · :byrne-line:`black dotted` .
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +54,5 @@ See :ref:`Commentary on Proposition II.12 <byrne-ii-12-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,12 @@
+Folio 0231 Notes (p. 197)
+=========================
+
+- **Printed Page & Running Header**: Page ``197`` (``Leaf 0231 - 34 = 197``), header ``BOOK V. PROP. XXIII. THEOR.`` (concluding page of Book V, Proposition 23).
+- **Woodblock Initial**: None (closing recto page).
+- **Layout & Color Register**: Short conclusion occupying the top third of the leaf, leaving the lower two-thirds blank. Uses 7 of the 8 Book V Prop. 23 magnitude tokens (all except :byrne-mag:`blue shield`):
+
+  - :byrne-mag:`yellow shield` (solid yellow downward shield), :byrne-mag:`red square` (solid red square), :byrne-mag:`yellow diamond` (solid yellow vertical lozenge), :byrne-mag:`blue pentagon` (hollow blue-outlined inverted shield/pentagon), :byrne-mag:`red circle` (solid red circle), :byrne-rect:`black filled` (solid black horizontal bar/rectangle), and :byrne-tri:`black filled` (solid black upright triangle).
+  - Concludes with Byrne's left-aligned shorthand ``∴ If there be any number, &c.`` (no ``Q.E.D.``).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*cross*, *same*, *first*, *case*, *so*, *such*). Four-color registration is sharp; slight show-through from p. 198 is visible across the blank lower half, with a small ink fleck near the bottom center and faint foxing toward the right edge.
+- **Pickering 1847 Errata**: None observed on p. 197.

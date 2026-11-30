@@ -1,0 +1,30 @@
+Folio 0287 Notes (p. 253)
+=========================
+
+- **Printed Page & Header**: ``253`` (Leaf 287, offset ``-34``); running header ``BOOK VI. PROP. XXVI. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``I`` (followed by ``F``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-right nested slanted parallelogram diagram illustrating a *reductio ad absurdum* diagonal proof:
+
+    - Outer large parallelogram framed on top and right by an L-shaped ``blue`` filled gnomon, with a filled ``yellow`` common angle at the bottom-left vertex.
+    - Inner given parallelogram (sharing the bottom-left vertex) consisting of an unfilled white left region and a vertical-slanted ``red`` filled right strip.
+    - Inner auxiliary white parallelogram cut off by a ``yellow solid`` line parallel to ``red solid`` through the point where the bowed ``black`` curved false diagonal meets the upper horizontal ``yellow dotted`` edge of the inner parallelogram.
+    - True straight diagonal runs from bottom-left to top-right as a double thin ``black`` line (white hairline core); hypothetical false diagonal bows above it as a thick curved ``black`` arc.
+    - Left outer side is ``red solid`` (inner) + ``red dotted`` (outer gnomon); bottom outer side has three contiguous segments: ``blue solid`` (auxiliary white inner) + ``blue dotted`` (red strip) + ``black dotted`` (outer blue gnomon).
+
+  - Inline glyphs:
+
+    - Three distinct parallelogram glyphs: white+``red`` strip inner parallelogram (encoded via ``:byrne-rect:`red filled```), outer ``blue``-gnomon parallelogram with white diagonal slash (``:byrne-rect:`blue filled```), and four-color-outlined auxiliary parallelogram with ``red`` left, ``blue`` bottom, ``yellow solid`` right, and ``yellow dotted`` top edges (``:byrne-rect:`yellow outline```).
+    - Thick curved ``black`` arc for the false diagonal (``:byrne-arc:`black solid```); double thin ``black`` straight line at bottom for the true diagonal (``:byrne-line:`black solid```).
+    - Composite line tokens: ``red solid-dotted``, ``blue solid-dotted``, and the three-part whole base ``blue solid`` + ``blue dotted`` + ``black dotted`` (encoded as ``:byrne-line:`blue solid-dotted` :byrne-line:`black dotted```).
+
+- **Registration & Print Notes**:
+
+  - Self-contained single-page proposition with intricate four-color woodblock work; faint thin white hairline seams appear inside the upper-right ``blue`` gnomon where the diagonal and sub-blocks meet.
+  - Long ``ſ`` appears in ``ſimilar``, ``ſimilarly``, ``poſited``, ``ſame``, ``poſſible``, ``abſurd``, ``demonſtrated`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - Missing punctuation (semicolon or period) after the outer parallelogram glyph on the line ``∴ [arc] is not the diagonal of [outer parallelogram]`` before lowercase ``in the same manner``.
+  - Note archaic verb ``posited`` (``poſited``) in the enunciation for *situated*.

@@ -1,0 +1,16 @@
+Folio 0229 Notes (p. 195)
+=========================
+
+- **Printed Page & Running Header**: Page ``195`` (``Leaf 0229 - 34 = 195``), header ``BOOK V. PROP. XXIII. THEOR.`` (opening page of Book V, Proposition 23, *ex æquali in proportione perturbatâ*).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink opening *IF there be any number of magnitudes...*.
+- **Layout & Color Register**: No standalone geometric plate; Book V proportion proof set in centered symbolic rows using 6 abstract magnitude tokens in yellow, blue, and red inks alongside upright Roman ``M`` and italic ``m`` equimultiple prefixes:
+
+  - :byrne-mag:`yellow shield` — solid yellow downward-pointing heraldic shield (1st magnitude).
+  - :byrne-mag:`blue shield` — hollow blue-outlined downward-pointing shield (2nd magnitude; printed in outline rather than solid fill).
+  - :byrne-mag:`red square` — solid red square (3rd magnitude).
+  - :byrne-mag:`yellow diamond` — solid yellow vertical lozenge/diamond (4th magnitude).
+  - :byrne-mag:`blue pentagon` — hollow blue-outlined inverted shield / rounded pentagon with pointed apex and curved base (5th magnitude; encoded as ``blue pentagon`` to keep it distinct from ``blue shield``).
+  - :byrne-mag:`red circle` — solid red circle (6th magnitude).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*cross*, *same*, *first*, *shall*, *last*, *usually*, *these*, *respective*, *reason*). Latin ligature ``æ`` preserved in *ex æquali* and *ex æquo*, with circumflex in *perturbatâ*. Four-color registration is crisp and closely aligned with the black Caslon baseline; a tiny stray ink fleck appears above-left of the yellow shield in the arranged list, with light scattered foxing spots toward the right margin.
+- **Pickering 1847 Errata**: None observed on p. 195.

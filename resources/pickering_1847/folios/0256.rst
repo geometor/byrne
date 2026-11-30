@@ -1,0 +1,22 @@
+Folio 0256 (p. 222)
+===================
+
+.. rubric:: BOOK VI. PROP. VI. THEOR.
+
+.. note::
+
+   Main diagram (upper left): Upper solid triangle with sides :byrne-line:`red solid` (left), :byrne-line:`blue solid` (right), :byrne-line:`black solid` (base), and hollow arc-band angles :byrne-angle:`yellow outline` (apex), :byrne-angle:`blue outline` (left), :byrne-angle:`red outline` (right); inverted auxiliary triangle below :byrne-line:`black solid` with sides :byrne-line:`yellow solid` (left) and :byrne-line:`yellow dashed` (right), and downward filled angles :byrne-angle:`blue` (top left), :byrne-angle:`red` (top right), :byrne-angle:`black` (bottom apex); smaller dashed triangle at right with sides :byrne-line:`red dashed`, :byrne-line:`blue dashed`, :byrne-line:`black dashed`, and upright filled angles :byrne-angle:`yellow`, :byrne-angle:`blue`, :byrne-angle:`red`.
+
+IF *two triangles* ( :byrne-tri:`red/blue/black` *and* :byrne-tri:`red/blue/black` ) *have one angle* ( :byrne-angle:`red` ) *of the one, equal to one angle* ( :byrne-angle:`red outline` ) *of the other, and the sides about the equal angles proportional, the triangles shall be equiangular, and have those angles equal which the homologous sides subtend.*
+
+| From the extremities of :byrne-line:`black solid` , one of the sides
+| of :byrne-tri:`red/blue/black` , about :byrne-angle:`red outline` , draw
+| :byrne-line:`yellow solid` and :byrne-line:`yellow dashed` , making
+| :byrne-angle:`red` = :byrne-angle:`red` , and :byrne-angle:`blue` = :byrne-angle:`blue` ; then :byrne-angle:`black` = :byrne-angle:`yellow`
+| (B. 1. pr. 32), and two triangles being equiangular,
+| :byrne-line:`blue dashed` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`yellow dashed` : :byrne-line:`black solid`
+| (B. 6. pr. 4);
+| but :byrne-line:`blue dashed` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid` (hyp.);
+| :byrne-op:`therefore` :byrne-line:`yellow dashed` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid`
+| (B. 5. pr. 11),
+| and consequently :byrne-line:`yellow dashed` = :byrne-line:`blue solid` (B. 5. pr. 9);

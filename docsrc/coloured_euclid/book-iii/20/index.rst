@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition III.20 — Central & Inscribed Angles
 :folio: 0136
+:folios: 0136, 0137
 :page: 102
 :featured_image: /_static/figures/iii20.svg
 
 .. _byrne-iii-20:
-
-.. folio:: 0136
-   :page: 102
 
 Proposition III.20 — Central & Inscribed Angles
 ===============================================
@@ -40,9 +38,6 @@ Proposition III.20 — Central & Inscribed Angles
 
    :byrne-op:`therefore` :byrne-angle:`blue <iii20:< B O C )>` = twice :byrne-angle:`yellow <iii20:< B A C )>`. (And similarly by sum or difference of diameters when the centre lies within or without the angle.) **Q.E.D.**
 
-.. folio:: 0137
-   :page: 103
-
 ----
 
 See :ref:`Commentary on Proposition III.20 <byrne-iii-20-commentary>`.
@@ -50,4 +45,5 @@ See :ref:`Commentary on Proposition III.20 <byrne-iii-20-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

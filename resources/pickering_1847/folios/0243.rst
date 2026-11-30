@@ -1,0 +1,22 @@
+Folio 0243 (p. 209)
+===================
+
+.. rubric:: BOOK V. PROP. K. THEOR.
+
+Then, by the definition of a compound ratio, the ratio of *a* : *g* is compounded of the ratios of *a* : *b*, *b* : *c*, *c* : *d*, *d* : *e*, *e* : *f*, *f* : *g*, which are the same as the ratio of A : B, C : D, E : F, G : H, K : L, M : N, each to each.
+
+| Also, O : P = *h* : *k*,
+| Q : R = *k* : *l*,
+| S : T = *l* : *m*,
+| V : W = *m* : *n*,
+| X : Y = *n* : *p*.
+
+Then will the ratio of *h* : *p* be the ratio compounded of the ratios of *h* : *k*, *k* : *l*, *l* : *m*, *m* : *n*, *n* : *p*, which are the same as the ratios of O : P, Q : R, S : T, V : W, X : Y, each to each.
+
+| :byrne-op:`therefore` by the hypothesis *a* : *g* = *h* : *p*.
+
+Also, let the ratio which is compounded of the ratios of A : B, C : D, two of the first ratios (or the ratios of *a* : *c*, for A : B = *a* : *b*, and C : D = *b* : *c*), be the same as the ratio of a : d, which is compounded of the ratios of a : b, b : c, c : d, which are the same as the ratios of O : P, Q : R, S : T, three of the other ratios.
+
+And let the ratios of h : s, which is compounded of the ratios of h : k, k : m, m : n, n : s, which are the same as the remaining first ratios, namely, E : F, G : H, K : L, M : N ; also, let the ratio of e : g, be that which is compounded of the ratios e : f, f : g, which are the same, each to each, to the remaining other ratios, namely, V : W, X : Y. Then the ratio of h : s shall be the same as the ratio of e : g ; or h : s = e : g.
+
+| For :math:`\frac{\mathrm{A} \times \mathrm{C} \times \mathrm{E} \times \mathrm{G} \times \mathrm{K} \times \mathrm{M}}{\mathrm{B} \times \mathrm{D} \times \mathrm{F} \times \mathrm{H} \times \mathrm{L} \times \mathrm{N}} = \frac{a \times b \times c \times d \times e \times f}{b \times c \times d \times e \times f \times g}` ,

@@ -1,0 +1,13 @@
+Folio 0139 Notes (p. 105)
+=========================
+
+- **Printed Page & Running Header**: Page `105` (Leaf 139; `139 - 34 = 105`, recto). Running header: `BOOK III. PROP. XXII. THEOR.` Gathering signature `P` centered at foot of page. Complete single-page proposition.
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **T** (same block as pp. 94, 96, 98, 102, 104) opening *THE opposite angles...*.
+- **Diagram & Color Register**:
+  - Upper-right primary diagram: **red solid** circle circumscribing a thin-black-outlined cyclic quadrilateral divided by two diagonals: nearly vertical **red solid** and nearly horizontal **black solid**.
+  - Four split vertex angles: top **red+blue**, bottom **yellow+black**, left **black+blue**, and right **yellow+red**.
+  - Inline equations match the diagram orientations of each individual sub-angle (`blue = blue`, `red = red`) and conclude with Byrne's bisected-semicircle operator ``two-right-angles`` (`[black+blue] + [yellow+red] = [two-right-angles].`).
+- **Pickering 1847 Errata & Typography**:
+  - **Major typographical erratum in `∴` equation**: Prints `[red+blue] + [yellow+black] = [yellow+black] + [blue] = [red] = two right angles`, erroneously setting an equals sign (`=`) instead of a plus sign (`+`) between the **blue** and **red** angles (intended: `= [yellow+black] + [blue] + [red] = two right angles`).
+  - Long `ſ` modernized to `s` (*oppoſite*, *inſcribed*, *becauſe*, *ſame*, *ſegment*, *ſhown*). Citation: `(B. 1. pr. 32.).` (note Byrne omits explicit citation of `B. 3. pr. 21.` for "angles in the same segment are equal").
+- **Registration & Print Quality**: Vibrant four-color registration; a small white nick/break appears in the upper-right arc of the **red solid** circle near 1:30.

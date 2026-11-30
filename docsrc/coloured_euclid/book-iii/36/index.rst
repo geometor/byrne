@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition III.36 — Tangent-Secant Power of a Point
 :folio: 0155
+:folios: 0155
 :page: 121
 :featured_image: /_static/figures/iii36.svg
 
 .. _byrne-iii-36:
-
-.. folio:: 0155
-   :page: 121
 
 Proposition III.36 — Tangent-Secant Power of a Point
 ====================================================
@@ -49,4 +47,5 @@ See :ref:`Commentary on Proposition III.36 <byrne-iii-36-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

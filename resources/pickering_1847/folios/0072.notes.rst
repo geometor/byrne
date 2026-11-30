@@ -1,0 +1,14 @@
+Folio 0072 Notes (p. 38)
+========================
+
+- **Printed Page & Header**: Page ``38`` (verso); running header ``BOOK I. PROP. XXXVII. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **T** (followed by upright capitals ``RIANGLES``) in a double-ruled frame, placed upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Bold upper-left four-color area-dissection figure resting on a **black solid** base beneath a produced **black dotted** upper parallel line. Two triangles share the base and overlap in a lower **yellow** triangle: the left triangle is wholly **yellow** (with **blue** left and **red** right edges), while the right triangle combines the shared **yellow** lower-left overlap with an upper-right **black** filled triangle. Completing each triangle into a parallelogram via **red dotted** (far left) and **blue dotted** (far right) parallels adds an outer **blue** filled triangle on the left and an outer **red** filled triangle on the right.
+- **Inline Symbol Conventions**:
+  - The two given triangles are printed as miniature filled silhouettes: pure **yellow** (with **red** right edge and **black** base in line 7; transcribed as ``:byrne-tri:`yellow filled```) and split **yellow+black** (transcribed as ``:byrne-tri:`black filled``` to keep each triangle a single distinct token).
+  - The two completed parallelograms are printed as split silhouettes—left-leaning **blue+yellow** and right-leaning **yellow+black+red**—transcribed respectively as ``:byrne-rect:`blue filled``` and ``:byrne-rect:`red filled``` for 1-to-1 correspondence.
+  - A 2-line right curly brace ``}`` joins the two ``pr. 31.`` parallel constructions, and paired 2-line braces ``{ ... }`` group the two ``pr. 34.`` halving relations.
+- **Typography & Pickering 1847 Quirks**:
+  - **Missing period quirk**: The closing formula at bottom right is printed ``Q. E D.`` without a period after ``E`` (transcribed verbatim).
+  - Long ``ſ`` appears in ``ſame`` (four times) and ``baſe`` (twice) (modernized to ``s``); ``parallels`` is hyphenated ``paral- / lels`` in the enunciation.
+  - Registration is vivid and crisp across all four inks, with tight alignment of the three-color inline parallelogram silhouettes and light brown foxing spots along the outer margins.

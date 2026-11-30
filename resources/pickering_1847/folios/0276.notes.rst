@@ -1,0 +1,19 @@
+Folio 0276 Notes (p. 242)
+=========================
+
+- **Printed Page & Header**: ``242`` (Leaf 276, offset ``-34``); running header ``BOOK VI. PROP. XIX. THEOR.``.
+- **Layout & Color Register**:
+
+  - Conclusion of Book VI Proposition XIX, continuing mid-word (``quently`` from ``conse-`` on Folio 0275 / p. 241). No main diagram on this page.
+  - Inline glyphs: ``yellow`` filled triangle; narrow slanted ``blue`` filled sub-triangle; composite two-part ``red`` + ``blue`` filled triangle woodblock (encoded as ``:byrne-tri:`red filled` :byrne-tri:`blue filled```); ``black`` and ``red`` filled angle wedges; ``black solid-dotted``, ``black dotted``, and ``blue solid`` lines.
+
+- **Registration & Print Notes**:
+
+  - Faint show-through from Folio 0275 (p. 241) diagrams visible on the left side of the page.
+  - All four impressions of the composite ``red`` + ``blue`` triangle inline woodblock show a slight raised crease/overlap inside the lower-right corner of the red block, confirming reuse of the identical woodblock across the page.
+  - Long ``ſ`` appears in ``ſides``, ``ſay`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - Missing period after ``5`` in ``(B. 5 pr. 7);`` (elsewhere printed ``B. 5.``).
+  - Note also that the duplicate-ratio reference ``(B. 5. def. 11)`` uses Simson's/English Euclidean numbering (where Def. 10 is duplicate ratio in Heiberg/Heath and Def. 11 in Simson's 1756 edition followed by Byrne).

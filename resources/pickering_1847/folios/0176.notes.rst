@@ -1,0 +1,12 @@
+Folio 0176 Notes (p. 142)
+=========================
+
+- **Printed Page / Header**: Page ``142`` top left; running header *BOOK IV. PROP. XIV. PROB.* centered in italic capitals.
+- **Content**: Book IV, Proposition XIV (Problem) — circumscribing a circle about a given regular pentagon.
+- **Woodblock Initial**: Square black floral woodcut initial ``T`` spanning three lines at top right.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top left): Red-outlined circumcircle enclosing a regular pentagon whose sides are black solid (top left, top right), blue solid (lower left), red solid (bottom), and black dotted (lower right). Five circumradii meet at the center: yellow dotted (top), yellow solid (upper right), black solid (upper left), red dotted (bottom left), and blue dotted (bottom right). Vertex angles at the bottom are bisected into composite ``black+yellow`` (left) and ``yellow+red`` (right). At the center appear a solid blue central angle wedge (left) and a thick black arc (bottom), neither of which is explicitly cited in the printed proof text.
+  - **Miniature congruent triangles** (line 6): First triangle has blue solid left side, black solid upper side, red dotted lower-right side, and interior solid black angle; second triangle has red dotted left side, blue dotted right side, red solid base, and interior solid yellow angle.
+  - **Inline symbols**: Composite angles ``black+yellow`` and ``yellow+red``, single half-angles ``yellow`` (two mirror orientations) and ``black``, all five circumradii (``red dotted``, ``blue dotted``, ``yellow solid``, ``yellow dotted``, ``black solid``), pentagon sides (``blue solid``, ``red solid``), and ``∴``.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``deſcribe``, ``Biſect``, ``ſection``, ``ſince``, ``alſo``, ``deſcribed``, ``theſe``, ``circumſcribe``). Crisp four-color registration; minor light inking on the vertical stem of ``D`` in ``Q. E. D.``.
+- **Errata**: Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

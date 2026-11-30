@@ -1,0 +1,12 @@
+Folio 0018 Notes (p. xiv)
+=========================
+
+- **Printed page / header**: Verso page numbered ``xiv`` (top left), centered italic running header ``INTRODUCTION.``.
+- **Layout & colour register**: Continues the final word from p. xiii (``tion of three colours...``), followed by visual definitions of *line* and *surface*, each accompanied by a left-aligned inset colour woodblock diagram with prose wrapped on the right and running full width underneath (continuing onto p. xv).
+- **Diagram 1 (upper left — mathematical line)**:
+  - Unoutlined horizontal rectangle split lengthwise into an upper **red** band and a lower **blue** band.
+  - **Registration**: Slight overlap of the blue block onto the lower edge of the red block produces a thin dark overprint strip along the horizontal boundary; faint woodblock engraving hairlines are visible across the red area.
+- **Diagram 2 (lower left — mathematical surface)**:
+  - Isometric vertical rectangular prism in three colours (**red** upper solid ``PS``, **blue** horizontal dividing cross-section ``RS``, **yellow** lower solid ``QR``) with black letter labels ``P``, ``R``, ``S``, ``Q`` outside the vertices and delicate white-line interior cube edges cut into the red and blue blocks.
+  - **Registration**: Slight upward/sideways overlap of the yellow block over the blue dividing plane produces a visible greenish overprint rim along the front and right edges of ``RS`` — an ironic printing artefact beside Byrne’s wording *"that the colours be distinct without commingling"*.
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``junction``, ``distinct``). Note the elliptical syntax in paragraph 3 (``it is the junctions with the plane upon which they are drawn are to be understood.``), preserved diplomatically.

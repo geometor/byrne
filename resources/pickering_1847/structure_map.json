@@ -327,5 +327,2149 @@
         "rosetta"
       ]
     }
-  ]
+  ],
+  "folios": {
+    "0001": {
+      "status": "cover",
+      "unit": "",
+      "page": "",
+      "note": "Front marbled cover & leather binding",
+      "kind": "blank"
+    },
+    "0002": {
+      "status": "archive_boilerplate",
+      "unit": "",
+      "page": "",
+      "note": "Inside front cover: University of Toronto Library bookplate, H. C. Levander signature, Galloway & Porter Cambridge bookseller ticket",
+      "kind": "archive_boilerplate"
+    },
+    "0003": {
+      "status": "blank",
+      "unit": "",
+      "page": "",
+      "note": "Front flyleaf with pencil ownership inscription (Mitchell 1919)",
+      "kind": "blank"
+    },
+    "0004": {
+      "status": "blank",
+      "unit": "",
+      "page": "",
+      "note": "Front flyleaf verso (blank)",
+      "kind": "blank"
+    },
+    "0005": {
+      "status": "content",
+      "unit": "foundations/title",
+      "page": "half-title",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0006": {
+      "status": "blank",
+      "unit": "",
+      "page": "",
+      "note": "Blank verso of half-title leaf",
+      "kind": "blank"
+    },
+    "0007": {
+      "status": "content",
+      "unit": "foundations/title",
+      "page": "title",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0008": {
+      "status": "blank",
+      "unit": "",
+      "page": "",
+      "note": "Blank verso of 1847 Pickering title page",
+      "kind": "blank"
+    },
+    "0009": {
+      "status": "content",
+      "unit": "foundations/title",
+      "page": "dedication",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0010": {
+      "status": "archive_boilerplate",
+      "unit": "",
+      "page": "",
+      "note": "Internet Archive 2011 / University of Toronto digitization stamp",
+      "kind": "archive_boilerplate"
+    },
+    "0011": {
+      "status": "content",
+      "unit": "foundations/introduction",
+      "page": "vii",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0012": {
+      "status": "content",
+      "unit": "foundations/introduction",
+      "page": "viii",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0013": {
+      "status": "content",
+      "unit": "foundations/introduction",
+      "page": "ix",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0014": {
+      "status": "content",
+      "unit": "foundations/introduction",
+      "page": "x",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0015": {
+      "status": "content",
+      "unit": "foundations/introduction",
+      "page": "xi",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0016": {
+      "status": "content",
+      "unit": "foundations/introduction",
+      "page": "xii",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0017": {
+      "status": "content",
+      "unit": "foundations/introduction",
+      "page": "xiii",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0018": {
+      "status": "content",
+      "unit": "foundations/introduction",
+      "page": "xiv",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0019": {
+      "status": "content",
+      "unit": "foundations/introduction",
+      "page": "xv",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0020": {
+      "status": "content",
+      "unit": "foundations/introduction",
+      "page": "xvi",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0021": {
+      "status": "content",
+      "unit": "foundations/introduction",
+      "page": "xvii",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0022": {
+      "status": "content",
+      "unit": "foundations/definitions",
+      "page": "xviii",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0023": {
+      "status": "content",
+      "unit": "foundations/definitions",
+      "page": "xix",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0024": {
+      "status": "content",
+      "unit": "foundations/definitions",
+      "page": "xx",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0025": {
+      "status": "content",
+      "unit": "foundations/definitions",
+      "page": "xxi",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0026": {
+      "status": "content",
+      "unit": "foundations/definitions",
+      "page": "xxii",
+      "note": "Shared with foundations/postulates-axioms",
+      "kind": "front_matter"
+    },
+    "0027": {
+      "status": "content",
+      "unit": "foundations/postulates-axioms",
+      "page": "xxiii",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0028": {
+      "status": "content",
+      "unit": "foundations/elucidations",
+      "page": "xxiv",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0029": {
+      "status": "content",
+      "unit": "foundations/elucidations",
+      "page": "xxv",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0030": {
+      "status": "content",
+      "unit": "foundations/elucidations",
+      "page": "xxvi",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0031": {
+      "status": "content",
+      "unit": "foundations/symbols",
+      "page": "xxvii",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0032": {
+      "status": "content",
+      "unit": "foundations/symbols",
+      "page": "xxviii",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0033": {
+      "status": "content",
+      "unit": "foundations/corrigenda",
+      "page": "xxix",
+      "note": "",
+      "kind": "front_matter"
+    },
+    "0034": {
+      "status": "blank",
+      "unit": "",
+      "page": "",
+      "note": "Blank verso separating Preliminaries p. xxix from Book I p. 1",
+      "kind": "blank"
+    },
+    "0035": {
+      "status": "content",
+      "unit": "book-i/01",
+      "page": "1",
+      "note": "",
+      "kind": "body"
+    },
+    "0036": {
+      "status": "content",
+      "unit": "book-i/02",
+      "page": "2",
+      "note": "",
+      "kind": "body"
+    },
+    "0037": {
+      "status": "content",
+      "unit": "book-i/03",
+      "page": "3",
+      "note": "",
+      "kind": "body"
+    },
+    "0038": {
+      "status": "content",
+      "unit": "book-i/04",
+      "page": "4",
+      "note": "",
+      "kind": "body"
+    },
+    "0039": {
+      "status": "content",
+      "unit": "book-i/05",
+      "page": "5",
+      "note": "",
+      "kind": "body"
+    },
+    "0040": {
+      "status": "content",
+      "unit": "book-i/06",
+      "page": "6",
+      "note": "",
+      "kind": "body"
+    },
+    "0041": {
+      "status": "content",
+      "unit": "book-i/07",
+      "page": "7",
+      "note": "",
+      "kind": "body"
+    },
+    "0042": {
+      "status": "content",
+      "unit": "book-i/08",
+      "page": "8",
+      "note": "",
+      "kind": "body"
+    },
+    "0043": {
+      "status": "content",
+      "unit": "book-i/09",
+      "page": "9",
+      "note": "",
+      "kind": "body"
+    },
+    "0044": {
+      "status": "content",
+      "unit": "book-i/10",
+      "page": "10",
+      "note": "",
+      "kind": "body"
+    },
+    "0045": {
+      "status": "content",
+      "unit": "book-i/11",
+      "page": "11",
+      "note": "",
+      "kind": "body"
+    },
+    "0046": {
+      "status": "content",
+      "unit": "book-i/12",
+      "page": "12",
+      "note": "",
+      "kind": "body"
+    },
+    "0047": {
+      "status": "content",
+      "unit": "book-i/13",
+      "page": "13",
+      "note": "",
+      "kind": "body"
+    },
+    "0048": {
+      "status": "content",
+      "unit": "book-i/14",
+      "page": "14",
+      "note": "",
+      "kind": "body"
+    },
+    "0049": {
+      "status": "content",
+      "unit": "book-i/15",
+      "page": "15",
+      "note": "",
+      "kind": "body"
+    },
+    "0050": {
+      "status": "content",
+      "unit": "book-i/16",
+      "page": "16",
+      "note": "",
+      "kind": "body"
+    },
+    "0051": {
+      "status": "content",
+      "unit": "book-i/17",
+      "page": "17",
+      "note": "",
+      "kind": "body"
+    },
+    "0052": {
+      "status": "content",
+      "unit": "book-i/18",
+      "page": "18",
+      "note": "",
+      "kind": "body"
+    },
+    "0053": {
+      "status": "content",
+      "unit": "book-i/19",
+      "page": "19",
+      "note": "",
+      "kind": "body"
+    },
+    "0054": {
+      "status": "content",
+      "unit": "book-i/20",
+      "page": "20",
+      "note": "",
+      "kind": "body"
+    },
+    "0055": {
+      "status": "content",
+      "unit": "book-i/21",
+      "page": "21",
+      "note": "",
+      "kind": "body"
+    },
+    "0056": {
+      "status": "content",
+      "unit": "book-i/22",
+      "page": "22",
+      "note": "",
+      "kind": "body"
+    },
+    "0057": {
+      "status": "content",
+      "unit": "book-i/23",
+      "page": "23",
+      "note": "",
+      "kind": "body"
+    },
+    "0058": {
+      "status": "content",
+      "unit": "book-i/24",
+      "page": "24",
+      "note": "",
+      "kind": "body"
+    },
+    "0059": {
+      "status": "content",
+      "unit": "book-i/25",
+      "page": "25",
+      "note": "",
+      "kind": "body"
+    },
+    "0060": {
+      "status": "content",
+      "unit": "book-i/26",
+      "page": "26",
+      "note": "",
+      "kind": "body"
+    },
+    "0061": {
+      "status": "content",
+      "unit": "book-i/26",
+      "page": "27",
+      "note": "",
+      "kind": "body"
+    },
+    "0062": {
+      "status": "content",
+      "unit": "book-i/27",
+      "page": "28",
+      "note": "",
+      "kind": "body"
+    },
+    "0063": {
+      "status": "content",
+      "unit": "book-i/28",
+      "page": "29",
+      "note": "",
+      "kind": "body"
+    },
+    "0064": {
+      "status": "content",
+      "unit": "book-i/29",
+      "page": "30",
+      "note": "",
+      "kind": "body"
+    },
+    "0065": {
+      "status": "content",
+      "unit": "book-i/30",
+      "page": "31",
+      "note": "",
+      "kind": "body"
+    },
+    "0066": {
+      "status": "content",
+      "unit": "book-i/31",
+      "page": "32",
+      "note": "",
+      "kind": "body"
+    },
+    "0067": {
+      "status": "content",
+      "unit": "book-i/32",
+      "page": "33",
+      "note": "",
+      "kind": "body"
+    },
+    "0068": {
+      "status": "content",
+      "unit": "book-i/33",
+      "page": "34",
+      "note": "",
+      "kind": "body"
+    },
+    "0069": {
+      "status": "content",
+      "unit": "book-i/34",
+      "page": "35",
+      "note": "",
+      "kind": "body"
+    },
+    "0070": {
+      "status": "content",
+      "unit": "book-i/35",
+      "page": "36",
+      "note": "",
+      "kind": "body"
+    },
+    "0071": {
+      "status": "content",
+      "unit": "book-i/36",
+      "page": "37",
+      "note": "",
+      "kind": "body"
+    },
+    "0072": {
+      "status": "content",
+      "unit": "book-i/37",
+      "page": "38",
+      "note": "",
+      "kind": "body"
+    },
+    "0073": {
+      "status": "content",
+      "unit": "book-i/38",
+      "page": "39",
+      "note": "",
+      "kind": "body"
+    },
+    "0074": {
+      "status": "content",
+      "unit": "book-i/39",
+      "page": "40",
+      "note": "",
+      "kind": "body"
+    },
+    "0075": {
+      "status": "content",
+      "unit": "book-i/40",
+      "page": "41",
+      "note": "",
+      "kind": "body"
+    },
+    "0076": {
+      "status": "content",
+      "unit": "book-i/41",
+      "page": "42",
+      "note": "",
+      "kind": "body"
+    },
+    "0077": {
+      "status": "content",
+      "unit": "book-i/42",
+      "page": "43",
+      "note": "",
+      "kind": "body"
+    },
+    "0078": {
+      "status": "content",
+      "unit": "book-i/43",
+      "page": "44",
+      "note": "",
+      "kind": "body"
+    },
+    "0079": {
+      "status": "content",
+      "unit": "book-i/44",
+      "page": "45",
+      "note": "",
+      "kind": "body"
+    },
+    "0080": {
+      "status": "content",
+      "unit": "book-i/45",
+      "page": "46",
+      "note": "",
+      "kind": "body"
+    },
+    "0081": {
+      "status": "content",
+      "unit": "book-i/46",
+      "page": "47",
+      "note": "",
+      "kind": "body"
+    },
+    "0082": {
+      "status": "content",
+      "unit": "book-i/47",
+      "page": "48",
+      "note": "",
+      "kind": "body"
+    },
+    "0083": {
+      "status": "content",
+      "unit": "book-i/47",
+      "page": "49",
+      "note": "",
+      "kind": "body"
+    },
+    "0084": {
+      "status": "content",
+      "unit": "book-i/48",
+      "page": "50",
+      "note": "",
+      "kind": "body"
+    },
+    "0085": {
+      "status": "content",
+      "unit": "book-ii/definitions",
+      "page": "51",
+      "note": "",
+      "kind": "body"
+    },
+    "0086": {
+      "status": "content",
+      "unit": "book-ii/definitions",
+      "page": "52",
+      "note": "",
+      "kind": "body"
+    },
+    "0087": {
+      "status": "content",
+      "unit": "book-ii/01",
+      "page": "53",
+      "note": "",
+      "kind": "body"
+    },
+    "0088": {
+      "status": "content",
+      "unit": "book-ii/02",
+      "page": "54",
+      "note": "",
+      "kind": "body"
+    },
+    "0089": {
+      "status": "content",
+      "unit": "book-ii/03",
+      "page": "55",
+      "note": "",
+      "kind": "body"
+    },
+    "0090": {
+      "status": "content",
+      "unit": "book-ii/04",
+      "page": "56",
+      "note": "",
+      "kind": "body"
+    },
+    "0091": {
+      "status": "content",
+      "unit": "book-ii/04",
+      "page": "57",
+      "note": "",
+      "kind": "body"
+    },
+    "0092": {
+      "status": "content",
+      "unit": "book-ii/05",
+      "page": "58",
+      "note": "",
+      "kind": "body"
+    },
+    "0093": {
+      "status": "content",
+      "unit": "book-ii/05",
+      "page": "59",
+      "note": "",
+      "kind": "body"
+    },
+    "0094": {
+      "status": "content",
+      "unit": "book-ii/06",
+      "page": "60",
+      "note": "",
+      "kind": "body"
+    },
+    "0095": {
+      "status": "content",
+      "unit": "book-ii/07",
+      "page": "61",
+      "note": "",
+      "kind": "body"
+    },
+    "0096": {
+      "status": "content",
+      "unit": "book-ii/08",
+      "page": "62",
+      "note": "",
+      "kind": "body"
+    },
+    "0097": {
+      "status": "content",
+      "unit": "book-ii/09",
+      "page": "63",
+      "note": "",
+      "kind": "body"
+    },
+    "0098": {
+      "status": "content",
+      "unit": "book-ii/10",
+      "page": "64",
+      "note": "",
+      "kind": "body"
+    },
+    "0099": {
+      "status": "content",
+      "unit": "book-ii/10",
+      "page": "65",
+      "note": "",
+      "kind": "body"
+    },
+    "0100": {
+      "status": "content",
+      "unit": "book-ii/11",
+      "page": "66",
+      "note": "",
+      "kind": "body"
+    },
+    "0101": {
+      "status": "content",
+      "unit": "book-ii/12",
+      "page": "67",
+      "note": "",
+      "kind": "body"
+    },
+    "0102": {
+      "status": "content",
+      "unit": "book-ii/13",
+      "page": "68",
+      "note": "",
+      "kind": "body"
+    },
+    "0103": {
+      "status": "content",
+      "unit": "book-ii/13",
+      "page": "69",
+      "note": "",
+      "kind": "body"
+    },
+    "0104": {
+      "status": "content",
+      "unit": "book-ii/14",
+      "page": "70",
+      "note": "",
+      "kind": "body"
+    },
+    "0105": {
+      "status": "content",
+      "unit": "book-iii/definitions",
+      "page": "71",
+      "note": "",
+      "kind": "body"
+    },
+    "0106": {
+      "status": "content",
+      "unit": "book-iii/definitions",
+      "page": "72",
+      "note": "",
+      "kind": "body"
+    },
+    "0107": {
+      "status": "content",
+      "unit": "book-iii/definitions",
+      "page": "73",
+      "note": "",
+      "kind": "body"
+    },
+    "0108": {
+      "status": "content",
+      "unit": "book-iii/01",
+      "page": "74",
+      "note": "",
+      "kind": "body"
+    },
+    "0109": {
+      "status": "content",
+      "unit": "book-iii/02",
+      "page": "75",
+      "note": "",
+      "kind": "body"
+    },
+    "0110": {
+      "status": "content",
+      "unit": "book-iii/03",
+      "page": "76",
+      "note": "",
+      "kind": "body"
+    },
+    "0111": {
+      "status": "content",
+      "unit": "book-iii/04",
+      "page": "77",
+      "note": "",
+      "kind": "body"
+    },
+    "0112": {
+      "status": "content",
+      "unit": "book-iii/05",
+      "page": "78",
+      "note": "",
+      "kind": "body"
+    },
+    "0113": {
+      "status": "content",
+      "unit": "book-iii/06",
+      "page": "79",
+      "note": "",
+      "kind": "body"
+    },
+    "0114": {
+      "status": "content",
+      "unit": "book-iii/07",
+      "page": "80",
+      "note": "",
+      "kind": "body"
+    },
+    "0115": {
+      "status": "content",
+      "unit": "book-iii/07",
+      "page": "81",
+      "note": "",
+      "kind": "body"
+    },
+    "0116": {
+      "status": "content",
+      "unit": "book-iii/08",
+      "page": "82",
+      "note": "",
+      "kind": "body"
+    },
+    "0117": {
+      "status": "content",
+      "unit": "book-iii/08",
+      "page": "83",
+      "note": "",
+      "kind": "body"
+    },
+    "0118": {
+      "status": "content",
+      "unit": "book-iii/08",
+      "page": "84",
+      "note": "",
+      "kind": "body"
+    },
+    "0119": {
+      "status": "content",
+      "unit": "book-iii/09",
+      "page": "85",
+      "note": "",
+      "kind": "body"
+    },
+    "0120": {
+      "status": "content",
+      "unit": "book-iii/10",
+      "page": "86",
+      "note": "",
+      "kind": "body"
+    },
+    "0121": {
+      "status": "content",
+      "unit": "book-iii/11",
+      "page": "87",
+      "note": "",
+      "kind": "body"
+    },
+    "0122": {
+      "status": "content",
+      "unit": "book-iii/11",
+      "page": "88",
+      "note": "",
+      "kind": "body"
+    },
+    "0123": {
+      "status": "content",
+      "unit": "book-iii/12",
+      "page": "89",
+      "note": "",
+      "kind": "body"
+    },
+    "0124": {
+      "status": "content",
+      "unit": "book-iii/13",
+      "page": "90",
+      "note": "",
+      "kind": "body"
+    },
+    "0125": {
+      "status": "content",
+      "unit": "book-iii/13",
+      "page": "91",
+      "note": "",
+      "kind": "body"
+    },
+    "0126": {
+      "status": "content",
+      "unit": "book-iii/14",
+      "page": "92",
+      "note": "",
+      "kind": "body"
+    },
+    "0127": {
+      "status": "content",
+      "unit": "book-iii/14",
+      "page": "93",
+      "note": "",
+      "kind": "body"
+    },
+    "0128": {
+      "status": "content",
+      "unit": "book-iii/15",
+      "page": "94",
+      "note": "",
+      "kind": "body"
+    },
+    "0129": {
+      "status": "content",
+      "unit": "book-iii/15",
+      "page": "95",
+      "note": "",
+      "kind": "body"
+    },
+    "0130": {
+      "status": "content",
+      "unit": "book-iii/16",
+      "page": "96",
+      "note": "",
+      "kind": "body"
+    },
+    "0131": {
+      "status": "content",
+      "unit": "book-iii/16",
+      "page": "97",
+      "note": "",
+      "kind": "body"
+    },
+    "0132": {
+      "status": "content",
+      "unit": "book-iii/17",
+      "page": "98",
+      "note": "",
+      "kind": "body"
+    },
+    "0133": {
+      "status": "content",
+      "unit": "book-iii/17",
+      "page": "99",
+      "note": "",
+      "kind": "body"
+    },
+    "0134": {
+      "status": "content",
+      "unit": "book-iii/18",
+      "page": "100",
+      "note": "",
+      "kind": "body"
+    },
+    "0135": {
+      "status": "content",
+      "unit": "book-iii/19",
+      "page": "101",
+      "note": "",
+      "kind": "body"
+    },
+    "0136": {
+      "status": "content",
+      "unit": "book-iii/20",
+      "page": "102",
+      "note": "",
+      "kind": "body"
+    },
+    "0137": {
+      "status": "content",
+      "unit": "book-iii/20",
+      "page": "103",
+      "note": "",
+      "kind": "body"
+    },
+    "0138": {
+      "status": "content",
+      "unit": "book-iii/21",
+      "page": "104",
+      "note": "",
+      "kind": "body"
+    },
+    "0139": {
+      "status": "content",
+      "unit": "book-iii/22",
+      "page": "105",
+      "note": "",
+      "kind": "body"
+    },
+    "0140": {
+      "status": "content",
+      "unit": "book-iii/23",
+      "page": "106",
+      "note": "",
+      "kind": "body"
+    },
+    "0141": {
+      "status": "content",
+      "unit": "book-iii/24",
+      "page": "107",
+      "note": "",
+      "kind": "body"
+    },
+    "0142": {
+      "status": "content",
+      "unit": "book-iii/25",
+      "page": "108",
+      "note": "",
+      "kind": "body"
+    },
+    "0143": {
+      "status": "content",
+      "unit": "book-iii/26",
+      "page": "109",
+      "note": "",
+      "kind": "body"
+    },
+    "0144": {
+      "status": "content",
+      "unit": "book-iii/26",
+      "page": "110",
+      "note": "",
+      "kind": "body"
+    },
+    "0145": {
+      "status": "content",
+      "unit": "book-iii/27",
+      "page": "111",
+      "note": "",
+      "kind": "body"
+    },
+    "0146": {
+      "status": "content",
+      "unit": "book-iii/28",
+      "page": "112",
+      "note": "",
+      "kind": "body"
+    },
+    "0147": {
+      "status": "content",
+      "unit": "book-iii/29",
+      "page": "113",
+      "note": "",
+      "kind": "body"
+    },
+    "0148": {
+      "status": "content",
+      "unit": "book-iii/30",
+      "page": "114",
+      "note": "",
+      "kind": "body"
+    },
+    "0149": {
+      "status": "content",
+      "unit": "book-iii/31",
+      "page": "115",
+      "note": "",
+      "kind": "body"
+    },
+    "0150": {
+      "status": "content",
+      "unit": "book-iii/31",
+      "page": "116",
+      "note": "",
+      "kind": "body"
+    },
+    "0151": {
+      "status": "content",
+      "unit": "book-iii/32",
+      "page": "117",
+      "note": "",
+      "kind": "body"
+    },
+    "0152": {
+      "status": "content",
+      "unit": "book-iii/33",
+      "page": "118",
+      "note": "",
+      "kind": "body"
+    },
+    "0153": {
+      "status": "content",
+      "unit": "book-iii/34",
+      "page": "119",
+      "note": "",
+      "kind": "body"
+    },
+    "0154": {
+      "status": "content",
+      "unit": "book-iii/35",
+      "page": "120",
+      "note": "",
+      "kind": "body"
+    },
+    "0155": {
+      "status": "content",
+      "unit": "book-iii/36",
+      "page": "121",
+      "note": "",
+      "kind": "body"
+    },
+    "0156": {
+      "status": "content",
+      "unit": "book-iii/37",
+      "page": "122",
+      "note": "",
+      "kind": "body"
+    },
+    "0157": {
+      "status": "content",
+      "unit": "book-iv/definitions",
+      "page": "123",
+      "note": "",
+      "kind": "body"
+    },
+    "0158": {
+      "status": "content",
+      "unit": "book-iv/definitions",
+      "page": "124",
+      "note": "",
+      "kind": "body"
+    },
+    "0159": {
+      "status": "content",
+      "unit": "book-iv/01",
+      "page": "125",
+      "note": "",
+      "kind": "body"
+    },
+    "0160": {
+      "status": "content",
+      "unit": "book-iv/02",
+      "page": "126",
+      "note": "",
+      "kind": "body"
+    },
+    "0161": {
+      "status": "content",
+      "unit": "book-iv/03",
+      "page": "127",
+      "note": "",
+      "kind": "body"
+    },
+    "0162": {
+      "status": "content",
+      "unit": "book-iv/03",
+      "page": "128",
+      "note": "",
+      "kind": "body"
+    },
+    "0163": {
+      "status": "content",
+      "unit": "book-iv/04",
+      "page": "129",
+      "note": "",
+      "kind": "body"
+    },
+    "0164": {
+      "status": "content",
+      "unit": "book-iv/05",
+      "page": "130",
+      "note": "",
+      "kind": "body"
+    },
+    "0165": {
+      "status": "content",
+      "unit": "book-iv/06",
+      "page": "131",
+      "note": "",
+      "kind": "body"
+    },
+    "0166": {
+      "status": "content",
+      "unit": "book-iv/07",
+      "page": "132",
+      "note": "",
+      "kind": "body"
+    },
+    "0167": {
+      "status": "content",
+      "unit": "book-iv/08",
+      "page": "133",
+      "note": "",
+      "kind": "body"
+    },
+    "0168": {
+      "status": "content",
+      "unit": "book-iv/09",
+      "page": "134",
+      "note": "",
+      "kind": "body"
+    },
+    "0169": {
+      "status": "content",
+      "unit": "book-iv/10",
+      "page": "135",
+      "note": "",
+      "kind": "body"
+    },
+    "0170": {
+      "status": "content",
+      "unit": "book-iv/10",
+      "page": "136",
+      "note": "",
+      "kind": "body"
+    },
+    "0171": {
+      "status": "content",
+      "unit": "book-iv/11",
+      "page": "137",
+      "note": "",
+      "kind": "body"
+    },
+    "0172": {
+      "status": "content",
+      "unit": "book-iv/12",
+      "page": "138",
+      "note": "",
+      "kind": "body"
+    },
+    "0173": {
+      "status": "content",
+      "unit": "book-iv/12",
+      "page": "139",
+      "note": "",
+      "kind": "body"
+    },
+    "0174": {
+      "status": "content",
+      "unit": "book-iv/13",
+      "page": "140",
+      "note": "",
+      "kind": "body"
+    },
+    "0175": {
+      "status": "content",
+      "unit": "book-iv/13",
+      "page": "141",
+      "note": "",
+      "kind": "body"
+    },
+    "0176": {
+      "status": "content",
+      "unit": "book-iv/14",
+      "page": "142",
+      "note": "",
+      "kind": "body"
+    },
+    "0177": {
+      "status": "content",
+      "unit": "book-iv/15",
+      "page": "143",
+      "note": "",
+      "kind": "body"
+    },
+    "0178": {
+      "status": "content",
+      "unit": "book-iv/16",
+      "page": "144",
+      "note": "",
+      "kind": "body"
+    },
+    "0179": {
+      "status": "content",
+      "unit": "book-v/definitions",
+      "page": "145",
+      "note": "",
+      "kind": "body"
+    },
+    "0180": {
+      "status": "content",
+      "unit": "book-v/axioms",
+      "page": "146",
+      "note": "",
+      "kind": "body"
+    },
+    "0181": {
+      "status": "content",
+      "unit": "book-v/01",
+      "page": "147",
+      "note": "",
+      "kind": "body"
+    },
+    "0182": {
+      "status": "content",
+      "unit": "book-v/02",
+      "page": "148",
+      "note": "",
+      "kind": "body"
+    },
+    "0183": {
+      "status": "content",
+      "unit": "book-v/03",
+      "page": "149",
+      "note": "",
+      "kind": "body"
+    },
+    "0184": {
+      "status": "content",
+      "unit": "book-v/03",
+      "page": "150",
+      "note": "",
+      "kind": "body"
+    },
+    "0185": {
+      "status": "content",
+      "unit": "book-v/def-05",
+      "page": "151",
+      "note": "",
+      "kind": "body"
+    },
+    "0186": {
+      "status": "content",
+      "unit": "book-v/def-05",
+      "page": "152",
+      "note": "",
+      "kind": "body"
+    },
+    "0187": {
+      "status": "content",
+      "unit": "book-v/def-05",
+      "page": "153",
+      "note": "",
+      "kind": "body"
+    },
+    "0188": {
+      "status": "content",
+      "unit": "book-v/def-05",
+      "page": "154",
+      "note": "",
+      "kind": "body"
+    },
+    "0189": {
+      "status": "content",
+      "unit": "book-v/04",
+      "page": "155",
+      "note": "",
+      "kind": "body"
+    },
+    "0190": {
+      "status": "content",
+      "unit": "book-v/05",
+      "page": "156",
+      "note": "",
+      "kind": "body"
+    },
+    "0191": {
+      "status": "content",
+      "unit": "book-v/06",
+      "page": "157",
+      "note": "",
+      "kind": "body"
+    },
+    "0192": {
+      "status": "content",
+      "unit": "book-v/a",
+      "page": "158",
+      "note": "",
+      "kind": "body"
+    },
+    "0193": {
+      "status": "content",
+      "unit": "book-v/b",
+      "page": "159",
+      "note": "",
+      "kind": "body"
+    },
+    "0194": {
+      "status": "content",
+      "unit": "book-v/c",
+      "page": "160",
+      "note": "",
+      "kind": "body"
+    },
+    "0195": {
+      "status": "content",
+      "unit": "book-v/c",
+      "page": "161",
+      "note": "",
+      "kind": "body"
+    },
+    "0196": {
+      "status": "content",
+      "unit": "book-v/c",
+      "page": "162",
+      "note": "",
+      "kind": "body"
+    },
+    "0197": {
+      "status": "content",
+      "unit": "book-v/d",
+      "page": "163",
+      "note": "",
+      "kind": "body"
+    },
+    "0198": {
+      "status": "content",
+      "unit": "book-v/d",
+      "page": "164",
+      "note": "",
+      "kind": "body"
+    },
+    "0199": {
+      "status": "content",
+      "unit": "book-v/07",
+      "page": "165",
+      "note": "",
+      "kind": "body"
+    },
+    "0200": {
+      "status": "content",
+      "unit": "book-v/def-07",
+      "page": "166",
+      "note": "",
+      "kind": "body"
+    },
+    "0201": {
+      "status": "content",
+      "unit": "book-v/def-07",
+      "page": "167",
+      "note": "",
+      "kind": "body"
+    },
+    "0202": {
+      "status": "content",
+      "unit": "book-v/def-07",
+      "page": "168",
+      "note": "",
+      "kind": "body"
+    },
+    "0203": {
+      "status": "content",
+      "unit": "book-v/08",
+      "page": "169",
+      "note": "",
+      "kind": "body"
+    },
+    "0204": {
+      "status": "content",
+      "unit": "book-v/08",
+      "page": "170",
+      "note": "",
+      "kind": "body"
+    },
+    "0205": {
+      "status": "content",
+      "unit": "book-v/08",
+      "page": "171",
+      "note": "",
+      "kind": "body"
+    },
+    "0206": {
+      "status": "content",
+      "unit": "book-v/08",
+      "page": "172",
+      "note": "",
+      "kind": "body"
+    },
+    "0207": {
+      "status": "content",
+      "unit": "book-v/09",
+      "page": "173",
+      "note": "",
+      "kind": "body"
+    },
+    "0208": {
+      "status": "content",
+      "unit": "book-v/10",
+      "page": "174",
+      "note": "",
+      "kind": "body"
+    },
+    "0209": {
+      "status": "content",
+      "unit": "book-v/11",
+      "page": "175",
+      "note": "",
+      "kind": "body"
+    },
+    "0210": {
+      "status": "content",
+      "unit": "book-v/12",
+      "page": "176",
+      "note": "",
+      "kind": "body"
+    },
+    "0211": {
+      "status": "content",
+      "unit": "book-v/13",
+      "page": "177",
+      "note": "",
+      "kind": "body"
+    },
+    "0212": {
+      "status": "content",
+      "unit": "book-v/14",
+      "page": "178",
+      "note": "",
+      "kind": "body"
+    },
+    "0213": {
+      "status": "content",
+      "unit": "book-v/15",
+      "page": "179",
+      "note": "",
+      "kind": "body"
+    },
+    "0214": {
+      "status": "content",
+      "unit": "book-v/def-13",
+      "page": "180",
+      "note": "",
+      "kind": "body"
+    },
+    "0215": {
+      "status": "content",
+      "unit": "book-v/16",
+      "page": "181",
+      "note": "",
+      "kind": "body"
+    },
+    "0216": {
+      "status": "content",
+      "unit": "book-v/def-16",
+      "page": "182",
+      "note": "",
+      "kind": "body"
+    },
+    "0217": {
+      "status": "content",
+      "unit": "book-v/17",
+      "page": "183",
+      "note": "",
+      "kind": "body"
+    },
+    "0218": {
+      "status": "content",
+      "unit": "book-v/def-15",
+      "page": "184",
+      "note": "",
+      "kind": "body"
+    },
+    "0219": {
+      "status": "content",
+      "unit": "book-v/18",
+      "page": "185",
+      "note": "",
+      "kind": "body"
+    },
+    "0220": {
+      "status": "content",
+      "unit": "book-v/19",
+      "page": "186",
+      "note": "",
+      "kind": "body"
+    },
+    "0221": {
+      "status": "content",
+      "unit": "book-v/e",
+      "page": "187",
+      "note": "",
+      "kind": "body"
+    },
+    "0222": {
+      "status": "content",
+      "unit": "book-v/def-19-20",
+      "page": "188",
+      "note": "",
+      "kind": "body"
+    },
+    "0223": {
+      "status": "content",
+      "unit": "book-v/def-19-20",
+      "page": "189",
+      "note": "",
+      "kind": "body"
+    },
+    "0224": {
+      "status": "content",
+      "unit": "book-v/20",
+      "page": "190",
+      "note": "",
+      "kind": "body"
+    },
+    "0225": {
+      "status": "content",
+      "unit": "book-v/21",
+      "page": "191",
+      "note": "",
+      "kind": "body"
+    },
+    "0226": {
+      "status": "content",
+      "unit": "book-v/21",
+      "page": "192",
+      "note": "",
+      "kind": "body"
+    },
+    "0227": {
+      "status": "content",
+      "unit": "book-v/22",
+      "page": "193",
+      "note": "",
+      "kind": "body"
+    },
+    "0228": {
+      "status": "content",
+      "unit": "book-v/22",
+      "page": "194",
+      "note": "",
+      "kind": "body"
+    },
+    "0229": {
+      "status": "content",
+      "unit": "book-v/23",
+      "page": "195",
+      "note": "",
+      "kind": "body"
+    },
+    "0230": {
+      "status": "content",
+      "unit": "book-v/23",
+      "page": "196",
+      "note": "",
+      "kind": "body"
+    },
+    "0231": {
+      "status": "content",
+      "unit": "book-v/23",
+      "page": "197",
+      "note": "",
+      "kind": "body"
+    },
+    "0232": {
+      "status": "content",
+      "unit": "book-v/24",
+      "page": "198",
+      "note": "",
+      "kind": "body"
+    },
+    "0233": {
+      "status": "content",
+      "unit": "book-v/25",
+      "page": "199",
+      "note": "",
+      "kind": "body"
+    },
+    "0234": {
+      "status": "content",
+      "unit": "book-v/def-10-11-a",
+      "page": "200",
+      "note": "",
+      "kind": "body"
+    },
+    "0235": {
+      "status": "content",
+      "unit": "book-v/def-10-11-a",
+      "page": "201",
+      "note": "",
+      "kind": "body"
+    },
+    "0236": {
+      "status": "content",
+      "unit": "book-v/def-10-11-a",
+      "page": "202",
+      "note": "",
+      "kind": "body"
+    },
+    "0237": {
+      "status": "content",
+      "unit": "book-v/f",
+      "page": "203",
+      "note": "",
+      "kind": "body"
+    },
+    "0238": {
+      "status": "content",
+      "unit": "book-v/f",
+      "page": "204",
+      "note": "",
+      "kind": "body"
+    },
+    "0239": {
+      "status": "content",
+      "unit": "book-v/g",
+      "page": "205",
+      "note": "",
+      "kind": "body"
+    },
+    "0240": {
+      "status": "content",
+      "unit": "book-v/h",
+      "page": "206",
+      "note": "",
+      "kind": "body"
+    },
+    "0241": {
+      "status": "content",
+      "unit": "book-v/h",
+      "page": "207",
+      "note": "",
+      "kind": "body"
+    },
+    "0242": {
+      "status": "content",
+      "unit": "book-v/k",
+      "page": "208",
+      "note": "",
+      "kind": "body"
+    },
+    "0243": {
+      "status": "content",
+      "unit": "book-v/k",
+      "page": "209",
+      "note": "",
+      "kind": "body"
+    },
+    "0244": {
+      "status": "content",
+      "unit": "book-v/k",
+      "page": "210",
+      "note": "",
+      "kind": "body"
+    },
+    "0245": {
+      "status": "content",
+      "unit": "book-vi/definitions",
+      "page": "211",
+      "note": "",
+      "kind": "body"
+    },
+    "0246": {
+      "status": "content",
+      "unit": "book-vi/01",
+      "page": "212",
+      "note": "",
+      "kind": "body"
+    },
+    "0247": {
+      "status": "content",
+      "unit": "book-vi/01",
+      "page": "213",
+      "note": "",
+      "kind": "body"
+    },
+    "0248": {
+      "status": "content",
+      "unit": "book-vi/02",
+      "page": "214",
+      "note": "",
+      "kind": "body"
+    },
+    "0249": {
+      "status": "content",
+      "unit": "book-vi/02",
+      "page": "215",
+      "note": "",
+      "kind": "body"
+    },
+    "0250": {
+      "status": "content",
+      "unit": "book-vi/03",
+      "page": "216",
+      "note": "",
+      "kind": "body"
+    },
+    "0251": {
+      "status": "content",
+      "unit": "book-vi/03",
+      "page": "217",
+      "note": "",
+      "kind": "body"
+    },
+    "0252": {
+      "status": "content",
+      "unit": "book-vi/04",
+      "page": "218",
+      "note": "",
+      "kind": "body"
+    },
+    "0253": {
+      "status": "content",
+      "unit": "book-vi/04",
+      "page": "219",
+      "note": "",
+      "kind": "body"
+    },
+    "0254": {
+      "status": "content",
+      "unit": "book-vi/05",
+      "page": "220",
+      "note": "",
+      "kind": "body"
+    },
+    "0255": {
+      "status": "content",
+      "unit": "book-vi/05",
+      "page": "221",
+      "note": "",
+      "kind": "body"
+    },
+    "0256": {
+      "status": "content",
+      "unit": "book-vi/06",
+      "page": "222",
+      "note": "",
+      "kind": "body"
+    },
+    "0257": {
+      "status": "content",
+      "unit": "book-vi/06",
+      "page": "223",
+      "note": "",
+      "kind": "body"
+    },
+    "0258": {
+      "status": "content",
+      "unit": "book-vi/07",
+      "page": "224",
+      "note": "",
+      "kind": "body"
+    },
+    "0259": {
+      "status": "content",
+      "unit": "book-vi/07",
+      "page": "225",
+      "note": "",
+      "kind": "body"
+    },
+    "0260": {
+      "status": "content",
+      "unit": "book-vi/08",
+      "page": "226",
+      "note": "",
+      "kind": "body"
+    },
+    "0261": {
+      "status": "content",
+      "unit": "book-vi/09",
+      "page": "227",
+      "note": "",
+      "kind": "body"
+    },
+    "0262": {
+      "status": "content",
+      "unit": "book-vi/10",
+      "page": "228",
+      "note": "",
+      "kind": "body"
+    },
+    "0263": {
+      "status": "content",
+      "unit": "book-vi/11",
+      "page": "229",
+      "note": "",
+      "kind": "body"
+    },
+    "0264": {
+      "status": "content",
+      "unit": "book-vi/12",
+      "page": "230",
+      "note": "",
+      "kind": "body"
+    },
+    "0265": {
+      "status": "content",
+      "unit": "book-vi/13",
+      "page": "231",
+      "note": "",
+      "kind": "body"
+    },
+    "0266": {
+      "status": "content",
+      "unit": "book-vi/14",
+      "page": "232",
+      "note": "",
+      "kind": "body"
+    },
+    "0267": {
+      "status": "content",
+      "unit": "book-vi/14",
+      "page": "233",
+      "note": "",
+      "kind": "body"
+    },
+    "0268": {
+      "status": "content",
+      "unit": "book-vi/15",
+      "page": "234",
+      "note": "",
+      "kind": "body"
+    },
+    "0269": {
+      "status": "content",
+      "unit": "book-vi/15",
+      "page": "235",
+      "note": "",
+      "kind": "body"
+    },
+    "0270": {
+      "status": "content",
+      "unit": "book-vi/16",
+      "page": "236",
+      "note": "",
+      "kind": "body"
+    },
+    "0271": {
+      "status": "content",
+      "unit": "book-vi/16",
+      "page": "237",
+      "note": "",
+      "kind": "body"
+    },
+    "0272": {
+      "status": "content",
+      "unit": "book-vi/17",
+      "page": "238",
+      "note": "",
+      "kind": "body"
+    },
+    "0273": {
+      "status": "content",
+      "unit": "book-vi/18",
+      "page": "239",
+      "note": "",
+      "kind": "body"
+    },
+    "0274": {
+      "status": "content",
+      "unit": "book-vi/18",
+      "page": "240",
+      "note": "",
+      "kind": "body"
+    },
+    "0275": {
+      "status": "content",
+      "unit": "book-vi/19",
+      "page": "241",
+      "note": "",
+      "kind": "body"
+    },
+    "0276": {
+      "status": "content",
+      "unit": "book-vi/19",
+      "page": "242",
+      "note": "",
+      "kind": "body"
+    },
+    "0277": {
+      "status": "content",
+      "unit": "book-vi/20",
+      "page": "243",
+      "note": "",
+      "kind": "body"
+    },
+    "0278": {
+      "status": "content",
+      "unit": "book-vi/20",
+      "page": "244",
+      "note": "",
+      "kind": "body"
+    },
+    "0279": {
+      "status": "content",
+      "unit": "book-vi/20",
+      "page": "245",
+      "note": "",
+      "kind": "body"
+    },
+    "0280": {
+      "status": "content",
+      "unit": "book-vi/21",
+      "page": "246",
+      "note": "",
+      "kind": "body"
+    },
+    "0281": {
+      "status": "content",
+      "unit": "book-vi/22",
+      "page": "247",
+      "note": "",
+      "kind": "body"
+    },
+    "0282": {
+      "status": "content",
+      "unit": "book-vi/22",
+      "page": "248",
+      "note": "",
+      "kind": "body"
+    },
+    "0283": {
+      "status": "content",
+      "unit": "book-vi/23",
+      "page": "249",
+      "note": "",
+      "kind": "body"
+    },
+    "0284": {
+      "status": "content",
+      "unit": "book-vi/24",
+      "page": "250",
+      "note": "",
+      "kind": "body"
+    },
+    "0285": {
+      "status": "content",
+      "unit": "book-vi/25",
+      "page": "251",
+      "note": "",
+      "kind": "body"
+    },
+    "0286": {
+      "status": "content",
+      "unit": "book-vi/25",
+      "page": "252",
+      "note": "",
+      "kind": "body"
+    },
+    "0287": {
+      "status": "content",
+      "unit": "book-vi/26",
+      "page": "253",
+      "note": "",
+      "kind": "body"
+    },
+    "0288": {
+      "status": "content",
+      "unit": "book-vi/27",
+      "page": "254",
+      "note": "",
+      "kind": "body"
+    },
+    "0289": {
+      "status": "content",
+      "unit": "book-vi/28",
+      "page": "255",
+      "note": "",
+      "kind": "body"
+    },
+    "0290": {
+      "status": "content",
+      "unit": "book-vi/28",
+      "page": "256",
+      "note": "",
+      "kind": "body"
+    },
+    "0291": {
+      "status": "content",
+      "unit": "book-vi/29",
+      "page": "257",
+      "note": "",
+      "kind": "body"
+    },
+    "0292": {
+      "status": "content",
+      "unit": "book-vi/30",
+      "page": "258",
+      "note": "",
+      "kind": "body"
+    },
+    "0293": {
+      "status": "content",
+      "unit": "book-vi/31",
+      "page": "259",
+      "note": "",
+      "kind": "body"
+    },
+    "0294": {
+      "status": "content",
+      "unit": "book-vi/32",
+      "page": "260",
+      "note": "",
+      "kind": "body"
+    },
+    "0295": {
+      "status": "content",
+      "unit": "book-vi/33",
+      "page": "261",
+      "note": "",
+      "kind": "body"
+    },
+    "0296": {
+      "status": "content",
+      "unit": "book-vi/33",
+      "page": "262",
+      "note": "",
+      "kind": "body"
+    },
+    "0297": {
+      "status": "content",
+      "unit": "book-vi/a",
+      "page": "263",
+      "note": "",
+      "kind": "body"
+    },
+    "0298": {
+      "status": "content",
+      "unit": "book-vi/b",
+      "page": "264",
+      "note": "",
+      "kind": "body"
+    },
+    "0299": {
+      "status": "content",
+      "unit": "book-vi/b",
+      "page": "265",
+      "note": "",
+      "kind": "body"
+    },
+    "0300": {
+      "status": "content",
+      "unit": "book-vi/c",
+      "page": "266",
+      "note": "",
+      "kind": "body"
+    },
+    "0301": {
+      "status": "content",
+      "unit": "book-vi/d",
+      "page": "267",
+      "note": "",
+      "kind": "body"
+    },
+    "0302": {
+      "status": "content",
+      "unit": "book-vi/d",
+      "page": "268",
+      "note": "",
+      "kind": "body"
+    },
+    "0303": {
+      "status": "blank",
+      "unit": "",
+      "page": "",
+      "note": "Back flyleaf (blank)",
+      "kind": "blank"
+    },
+    "0304": {
+      "status": "blank",
+      "unit": "",
+      "page": "",
+      "note": "Back flyleaf (blank)",
+      "kind": "blank"
+    },
+    "0305": {
+      "status": "blank",
+      "unit": "",
+      "page": "",
+      "note": "Back flyleaf (blank)",
+      "kind": "blank"
+    },
+    "0306": {
+      "status": "cover",
+      "unit": "",
+      "page": "",
+      "note": "Back marbled cover & leather binding",
+      "kind": "blank"
+    }
+  }
 }

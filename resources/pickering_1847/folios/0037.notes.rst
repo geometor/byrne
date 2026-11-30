@@ -1,0 +1,18 @@
+Folio 0037 Notes (p. 3)
+=======================
+
+- **Printed page / header**: Recto page numbered ``3`` (top right), centered italic running header ``BOOK I. PROP. III. PROB.``.
+- **Drop-cap & enunciation**: Three-line square black-ground floral woodcut drop-cap ``F`` (same block as p. 2) followed by roman ``ROM`` and italic enunciation wrapped on the left beside the main diagram, featuring the compound **black solid-dotted** line symbol for the greater given line and a solid **blue** line symbol for the lesser given line.
+- **Main diagram (upper right — Book I, Prop. 3)**:
+  - Three-colour woodblock (black, blue, red; no yellow ink on this page).
+  - Large solid **blue** circle with centre at the left endpoint of the horizontal greater line.
+  - Greater given line: solid **black** radius from the centre to the right circumference, continuing outside the circle as a **black dotted** segment.
+  - Equal radius transferred via Prop. 2: solid **red** segment rising up-right from centre to circumference.
+  - Lesser given line: standalone vertical solid **blue** segment positioned beneath the dotted extension at the lower right.
+- **Inline coloured symbols**:
+  - Compound **black solid-dotted** horizontal line (``:byrne-line:`black solid-dotted```), solid **red**, **blue**, and **black** lines.
+  - Bespoke circle-with-radius glyph: solid **blue** circle enclosing an upward-right solid **red** radius (slightly protruding past the outer edge of the blue circle due to registration; encoded as ``:byrne-circle:`blue solid```).
+- **Pickering 1847 quirks**:
+  - Prints ``Q. E. D.`` at the close of a Problem (``PROP. III. PROB.``).
+  - Loose spacing before the period in ``(poſt. 3 .)``; tiny stray red ink speck below the red line on the ``and`` line.
+  - Archival long ``ſ`` in ``ſtraight``, ``leſs``, ``deſcribe``, ``poſt.``, ``conſt.`` (modernized to ``s`` in body text).

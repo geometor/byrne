@@ -1,0 +1,9 @@
+Folio 0027 Notes (p. xxiii)
+===========================
+
+- **Printed page / header**: Recto page numbered ``xxiii`` (top right), centered italic running header ``BOOK I. AXIOMS.``.
+- **Layout & colour register**: Monochrome black letterpress for Axioms ``III.`` through ``XI.``; Axiom ``XII.`` (Euclid’s Parallel Postulate, placed among the Axioms following Simson’s tradition) is printed in four colours (black, red, blue, yellow) with inline coloured symbols in the left column and a matching four-colour woodblock diagram on the right.
+- **Diagram & inline glyphs (Axiom XII)**:
+  - **Right-hand diagram**: A nearly vertical solid **black** transversal crossing an upper solid **red** straight line and a lower solid **blue** straight line; on the right side of the transversal sit the two interior angle wedges — upper **yellow** sector (slightly acute) and lower **red** sector (nearly right).
+  - **Inline glyphs**: The parenthetical reference to the two straight lines prints a solid **red** horizontal bar stacked directly above a solid **blue** horizontal bar inside a single pair of parentheses (transcribed as ``( :byrne-line:`red solid` :byrne-line:`blue solid` )``), followed by a parenthetical solid **black** line and parenthetical **yellow** and **red** angle wedges matching the orientation of the diagram.
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligature in ``exactly`` (Axiom VIII). Notice slight ink specks in the right margin near Axiom XII and faint show-through from the text of p. xxiv.

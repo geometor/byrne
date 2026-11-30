@@ -1,0 +1,14 @@
+Folio 0222 Notes (p. 188)
+=========================
+
+- **Printed page / header**: Printed page ``188`` (verso, Leaf 222; ``222 - 34 = 188``). Running header: ``BOOK V. DEFINITION XIX.`` (italic capitals), followed by centered roman capitals ``DEFINITION XIX.``.
+- **Book V colour-coded letter legend**: No geometric magnitude emblems appear on this page; Byrne instead groups the two six-term ranks into colour-coded pairs of upright Roman capitals:
+  - **Red** — ``A``, ``B`` (first rank) and ``L``, ``M`` (second rank).
+  - **Yellow** (pale impression) — ``C``, ``D`` (first rank) and ``N``, ``O`` (second rank).
+  - **Blue** (slate-blue impression) — ``E``, ``F`` (first rank) and ``P``, ``Q`` (second rank).
+- **Operators**: Consistent ``::`` (``byrne-op`` ``prop``) for all six proportions.
+- **Typography & registration**: Long ``ſ`` appears throughout (``uſed``, ``ſimply``, ``itſelf``, ``firſt``, ``ſecond``, ``ſo``, ``demonſtrated``, ``ſuch``), modernized to ``s`` in ``0222.rst``; Latin ligature ``æ`` preserved verbatim in ``“Ex æquali,”`` and ``“ex æquali”``. Lower third of leaf is blank with subtle show-through from p. 189.
+- **Pickering 1847 quirks / errata**:
+  - Pale yellow impression makes ``C``, ``D``, ``N``, and ``O`` (especially ``N`` and ``O``) noticeably lighter than the red and blue letters.
+  - Thin internal space after opening quotation marks in ``“ Ex æquali,”`` and ``“ ex æquali”``.
+  - Citation style in prose: ``Book 5. pr. 22.``.

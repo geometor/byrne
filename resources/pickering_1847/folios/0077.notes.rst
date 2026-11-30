@@ -1,0 +1,14 @@
+Folio 0077 Notes (p. 43)
+========================
+
+- **Printed Page & Header**: Page ``43`` (recto); running header printed as ``BOOK I. PROP. XLII. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **T** (``TO``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-right composite construction showing the given triangle bisected by a **yellow solid** median onto a split **black solid** (left half) / **black dotted** (right half) base: the right half-triangle is solid **black**, while the left half-triangle is split into a lower-left **yellow** overlap and an upper-right **blue** wedge. To the left stands the constructed **yellow** filled parallelogram bounded by a **red dotted** left edge, **red solid** right edge, **blue solid** top parallel (extending across to the triangle's apex), and **black solid** base, with a **blue** filled interior angle at its lower-right corner matching the detached given **yellow** angle sector floating at upper right.
+- **Inline Symbol Conventions**:
+  - Three filled triangle woodblocks appear inline: the whole given three-color (**yellow+blue+black**) triangle (transcribed as ``:byrne-tri:`yellow filled```), the split (**yellow+blue**) left half-triangle (``:byrne-tri:`blue filled```), and the solid **black** right half-triangle (``:byrne-tri:`black filled```), alongside the pure **yellow** slanted parallelogram (``:byrne-rect:`yellow filled```).
+  - Paired 2-line curly braces ``{ ... }`` group the two ``pr. 31.`` parallel constructions.
+  - The dotted black half-base and dotted red left side appear slightly dash-like inline (``black dotted``, ``red dotted``).
+- **Typography & Pickering 1847 Quirks**:
+  - **Header & closing erratum**: Book I, Prop. XLII is a construction problem (``PROB.`` / ``Q. E. F.``), but Pickering 1847 prints ``THEOR.`` in the running header and ``Q. E. D.`` at lower right (as on p. 22).
+  - Long ``ſ`` appears in ``conſtruct`` (modernized to ``s``); ``ct`` ligatures appear in ``conſtruct`` and ``rectilinear``; ``having`` is hyphenated ``hav- / ing``.
+  - Registration is crisp overall, with two stray tiny red ink specks beneath the solid red rule on the ``pr. 31.`` line and scattered faint foxing spots near the right margin.

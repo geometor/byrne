@@ -4,12 +4,10 @@
 :type: definitions
 :title: Book V Definitions XIX–XX — Ex Aequali
 :folio: 0222
+:folios: 0222, 0223
 :page: 188
 
 .. _byrne-v-def-19-20:
-
-.. folio:: 0222
-   :page: 188
 
 Book V Definitions XIX–XX — Ex Aequali
 ======================================
@@ -17,9 +15,6 @@ Book V Definitions XIX–XX — Ex Aequali
 .. rubric:: Ordinate and Perturbate Ratio Equality (*Pickering pp. 188–189, Leaves 222–223*)
 
 * **Definition XIX (p. 188):** *Ex æquali* (from equality of distance) used simply by itself, when the first magnitude is to the last of the first rank as the first is to the last of the second rank (:ref:`Prop. V.22 <byrne-v-22>`).
-
-.. folio:: 0223
-   :page: 189
 
 * **Definition XX (p. 189):** *Ex æquali in proportione perturbatâ seu inordinatâ* (perturbate or disorderly proportion), when ratios cross-match in reverse order (:ref:`Prop. V.23 <byrne-v-23>`).
 
@@ -30,4 +25,5 @@ See :ref:`Commentary <byrne-v-def-19-20-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,12 @@
+Folio 0121 Notes (p. 87)
+========================
+
+- **Printed Page & Running Header**: Page `87` (Leaf 121; `121 - 34 = 87`). Running header: `BOOK III. PROP. XI. THEOR.` (Note: Book III Proposition XI begins here; the demonstration continues onto Folio 0122, p. 88).
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** (foliate scrolls with two blossoms) opening *IF two circles...* (roman small/full capital `F` followed by italic enunciation).
+- **Diagram & Color Register**:
+  - Upper-right primary diagram: large outer **black solid** circle containing a smaller **blue solid** circle tangent internally near the top.
+  - Inside the smaller blue circle is a **yellow filled** triangle whose apex lies at the point of internal contact, with its left side in **red solid** (radius to the blue circle's centre), right side in **blue dotted** (radius to the black circle's centre), and base in **black solid** (line joining the two centres).
+  - The line of centres is produced both ways: leftward from the blue centre as a **yellow dotted** segment to the blue circumference and a **yellow solid** segment from the blue circumference to the outer black circumference; rightward from the black centre as a **blue solid** ray across both circumferences.
+  - In the inline demonstration, the **yellow filled** triangle glyph retains a black base accent (rendered via ``:byrne-tri:`` as ``yellow filled``), and the composite radius of the outer black circle is set as an immediately concatenated **yellow solid-dotted** segment plus a **black solid** segment.
+- **Typography & Orthography**: Long `ſ` modernized to `s` (*ſhall paſs*, *poſſible*, *ſame*, *Becauſe*). Byrne's greater-than operator `⊏` (`:byrne-op:`gt``) is used with parenthetical citation `(B. 1. pr. 20.),`.
+- **Registration & Print Quality**: Crisp four-color presswork with slight vertical offset of the yellow fill inside the triangle relative to the red/blue-dotted/black edges; minor foxing spots in the right margin. No textual errata observed on this leaf.

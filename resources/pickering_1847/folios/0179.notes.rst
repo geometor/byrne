@@ -1,0 +1,9 @@
+Folio 0179 Notes (p. 145)
+=========================
+
+- **Printed Page / Header**: Unnumbered opening page (``[145]`` by leaf count ``179 - 34 = 145``); ornamental Chiswick Press black arabesque/fleuron woodcut headpiece at top (same ornament block as Book IV, p. 123), followed by centered ``BOOK V.`` and ``DEFINITIONS.`` Gathering signature ``U`` centered in bottom margin.
+- **Content**: Book V, Definitions I–IV (aliquot part/submultiple, multiple, ratio, magnitudes having a ratio), plus Byrne's italicized editorial note stating that the remaining Book V definitions will be introduced inline where first required.
+- **Woodblock Initial**: Square black criblé/floral woodcut drop-cap initial ``A`` spanning four text lines at Definition I.
+- **Visual Layout & Color Register**: Monochrome black letterpress only (no color passes, diagrams, or Book V magnitude emblems on this opening leaf). Opening words set in small capitals (``LESS``, ``GREATER``, ``RATIO``, ``MAGNITUDES``).
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``ſaid``, ``ſubmultiple``, ``leſs``, ``meaſures``, ``meaſured``, ``ſame``, ``reſpect``, ``ſo``, ``firſt``); ``ct`` ligatures present in ``exactly`` and ``respect``. Light foxing spot in the upper-right margin and faint speck at lower center.
+- **Errata**: None noted on p. 145 (note that Byrne's editorial plan explicitly defers Euclid's Book V Defs. V–XVIII to later pages).

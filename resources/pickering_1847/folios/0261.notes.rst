@@ -1,0 +1,16 @@
+Folio 0261 Notes (p. 227)
+=========================
+
+- **Printed Page & Running Header**: Page ``227`` (``Leaf 0261 - 34 = 227``), header ``BOOK VI. PROP. IX. PROB.`` (complete single-page construction and proof of Book VI, Proposition 9).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``F`` in black ink (upper left) followed by Roman capitals ``ROM`` and italicized enunciation.
+- **Layout & Color Register**: Tall four-color triangle-and-ray diagram occupies the right column, with construction and proof wrapped neatly to the left and beneath it:
+
+  - **Given line**: :byrne-line:`yellow solid` (required lower part) + :byrne-line:`yellow dashed` (upper remainder), represented together inline as :byrne-line:`yellow solid-dotted`.
+  - **Vertical auxiliary ray**: :byrne-line:`blue solid` (lower unit segment) + :byrne-line:`blue dashed` (multiple segment up to the red join), represented together inline as :byrne-line:`blue solid-dotted`, extended indefinitely upward in the plate by :byrne-line:`black dashed`.
+  - **Parallel transverse lines**: :byrne-line:`red solid` (joining upper extremities) and :byrne-line:`red dashed` (parallel cut dividing the given line).
+  - Concludes with right-aligned ``Q. E. D.`` (note that Byrne uses ``Q. E. D.`` rather than ``Q. E. F.`` even on this ``PROB.`` page).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*straight*, *since*, *composition*, *const.*). Registration across yellow, blue, red, and black ink passes is sharp and saturated. The ``7`` in the page number ``227`` is slightly light at its upper left; a soft brown foxing spot appears in the upper-left margin above ``a given``.
+- **Pickering 1847 Errata / Visual-Notation Notes**:
+
+  - In the construction paragraph (lines 2 and 5, ``draw [...] making any angle`` and ``till the whole produced line [...] contains``), the printer appends 3–4 **black** dots to the end of the inline :byrne-line:`blue solid-dotted` segment (mirroring the indefinite upward black-dashed tail of the diagram), whereas in the proportion and final proof lines (lines 12 and 13) the finite multiple up to the red join is printed strictly as blue solid + blue dashed (:byrne-line:`blue solid-dotted`).

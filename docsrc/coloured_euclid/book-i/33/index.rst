@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.33 — Lines Joining Equal and Parallel Extremities
 :folio: 0068
+:folios: 0068
 :page: 34
 
 .. _byrne-i-33:
-
-.. folio:: 0068
-   :page: 34
 
 Proposition I.33 — Lines Joining Equal and Parallel Extremities
 ===============================================================
@@ -18,6 +16,22 @@ Proposition I.33 — Lines Joining Equal and Parallel Extremities
 .. rubric:: Book I, Proposition XXXIII. Theorem (*Pickering p. 34*)
 
 Straight lines (:byrne-line:`blue solid` and :byrne-line:`yellow solid`) which join the adjacent extremities of two equal and parallel straight lines (:byrne-line:`red solid` and :byrne-line:`red dotted`), are themselves equal and parallel.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   Straight lines ( :byrne-line:`blue solid` and :byrne-line:`yellow solid` ) which join the adjacent extremities of two equal and parallel straight lines ( :byrne-line:`red solid` and :byrne-line:`red dotted` ), are themselves equal and parallel.
+
+   | Draw :byrne-line:`black solid` the diagonal.
+   | :byrne-line:`red solid` = :byrne-line:`red dotted` (hyp.)
+   | :byrne-angle:`yellow` = :byrne-angle:`black` (pr. 29.)
+   | and :byrne-line:`black solid` common to the two triangles;
+   | :byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`yellow solid` , and :byrne-angle:`blue` = :byrne-angle:`red` (pr. 4.);
+   | and :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`yellow solid` (pr. 27.).
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +47,5 @@ See :ref:`Commentary on Proposition I.33 <byrne-i-33-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

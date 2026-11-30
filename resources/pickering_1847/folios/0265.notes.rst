@@ -1,0 +1,21 @@
+Folio 0265 Notes (p. 231)
+=========================
+
+- **Printed Page & Header**: ``231`` (Leaf 265, offset ``-34``); running header ``BOOK VI. PROP. XIII. PROB.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press black-and-white floral initial ``T`` opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Single upper-right semicircle diagram: red solid semicircular arc on a horizontal diameter split into a longer left blue solid segment (with a short blue vertical bisection tick near the midpoint of the full diameter) and a shorter right red solid segment.
+  - Black solid perpendicular rises from the blue/red junction on the diameter to the arc; yellow solid left chord and yellow dotted right chord meet at the apex on the arc, where a filled blue angle sector spans the inscribed right angle.
+  - Inline visual tokens: blue dashed and red dotted given lines inside curly braces; composite blue+red solid diameter; inline red semicircular arc resting on a thin black diameter line (represented via ``:byrne-arc:`red solid```); black solid perpendicular; yellow solid and yellow dotted chords; filled blue angle wedge.
+
+- **Registration & Print Notes**:
+
+  - Slight foxing spot above the enunciation between the header and the text.
+  - Minor ink spread/bleed on the ``b`` of ``between`` in the third line of the demonstration; slight horizontal overprint where the red semicircle meets the blue/red diameter ends.
+  - Long ``ſ`` appears in ``ſtraight``, ``biſect``, ``deſcribe``, ``ſemicircle``, ``oppoſite``, ``ſide``, ``conſt.`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - The closing tag is printed ``Q. E. D`` without a final period and uses ``Q. E. D.`` rather than ``Q. E. F.`` despite the proposition being a problem (``PROB.``).
+  - Lowercase ``draw`` begins a new line after the period following the semicircle glyph.

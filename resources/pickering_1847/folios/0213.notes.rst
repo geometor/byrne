@@ -1,0 +1,13 @@
+Folio 0213 Notes (p. 179)
+=========================
+
+- **Printed page / header**: Printed page ``179`` (recto, Leaf 213; ``213 - 34 = 179``). Running header: ``BOOK V. PROP. XV. THEOR.`` (italic capitals). Complete proposition on a single page with ample blank space at the lower third.
+- **Book V magnitude symbol legend**:
+  - :byrne-mag:`red circle` — first magnitude (solid red circle).
+  - :byrne-mag:`yellow square` — second magnitude (solid yellow square).
+- **Equimultiple scalars & operators**: Upright roman primed ``M'`` (here denoting an arbitrary general equimultiple, alongside the concrete ``4``-fold chain), ``::`` (``byrne-op`` ``prop``) for final proportions, and heavy black ``=`` stacked vertically for the four equal copies of ``[red circle] : [yellow square]``.
+- **Initial & typography**: Opens with the floral woodcut historiated drop-cap ``M`` in a double-ruled black square frame, followed by upright roman capitals ``AGNITUDES`` and italic enunciation with long ``ſ`` (``ſame``); long ``ſ`` appears in body text (``ſame``, ``reaſoning``), modernized to ``s`` in ``0213.rst``. Crisp two-colour (red and yellow) plus black impression.
+- **Pickering 1847 quirks / errata**:
+  - Uses primed ``M'`` rather than unprimed ``M`` for an arbitrary general multiple ("And as the same reasoning is generally applicable, we have ... M' ...").
+  - Double period around the parenthetical citation: ``4 [yellow square]. (B. 5. pr. 12).``.
+  - Slight show-through from verso p. 180 visible in the centre of the leaf.

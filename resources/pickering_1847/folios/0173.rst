@@ -1,0 +1,26 @@
+Folio 0173 (p. 139)
+===================
+
+.. rubric:: BOOK IV. PROP. XII. PROB. — 139
+
+:byrne-op:`therefore` their halves :byrne-angle:`yellow` = :byrne-angle:`blue`, also :byrne-angle:`blue outline` = :byrne-angle:`blue outline`, and :byrne-line:`black dotted` common;
+
+:byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`black` and :byrne-line:`red solid` = :byrne-line:`yellow solid`,
+
+:byrne-op:`therefore` :byrne-line:`red solid` :byrne-line:`yellow solid` = twice :byrne-line:`red solid`;
+
+In the same manner it can be demonstrated that :byrne-line:`black solid` :byrne-line:`blue dotted` = twice :byrne-line:`black solid`,
+
+but :byrne-line:`black solid` = :byrne-line:`red solid`
+
+:byrne-op:`therefore` :byrne-line:`black solid` :byrne-line:`blue dotted` = :byrne-line:`red solid` :byrne-line:`yellow solid`;
+
+In the same manner it can be demonstrated that the other sides are equal, and therefore the pentagon is equilateral, it is also equiangular, for
+
+:byrne-angle:`black+black` = twice :byrne-angle:`black` and :byrne-angle:`yellow+black` = twice :byrne-angle:`black`,
+
+and therefore :byrne-angle:`black` = :byrne-angle:`black`,
+
+:byrne-op:`therefore` :byrne-angle:`black+black` = :byrne-angle:`yellow+black`; in the same manner it can be demonstrated that the other angles of the described pentagon are equal.
+
+Q\. E\. D

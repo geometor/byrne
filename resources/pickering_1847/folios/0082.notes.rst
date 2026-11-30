@@ -1,0 +1,15 @@
+Folio 0082 Notes (p. 48)
+========================
+
+- **Printed Page & Header**: Page ``48`` (verso); running header ``BOOK I. PROP. XLVII. THEOR.`` in italic capitals. First page of the two-page spread (pp. 48–49) for the Pythagorean Theorem.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IN``) in a double-ruled frame, placed upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Byrne's most famous plate—the "Windmill" / "Bride's Chair" diagram of Euclid I.47 in full four-color register. A white right-angled triangle (**red solid** horizontal hypotenuse, **yellow solid** short left leg, **blue solid** long right leg, filled **black** acute angle at the lower-right vertex) carries three constructed squares: a solid **black** square on the yellow leg, a solid **red** square on the blue leg (with **blue dotted** outer right side and **yellow** filled quadrant at its lower vertex), and the hypotenuse square below, split vertically by a **black dotted** altitude (parallel to its **red dotted** right edge) into a solid **yellow** left rectangle and a solid **blue** right rectangle (with a **yellow** filled quadrant at its upper-right corner). Two crossing **black solid** diagonals carve out the two congruent obtuse shear-triangles.
+- **Inline Symbol Conventions**:
+  - The inline right triangle in the enunciation mirrors the exact 3-color side scheme (``yellow/blue/red``).
+  - The two composite obtuse angles in line 6 combine the **black** acute angle of the right triangle with each **yellow** right-angle quadrant (``:byrne-angle:`black+yellow```).
+  - The two congruent shear-triangles on line 8 are rendered as miniature custom silhouettes matching their diagram shapes: a tall vertical **white+blue** triangle (with black angle wedge; transcribed as ``:byrne-tri:`blue filled```) and a horizontal **white+red** triangle (with black angle wedge; transcribed as ``:byrne-tri:`red filled```).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſquare``, ``hypotenuse`` (``hypotenuſe``), ``ſum``, ``ſquares``, ``ſides``, ``deſcribe``, ``alſo``, and ``becauſe`` (modernized to ``s``).
+  - Note ``right angled`` (unhyphenated) and ``(pr. 4.)`` omitted on the triangle-congruence line ``∴ [blue tri] = [red tri] .``
+  - The proof breaks mid-sentence at the foot of the page (``Again, because [yellow] ∥ [blue dotted]``) and continues at the top of facing recto p. 49.
+  - Vivid, sharp four-color registration throughout, with minor verso show-through from p. 47 and light foxing near the left margin.

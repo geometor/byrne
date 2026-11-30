@@ -1,0 +1,23 @@
+Folio 0225 Notes (p. 191)
+=========================
+
+- **Printed page / header**: Printed page ``191`` (recto, Leaf 225; ``225 - 34 = 191``). Running header: ``BOOK V. PROP. XXI. THEOR.`` (italic capitals). First of two pages for Prop. XXI (continues on p. 192 / Folio 0226).
+- **Book V magnitude symbol legend** (six distinct tokens colour-paired in cross order):
+
+  - First triad:
+
+    - :byrne-mag:`yellow shield` — first magnitude (solid yellow pointed heraldic shield; paired by colour with sixth).
+    - :byrne-mag:`red pentagon` — second magnitude (solid red upward-pointing house-shaped pentagon; paired by colour with fifth).
+    - :byrne-mag:`blue square` — third magnitude (solid blue square; paired by colour with fourth).
+
+  - Second triad:
+
+    - :byrne-mag:`blue diamond` — fourth magnitude (solid blue vertical lozenge/diamond).
+    - :byrne-mag:`red diamond` — fifth magnitude (red-outlined pointed-top, rounded-bottom teardrop/diamond with unshaded interior).
+    - :byrne-mag:`yellow circle` — sixth magnitude (solid yellow circle).
+- **Operators & citations**: Consistent ``::`` (``byrne-op`` ``prop``) and Oughtred/Barrow ``⊏`` (``gt``) and ``⊐`` (``lt``). Citations: ``(B. 5. pr. 8);``, ``(hyp.);``, ``(B. 5. pr. 13);``, ``(inv.),``.
+- **Initial & typography**: Opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by ``F`` and italic enunciation with long ``ſ`` (``ſame``, ``croſs``, ``firſt``, ``ſhall``, ``ſixth``, ``leſs``). Long ``ſ`` appears in body text (``firſt``, ``ſuch``, ``Firſt``, ``becauſe``, ``ſhown``), modernized to ``s`` in ``0225.rst``. Clean three-colour (yellow, red, blue) plus black impression; small faint brownish foxing mark at the lower-centre margin.
+- **Pickering 1847 quirks / errata**:
+  - Line 5 of the proof omits the word ``or`` before ``⊐``: prints ``will [blue diamond] ⊏, =, ⊐ [yellow circle].`` versus ``⊏, =, or ⊐`` on line 4.
+  - Line 2 omits ``be`` in ``and [blue diamond], [red diamond], [yellow circle], the other three,``.
+  - The final line cites ``(B. 5. pr. 13);`` for what in Simson's Euclid is specifically the Corollary to V.13 (substituting an equal ratio on the right-hand side of a ratio inequality).

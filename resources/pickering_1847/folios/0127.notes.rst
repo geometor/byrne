@@ -1,0 +1,13 @@
+Folio 0127 Notes (p. 93)
+========================
+
+- **Printed Page & Running Header**: Page `93` (Leaf 127; `127 - 34 = 93`, recto). Running header: `BOOK III. PROP. XIV. THEOR.` Concludes the first half and proves the converse of Book III, Proposition XIV (referencing the diagram on the facing verso, p. 92).
+- **Woodblock Initial**: None (continuation page).
+- **Diagram & Color Register**:
+  - No diagram on this recto page.
+  - Inline colored segments: **black dotted** (with one compositor variant in **black dashed** on the Pythagorean equation line), **blue dotted**, **yellow solid**, **red solid**, **yellow solid-dotted**, and **red solid-dotted**, using squared superscripts (`²`) and Byrne's `∴` (`therefore`) operator.
+- **Typography & Editorial Notes**:
+  - Long `ſ` modernized to `s` (*Alſo*, *diſtant*, *ſay*, *caſe*, *theſe*, *alſo*).
+  - In the converse conclusion, Byrne omits the intermediate square-root step (`[yellow solid] = [red solid]`), passing directly from `[yellow solid]² = [red solid]²` to `, and the doubles of these [yellow solid-dotted] and [red solid-dotted] are also equal.` (technically "these" refers to the sides of the squares rather than the squares themselves—a compact ellipsis typical of Byrne).
+  - `Q. E. D.` is cleanly punctuated with all three periods.
+- **Registration & Print Quality**: Crisp four-color presswork with clean inline alignment; minor stray ink speck below the `=` in `but [blue dotted]² = [black dotted]² :`. No printing errata.

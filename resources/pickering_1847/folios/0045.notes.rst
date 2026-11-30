@@ -1,0 +1,14 @@
+Folio 0045 Notes (p. 11)
+========================
+
+- **Printed Page & Header**: Page ``11`` (recto); running header ``BOOK I. PROP. XI. PROB.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **F** (``FROM``) enclosed in a double-ruled frame, occupying 5 lines alongside the italic enunciation on the left.
+- **Diagram & 4-Color Register**: Large equilateral triangle upper right with two **blue** oblique sides, a split **black** (left) and **red** (right) base extended by **black dotted** (left) and **red dotted** (right) tails, a vertical **yellow** altitude from apex to the black/red junction, and two adjacent filled right-angle quadrants at the foot (**red** left, **blue** right).
+- **Inline Symbol Conventions**:
+  - The given point and given straight line are each denoted by a composite black-and-red horizontal segment (short for the point of junction, longer for the whole straight line).
+  - The arbitrary point on the given line is denoted by a **red** solid-to-dotted segment (``red solid-dotted``), marking the boundary between the solid red half-base and its dotted red extension.
+  - The inline triangle glyph after ``construct`` has **blue** left and right sides and a split **black** / **red** base (encoded as ``blue/blue/red`` in RST).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſtraight``, ``conſtruct``, ``ſhall``, and ``conſt.`` (modernized to ``s`` in the transcription).
+  - Although the proposition is headed ``PROB.`` (Problem), the printed closing formula at lower right is ``Q. E. D.`` rather than ``Q. E. F.``
+  - Color registration is crisp overall, with slight rightward bleed of the yellow vertical altitude into the blue right-angle quadrant and a minor stray red ink fleck right of ``(pr. 3.),``.

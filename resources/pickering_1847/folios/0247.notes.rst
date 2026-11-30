@@ -1,0 +1,19 @@
+Folio 0247 Notes (p. 213)
+=========================
+
+- **Printed Page & Running Header**: Page ``213`` (``Leaf 0247 - 34 = 213``), header ``BOOK VI. PROP. I. THEOR.`` (concluding recto page of Book VI, Proposition 1).
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: Continues the visual symbols of p. 212 with an inline miniature 5-wedge striped fan, tall acute red and blue triangle glyphs, and horizontal colored base lines:
+
+  - :byrne-tri:`blue/yellow/yellow` (line 1): inline miniature woodcut replicating the right-hand 5-fold equimultiple fan of p. 212 (1 solid **blue** triangle on the left + 2 white + 2 solid **yellow** wedges along a segmented horizontal baseline).
+  - :byrne-tri:`red filled` and :byrne-tri:`blue filled`: tall narrow acute filled red and blue triangles.
+  - :byrne-line:`blue solid` and :byrne-line:`red solid`: horizontal blue (base of red triangle) and red (base of blue triangle) segments.
+  - Byrne operators: ``∴`` (:byrne-op:`therefore`), ``⊏`` (:byrne-op:`gt`), ``=``, ``⊐`` (:byrne-op:`lt`), and ``::`` (:byrne-op:`prop`).
+  - Pedagogical note: Byrne explicitly addresses the visual limitation of drawing fixed multiples (6 on the left, 5 on the right), explaining that *m* and *n* stand for every multiple required by Book V Def. 5.
+  - Concludes with right-aligned ``Q. E. D.`` (rather than the ``∴ Triangles, &c.`` formula used in Book V).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*base*, *respectively*, *stand*, *shown*, *exists*, *same*, *bases*). Registration across red, blue, yellow, and black passes is crisp; notice the unpunctuated operator sequence ``⊏ = or ⊐`` in both inequality lines.
+- **Pickering 1847 Errata / Type Wear**:
+
+  - The middle digit ``1`` of the page number ``213`` at top right is severely under-inked/broken, leaving only its upper serif visible (``2' 3``).
+  - Original text reads ``when m equal 6, and n equal 5`` (uninflected/subjunctive ``equal``), preserved verbatim.

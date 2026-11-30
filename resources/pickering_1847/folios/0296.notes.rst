@@ -1,0 +1,17 @@
+Folio 0296 Notes (p. 262)
+=========================
+
+- **Printed Page & Header**: ``262`` (Leaf 296, offset ``-34``); running header ``BOOK VI. PROP. XXXIII. THEOR.``.
+- **Layout & Color Register**:
+
+  - Conclusion of Book VI Proposition XXXIII (no main diagram on this page—refers back to the paired circles on Folio 0295 / p. 261).
+  - Inline glyphs: composite three-sector solid (``black``+``red``+``blue``) and hollow-apex banded (``black``+``red``+``blue`` outer bands, encoded via ``outline``) multiple angles; single ``black`` solid and ``black outline`` (hollow-apex banded) central angles; composite three-part arcs (``black``+``red``+``blue`` solid; ``yellow``+``red``+``blue`` dotted) and single ``black solid`` and ``yellow dotted`` arcs; italic equimultiple multipliers *m* and *n*; trichotomy comparison sequence ``⊏, =, ⊐`` (``:byrne-op:`gt```, ``=``, ``:byrne-op:`lt```).
+
+- **Registration & Print Notes**:
+
+  - Faint show-through from Folio 0295 (p. 261) on the left and from verso (p. 263) on the right. Two small pale foxing spots in the lower-left blank margin.
+  - Long ``ſ`` appears in ``ſtand``, ``ſame``, ``ſectors``, ``ſubſtituted``, ``demonſtration``, ``ſecond``, ``propoſition``, ``eſtabliſhed``; ``ct`` ligature in ``sectors`` (modernized in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - None substantive; note the citation ``(B. 1. pr. 4; B. 3. prs. 24, 27, and def. 9)`` (Simson numbers the definition of a sector as Book III Def. 10, whereas Byrne cites ``def. 9`` following his own Book III numbering).

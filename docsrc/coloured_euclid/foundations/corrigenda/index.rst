@@ -2,12 +2,10 @@
 :order: 7
 :title: Corrigenda — Faults to Be Corrected
 :folio: 0033
+:folios: 0033
 :page: xxix
 
 .. _byrne-foundations-corrigenda:
-
-.. folio:: 0033
-   :page: xxix
 
 Corrigenda — Faults to Be Corrected
 ===================================
@@ -35,4 +33,5 @@ See :ref:`Commentary <byrne-foundations-corrigenda-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

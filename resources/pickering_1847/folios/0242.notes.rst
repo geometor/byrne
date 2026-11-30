@@ -1,0 +1,17 @@
+Folio 0242 Notes (p. 208)
+=========================
+
+- **Printed Page & Running Header**: Page ``208`` (``Leaf 0242 - 34 = 208``), header ``BOOK V. PROP. K. THEOR.`` (opening verso page of Simson's Book V, Proposition K).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink opening *IF there be any number of ratios...* (same Chiswick Press woodblock ``I`` as pp. 195, 198, 199, 205, 206).
+- **Layout & Color Register**: Below the 15-line italicized enunciation sits a wide black-ruled rectangular table housing six alphabetic magnitude groups distinguished by color and roman/italic style:
+
+  - Row 1: ``h  k m n s`` in **black** upright Roman lowercase.
+  - Row 2 left: ``A B, C D, E F, G H, K L, M N,`` in **red** Roman capitals (with red commas inside the box).
+  - Row 2 right: *``a b c d e f g``* in **blue** italic lowercase.
+  - Row 3 left: ``O P, Q R, S T, V W, X Y,`` in **yellow** Roman capitals (with black commas).
+  - Row 3 right: *``h k l m n p``* in **black** italic lowercase.
+  - Row 4: ``a b c d   e f g`` in **black** upright Roman lowercase.
+  - In the proof lines below, ``A..N`` remain **red**, ``O..Y`` **yellow**, and *``a..g``* **blue** italic, with bold black ``=`` linking each antecedent/consequent ratio pair.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*such*, *same*, *first*, *last*, *several*, *shall*, *these*). Four-color registration is clean; the yellow pass is pale on ``O``, ``S``, and ``T``, and the blue italic lowercase letters are finely inked. A soft brown foxing spot appears in the mid-left margin beside the framed table.
+- **Pickering 1847 Errata**: None observed on p. 208.

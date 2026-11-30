@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition VI.C — Rectangle of Sides Equals Altitude by Circumdiameter
 :folio: 0300
+:folios: 0300
 :page: 266
 
 .. _byrne-vi-c:
-
-.. folio:: 0300
-   :page: 266
 
 Proposition VI.C — Rectangle of Sides Equals Altitude by Circumdiameter
 =======================================================================
@@ -18,6 +16,30 @@ Proposition VI.C — Rectangle of Sides Equals Altitude by Circumdiameter
 .. rubric:: Book VI, Proposition C. Theorem (*Pickering p. 266*)
 
 IF from any angle of a triangle a straight line be drawn perpendicular to the base; the rectangle contained by the sides of the triangle is equal to the rectangle contained by the perpendicular and the diameter of the circle described about the triangle.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   IF *from any angle of a triangle a straight line be drawn perpendicular to the base ; the rectangle contained by the sides of the triangle is equal to the rectangle contained by the perpendicular and the diameter of the circle described about the triangle.*
+
+   | From :byrne-angle:`red` of :byrne-tri:`blue/yellow/red`
+   | draw :byrne-line:`yellow dotted` :byrne-op:`perp` :byrne-line:`red solid-dotted` ; then
+   | shall :byrne-line:`blue dotted` :byrne-op:`rect-by` :byrne-line:`yellow solid` = :byrne-line:`yellow dotted` :byrne-op:`rect-by` the
+   | diameter of the described circle.
+
+   | Describe :byrne-circle:`red solid` (B. 4. pr. 5), draw its diameter
+   | :byrne-line:`blue solid` , and draw :byrne-line:`black solid` ; then because
+   | :byrne-angle:`blue` = :byrne-angle:`blue+yellow` (const. and B. 3. pr. 31);
+   | and :byrne-angle:`yellow outline` = :byrne-angle:`red outline` (B. 3. pr. 21);
+
+   | :byrne-op:`therefore` :byrne-tri:`blue/yellow/red` is equiangular to :byrne-tri:`blue/yellow/black` (B. 6. pr. 4);
+   | :byrne-op:`therefore` :byrne-line:`blue dotted` : :byrne-line:`yellow dotted` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`yellow solid` ;
+   | and :byrne-op:`therefore` :byrne-line:`blue dotted` :byrne-op:`rect-by` :byrne-line:`yellow solid` = :byrne-line:`yellow dotted` :byrne-op:`rect-by` :byrne-line:`blue solid`
+   | (B. 6. pr. 16).
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +55,5 @@ See :ref:`Commentary on Proposition VI.C <byrne-vi-c-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

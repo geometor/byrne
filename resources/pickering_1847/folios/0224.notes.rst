@@ -1,0 +1,22 @@
+Folio 0224 Notes (p. 190)
+=========================
+
+- **Printed page / header**: Printed page ``190`` (verso, Leaf 224; ``224 - 34 = 190``). Running header: ``BOOK V. PROP. XX. THEOR.`` (italic capitals). Complete proposition on a single page.
+- **Book V magnitude symbol legend** (six distinct tokens paired by colour across the two triads):
+
+  - First triad:
+
+    - :byrne-mag:`blue shield` — first magnitude (solid blue pointed heraldic shield).
+    - :byrne-mag:`red shield` — second magnitude (red-outlined U-shaped shield with unshaded white interior).
+    - :byrne-mag:`yellow square` — third magnitude (solid yellow square).
+
+  - Second triad:
+
+    - :byrne-mag:`blue diamond` — fourth magnitude (solid blue vertical lozenge/diamond).
+    - :byrne-mag:`red diamond` — fifth magnitude (red-outlined pointed-top, rounded-bottom teardrop/diamond with unshaded interior).
+    - :byrne-mag:`yellow circle` — sixth magnitude (solid yellow circle).
+- **Operators & citations**: Consistent ``::`` (``byrne-op`` ``prop``) and Oughtred/Barrow ``⊏, =, or ⊐`` (``gt``, ``=``, ``lt``). Citations: ``by alternando``, ``(B. 5. pr. 11);``, ``(B. 5. pr. 14).``.
+- **Initial & typography**: Opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by ``F`` and italic enunciation with long ``ſ`` (``ſame``, ``firſt``, ``ſhall``, ``ſixth``, ``leſs``). Long ``ſ`` appears in body text (``firſt``, ``ſuch``, ``hypotheſis``), modernized to ``s`` in ``0224.rst``. Crisp three-colour (blue, red, yellow) plus black registration.
+- **Pickering 1847 quirks / mathematical commentary**:
+  - **Mathematical simplification**: Byrne's concise proof invokes *alternando* (V.16) directly on ``1st : 2nd :: 4th : 5th`` and ``2nd : 3rd :: 5th : 6th``, followed by V.11 and V.14. Strictly speaking, *alternando* requires all six magnitudes to be homogeneous (of the same kind), whereas Euclid's and Simson's classical V.20 avoids *alternando* (using V.7, V.8, V.13, V.10) so that the two triads may belong to different kinds of magnitude.
+  - Notice the clean colour-pairing design: corresponding ranks share colour (blue for 1st/4th, red outline for 2nd/5th, yellow for 3rd/6th).

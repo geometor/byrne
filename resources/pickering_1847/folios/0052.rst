@@ -1,0 +1,17 @@
+Folio 0052 (p. 18)
+==================
+
+.. rubric:: BOOK I. PROP. XVIII. THEOR.
+
+In any triangle :byrne-tri:`red/blue/black` if one side :byrne-line:`red solid-dotted` be greater than another :byrne-line:`blue solid` , the angle opposite to the greater side is greater than the angle opposite to the less.
+
+i. e. :byrne-angle:`black+red` :byrne-op:`gt` :byrne-angle:`yellow`
+
+Make :byrne-line:`red solid` = :byrne-line:`blue solid` (pr. 3.), draw :byrne-line:`yellow solid` .
+
+| Then will :byrne-angle:`blue` = :byrne-angle:`black` (pr. 5.);
+| but :byrne-angle:`blue` :byrne-op:`gt` :byrne-angle:`yellow` (pr. 16.)
+| :byrne-op:`therefore` :byrne-angle:`black` :byrne-op:`gt` :byrne-angle:`yellow` and much more
+| is :byrne-angle:`black+red` :byrne-op:`gt` :byrne-angle:`yellow` .
+
+Q. E. D.

@@ -1,0 +1,23 @@
+Folio 0288 Notes (p. 254)
+=========================
+
+- **Printed Page & Header**: ``254`` (Leaf 288, offset ``-34``); running header ``BOOK VI. PROP. XXVII. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``O`` (followed by ``F``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-left orthogonal diagram on a three-part horizontal baseline (left to right: ``yellow solid`` + ``red solid`` forming the left half, and ``blue solid`` forming the equal right half):
+
+    - Above the left half (``yellow`` + ``red``): a large square consisting of a ``red`` filled inverted-L region surrounding a lower-right ``blue`` filled rectangle (standing on the ``red`` segment).
+    - Above the right half (``blue``): a horizontal ``yellow`` filled rectangle matching the height of the ``blue`` rectangle, so that ``blue`` + ``yellow`` forms the rectangle of the unequal segments ``yellow`` and ``red + blue``.
+
+  - Inline glyphs: three-segment composite line ``yellow solid`` + ``red solid`` + ``blue solid``, paired unequal and equal segment combinations, miniature composite square (``red`` L-shape + ``blue`` inner corner, encoded via ``:byrne-sq:`red filled` :byrne-rect:`blue filled```), miniature composite rectangle (``blue`` + ``yellow`` joined horizontally, encoded via ``:byrne-rect:`blue filled` :byrne-rect:`yellow filled```), and Byrne's square-bracket greater-than operator ``⊏`` (``:byrne-op:`gt```).
+
+- **Registration & Print Notes**:
+
+  - Faint V-shaped woodblock plug/seam line visible in the upper center of the large ``red`` filled block; very thin uninked gap between the bottom of the ``blue`` filled rectangle and its underlying ``red solid`` baseline.
+  - Self-contained single-page proposition; faint show-through from Folio 0287 (p. 253) near the top left.
+  - Long ``ſ`` appears in ``ſegments``, ``ſtraight``, ``greateſt``, ``ſquare``, ``deſcribed``, ``demonſtrated``, ``ſection``; ``ct`` ligature in ``rectangles``, ``rectangle``, ``section`` (modernized in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - Editorial abridgment (intentional in Byrne, following certain 19th-century textbooks such as Lardner/Elrington rather than Simson's full general parallelogram statement): states and proves Book VI Proposition XXVII only for rectangles and squares via ``(B. 2. pr. 5)``, rather than general defective parallelograms.

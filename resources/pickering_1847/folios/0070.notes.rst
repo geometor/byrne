@@ -1,0 +1,14 @@
+Folio 0070 Notes (p. 36)
+========================
+
+- **Printed Page & Header**: Page ``36`` (verso); running header ``BOOK I. PROP. XXXV. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **P** (followed by upright capitals ``ARALLELOGRAMS``) in a double-ruled frame, placed upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-left iconic area-dissection diagram showing two overlapping parallelograms on a common horizontal **black** base between parallel lines. Both parallelograms are filled solid **yellow**, while their shared lower triangular overlap is filled solid **blue**; the outer left edge is stroked in **blue** and the interior right edge of the left parallelogram is stroked in **red**. Four angle wedges lie along the upper parallel: **red** (far left), **blue** (middle-left), **black** (middle-right), and hollow **black outline** (far right).
+- **Inline Symbol Conventions**:
+  - Lines 1–3 are joined by a single tall right curly brace ``}`` facing three stacked citations: ``(pr. 29.)``, ``(pr. 29.)``, and ``(pr. 34.)``.
+  - Line 4 prints the two congruent **yellow** filled triangles distinguishing their outer edges (**blue** left edge on the first, **red** left edge on the second).
+  - Lines 5–7 employ custom filled polygonal area silhouettes with the English word ``minus``: the composite **yellow+blue** trapezoid (with **blue** left edge; transcribed as ``:byrne-rect:`yellow filled` :byrne-tri:`blue filled```) minus each **yellow** triangle equals the left-leaning and right-leaning **yellow+blue** parallelograms (transcribed as ``:byrne-rect:`yellow filled```).
+- **Typography & Pickering 1847 Quirks**:
+  - **Citation erratum**: Line 4 cites ``(pr. 8.)`` (SSS triangle congruence) to equate the two yellow triangles, even though lines 1–3 establish two angles and a side (AAS, ``pr. 26.``), not three sides (transcribed verbatim as ``(pr. 8.)``).
+  - Long ``ſ`` appears in ``ſame`` (twice) and ``baſe`` (modernized to ``s``); ``parallels`` is hyphenated ``paral- / lels``.
+  - Registration is vivid and bold; a stray tiny red ink fleck appears just below the shared black base of the main diagram, and slight white hairline seams separate the yellow and blue ink blocks at the base overlap.

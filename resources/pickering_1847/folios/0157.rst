@@ -1,0 +1,24 @@
+Folio 0157 (p. 123)
+===================
+
+.. rubric:: 123 — BOOK IV. DEFINITIONS.
+
+BOOK IV.
+
+DEFINITIONS.
+
+I\.
+
+A RECTILINEAR figure is said to be *inscribed in* another, when all the angular points of the inscribed figure are on the sides of the figure in which it is said to be inscribed.
+
+II\.
+
+A FIGURE is said to be *described about* another figure, when all the sides of the circumscribed figure pass through the angular points of the other figure.
+
+III\.
+
+A RECTILINEAR figure is said to be *inscribed in* a circle, when the vertex of each angle of the figure is in the circumference of the circle.
+
+IV\.
+
+A RECTILINEAR figure is said to be *circumscribed about* a circle, when each of its sides is a tangent to the circle.

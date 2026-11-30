@@ -1,0 +1,11 @@
+Folio 0031 Notes (p. xxvii)
+===========================
+
+- **Printed page / header**: Recto page numbered ``xxvii`` (top right); centered section title ``SYMBOLS AND ABBREVIATIONS.`` in capitals (no running header above it).
+- **Layout & colour register**: Monochrome black letterpress displaying Byrne’s key of mathematical and logical operator glyphs along the left margin with hanging-indent definitions on the right, closing with three centered proportion formulas and a catch-sentence continuing onto p. xxviii.
+- **Custom 1847 operator glyphs**:
+  - ``∴`` (*therefore*) and ``∵`` (*because*).
+  - Heavy ``=`` (*equal*) and vertically barred ``=`` (*not equal*, crossed by a vertical perpendicular bar rather than a diagonal slash).
+  - ``⊏`` (*greater than*), ``⊐`` (*less than*), and vertically barred ``⊏`` (*not greater than*) and ``⊐`` (*not less than*) — characteristic nineteenth-century British/Irish textbook inequality symbols adopted by Byrne.
+  - ``+`` (*plus*), ``−`` (*minus*), ``×`` (*product* / *rectangle*), and ``: :: :`` (*analogy* or *proportion*).
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``introduction``, ``affect``, ``product``, ``rectangle``). Small ink fleck in the left margin beside the ``×`` entry.

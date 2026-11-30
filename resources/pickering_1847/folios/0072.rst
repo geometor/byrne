@@ -1,0 +1,20 @@
+Folio 0072 (p. 38)
+==================
+
+.. rubric:: BOOK I. PROP. XXXVII. THEOR.
+
+Triangles :byrne-tri:`yellow filled` and :byrne-tri:`black filled` on the same base ( :byrne-line:`black solid` ) and between the same parallels are equal.
+
+| Draw :byrne-line:`red dotted` :byrne-op:`parallel` :byrne-line:`red solid`
+| :byrne-line:`blue dotted` :byrne-op:`parallel` :byrne-line:`blue solid` (pr. 31.)
+| Produce :byrne-line:`black dotted` .
+
+| :byrne-rect:`blue filled` and :byrne-rect:`red filled` are parallelograms
+| on the same base, and between the same parallels,
+| and therefore equal. (pr. 35.)
+
+| :byrne-op:`therefore` { :byrne-rect:`blue filled` = twice :byrne-tri:`yellow filled`
+| :byrne-rect:`red filled` = twice :byrne-tri:`black filled` } (pr. 34.)
+| :byrne-op:`therefore` :byrne-tri:`yellow filled` = :byrne-tri:`black filled` .
+
+Q. E D.

@@ -441,8 +441,8 @@
     "0305": "resources/pickering_1847/folios/0305.png",
     "0306": "resources/pickering_1847/folios/0306.png",
     "Axioms": {
-      "default": "resources/pickering_1847/0027.jpg",
-      "en": "resources/pickering_1847/0027.jpg",
+      "default": "resources/pickering_1847/folios/0027.png",
+      "en": "resources/pickering_1847/folios/0027.png",
       "leaf": 27,
       "page": "xxiii"
     },
@@ -474,8 +474,8 @@
       ]
     },
     "I.15 & I.32": {
-      "default": "resources/pickering_1847/0049.jpg",
-      "en": "resources/pickering_1847/0049.jpg",
+      "default": "resources/pickering_1847/folios/0049.png",
+      "en": "resources/pickering_1847/folios/0049.png",
       "leaf": 49,
       "page": "15"
     },
@@ -513,8 +513,8 @@
       ]
     },
     "I.46 & I.47": {
-      "default": "resources/pickering_1847/0081.jpg",
-      "en": "resources/pickering_1847/0081.jpg",
+      "default": "resources/pickering_1847/folios/0081.png",
+      "en": "resources/pickering_1847/folios/0081.png",
       "leaf": 81,
       "page": "47"
     },
@@ -593,8 +593,8 @@
       ]
     },
     "III.20 & III.31": {
-      "default": "resources/pickering_1847/0136.jpg",
-      "en": "resources/pickering_1847/0136.jpg",
+      "default": "resources/pickering_1847/folios/0136.png",
+      "en": "resources/pickering_1847/folios/0136.png",
       "leaf": 136,
       "page": "102"
     },
@@ -658,8 +658,8 @@
       ]
     },
     "IV.4, IV.10 & IV.11": {
-      "default": "resources/pickering_1847/0163.jpg",
-      "en": "resources/pickering_1847/0163.jpg",
+      "default": "resources/pickering_1847/folios/0163.png",
+      "en": "resources/pickering_1847/folios/0163.png",
       "leaf": 163,
       "page": "129"
     },
@@ -669,8 +669,8 @@
       "leaf": 11
     },
     "Postulates": {
-      "default": "resources/pickering_1847/0026.jpg",
-      "en": "resources/pickering_1847/0026.jpg",
+      "default": "resources/pickering_1847/folios/0026.png",
+      "en": "resources/pickering_1847/folios/0026.png",
       "leaf": 26,
       "page": "xxii"
     },
@@ -707,14 +707,14 @@
       ]
     },
     "V.16-V.22": {
-      "default": "resources/pickering_1847/0221.jpg",
-      "en": "resources/pickering_1847/0221.jpg",
+      "default": "resources/pickering_1847/folios/0221.png",
+      "en": "resources/pickering_1847/folios/0221.png",
       "leaf": 221,
       "page": "187"
     },
     "V.16–V.22": {
-      "default": "resources/pickering_1847/0221.jpg",
-      "en": "resources/pickering_1847/0221.jpg",
+      "default": "resources/pickering_1847/folios/0221.png",
+      "en": "resources/pickering_1847/folios/0221.png",
       "leaf": 221,
       "page": "187"
     },

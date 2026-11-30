@@ -1,0 +1,12 @@
+Folio 0170 Notes (p. 136)
+=========================
+
+- **Printed Page / Header**: Page ``136`` top left; running header *BOOK IV. PROP. X. PROB.* centered in italic capitals.
+- **Content**: Book IV, Proposition X (Problem), page 2 of 2 (continuation from p. 135) — completion of the proof that each base angle of the golden isosceles triangle is double the vertical angle.
+- **Visual Layout & Color Register**:
+  - Proof-only page (no main diagram; refers back to facing recto p. 135).
+  - **Inline symbols**: Acute 36° wedges in solid black, solid yellow, and black-outlined hollow; 72° wedges in solid red, solid blue, and composite ``black+yellow``; line segments ``yellow solid``, ``black solid-dotted``, ``red solid``, ``blue solid``, ``black solid``; and ``∴`` operators.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``ſince``, ``conſequently``, ``conſt.``, ``baſe``). Crisp color registration across black, yellow, red, and blue passes; light foxing spot in the upper-left margin and faint show-through of p. 135's red circle on the left. Slight wear in the upper tip of the italic ``V`` in ``BOOK IV.`` in the running header.
+- **Errata (Pickering 1847)**:
+  1. Line 4 cites ``(B. 1. pr. 5.)`` for the equality of the two radii ``[yellow solid] = [black solid-dotted]``; the correct justification is ``B. 1. def. 15.`` (radii of the same circle), with ``B. 1. pr. 5.`` accidentally carried over from the line immediately above.
+  2. Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

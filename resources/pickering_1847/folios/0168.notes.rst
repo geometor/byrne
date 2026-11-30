@@ -1,0 +1,12 @@
+Folio 0168 Notes (p. 134)
+=========================
+
+- **Printed Page / Header**: Page ``134`` top left; running header *BOOK IV. PROP. IX. PROB.* centered in italic capitals.
+- **Content**: Book IV, Proposition IX (Problem) — circumscribing a circle about a given square.
+- **Woodblock Initial**: Square black floral woodcut initial ``T`` spanning three lines at top right.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top left): Black-outlined circumcircle enclosing a square divided diagonally into an upper-right solid red right triangle and a lower-left solid yellow right triangle. Two intersecting diagonals split at the center into four semi-diagonals: blue solid (upper left), blue dotted (lower right), black solid (lower left), and black dotted (upper right). Two corner right-angle quadrants are split across the diagonals: top-left composite ``yellow+black`` and bottom-left composite ``red+blue``.
+  - **Inline split square** (enunciation): Printed as a diagonally divided square filled red in the upper-right half and yellow in the lower-left half (encoded as ``:byrne-sq:`red half```).
+  - **Inline symbols**: Solid-dotted blue and black diagonals, solid filled red and yellow right triangles, individual yellow/black/red acute 45° angle wedges, composite right-angle quadrants ``yellow+black`` and ``red+blue``, four semi-diagonals (``blue solid``, ``black solid``, ``black dotted``, ``blue dotted``), and ``∴``.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``deſcribe``, ``ſquare``, ``interſecting``, ``becauſe``, ``ſides``, ``baſe``, ``biſected``, ``ſhown``, ``theſe``, ``deſcribed``, ``circumſcribe``). Note the variation in diction: ``confluence`` (instead of ``concourse`` on pp. 130 and 133). Crisp color printing; noticeable thin unprinted white gap along the black dotted upper-right semi-diagonal where the black dots cut through the red triangle block, and faint rectangular show-through of p. 133's colored square in the upper-left margin.
+- **Errata**: Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

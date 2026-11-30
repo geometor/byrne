@@ -1,0 +1,14 @@
+Folio 0147 Notes (p. 113)
+=========================
+
+- **Printed Page & Running Header**: Page `113` (Leaf 147; `147 - 34 = 113`, recto). Running header: `BOOK III. PROP. XXIX. THEOR.` Gathering signature `Q` centered at foot of page. Complete single-page proposition forming a symmetrical facing spread with Prop. XXVIII on p. 112.
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** (same block as pp. 87, 89, 100, 101, 109, 111, 112) opening *IN equal circles...*.
+- **Diagrams & Color Register**:
+  - Right column reuses the exact pair of stacked equal-circle woodblocks from facing verso p. 112:
+
+    - Upper circle: **yellow solid** major arc, **blue solid** minor bottom arc, **red solid** chord, **black solid** and **blue solid** radii, **red filled** central angle.
+    - Lower circle: **black solid** major arc, **red solid** minor bottom arc, **red dotted** chord, **black dotted** and **blue dotted** radii, **yellow filled** central angle.
+
+  - Inline symbols consistently use **yellow solid** and **black solid** circles, concave-up **blue solid** and **red solid** arcs, **red** and **yellow** central angles, and cleanly dotted **black**, **blue**, and **red** segments.
+- **Typography & Citations**: Long `ſ` modernized to `s` (*ſubtend*, *ſemicircles*, *propoſition*, *becauſe*, *theſe*, *ſubtending*). Reverts from *"arches"* (pp. 111–112) back to *"arcs"*. Citations: `(hyp.)`, `(B. 3. pr. 27.);`, `(B. 1. pr. 4.);`. Note slight logical ellipsis in `because [blue arc] = [red arc] (hyp.) and [red angle] = [yellow angle] (B. 3. pr. 27.);` (joining premise and consequence with `and`).
+- **Registration & Print Quality**: Crisp four-color presswork with clean registration; note the identical thin ink-break across the **red filled** central angle of the upper circle confirming reuse of the exact p. 112 color blocks. No errata.

@@ -1,0 +1,14 @@
+Folio 0040 Notes (p. 6)
+=======================
+
+- **Printed page / header**: Verso page numbered ``6`` (top left), centered italic running header ``BOOK I. PROP. VI. THEOR.``.
+- **Drop-cap & enunciation**: Three-line square black-ground floral woodcut drop-cap ``I`` followed by roman ``N`` and italic enunciation to the right of the main diagram, embedding a miniature triangle, yellow and black angle wedges, and solid-dotted black and solid blue line tokens.
+- **Main diagram (upper left — Book I, Prop. 6, *reductio ad absurdum* converse of I.5)**:
+  - Four-colour woodblock of an acute triangle with horizontal solid **red** base, solid **blue** right side, and **black solid-dotted** left side (solid black lower portion cut off equal to the blue side, dotted black remainder to the apex).
+  - Interior solid **yellow** cevian joins the cut-off point on the left side to the lower-right vertex, cutting straight across the filled **black** right-hand base angle wedge; a filled **yellow** angle wedge marks the left base angle.
+- **Inline coloured symbols**:
+  - Whole triangle glyph (``black`` solid-dotted left / ``blue`` right / ``red`` base; encoded as ``:byrne-tri:`black/blue/red```) and inner sub-triangle glyph (``black`` left / ``yellow`` right / ``red`` base; ``:byrne-tri:`black/yellow/red```).
+  - **Black solid-dotted**, solid **black**, solid **blue**, solid **yellow**, and solid **red** straight lines; **yellow** and **black** angle wedges.
+- **Pickering 1847 quirks**:
+  - Prints the pleonasm ``∴ hence they are equal`` and omits the terminal full stop after ``equal`` before ``Q. E. D.`` (both preserved diplomatically).
+  - Archival long ``ſ`` in ``ſides``, ``oppoſite``, ``alſo``, ``conſt.``, ``abſurd`` (modernized to ``s`` in body text).

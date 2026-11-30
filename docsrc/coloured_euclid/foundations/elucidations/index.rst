@@ -2,12 +2,10 @@
 :order: 5
 :title: Elucidations — Angles & Proclean Structure
 :folio: 0028
+:folios: 0028, 0029, 0030
 :page: xxiv
 
 .. _byrne-foundations-elucidations:
-
-.. folio:: 0028
-   :page: xxiv
 
 Elucidations — Angles & Proclean Structure
 ==========================================
@@ -32,12 +30,7 @@ Angles might properly be considered as a fourth species of magnitude. Angular ma
    :alt: Calibrated 5-layer vector diagram of Byrne Elucidations intersecting lines and angle wedges at vertex C (Leaf 28, p. xxiv).
    :caption: **Calibrated Vector Diagram (0028.g1).** Intersecting lines ``HB``, ``FE``, ``DG`` at ``C`` with vertically opposite and adjacent angle wedges.
 
-An angle is often designated by a single letter when its legs are the only lines which meet together at its vertex. Thus the red and blue lines form the yellow angle, which in other systems would be called the angle A. But when more than two lines meet in the same point, it was necessary by former methods, in order to avoid confusion, to employ three letters to designate an angle about that point,
-
-.. folio:: 0029
-   :page: xxv
-
-the letter which marked the vertex of the angle being always placed in the middle. Thus the black and red lines meeting together at C, form the blue angle, and has been usually denominated the angle FCD or DCF. The lines FC and CD are the legs of the angle; the point C is its vertex. In like manner the black angle would be designated the angle DCB or BCD. The red and blue angles added together, or the angle HCF added to FCD, make the angle HCD; and so of other angles.
+An angle is often designated by a single letter when its legs are the only lines which meet together at its vertex. Thus the red and blue lines form the yellow angle, which in other systems would be called the angle A. But when more than two lines meet in the same point, it was necessary by former methods, in order to avoid confusion, to employ three letters to designate an angle about that point, the letter which marked the vertex of the angle being always placed in the middle. Thus the black and red lines meeting together at C, form the blue angle, and has been usually denominated the angle FCD or DCF. The lines FC and CD are the legs of the angle; the point C is its vertex. In like manner the black angle would be designated the angle DCB or BCD. The red and blue angles added together, or the angle HCF added to FCD, make the angle HCD; and so of other angles.
 
 When the legs of an angle are produced or prolonged beyond its vertex, the angles made by them on both sides of the vertex are said to be *vertically opposite* to each other: Thus the red and yellow angles are said to be vertically opposite angles.
 
@@ -47,12 +40,7 @@ A line is said to be *produced*, when it is extended, prolonged, or has its leng
 
 The entire length of the line or lines which enclose a figure, is called its *perimeter*. The first six books of Euclid treat of plain figures only. A line drawn from the centre of a circle to its circumference, is called a *radius*. The lines which include a figure are called its *sides*. That side of a right angled triangle, which is opposite to the right angle, is called the *hypotenuse*. An *oblong* is defined in the second book, and called a *rectangle*. All the lines which are considered in the first six books of the Elements are supposed to be in the same plane.
 
-The *straight-edge* and *compasses* are the only instruments,
-
-.. folio:: 0030
-   :page: xxvi
-
-the use of which is permitted in Euclid, or plain Geometry. To declare this restriction is the object of the *postulates*.
+The *straight-edge* and *compasses* are the only instruments, the use of which is permitted in Euclid, or plain Geometry. To declare this restriction is the object of the *postulates*.
 
 The *Axioms* of geometry are certain general propositions, the truth of which is taken to be self-evident and incapable of being established by demonstration.
 
@@ -84,4 +72,5 @@ See :ref:`Commentary <byrne-foundations-elucidations-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

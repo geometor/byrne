@@ -1,0 +1,13 @@
+Folio 0083 Notes (p. 49)
+========================
+
+- **Printed Page & Header**: Page ``49`` (recto); running header ``BOOK I. PROP. XLVII. THEOR.`` in italic capitals. Signature mark ``H`` appears centered in the bottom margin. Completes the two-page Pythagorean Theorem spread begun on facing verso p. 48.
+- **Layout & 4-Color Register**: Contains no full diagram or woodcut initial; readers consult the Windmill plate on facing p. 48 while following six visual equations printed in all four inks (**red**, **blue**, **yellow**, **black**).
+- **Inline Symbol Conventions**:
+  - Line 1 equates the tilted **red** filled square to twice the horizontal **white+red** shear-triangle (matching line 8 of p. 48); line 2 equates the vertical **blue** filled rectangle to twice the vertical **white+blue** shear-triangle.
+  - Line 5 equates the smaller tilted **black** filled square to the tall narrow **yellow** vertical rectangle.
+  - Line 6 prints Byrne's celebrated visual summation without ``+`` signs: the tilted **black** and **red** squares joined corner-to-corner on the left equal the abutted **yellow** and **blue** rectangles forming the complete hypotenuse square on the right.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſame`` and ``ſhown`` (modernized to ``s``).
+  - Omits all parenthetical proposition/axiom citations (no ``pr. 41.``, ``ax. 6.``, or ``ax. 2.``).
+  - Registration is vivid and crisp across all four blocks, with subtle foxing stains in the lower whitespace above signature ``H`` and a tiny stray pink/red speck in the right margin.

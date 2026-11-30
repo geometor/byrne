@@ -1,0 +1,15 @@
+Folio 0235 Notes (p. 201)
+=========================
+
+- **Printed Page & Running Header**: Page ``201`` (``Leaf 0235 - 34 = 201``), header ``BOOK V. DEFINITION XI.`` (concluding Definition XI and introducing Definition A on compound ratio).
+- **Signature**: Gathering signature ``D D`` centered at the foot of the page.
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: Two distinct color-coded typographic elements appear on this page:
+
+  - **Definition XI (first progression)**: ``ar³`` in red, ``ar²`` in yellow (faint/light impression), ``ar`` in blue, ``a`` in black; the subsequent 6-term and 5-term algebraic progressions are set entirely in black ink.
+  - **Definition A (right-hand ruled box & prose)**: A thin black-ruled rectangular frame encloses three rows of color-grouped Roman capitals—Row 1 ``A B C D`` in **red**, Row 2 ``E F G H K L`` in **blue** (classical Euclidean alphabet omitting ``I`` and ``J``), Row 3 ``M N`` in **yellow**. In the wrapping text beside and below the box, every occurrence of ``A``, ``B``, ``C``, ``D`` is printed in **red** ink matching Row 1.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*understood*, *six*, *same*, *first*, *said*, *last*, *second*, *so*). Yellow ink impression for ``ar²`` and ``M N`` is slightly muted/olive-toned; tight spacing appears between ``of`` and red ``C`` on the bottom line.
+- **Pickering 1847 Errata / Type Wear**:
+
+  - In the 6-term progression (``ar⁵ : ar⁴ :: ar⁴ : ar³ :: ar³ : ar² :: ar² : ar :: ar : a``), the lower dot of the colon between ``ar⁴`` and ``ar³`` failed to ink (printing like a single raised dot ``·``), and the superscript ``2`` in the second ``ar²`` (before ``: ar``) is broken/under-inked.

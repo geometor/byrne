@@ -1,0 +1,19 @@
+Folio 0271 Notes (p. 237)
+=========================
+
+- **Printed Page & Header**: ``237`` (Leaf 271, offset ``-34``); running header ``BOOK VI. PROP. XVI. THEOR.``.
+- **Layout & Color Register**:
+
+  - Conclusion of Book VI Proposition XVI (closing sentence of Part I at top, followed by Part II converse; no main diagram on this page—refers back to Folio 0270 / p. 236).
+  - Inline glyphs: ``black dotted``, ``black solid``, ``red solid``, ``red dotted``, ``yellow solid``, and ``blue solid`` lines; horizontal ``red`` filled rectangle and vertical ``yellow`` filled rectangle.
+
+- **Registration & Print Notes**:
+
+  - Faint show-through of the rectangles on verso (p. 238) visible on the right side and lower half of the leaf.
+  - Clean registration across all four inks; slight baseline lift on the tall ``yellow`` filled rectangle block.
+  - Long ``ſ`` appears in ``ſame``, ``conſtruction``, ``becauſe``, ``conſt.``; ligature ``ct`` in ``rectangle`` (modernized in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - In Part II, the two premise equalities (``black dotted = black solid`` and ``red solid = red dotted``) are visually split across two lines with the consequent ``red rect = yellow rect`` printed directly to the right of the comma on the first line—an eccentric typographic arrangement where the reader joins ``because [black dotted] = [black solid] and [red solid] = [red dotted]``, ``[red rect] = [yellow rect]``.
+  - The opening clause ``that is, the rectangle contained by the extremes, equal to the rectangle contained by the means.`` carries over grammatically from the equation ``∴ red rect = yellow rect (B. 6. pr. 14),`` on p. 236 (omitting a repeated copula ``is``).

@@ -1,0 +1,20 @@
+Folio 0112 (p. 78)
+==================
+
+.. rubric:: 78 — BOOK III. PROP. V. THEOR.
+
+*IF two circles* :byrne-circle:`blue solid` :byrne-circle:`red solid` *intersect, they have not the same centre.*
+
+| Suppose it possible that two intersecting circles have a
+| common centre ; from such supposed centre draw :byrne-line:`yellow solid`
+| to the intersecting point, and :byrne-line:`black solid-dotted` meeting
+| the circumferences of the circles.
+
+| Then :byrne-line:`yellow solid` = :byrne-line:`black solid` (B. 1. def. 15.)
+| and :byrne-line:`yellow solid` = :byrne-line:`black solid-dotted` (B. 1. def. 15.)
+| :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black solid-dotted` ; a part
+| equal to the whole, which is absurd :
+| :byrne-op:`therefore` circles supposed to intersect in any point cannot
+| have the same centre.
+
+Q. E. D.

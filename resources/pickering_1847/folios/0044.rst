@@ -1,0 +1,17 @@
+Folio 0044 (p. 10)
+==================
+
+.. rubric:: BOOK I. PROP. X. PROB.
+
+TO *bisect a given finite straight line* ( :byrne-line:`black solid-dotted` ).
+
+| Construct :byrne-tri:`yellow/blue/black` (pr. 1.),
+| draw :byrne-line:`red solid` , making :byrne-angle:`blue` = :byrne-angle:`yellow` (pr. 9.).
+
+| Then :byrne-line:`black solid` = :byrne-line:`black dotted` by (pr. 4.),
+| for :byrne-line:`yellow solid` = :byrne-line:`blue solid` (const.) :byrne-angle:`blue` = :byrne-angle:`yellow`
+| and :byrne-line:`red solid` common to the two triangles.
+
+Therefore the given line is bisected.
+
+| Q. E. D.

@@ -1,0 +1,16 @@
+Folio 0128 Notes (p. 94)
+========================
+
+- **Printed Page & Running Header**: Page `94` (Leaf 128; `128 - 34 = 94`, verso). Running header: `BOOK III. PROP. XV. THEOR.` Begins Book III, Proposition XV (continues onto Folios 0129–0130, pp. 95–96).
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **T** opening *THE diameter is the greatest straight line...*.
+- **Diagram & Color Register (`FIGURE I.`)**:
+  - Upper-left diagram labeled `FIGURE I.`: **black solid** circle with horizontal diameter split at the centre into left **red solid** and right **black solid** radii.
+  - Two horizontal chords above the diameter: nearer chord in **blue solid** and more remote chord in **red dotted**.
+  - Four upward radii from the centre to the chord endpoints: **yellow solid** (left end of blue chord), **yellow dotted** (right end of blue chord), **black dotted** (left end of red dotted chord), and **blue dotted** (right end of red dotted chord).
+  - Three colored angle sectors at the centre: central **yellow filled** sector flanked on left and right by two **red filled** sectors (used on p. 95 to compare central angles).
+  - At the bottom of the page, the four drawn radii (`yellow dashed`, `yellow solid`, `black dotted`, `blue dotted`) are grouped vertically inside a tall left curly brace following `draw`.
+- **Typography & Print Notes**:
+  - Long `ſ` modernized to `s` (*greateſt*, *ſtraight*, *neareſt*, *Firſt*, *ſame*, *ſide*, *interſect*).
+  - Small-caps subheading `FIGURE I.` appears both above the diagram and centered above the demonstration column.
+  - Compositor rule variation: the **yellow dotted** radius of `FIGURE I.` is printed with dotted rules in three places and slightly dashed yellow rules in the `∴` sum line and the top row of the bottom brace.
+  - Minor worn type: the ascender of `h` in `which` (`which are at the same side`) is broken/faint. No mathematical errata.

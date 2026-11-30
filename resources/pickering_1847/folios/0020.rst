@@ -1,0 +1,18 @@
+Folio 0020 (p. xvi)
+===================
+
+.. rubric:: INTRODUCTION.
+
+| :byrne-line:`blue solid` = :byrne-line:`blue solid` ,
+| and :byrne-angle:`red` = :byrne-angle:`red` ;
+| :byrne-op:`therefore` :byrne-angle:`yellow+black` = :byrne-angle:`yellow+black`
+| and :byrne-angle:`yellow` = :byrne-angle:`yellow` (B. 1. pr. 4).
+| But :byrne-angle:`blue+yellow` = :byrne-angle:`blue+yellow` ,
+| :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`blue` .
+| Q. E. D.
+
+*By annexing Letters to the Diagram.*
+
+LET the equal sides AB and AC be produced through the extremities BC, of the third side, and in the produced part BD of either, let any point D be assumed, and from the other let AE be cut off equal to AD (B. 1. pr. 3). Let the points E and D, so taken in the produced sides, be connected by straight lines DC and BE with the alternate extremities of the third side of the triangle.
+
+In the triangles DAC and EAB the sides DA and AC are respectively equal to EA and AB, and the included angle A is common to both triangles. Hence (B. 1. pr. 4.) the line DC is equal to BE, the angle ADC to the angle AEB, and the angle ACD to the angle ABE; if from the equal lines AD and AE the equal sides AB and AC be taken, the remainders BD and CE will be equal. Hence in the triangles BDC and CEB, the sides BD and DC are respectively equal to CE and EB, and the angles D and E included by those sides are also equal. Hence (B. 1. pr. 4.)

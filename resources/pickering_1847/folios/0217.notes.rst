@@ -1,0 +1,15 @@
+Folio 0217 Notes (p. 183)
+=========================
+
+- **Printed page / header**: Printed page ``183`` (recto, Leaf 217; ``217 - 34 = 183``). Running header: ``BOOK V. PROP. XVII. THEOR.`` (italic capitals). Complete proposition (*Dividendo*) on a single page.
+- **Book V magnitude symbol legend**:
+  - :byrne-mag:`red shield` — first remaining magnitude (solid red pointed heraldic shield).
+  - :byrne-mag:`black shield` — second magnitude / first consequent (black-outlined U-shaped shield with unshaded white interior).
+  - :byrne-mag:`yellow square` — third remaining magnitude (solid yellow square).
+  - :byrne-mag:`blue diamond` — fourth magnitude / second consequent (solid blue vertical lozenge/diamond).
+- **Equimultiple scalars & operators**: Upright roman ``M``, italic lowercase ``m``, composite scalar ``(m + M)``; consistent ``::`` (``byrne-op`` ``prop``) for proportions, heavy black ``+`` and ``=``, and Oughtred/Barrow ``⊏`` (``gt``) and ``⊐`` (``lt``).
+- **Initial & typography**: Opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by ``F`` and italic enunciation with long ``ſ`` (``ſhall``, ``alſo``, ``ſeparately``, ``ſame``, ``theſe``, ``firſt``, ``laſt``). Long ``ſ`` appears in body text (``becauſe``, ``ſides``, ``ſame``), modernized to ``s`` in ``0217.rst``. Very clean four-colour registration and balanced layout across the entire page.
+- **Pickering 1847 quirks / errata**:
+  - Line 3 of the proof lacks punctuation between the two clauses: ``Take M [red shield] ⊏ m [black shield] to each add M [black shield],``.
+  - Unparenthesized sums appear before the ratio colons on lines 1 and 6 (``[red shield] + [black shield] : [black shield] :: [yellow square] + [blue diamond] : [blue diamond]``).
+  - The closing tag omits the comma after ``magnitudes`` that appeared in the enunciation (``If magnitudes taken jointly, &c.`` vs. ``If magnitudes, taken jointly,``).

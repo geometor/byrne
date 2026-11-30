@@ -1,0 +1,18 @@
+Folio 0133 Notes (p. 99)
+========================
+
+- **Printed Page & Running Header**: Page `99` (Leaf 133; `133 - 34 = 99`, recto). Running header printed as `BOOK III. PROP. XVII. THEOR.` Concludes Book III, Proposition XVII (referencing the diagram on facing verso p. 98).
+- **Woodblock Initial**: None (continuation page).
+- **Inline Diagrams & Color Register**:
+  - **Two miniature outline triangles** on line 1 (`For in ... and ...`), both sharing the **red / blue / black** side palette in different solid/dotted combinations and orientations matching the two congruent right triangles in the p. 98 diagram:
+
+    1. First triangle (horizontal composite hypotenuse at bottom): left side **red dotted**, right side **blue dotted**, base **black dotted-solid**.
+    2. Second triangle (right-angled at lower-right): sloped hypotenuse **red dotted-solid**, right vertical leg **blue solid**, horizontal base **black dotted**.
+
+  - **Two differently oriented yellow right-angle sectors** on line 4 (`[yellow angle] = [yellow angle] = a right angle`): the first is an upright upper-left quadrant (angle between vertical blue solid and horizontal black dotted); the second is a downward-opening 90° fan (constructed right angle between red dotted and blue dotted).
+  - Compound radii (`red solid-dotted`, `black solid-dotted`) are set dotted-left / solid-right; the inner black dotted radius is set as short **black dashed** on line 3.
+  - Note: Byrne omits explicit citation of `(B. 3. pr. 16.)` on the concluding tangent step.
+- **Pickering 1847 Errata**:
+  - **Running header erratum**: Continues `THEOR.` from p. 98 instead of `PROB.`.
+  - **Closing formula erratum**: Prints `Q. E. D.` rather than `Q. E. F.` for a construction problem.
+- **Registration & Print Quality**: Crisp four-color presswork with minimal text occupying the upper half of the page; faint show-through of the circular diagram from p. 100 on the verso.

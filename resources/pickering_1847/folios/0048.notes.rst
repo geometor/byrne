@@ -1,0 +1,14 @@
+Folio 0048 Notes (p. 14)
+========================
+
+- **Printed Page & Header**: Page ``14`` (verso); running header ``BOOK I. PROP. XIV. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, positioned at upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-left diagram showing a horizontal straight line split into **blue** (left) and **black** (right) rays meeting an oblique **red** ray rising upper right, plus a hypothetical **yellow** continuation slanting downward to the right. Three filled angle sectors surround the vertex: a large obtuse **yellow** sector above left, an acute **blue** sector above right, and a narrow acute **red** sector below right between the black and yellow lines.
+- **Inline Symbol Conventions**:
+  - Uses composite **blue+red** wedge glyphs (``:byrne-angle:`blue+red```) to represent the combined angle formed by the red ray and the hypothetical yellow continuation.
+  - Uses the hollow black bisected-semicircle operator (``:byrne-op:`two-right-angles```) twice for "two right angles".
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſtraight``, ``ſame``, ``oppoſite``, ``ſides``, ``theſe``, ``poſſible``, ``hypotheſis``, ``abſurd``, and ``demonſtrated`` (modernized to ``s``).
+  - Note the printed comma after the first ``yellow`` line in ``∴ [yellow] , is not the continuation``.
+  - Proposition 13 is implicitly invoked at ``then [yellow] + [blue+red] = [two-right-angles]`` without an explicit ``(pr. 13.)`` citation in the original printing.
+  - Clean registration across all four passes, with a faint trace of verso/recto show-through below the diagram and crisp alignment along the blue/red angle seam.

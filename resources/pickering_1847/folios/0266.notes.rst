@@ -1,0 +1,25 @@
+Folio 0266 Notes (p. 232)
+=========================
+
+- **Printed Page & Header**: ``232`` (Leaf 266, offset ``-34``); running header ``BOOK VI. PROP. XIV. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``E`` (followed by small-caps ``QUAL``) opening Part I of the enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-left diagram of three contiguous slanted filled parallelograms meeting at a central vertex:
+
+    - Upper-left wide ``yellow`` filled parallelogram bounded below by a ``red solid`` horizontal side and on the right by a ``blue solid`` slanted side.
+    - Upper-right ``red`` filled completing parallelogram bounded on the left by the ``blue solid`` side and below by a ``black solid`` horizontal side.
+    - Lower-right tall narrow ``blue`` filled parallelogram bounded above by the ``black solid`` side and on the left by a ``yellow solid`` slanted side (collinear with the ``blue solid`` side).
+
+  - Inline glyphs: tall narrow ``blue`` filled slanted parallelogram, wide ``yellow`` filled slanted parallelogram, medium ``red`` filled slanted parallelogram (encoded with ``:byrne-rect:``), plus ``red``, ``black``, ``yellow``, and ``blue`` solid lines and joined collinear pairs (``red+black`` and ``yellow+blue``).
+
+- **Registration & Print Notes**:
+
+  - Slight foxing smudge above ``I.`` near the top margin; tiny ink fleck to the right of the ``blue`` parallelogram on the ``Since`` line.
+  - Crisp four-color block registration; slight yellow edge bleed visible along the left slanted edge of the lower ``blue`` parallelogram (intentional ``yellow solid`` side).
+  - Long ``ſ`` appears in ``ſides``, ``ſo``, ``aſſume``, ``poſition`` (modernized to ``s`` in transcription).
+  - Page continues Proposition XIV onto Folio 0267 (p. 233).
+
+- **Pickering 1847 Errata**:
+
+  - None noted on this page (note ``prs.`` plural abbreviation in ``(B. 1. prs. 13, 14, 15.)`` and missing final period only after ``(B. 5. pr. 7.)`` is actually present inside the parenthesis).

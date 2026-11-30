@@ -1,0 +1,35 @@
+Folio 0090 Notes (p. 56)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``56`` (top left, verso).
+- **Running Header**: ``BOOK II.   PROP. IV.   THEOR.`` (italic capitals).
+- **Continuation**: Proposition IV spans two pages (pp. 56–57); the proof continues at the top of Folio 0091 (p. 57).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``ſquare``, ``ſquares``, ``Deſcribe``, ``poſt.``; ``ct`` ligature in ``rectangle`` (modernized to ``s`` in ``0090.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` set to the right of the diagram, opening ``IF a straight line...``.
+- **Main Diagram** (upper left): Large square on the divided base (blue + red) dissected by a horizontal divider (red dotted left, red solid right), a vertical divider (blue solid lower, black dotted upper), and the diagonal from bottom-left to top-right (black solid through the lower-left square, black dotted through the upper-right square):
+  - Upper-left and lower-right complement rectangles: solid yellow filled.
+  - Lower-left square (on the blue segment): upper-left half-triangle solid blue filled; lower-right half-triangle unshaded white with a yellow angle sector at bottom-left and a red angle sector at its upper-right interior vertex.
+  - Upper-right square (on the red segment): upper-left half-triangle solid red filled; lower-right half-triangle unshaded white with a black angle sector at its lower-left interior vertex and a blue angle sector at the top-right corner.
+- **Inline Glyphs**:
+  - Multicolor outlined square in ``Describe``: black top and left sides, blue+red bottom side, and red+blue right side (encoded with ``:byrne-sq:`` outline).
+  - Half-solid, half-dotted black diagonal line (``black solid-dotted``).
+  - Composite parallel lines inside the brace: ``blue solid + black dotted ∥ blue solid + red solid`` and ``red dotted + red solid ∥ red solid + blue solid``.
+  - Solid filled angle wedges: blue, yellow, and red (oriented to match their positions in the main diagram).
+
+Registration & Print Notes
+--------------------------
+
+- Exceptionally crisp four-color registration across the diagonal black line, dotted red/black interior lines, and colored angle wedges.
+- Slight show-through of recto p. 55's inline squares visible in the lower right quadrant.
+
+Pickering 1847 Errata
+---------------------
+
+- None observed on this folio (note the lowercase ``draw`` on the second construction line, continuing the sentence from ``Describe ... (pr. 46, B. I.)``).

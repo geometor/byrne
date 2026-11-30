@@ -1,0 +1,16 @@
+Folio 0057 Notes (p. 23)
+========================
+
+- **Printed Page & Header**: Page ``23`` (recto); running header ``BOOK I. PROP. XXIII. PROB.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **A** (``AT``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagrams & 4-Color Register**: Two stacked triangles on the upper right demonstrating Byrne's **line-weight distinction** (thick vs. thin rules of the same ink color):
+  - *Upper triangle (given angle)*: **blue** upper leg (extended upper right as **blue dotted**), **thin black** horizontal base (extended right as **black dotted**), **thin red** closing side, and filled **red** acute angle wedge at left.
+  - *Lower triangle (constructed angle)*: **yellow** upper leg, **thick black** horizontal base (extended right as **black dotted**), **thick red** closing side, and filled **blue** acute angle wedge at left.
+- **Inline Symbol Conventions**:
+  - The given point in the enunciation is printed as an open acute vertex of a sloping **yellow** line meeting a horizontal **black** line (transcribed as ``:byrne-line:`yellow solid` :byrne-line:`black solid```).
+  - In the construction equalities, Byrne contrasts **thick black** = **thin black** and **thick red** [``=`` omitted] **thin red** to pair the constructed triangle's sides with the given triangle's sides.
+- **Typography & Pickering 1847 Quirks**:
+  - **Compositor erratum (missing ``=`` sign)**: On the line ``and [thick red]   [thin red] .``, the equals sign ``=`` between the thick red segment and the thin red segment was omitted in the Pickering 1847 setting (transcribed verbatim without inserting the missing operator).
+  - Long ``ſ`` appears in ``ſtraight``, ``Conſtruct`` (with ``ct`` ligature), and ``ſo`` (modernized to ``s``); ``rectilineal`` uses a ``ct`` ligature.
+  - Note the period after ``(pr. 22.).`` followed by lowercase ``so that`` on the next line, and ``Q. E. D.`` on a ``PROB.``
+  - Clean registration across all four inks, with crisp line-weight contrast between thick and thin black/red rules.

@@ -1,0 +1,18 @@
+Folio 0047 (p. 13)
+==================
+
+.. rubric:: BOOK I. PROP. XIII. THEOR.
+
+When a straight line ( :byrne-line:`yellow solid` ) standing upon another straight line ( :byrne-line:`red solid` ) makes angles with it; they are either two right angles or together equal to two right angles.
+
+| If :byrne-line:`yellow solid` be :byrne-op:`perp` to :byrne-line:`red solid` then,
+| :byrne-angle:`yellow+red` and :byrne-angle:`blue` = :byrne-op:`two-right-angles` (def. 7.),
+
+| But if :byrne-line:`yellow solid` be not :byrne-op:`perp` to :byrne-line:`red solid` ,
+| draw :byrne-line:`black solid` :byrne-op:`perp` :byrne-line:`red solid` ; (pr. 11.)
+| :byrne-angle:`yellow` + :byrne-angle:`red+blue` = :byrne-op:`two-right-angles` (const.),
+| :byrne-angle:`yellow` = :byrne-angle:`red+blue` = :byrne-angle:`red` + :byrne-angle:`blue`
+| :byrne-op:`therefore` :byrne-angle:`yellow` + :byrne-angle:`red+blue` = :byrne-angle:`yellow` + :byrne-angle:`red` + :byrne-angle:`blue` (ax. 2.)
+| = :byrne-angle:`yellow+red` + :byrne-angle:`blue` = :byrne-op:`two-right-angles` .
+
+Q. E. D.

@@ -1,0 +1,22 @@
+Folio 0302 (p. 268)
+===================
+
+.. rubric:: BOOK VI. PROP. D. THEOR.
+
+| and :byrne-angle:`yellow outline` = :byrne-angle:`red outline` (B. 3. pr. 21);
+| :byrne-op:`therefore` :byrne-line:`black dotted` : :byrne-line:`red dotted` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid`
+| (B. 6. pr. 4);
+| and :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`black dotted` :byrne-op:`rect-by` :byrne-line:`black solid`
+| (B. 6. pr. 16);
+| but, from above,
+| :byrne-line:`red solid` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted` ;
+| :byrne-op:`therefore` :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`black dotted` :byrne-op:`rect-by` :byrne-line:`black solid` + :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted`
+| (B. 2. pr. 1.
+
+Q. E. D.
+
+THE END.
+
+----
+
+CHISWICK: PRINTED BY C. WHITTINGHAM.

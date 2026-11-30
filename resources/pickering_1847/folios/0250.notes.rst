@@ -1,0 +1,13 @@
+Folio 0250 Notes (p. 216)
+=========================
+
+- **Printed Page & Running Header**: Page ``216`` (``Leaf 0250 - 34 = 216``), header ``BOOK VI. PROP. III. THEOR.`` (opening verso page of Book VI, Proposition 3, the Angle Bisector Theorem—full enunciation and Part I).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``A`` in black ink (upper right column) followed by Roman capitals ``RIGHT`` and the italicized enunciation.
+- **Layout & Color Register**: Main four-color triangle plate occupies the upper left; Part I uses inline solid, dashed, and compound ``solid-dotted`` line segments alongside colored acute-angle wedges:
+
+  - **Lines**: :byrne-line:`blue solid` (angle bisector), :byrne-line:`blue dashed` (auxiliary parallel), :byrne-line:`red solid` (left triangle side), :byrne-line:`red dashed` (upward extension of left side), :byrne-line:`yellow solid` (right triangle side), :byrne-line:`black solid` (left base segment), :byrne-line:`black dashed` (right base segment), and :byrne-line:`black solid-dotted` (entire base in Paragraph 2).
+  - **Angles**: :byrne-angle:`yellow` (left half of bisected vertex angle), :byrne-angle:`black` (right half of bisected vertex angle), :byrne-angle:`blue` (top angle of the auxiliary triangle between red dashed and blue dashed), and :byrne-angle:`red` (bottom-right angle of the auxiliary triangle between yellow solid and blue dashed). An unfilled black arc also marks the exterior angle at the main vertex in the plate (between red dashed and yellow solid).
+  - Note that the inline angle wedges in Part I are triangular sectors matching their orientations in the main diagram (yellow tilted right, blue tilted left, black upright, red inverted).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*bisecting*, *opposite*, *side*, *segments*, *sides*, *straight*, *bisects*, *because*); ``ct`` ligature appears in *bisects*. Four-color registration across diagram and inline tokens is clean and vivid; a tiny speck appears beneath the black solid line on line 6.
+- **Pickering 1847 Errata**: None observed on p. 216.

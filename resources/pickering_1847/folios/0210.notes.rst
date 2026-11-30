@@ -1,0 +1,16 @@
+Folio 0210 Notes (p. 176)
+=========================
+
+- **Printed page / header**: Printed page ``176`` (verso, Leaf 210; ``210 - 34 = 176``). Running header: ``BOOK V. PROP. XII. THEOR.`` (italic capitals). Complete proposition on a single page.
+- **Book V magnitude symbol legend** (ten distinct emblems grouped into five equal ratios, one colour-family per ratio):
+  - Ratio 1 (red): :byrne-mag:`red square` (antecedent 1, solid red square) : :byrne-mag:`red circle` (consequent 1, solid red circle).
+  - Ratio 2 (black outline): :byrne-mag:`black shield` (antecedent 2, black-outlined U-shaped shield) : :byrne-mag:`black diamond` (consequent 2, black-outlined vertical diamond/lozenge).
+  - Ratio 3 (yellow): :byrne-mag:`yellow diamond` (antecedent 3, solid yellow diamond) : :byrne-mag:`yellow shield` (consequent 3, solid yellow pointed heraldic shield).
+  - Ratio 4 (blue): :byrne-mag:`blue circle` (antecedent 4, small solid blue circle/dot) : :byrne-tri:`blue filled` (consequent 4, small solid blue downward-pointing triangle).
+  - Ratio 5 (black solid): :byrne-tri:`black filled` (antecedent 5, small solid black upright triangle) : :byrne-mag:`black circle` (consequent 5, small solid black circle/dot).
+- **Equimultiple scalars & operators**: Upright roman ``M`` and italic lowercase ``m``; heavy black ``=`` and ``+`` operators; Oughtred/Barrow ``⊏`` (``gt``). Parenthetical citation: ``(B. 5. def. 5.)`` (with trailing period inside parentheses).
+- **Initial & typography**: Opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by ``F`` and italic enunciation with long ``ſ`` (``conſequent``, ``ſo``, ``ſhall``, ``conſequents``). Long ``ſ`` appears throughout body text (``alſo``, ``ſame``, ``ſhown``, ``leſs``, ``conſequents``, ``conſequent``, ``ſo``), modernized to ``s`` in ``0210.rst``. Impressive four-colour register across ten tightly spaced inline tokens per line.
+- **Pickering 1847 quirks / errata**:
+  - On line 5 of the proof, there is no comma or conjunction between the third and fourth inequalities: ``and M [yellow diamond] ⊏ m [yellow shield] M [blue circle] ⊏ m [blue inverted tri],``.
+  - On line 3 of the proof, no parentheses are placed around the antecedent and consequent sums flanking the ratio colon ``:``.
+  - In the final paragraph, ``one of the consequents`` loosely refers to the consequent corresponding to the chosen antecedent.

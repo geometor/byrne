@@ -1,0 +1,11 @@
+Folio 0136 Notes (p. 102)
+=========================
+
+- **Printed Page & Running Header**: Page `102` (Leaf 136; `136 - 34 = 102`, verso). Running header: `BOOK III. PROP. XX. THEOR.` Begins Book III, Proposition XX (Case 2 concludes and Case 3 follows on Folio 0137, p. 103).
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **T** (same block as pp. 94, 96, 98) opening *THE angle at the centre of a circle...*.
+- **Diagrams & Color Register (Two Figures)**:
+  - **FIGURE I** (upper left; caption omits trailing period, whereas the text subheading prints `FIGURE I.`): **blue solid** circle with a **red solid-dotted** diameter (upper radius **red solid**, lower radius **red dotted**), **black solid** radius, thin black chord, **yellow filled** inscribed angle, **red filled** base angle at the circumference, and **blue filled** central angle.
+  - **FIGURE II.** (lower left): **blue solid** circle with inscribed dart/arrowhead formed by thin black chords and radii, bisected from the top angular point through the centre by a heavy **black solid** diameter. Six filled angles: split **red+yellow** inscribed angle at the apex, matching **red filled** (left) and **yellow filled** (right) base angles at the circumference, and **black filled** (left) + **blue filled** (right) exterior angles at the centre.
+  - In the final equation of `FIGURE II.`, the two equal **red** angles and two equal **yellow** angles are printed in opposite orientations matching their positions at the apex and lateral vertices of the diagram.
+- **Typography & Citations**: Long `ſ` modernized to `s` (*ſame*, *baſe*, *ſide*, *Becauſe*, *becauſe*, *ſides*). Citations show slight punctuation inconsistency: `(B. 1. pr. 5.).` (period inside and outside) versus `(B. 1. pr. 32).` and `(B. 1. pr. 5).` (period only outside).
+- **Registration & Print Quality**: Clean four-color presswork with slight offset of the red wedge in `FIGURE I` and faint show-through from p. 101 on the reverse. No mathematical errata.

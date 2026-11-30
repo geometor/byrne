@@ -1,0 +1,14 @@
+Folio 0196 (p. 162)
+===================
+
+.. rubric:: BOOK V. PROP. C. THEOR.
+
+| therefore :byrne-mag:`blue square` is the same multiple of :byrne-mag:`black circle`
+| that :byrne-mag:`yellow diamond` is of :byrne-mag:`red pentagon`.
+
+| Therefore, by the preceding case,
+| :byrne-mag:`blue square` : :byrne-mag:`black circle` :byrne-op:`prop` :byrne-mag:`yellow diamond` : :byrne-mag:`red pentagon`;
+| and :byrne-op:`therefore` :byrne-mag:`black circle` : :byrne-mag:`blue square` :byrne-op:`prop` :byrne-mag:`red pentagon` : :byrne-mag:`yellow diamond`,
+| by proposition B.
+
+:byrne-op:`therefore` If the first be the same multiple, &c.

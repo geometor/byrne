@@ -1,0 +1,24 @@
+Folio 0186 (p. 152)
+===================
+
+.. rubric:: 152 — BOOK V. DEFINITION V.
+
+That is, if twice the first be greater, equal, or less than twice the second, twice the third will be greater, equal, or less than twice the fourth ; or, if twice the first be greater, equal, or less than three times the second, twice the third will be greater, equal, or less than three times the fourth, and so on, as above expressed.
+
+| If {
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| &c. &c.
+
+| then will {
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| &c. &c.
+
+In other terms, if three times the first be greater, equal, or less than twice the second, three times the third will be greater, equal, or less than twice the fourth ; or, if three times the first be greater, equal, or less than three times the second, then will three times the third be greater, equal, or less than three times the fourth ; or if three times the first be greater, equal, or less than four times the second, then will three times the third be greater, equal, or less than four times the fourth, and so on. Again,

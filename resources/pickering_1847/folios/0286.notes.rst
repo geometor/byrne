@@ -1,0 +1,18 @@
+Folio 0286 Notes (p. 252)
+=========================
+
+- **Printed Page & Header**: ``252`` (Leaf 286, offset ``-34``); running header ``BOOK VI. PROP. XXV. PROB.``.
+- **Layout & Color Register**:
+
+  - Conclusion of Book VI Proposition XXV (no main diagram on this page—refers back to Folio 0285 / p. 251).
+  - Inline glyphs: ``blue`` filled rectangle; hollow ``black``-outlined square bearing a miniature filled ``yellow`` upper-left angle quadrant (encoded via ``:byrne-sq:`black outline```); ``yellow solid`` and ``black dotted`` (printing as short dashes on line 1) lines; ``red`` and ``yellow`` filled triangles; ``blue`` filled pentagon (``:byrne-mag:`blue pentagon```).
+
+- **Registration & Print Notes**:
+
+  - Faint show-through from Folio 0285 (p. 251) on the left and from verso (p. 253) across the lower blank half.
+  - Slight upward/leftward shift of the ``yellow`` pass inside the first ``black outline`` square (line 1) causes the miniature yellow corner quadrant to touch/overlap the top black border.
+  - Long ``ſ`` appears in ``conſt.``, ``conſequently``, ``ſimilar``, ``alſo`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - Closes a problem (``PROB.``) with ``Q. E. D.`` rather than ``Q. E. F.``.

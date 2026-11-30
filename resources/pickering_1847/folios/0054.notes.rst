@@ -1,0 +1,14 @@
+Folio 0054 Notes (p. 20)
+========================
+
+- **Printed Page & Header**: Page ``20`` (verso); running header ``BOOK I. PROP. XX. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **A** (``ANY``) in a double-ruled frame (same block as p. 17), placed upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-left diagram depicting the original triangle with **blue solid** left side, **red solid** right side, and **black solid** horizontal base. The blue side is produced upward and rightward as a finely **blue dotted** extension, closed by a vertical **yellow solid** segment down to the right base vertex. Filled angle wedges show a **red** acute wedge at the upper apex and a composite right-hand quadrant split into an upper **blue** wedge and lower **yellow** wedge.
+- **Inline Symbol Conventions**:
+  - The inline triangle in the enunciation matches the original triangle's three sides (``blue/red/black``).
+  - The produced extension of the blue side is finely dotted in the main diagram but printed as a medium **blue dashed** rule across all three inline occurrences (lines 2, 4, 7).
+  - The composite lower-right angle is printed as a split **blue+yellow** filled quadrant (``:byrne-angle:`blue+yellow```).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſides``, ``ſide``, ``becauſe``, and ``conſt.`` (modernized to ``s``).
+  - **Missing period quirk**: The closing formula at bottom right is printed ``Q. E. D`` without a final period after ``D``.
+  - Registration is clean overall, with the vertical yellow line exhibiting slight organic woodblock wobble and a tiny touch of overlap at the top red apex.

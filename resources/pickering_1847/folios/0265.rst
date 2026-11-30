@@ -1,0 +1,22 @@
+Folio 0265 (p. 231)
+===================
+
+.. rubric:: BOOK VI. PROP. XIII. PROB.
+
+*To find a mean proportional between two given straight lines* { :byrne-line:`blue dashed` , :byrne-line:`red dotted` }.
+
+| Draw any straight line :byrne-line:`blue solid` :byrne-line:`red solid` ,
+| make :byrne-line:`blue solid` = :byrne-line:`blue dashed` ,
+| and :byrne-line:`red solid` = :byrne-line:`red dotted` ; bisect :byrne-line:`blue solid` :byrne-line:`red solid` :
+| and from the point of bisection as a centre, and half the line as a radius, describe a semicircle :byrne-arc:`red solid` .
+| draw :byrne-line:`black solid` :byrne-op:`perp` :byrne-line:`blue solid` :
+| :byrne-line:`black solid` is the mean proportional required.
+
+Draw :byrne-line:`yellow solid` and :byrne-line:`yellow dotted` .
+
+| Since :byrne-angle:`blue` is a right angle (B. 3. pr. 31),
+| and :byrne-line:`black solid` is :byrne-op:`perp` from it upon the opposite side,
+| :byrne-op:`therefore` :byrne-line:`black solid` is a mean proportional between :byrne-line:`blue solid` and :byrne-line:`red solid` (B. 6. pr. 8),
+| and :byrne-op:`therefore` between :byrne-line:`blue dashed` and :byrne-line:`red dotted` (const.).
+
+Q. E. D

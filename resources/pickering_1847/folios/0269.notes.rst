@@ -1,0 +1,18 @@
+Folio 0269 Notes (p. 235)
+=========================
+
+- **Printed Page & Header**: ``235`` (Leaf 269, offset ``-34``); running header ``BOOK VI. PROP. XV. THEOR.``.
+- **Layout & Color Register**:
+
+  - Conclusion of Book VI Proposition XV (top lines conclude Part I; Part II converse fills the middle of the page; no main diagram on this page—refers back to Folio 0268 / p. 234).
+  - Inline glyphs: ``blue``, ``black``, ``red``, and ``yellow`` solid lines; ``red``, ``blue``, and ``yellow`` filled triangles matching the orientations in the Proposition XV diagram.
+
+- **Registration & Print Notes**:
+
+  - Noticeable faint show-through of the rectangles on verso (p. 236) in the right and lower margins.
+  - Clean registration across all four inks; slight vertical baseline offset on the large filled triangle blocks relative to the colons and equals signs.
+  - Long ``ſ`` appears in ``ſame``, ``conſtruction`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - None substantive; minor typographical variation in ``(B. 5. pr. 11);`` (semicolon outside parenthesis, no period after ``11``) vs. ``(B. 5. pr. 9.)`` (period inside parenthesis).

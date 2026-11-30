@@ -1,0 +1,18 @@
+Folio 0151 Notes (p. 117)
+=========================
+
+- **Printed Page & Running Header**: Page `117` (Leaf 151; `151 - 34 = 117`, recto). Running header: `BOOK III. PROP. XXXII. THEOR.` Complete single-page proposition (the alternate segment / tangent-chord theorem).
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** opening *IF a right line...*.
+- **Diagram & Color Register**:
+  - Upper-right primary diagram: **red solid** circle resting on a horizontal **blue solid** tangent at the bottom, with a vertical **black solid** diameter from the point of contact to the top and an oblique **red solid** secant/chord rising to ~2 o'clock.
+  - Inscribed quadrilateral on the right side (thin black chords) displays three interior angles: top acute **yellow filled** angle (in the major alternate segment), upper-right **black filled** right angle (extended by a thin black outline arc across the red chord), and lower-right obtuse **red filled** angle (in the minor alternate segment).
+  - Along the bottom tangent at the point of contact, the straight angle is partitioned into three adjacent sectors: left **black outline** right-angle quadrant, narrow upper-right **blue filled** sector, and lower-right **yellow filled** acute sector.
+  - **Fused composite inline glyphs**:
+
+    - On line 8 (`Again ...`), the full straight angle at the contact point is printed as a single fused semicircle joining the **black outline** right-angle quadrant with **blue+yellow** (encoded via ``:byrne-op:`right-angle` :byrne-angle:`blue+yellow```).
+    - On line 9 (`∴ ...`), subtracting the yellow wedge yields a fused obtuse angle joining the **black outline** right-angle quadrant with the **blue** sliver (encoded via ``:byrne-op:`right-angle` :byrne-angle:`blue```).
+
+- **Pickering 1847 Errata & Typography**:
+  - **Misspelling in enunciation**: Prints *alter-ate* across the line break (omitting `n` in *alternate*; spelled correctly as *alternate* on the penultimate line of the proof).
+  - Long `ſ` modernized to `s` (*ſegment*, *ſhould*, *paſs*, *muſt*). Citations: `(B. 3. prs. 16, 31.)` (plural `prs.`), `(B. 3. pr. 19.)`, `(B. 3. pr. 31.)`, `(B. 1. pr. 32.)`, `(ax.).`, `(B. 3. pr. 22.)`, `(ax.),`.
+- **Registration & Print Quality**: Superb four-color presswork and ingenious inline visual cancellation; slight ink weakness on the left arm of `w` in `draw`.

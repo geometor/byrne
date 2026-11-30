@@ -1,0 +1,24 @@
+Folio 0272 Notes (p. 238)
+=========================
+
+- **Printed Page & Header**: ``238`` (Leaf 272, offset ``-34``); running header ``BOOK VI. PROP. XVII. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``I`` (followed by ``F``) opening Part I of the enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-left geometric figure comprising:
+
+    - Left ``red`` filled square (square of the mean), bounded on its right edge by ``blue solid`` and on its bottom edge by ``yellow solid``.
+    - Adjacent tall vertical ``yellow`` filled rectangle (rectangle of the extremes), bounded on its right edge by ``red solid`` and on its bottom edge by ``black solid``.
+    - Beneath the red square, four stacked horizontal reference segments (top to bottom): ``red solid`` (longest), ``blue solid``, ``black solid``, and ``yellow solid`` (matching ``blue solid`` in length).
+
+  - Inline glyphs: ``red``, ``blue``, ``black``, and ``yellow`` solid lines; squared line glyph ``blue solid squared`` (printed as blue solid rule with superscript ``2``); operators ``::``, ``×``, ``∴``.
+
+- **Registration & Print Notes**:
+
+  - Crisp four-color block work on a self-contained single-page proposition.
+  - Long ``ſ`` appears in ``ſtraight``, ``ſquare``, ``Aſſume``, ``ſince``; ``ct`` ligature in ``rectangle`` (modernized in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - Top heading ``PART I`` omits the trailing period present in ``PART II.``, ``PART I.``, and ``PART II.`` below.
+  - The red square and yellow rectangle in the upper-left diagram are purely illustrative and are not referenced as inline filled-shape tokens in the proof text (which works entirely through ``×`` products and ``squared``).

@@ -1,0 +1,14 @@
+Folio 0051 Notes (p. 17)
+========================
+
+- **Printed Page & Header**: Page ``17`` (recto); running header ``BOOK I. PROP. XVII. THEOR.`` in italic capitals. Signature mark ``D`` appears in the bottom margin.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **A** (``ANY``) in a double-ruled frame, positioned upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-right scalene triangle with **red** left side, **blue** right side, and **black** horizontal base extended rightward beyond the right vertex. Four filled angle sectors appear: **black** (apex), **blue** (bottom-left), **red** (bottom-right interior), and **yellow** (bottom-right obtuse exterior angle adjacent to red).
+- **Inline Symbol Conventions**:
+  - Introduces Byrne's reversed square-bracket less-than symbol ``⊐`` (``:byrne-op:`lt```) alongside greater-than ``⊏`` (``:byrne-op:`gt```) and the bisected semicircle ``:byrne-op:`two-right-angles```.
+  - The inline triangle in the enunciation matches the diagram's exact side palette (``red/blue/black``).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``leſs`` (twice), ``ſame``, and ``ſhown`` (modernized to ``s``); ``triangle`` and ``together`` are hyphenated across lines in the enunciation.
+  - Proposition 13 is used implicitly on the first equation without an explicit ``(pr. 13.)`` citation.
+  - In the closing prose, the ``i`` of ``it`` lacks a clear dot and the terminal ``r`` of ``other`` is slightly truncated/lightly inked at the right margin.
+  - Registration is sharp, with slight rightward bleed of the yellow exterior sector across the blue side and a minor foxing spot in the upper-left margin.

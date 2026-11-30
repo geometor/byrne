@@ -1,0 +1,24 @@
+Folio 0085 (p. 51)
+==================
+
+.. rubric:: 51
+
+BOOK II.
+--------
+
+DEFINITION I.
+~~~~~~~~~~~~~
+
+A RECTANGLE or a right angled parallelogram is said to be contained by any two of its adjacent or conterminous sides.
+
+| Thus : the right angled parallelogram :byrne-rect:`blue filled` is said to
+| be contained by the sides :byrne-line:`black solid` and :byrne-line:`red solid` ;
+| or it may be briefly designated by
+| :byrne-line:`black solid` · :byrne-line:`red solid` .
+
+| If the adjacent sides are equal ; i. e. :byrne-line:`black solid` = :byrne-line:`red solid` ,
+| then :byrne-line:`black solid` · :byrne-line:`red solid` which is the expression
+| for the rectangle under :byrne-line:`black solid` and :byrne-line:`red solid`
+| is a square, and
+| is equal to { :byrne-line:`black solid` · :byrne-line:`red solid` or :byrne-line:`red solid squared`
+|             { :byrne-line:`black solid` · :byrne-line:`red solid` or :byrne-line:`black solid squared`

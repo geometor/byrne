@@ -1,0 +1,8 @@
+Folio 0021 Notes (p. xvii)
+==========================
+
+- **Printed page / header**: Recto page numbered ``xvii`` (top right), centered italic running header ``INTRODUCTION.``, and gathering signature ``d`` at the foot. Concluding page of the Introduction.
+- **Layout & colour register**: Monochrome black letterpress. Completes the lettered demonstration of Book I, Prop. 5 (closing with italic ``Therefore in an isosceles triangle,`` roman ``&c.``, and right-aligned ``Q. E. D.``), followed by three closing pedagogical paragraphs (recommending dyed chalks and coloured pencils, advocating mathematical education for ladies, and concluding with Byrne’s celebrated remark on teaching people *"how to think, and not what to think"*).
+- **Typography & quirks**:
+  - Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``object``, ``selected``, ``instruction``, ``attractive``).
+  - Nineteenth-century spellings and punctuation preserved diplomatically: ``developement``, ``any thing`` (two words), missing stop/semicolon in ``are equal if those equals be taken``, and italics on ``the million`` and ``might``.

@@ -1,0 +1,16 @@
+Folio 0279 (p. 245)
+===================
+
+.. rubric:: BOOK VI. PROP. XX. THEOR.
+
+the duplicate ratio of :byrne-line:`black solid` to :byrne-line:`black solid` .
+
+| :byrne-op:`therefore` :byrne-tri:`yellow filled` : :byrne-tri:`yellow filled` :byrne-op:`prop` :byrne-tri:`red filled` : :byrne-tri:`red filled`
+|     :byrne-op:`prop` :byrne-tri:`blue filled` : :byrne-tri:`blue filled` ;
+
+and as one of the antecedents is to one of the consequents, so is the sum of all the antecedents to the sum of all the consequents ; that is to say, the similar triangles have to one another the same ratio as the polygons (B. 5. pr. 12).
+
+| But :byrne-tri:`yellow filled` is to :byrne-tri:`yellow filled` in the duplicate ratio of :byrne-line:`blue solid` to :byrne-line:`red solid` ;
+| :byrne-op:`therefore` :byrne-tri:`blue filled` :byrne-tri:`red filled` :byrne-tri:`yellow filled` is to :byrne-tri:`blue filled` :byrne-tri:`red filled` :byrne-tri:`yellow filled` in the duplicate ratio of :byrne-line:`blue solid` to :byrne-line:`red solid` .
+
+Q. E. D

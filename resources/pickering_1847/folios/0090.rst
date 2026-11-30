@@ -1,0 +1,18 @@
+Folio 0090 (p. 56)
+==================
+
+.. rubric:: 56 — BOOK II. PROP. IV. THEOR.
+
+*IF a straight line be divided into any two parts* :byrne-line:`blue solid` :byrne-line:`red solid` , *the square of the whole line is equal to the squares of the parts, together with twice the rectangle contained by the parts.*
+
+| :byrne-line:`blue solid` :byrne-line:`red solid squared` = :byrne-line:`blue solid squared` + :byrne-line:`red solid squared` +
+| twice :byrne-line:`blue solid` · :byrne-line:`red solid` .
+
+| Describe :byrne-sq:`black outline` (pr. 46, B. I.)
+| draw :byrne-line:`black solid-dotted` (post. 1.),
+| and { :byrne-line:`blue solid` :byrne-line:`black dotted` :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`red solid` } (pr. 31, B. I.)
+|     { :byrne-line:`red dotted` :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`red solid` :byrne-line:`blue solid` }
+
+| :byrne-angle:`blue` = :byrne-angle:`yellow` (pr. 5, B. I.),
+| :byrne-angle:`blue` = :byrne-angle:`red` (pr. 29, B. I.)
+| :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`red`

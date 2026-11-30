@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition VI.12 — Fourth Proportional to Three Straight Lines
 :folio: 0264
+:folios: 0264
 :page: 230
 
 .. _byrne-vi-12:
-
-.. folio:: 0264
-   :page: 230
 
 Proposition VI.12 — Fourth Proportional to Three Straight Lines
 ===============================================================
@@ -18,6 +16,36 @@ Proposition VI.12 — Fourth Proportional to Three Straight Lines
 .. rubric:: Book VI, Proposition XII. Problem (*Pickering p. 230*)
 
 TO find a fourth proportional to three given lines {:byrne-line:`blue dotted`, :byrne-line:`red dotted`, :byrne-line:`yellow dotted`}.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   .. note::
+
+      Main diagram (upper left): Triangle with left slanted side composed of :byrne-line:`blue solid` (lower) and :byrne-line:`red solid` (upper), horizontal base composed of :byrne-line:`yellow solid` (left) and thick :byrne-line:`black solid` (right, the fourth proportional), inner parallel join thin :byrne-line:`black solid`, and outer parallel side :byrne-line:`black dashed`.
+
+   TO *find a fourth proportional to three given lines* { :byrne-line:`blue dashed` , :byrne-line:`red dashed` , :byrne-line:`yellow dashed` }.
+
+   | Draw :byrne-line:`blue solid` :byrne-line:`red solid`
+   | and :byrne-line:`yellow solid` :byrne-line:`black solid` making any angle;
+   | take :byrne-line:`blue solid` = :byrne-line:`blue dashed` ,
+   | and :byrne-line:`red solid` = :byrne-line:`red dashed` ,
+   | also :byrne-line:`yellow solid` = :byrne-line:`yellow dashed` ,
+   | draw :byrne-line:`black solid` ,
+   | and :byrne-line:`black dashed` :byrne-op:`parallel` :byrne-line:`black solid` ;
+   | (B. 1. pr. 31);
+   | :byrne-line:`black solid` is the fourth proportional.
+
+   | On account of the parallels,
+   | :byrne-line:`blue solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black solid`
+   | (B. 6. pr. 2);
+   | but { :byrne-line:`blue dashed` , :byrne-line:`red dashed` , :byrne-line:`yellow dashed` } = { :byrne-line:`blue solid` , :byrne-line:`red solid` , :byrne-line:`yellow solid` } (const.);
+   | :byrne-op:`therefore` :byrne-line:`blue dashed` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`yellow dashed` : :byrne-line:`black solid` .
+   | (B. 5. pr. 7).
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +61,5 @@ See :ref:`Commentary on Proposition VI.12 <byrne-vi-12-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

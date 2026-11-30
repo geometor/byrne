@@ -1,0 +1,14 @@
+Folio 0071 Notes (p. 37)
+========================
+
+- **Printed Page & Header**: Page ``37`` (recto); running header ``BOOK I. PROP. XXXVI. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **P** (followed by upright capitals ``ARALLELO- / GRAMS``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Iconic upper-right composition of two parallelograms on equal bases between the same parallels: a left-leaning **red** filled parallelogram on a **black solid** base and a slightly right-leaning **yellow** filled parallelogram on a **blue solid** base capped by a **red solid** top edge. Connecting the black base to the red top edge is an oblique bridging parallelogram bounded by a **yellow solid** upper-left diagonal and a **black dotted** lower-right diagonal, whose central region between the red and yellow figures is filled solid **blue** (creating a bold three-color **red / blue / yellow** oblique parallelogram).
+- **Inline Symbol Conventions**:
+  - The two given parallelograms appear as slanted filled **red** and **yellow** quadrilateral blocks (``:byrne-rect:`red filled``` and ``:byrne-rect:`yellow filled```); in lines 6–7, thin diagonal white cuts echo the diagonals crossing them in the main figure.
+  - The bridging parallelogram in lines 5–6 is printed as an intricate three-color miniature silhouette (**red** bottom-left triangle + **blue** center + **yellow** top-right triangle), transcribed cleanly as ``:byrne-rect:`blue filled``` to keep 1-to-1 figure correspondence.
+  - The broken black diagonal appears finely dotted in the main diagram and slightly more dash-dotted inline (lines 1 and 4; encoded as ``black dotted``).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``baſes`` and ``ſame`` (modernized to ``s``).
+  - Note the hybrid citation syntax ``by (pr. 34, and hyp.);`` with a comma instead of a period after ``34``.
+  - Registration is strikingly bold and crisp, with clean three-color junctions inside the inline bridging parallelogram silhouettes and two light brown foxing spots in the right margin.

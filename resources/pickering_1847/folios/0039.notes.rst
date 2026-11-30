@@ -1,0 +1,12 @@
+Folio 0039 Notes (p. 5)
+=======================
+
+- **Printed page / header**: Recto page numbered ``5`` (top right), centered italic running header ``BOOK I. PROP. V. THEOR.``.
+- **Drop-cap & enunciation**: Three-line square black-ground floral woodcut drop-cap ``I`` (same block as p. 4) followed by roman ``N`` and italic enunciation containing an inline three-colour isosceles triangle (two solid **red** sides on a solid **black** base).
+- **Main diagram (upper right — Book I, Prop. 5, *Pons Asinorum*)**:
+  - Same four-colour woodblock construction as the specimen on p. xv, now printed completely **without letters**: two equal **red** lateral sides on a horizontal **black** base, **yellow** equal extensions below the base, crossing **blue** diagonals, **black** apex angle wedge, **blue** internal base angle wedges above the black base, **yellow** sub-angle wedges directly beneath the black base, and **red** lower angle wedges at the ends of the crossing diagonals.
+- **Inline coloured symbols**:
+  - Inline isosceles triangle (``red/red/black``); two mirror-image compound-leg triangles (bi-coloured red+yellow outer leg, red inner leg, blue base, embedded black apex angle; encoded via ``:byrne-tri:`yellow/red/blue``` and ``:byrne-tri:`red/yellow/blue```); two inverted lower triangles (top black base, yellow outer leg, blue diagonal; encoded via ``:byrne-tri:`yellow/blue/black``` and ``:byrne-tri:`blue/yellow/black```).
+  - Compound collinear lines rendered as abutting **red** + **yellow** bars.
+  - Composite split angle wedges: **blue** + **yellow** (internal+sub-base angles) and **yellow** + unfilled **black-outlined** sector (external base angles, encoded as ``:byrne-angle:`yellow+black```).
+- **Typography & quirks**: Archival long ``ſ`` in ``iſoſceles``, ``ſides``, ``baſe``, ``alſo``, ``poſt.``, ``conſt.`` (modernized to ``s`` in body text). Note absence of a period after the final ``(ax. 3.)`` and minor foxing smudges along the lower margin.

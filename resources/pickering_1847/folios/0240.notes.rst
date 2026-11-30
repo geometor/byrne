@@ -1,0 +1,15 @@
+Folio 0240 Notes (p. 206)
+=========================
+
+- **Printed Page & Running Header**: Page ``206`` (``Leaf 0240 - 34 = 206``), header ``BOOK V. PROP. H. THEOR.`` (opening verso page of Simson's Book V, Proposition H).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink opening *IF a ratio which is compounded...* (same Chiswick Press woodblock ``I`` as pp. 195, 198, 199, 205).
+- **Layout & Color Register**: Below the italicized enunciation sits a centered black-ruled rectangular table grouping two alphabetic sequences by color, carried consistently through the two prose paragraphs beneath it:
+
+  - ``A B C D E F G H`` in **red** Roman capitals (first series of ratios).
+  - ``P Q R S T X`` in **blue** Roman capitals (second series of ratios; omits ``U, V, W``).
+  - All colons, punctuation, and prose are in black (no yellow ink is used on this page).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*several*, *same*, *first*, *last*, *shall*, *these*, *also*). Crisp red and blue registration against black Caslon text, with a prominent swash tail on the blue Caslon capital ``Q``. A warm-brown foxing blotch appears in the mid-left margin opposite ``also, let A : H``, with a fainter spot near the bottom edge.
+- **Pickering 1847 Errata**:
+
+  - On line 2 of the first paragraph below the box (``be the first ratios, and P : Q, Q : R, ...``), the first ``P`` in ``P : Q`` is printed in **black** ink instead of **blue** (color-forme mis-assignment; ``P`` is correctly printed in blue everywhere else on the page).

@@ -1,0 +1,15 @@
+Folio 0233 Notes (p. 199)
+=========================
+
+- **Printed Page & Running Header**: Page ``199`` (``Leaf 0233 - 34 = 199``), header ``BOOK V. PROP. XXV. THEOR.`` (complete single-page proof of Book V, Proposition 25).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink opening *IF four magnitudes of the same kind...* (same Chiswick Press woodblock ``I`` as pp. 195 and 198).
+- **Layout & Color Register**: Centered symbolic proof lines representing the four magnitudes directly as additive composites without auxiliary construction lines, using 4 Book V magnitude tokens matching the first four tokens of p. 198:
+
+  - :byrne-mag:`red shield` — solid red downward-pointing shield (excess of 1st magnitude over 3rd).
+  - :byrne-mag:`black shield` — hollow black-outlined downward-pointing shield (3rd magnitude; printed in outline).
+  - :byrne-mag:`blue square` — solid blue square (excess of 2nd magnitude over 4th).
+  - :byrne-mag:`yellow diamond` — solid yellow vertical lozenge/diamond (4th and least magnitude).
+  - Operators: ``+``, ``:``, ``::`` (:byrne-op:`prop`), ``∴`` (:byrne-op:`therefore`), and ``⊏`` (:byrne-op:`gt`).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*same*, *greatest*, *least*, *say*, *consequently*, *because*, *these*). Registration of red, blue, and yellow tokens against the black Caslon letterpress is sharp and evenly baseline-aligned. Minor stray ink specks appear near ``pr. A`` and a tiny red dot below ``If`` at the bottom left. Note that Byrne writes the RHS sum as :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` + :byrne-mag:`black shield` in the thesis statement and as :byrne-mag:`blue square` + :byrne-mag:`black shield` + :byrne-mag:`yellow diamond` in the concluding inequality.
+- **Pickering 1847 Errata**: None observed on p. 199.

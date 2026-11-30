@@ -1,0 +1,21 @@
+Folio 0273 (p. 239)
+===================
+
+.. rubric:: BOOK VI. PROP. XVIII. THEOR.
+
+ON *a given straight line* ( :byrne-line:`black solid` ) *to construct a rectilinear figure similar to a given one* ( :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled` ) *and similarly placed.*
+
+Resolve the given figure into triangles by drawing the lines :byrne-line:`red dashed` and :byrne-line:`yellow dotted` .
+
+| At the extremities of :byrne-line:`black solid` make
+| :byrne-angle:`blue` = :byrne-angle:`blue outline` and :byrne-angle:`red` = :byrne-angle:`red outline` :
+| again at the extremities of :byrne-line:`red solid` make :byrne-angle:`black+red` = :byrne-angle:`red+black`
+| and :byrne-angle:`black` = :byrne-angle:`black outline` : in like manner make
+| :byrne-angle:`yellow` = :byrne-angle:`yellow outline` and :byrne-angle:`yellow+red` = :byrne-angle:`red+yellow` .
+
+Then :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled` is similar to :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled` .
+
+It is evident from the construction and (B. 1. pr. 32) that the figures are equiangular ; and since the triangles :byrne-tri:`yellow filled` and :byrne-tri:`yellow filled` are equiangular ; then by (B. 6. pr. 4),
+
+| :byrne-line:`black solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`black dotted` : :byrne-line:`black solid`
+| and :byrne-line:`blue solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`red dashed` .

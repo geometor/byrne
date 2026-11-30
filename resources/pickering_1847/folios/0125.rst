@@ -1,0 +1,22 @@
+Folio 0125 (p. 91)
+==================
+
+.. rubric:: BOOK III. PROP. XIII. THEOR.
+
+*Fig.* 2. But if the points of contact be the extremities of the right line joining the centres, this straight line must be bisected in two different points for the two centres; because it is the diameter of both circles, which is absurd.
+
+*Fig.* 3. Next, if it be possible, let :byrne-circle:`yellow solid` and :byrne-circle:`blue solid` touch externally in two points; draw :byrne-line:`red solid-dotted` joining the centres of the circles, and passing through one of the points of contact, and draw :byrne-line:`blue solid` and :byrne-line:`black solid` .
+
+:byrne-line:`blue solid` = :byrne-line:`red solid` (B. 1. def. 15.);
+
+and :byrne-line:`red dotted` = :byrne-line:`black solid` (B. 1. def. 15.):
+
+:byrne-op:`therefore` :byrne-line:`black solid` + :byrne-line:`blue solid` = :byrne-line:`red solid-dotted` ; but
+
+:byrne-line:`black solid` + :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red solid-dotted` (B. 1. pr. 20.),
+
+which is absurd.
+
+There is therefore no case in which two circles can touch one another in two points.
+
+Q E. D.

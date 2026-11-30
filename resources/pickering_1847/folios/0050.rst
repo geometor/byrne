@@ -1,0 +1,20 @@
+Folio 0050 (p. 16)
+==================
+
+.. rubric:: BOOK I. PROP. XVI. THEOR.
+
+If a side of a triangle ( :byrne-tri:`yellow/blue/black` ) is produced, the external angle ( :byrne-angle:`black` :byrne-angle:`black outline` ) is greater than either of the internal remote angles ( :byrne-angle:`black` or :byrne-angle:`blue` ).
+
+| Make :byrne-line:`blue solid` = :byrne-line:`blue dotted` (pr. 10.).
+| Draw :byrne-line:`red solid` and produce it until
+| :byrne-line:`red dotted` = :byrne-line:`red solid` ; draw :byrne-line:`yellow solid` .
+| In :byrne-tri:`yellow/blue/red` and :byrne-tri:`red/yellow/blue` ; :byrne-line:`blue solid` = :byrne-line:`blue dotted`
+| :byrne-angle:`yellow` = :byrne-angle:`yellow` and :byrne-line:`red solid` = :byrne-line:`red dotted`
+| (const. pr. 15.), :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`black` (pr. 4.),
+| :byrne-op:`therefore` :byrne-angle:`black` :byrne-angle:`black outline` :byrne-op:`gt` :byrne-angle:`black` .
+
+| In like manner it can be shown, that if :byrne-line:`black solid-dotted`
+| be produced, :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`blue` , and therefore
+| :byrne-angle:`black` :byrne-angle:`black outline` which is = :byrne-angle:`red` is :byrne-op:`gt` :byrne-angle:`blue` .
+
+Q. E. D.

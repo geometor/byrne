@@ -1,0 +1,15 @@
+Folio 0036 (p. 2)
+=================
+
+.. rubric:: BOOK I. PROP. II. PROB.
+
+FROM *a given point* ( :byrne-line:`red solid` :byrne-line:`blue solid` ), *to draw a straight line equal to a given finite straight line* ( :byrne-line:`black solid` ).
+
+Draw :byrne-line:`black dotted` (post. 1.), describe :byrne-tri:`red/red/black` (pr. 1.), produce :byrne-line:`red solid` (post. 2.), describe :byrne-circle:`blue solid` (post. 3.), and :byrne-circle:`red solid` (post. 3.); produce :byrne-line:`red solid` (post. 2.), then :byrne-line:`blue solid` is the line required.
+
+| For :byrne-line:`yellow solid` :byrne-line:`red solid` = :byrne-line:`red solid` :byrne-line:`blue solid` (def. 15.),
+| and :byrne-line:`red solid` = :byrne-line:`red solid` (const.), :byrne-op:`therefore` :byrne-line:`yellow solid` = :byrne-line:`blue solid`
+| (ax. 3.), but (def. 15.) :byrne-line:`black solid` = :byrne-line:`yellow solid` = :byrne-line:`blue solid` ;
+| :byrne-op:`therefore` :byrne-line:`blue solid` drawn from the given point ( :byrne-line:`red solid` :byrne-line:`blue solid` ),
+| is equal the given line :byrne-line:`black solid` .
+| Q. E. D.

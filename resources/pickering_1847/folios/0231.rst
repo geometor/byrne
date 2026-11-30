@@ -1,0 +1,14 @@
+Folio 0231 (p. 197)
+===================
+
+.. rubric:: BOOK V. PROP. XXIII. THEOR.
+
+| and :byrne-mag:`red circle` , :byrne-rect:`black filled` , :byrne-tri:`black filled` , other three,
+| which, taken two and two in a cross order, have
+| the same ratio,
+| therefore, by the first case, :byrne-mag:`yellow shield` : :byrne-mag:`red square` :byrne-op:`prop` :byrne-mag:`red circle` : :byrne-tri:`black filled` ,
+| but :byrne-mag:`red square` : :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`blue pentagon` : :byrne-mag:`red circle` ,
+| therefore again, by the first case, :byrne-mag:`yellow shield` : :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`blue pentagon` : :byrne-tri:`black filled` ;
+| and so on, whatever be the number of such magnitudes.
+
+:byrne-op:`therefore` If there be any number, &c.

@@ -1,0 +1,27 @@
+Folio 0227 (p. 193)
+===================
+
+.. rubric:: BOOK V. PROP. XXII. THEOR.
+
+*If there be any number of magnitudes, and as many others, which, taken two and two in order, have the same ratio; the first shall have to the last of the first magnitudes the same ratio which the first of the others has to the last of the same.*
+
+N.B.— *This is usually cited by the words “ex æquali,” or “ex æquo.”*
+
+| First, let there be magnitudes :byrne-mag:`red shield`, :byrne-mag:`blue diamond`, :byrne-mag:`yellow square`,
+| and as many others :byrne-mag:`red diamond`, :byrne-mag:`blue pentagon`, :byrne-mag:`yellow circle`,
+| such that
+| :byrne-mag:`red shield` : :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue pentagon`,
+| and :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`blue pentagon` : :byrne-mag:`yellow circle`;
+| then shall :byrne-mag:`red shield` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`yellow circle`.
+
+Let these magnitudes, as well as any equimultiples whatever of the antecedents and consequents of the ratios, stand as follows:—
+
+| :byrne-mag:`red shield`, :byrne-mag:`blue diamond`, :byrne-mag:`yellow square`, :byrne-mag:`red diamond`, :byrne-mag:`blue pentagon`, :byrne-mag:`yellow circle`,
+| and
+| :math:`M` :byrne-mag:`red shield`, :math:`m` :byrne-mag:`blue diamond`, :math:`N` :byrne-mag:`yellow square`, :math:`M` :byrne-mag:`red diamond`, :math:`m` :byrne-mag:`blue pentagon`, :math:`N` :byrne-mag:`yellow circle`,
+| because :byrne-mag:`red shield` : :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue pentagon`;
+| :byrne-op:`therefore` :math:`M` :byrne-mag:`red shield` : :math:`m` :byrne-mag:`blue diamond` :byrne-op:`prop` :math:`M` :byrne-mag:`red diamond` : :math:`m` :byrne-mag:`blue pentagon` (B. 5. p. 4).
+
+| For the same reason
+| :math:`m` :byrne-mag:`blue diamond` : :math:`N` :byrne-mag:`yellow square` :byrne-op:`prop` :math:`m` :byrne-mag:`blue pentagon` : :math:`N` :byrne-mag:`yellow circle`;
+| and because there are three magnitudes,

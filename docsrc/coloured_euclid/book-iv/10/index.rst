@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition IV.10 — Isosceles Golden Triangle
 :folio: 0169
+:folios: 0169, 0170
 :page: 135
 :featured_image: /_static/figures/iv10.svg
 
 .. _byrne-iv-10:
-
-.. folio:: 0169
-   :page: 135
 
 Proposition IV.10 — Isosceles Golden Triangle
 =============================================
@@ -32,9 +30,6 @@ Proposition IV.10 — Isosceles Golden Triangle
 
    **Construction.** Take any straight line (:byrne-line:`black solid <iv10:/ A C />` + :byrne-line:`black dotted <iv10:/ C B />`) and divide it so that whole :byrne-op:`rect-by` :byrne-line:`black dotted <iv10:/ C B />` = :byrne-line:`black solid squared <iv10:/ A C />` (:just:`II.11`). With the whole line as radius describe :byrne-circle:`red <iv10:( A B )>`, place chord :byrne-line:`blue solid <iv10:/ B D />` = :byrne-line:`black solid <iv10:/ A C />` in it (:just:`IV.1`), draw second leg :byrne-line:`yellow solid <iv10:/ A D />`, join :byrne-line:`red solid <iv10:/ C D />`, and circumscribe :byrne-circle:`blue <iv10:( P A )>` about triangle :math:`ACD` (:just:`IV.5`).
 
-.. folio:: 0170
-   :page: 136
-
 .. container:: byrne-eq-block
 
    **Demonstration (:just:`III.37`, :just:`III.32`, :just:`I.32`, :just:`I.6`, :just:`I.5`).**
@@ -54,4 +49,5 @@ See :ref:`Commentary on Proposition IV.10 <byrne-iv-10-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

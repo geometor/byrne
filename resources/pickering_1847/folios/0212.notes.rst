@@ -1,0 +1,14 @@
+Folio 0212 Notes (p. 178)
+=========================
+
+- **Printed page / header**: Printed page ``178`` (verso, Leaf 212; ``212 - 34 = 178``). Running header: ``BOOK V. PROP. XIV. THEOR.`` (italic capitals). Complete proposition on a single page.
+- **Book V magnitude symbol legend**:
+  - :byrne-mag:`red shield` — first magnitude (solid red pointed heraldic shield).
+  - :byrne-mag:`black shield` — second magnitude (black-outlined U-shaped shield with unshaded white interior).
+  - :byrne-mag:`yellow square` — third magnitude (solid yellow square).
+  - :byrne-mag:`blue diamond` — fourth magnitude (solid blue vertical lozenge/diamond).
+- **Operators**: Opens with ``::`` (``byrne-op`` ``prop``) in the hypothesis line, then uses heavy black ``=`` for all subsequent ratio equalities; Oughtred/Barrow ``⊏`` (``gt``) and ``⊐`` (``lt``).
+- **Initial & typography**: Opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by ``F`` and italic enunciation with long ``ſ`` (``firſt``, ``ſame``, ``ſecond``, ``ſhall``, ``leſs``). Long ``ſ`` appears throughout body text (``firſt``, ``ſuppoſe``, ``hypotheſis``, ``becauſe``, ``caſe``, ``ſame``), modernized to ``s`` in ``0212.rst``. Clean four-colour register.
+- **Pickering 1847 quirks / errata**:
+  - Inconsistent parenthetical citation punctuation across the same page: ``(B. 5. pr. 8)``, ``(B. 5. pr. 13)``, ``(B. 5. pr. 10.)`` (extra period after ``10``), ``(B. 5. pr. 7)``, ``(B. 5. pr. 11)``, and ``(B. 5, pr. 9).`` (comma instead of period after ``5``).
+  - Switches freely between ``::`` (line 1) and ``=`` (lines 4, 8, 9, 10, 13) for equality of ratios.

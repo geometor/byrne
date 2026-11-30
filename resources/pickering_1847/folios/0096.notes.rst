@@ -1,0 +1,36 @@
+Folio 0096 Notes (p. 62)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``62`` (top left, verso).
+- **Running Header**: ``BOOK II.   PROP. VIII.   THEOR.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``ſquare``, ``ſum``, ``Conſtruct``; ``ct`` ligature in ``rectangle``, ``Conſtruct`` (modernized to ``s`` in ``0096.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` set to the right of the diagram, opening ``IF a straight line...``.
+- **Main Diagram** (upper left): Large unshaded (wireframe) square partitioned into a 3×3 grid with a solid black diagonal from bottom-left to top-right:
+  - Left and top outer sides: solid black.
+  - Bottom outer base (left to right): solid blue + solid red + solid yellow.
+  - Right outer side (bottom to top): solid blue + solid yellow + solid red.
+  - Interior vertical lines: left divider blue solid (lower) + blue dotted (upper); right divider blue solid (lower) + black dotted (upper).
+  - Interior horizontal lines: upper divider black dotted (left) + red solid (right); lower divider red dotted (left) + red solid (right).
+- **Inline Glyphs**:
+  - Miniature black-outlined 3×3 grid square in ``Construct`` with tricolor base (blue + red + yellow).
+  - Nested parallel brace distinguishing vertical parallels (``blue solid + blue dotted`` and ``blue solid + black dotted`` parallel to ``blue + yellow + red``) from horizontal parallels (``black dotted + red solid`` and ``red dotted + red solid`` parallel to ``blue + red + yellow``).
+  - Tricolor and bicolor solid and squared lines, with explicit raised dot ``·`` after numerical coefficients (``4 ·`` and ``2 ·``).
+
+Registration & Print Notes
+--------------------------
+
+- Sharp registration across all four wire-frame colors (black, blue, red, yellow); slight upward kink where the red dotted horizontal line meets the diagonal.
+- Faint show-through of recto p. 61's large red/yellow/black blocks visible in the lower right quadrant.
+- **Proof structure note**: Although Byrne constructs Euclid's full 3×3 parallel grid diagram, his demonstration omits the traditional Euclidean area-decomposition of the gnomon and instead deduces II.8 directly from ``(pr. 4, B. II.)`` and ``(pr. 7, B. II.)`` (making the drawn interior parallels visually illustrative rather than explicitly referenced in the final two algebraic lines).
+
+Pickering 1847 Errata
+---------------------
+
+- **Missing punctuation**: ``Produce [blue][red] and make [yellow] = [red]`` omits a semicolon or period at line end; the displayed equation below the enunciation ends with a comma rather than a period.

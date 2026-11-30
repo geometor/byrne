@@ -1,0 +1,13 @@
+Folio 0126 Notes (p. 92)
+========================
+
+- **Printed Page & Running Header**: Page `92` (Leaf 126; `126 - 34 = 92`, verso). Running header: `BOOK III. PROP. XIV. THEOR.` Begins Book III, Proposition XIV (demonstration and converse conclude on Folio 0127, p. 93).
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **E** opening *EQUAL straight lines...*.
+- **Diagram & Color Register**:
+  - Upper-left primary diagram: **blue solid** circle containing two equal chords—left slanted chord (**yellow solid** upper half, **yellow dotted** lower half) and right vertical chord (**red solid** upper half, **red dotted** lower half).
+  - Perpendiculars from the centre to the chord midpoints: **blue dotted** to the yellow chord (with a **black outline** quarter-circle arc marking the upper right angle) and **black dotted** to the red chord (with a **yellow filled** sector marking the upper right angle).
+  - Radii from the centre to the upper endpoints of the two chords: **blue solid** (left) and **black solid** (right).
+  - In the enunciation, the parenthetical pair of chords is stacked vertically (`yellow solid-dotted` over `red solid-dotted`) within tall parentheses.
+  - Inline squares of segments use superscript `2` (``squared`` modifier on ``:byrne-line:``), introducing Byrne's Pythagorean shorthand notation in Book III.
+- **Typography & Citations**: Long `ſ` modernized to `s` (*ſtraight*, *inſcribed*, *diſtant*, *alſo*, *ſince*, *ſame*, *reaſon*). Note stylistic shift between `half` in line 1 and stacked fraction `½` in line 2 of the proof. In the construction, `to` is omitted before the second perpendicular (`⊥ [yellow solid-dotted]`). Citations: `(B. 3. pr. 3.)` (twice), `(hyp.)`, `(B. 1. def. 15.)`, `(B. 1. pr. 47.)`.
+- **Registration & Print Quality**: Excellent four-color registration; minor compositor variation between dashed and dotted inline rules for the blue/black dotted perpendiculars of the diagram. No mathematical errata.

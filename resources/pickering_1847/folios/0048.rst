@@ -1,0 +1,19 @@
+Folio 0048 (p. 14)
+==================
+
+.. rubric:: BOOK I. PROP. XIV. THEOR.
+
+If two straight lines ( :byrne-line:`blue solid` and :byrne-line:`black solid` ), meeting a third straight line ( :byrne-line:`red solid` ), at the same point, and at opposite sides of it, make with it adjacent angles ( :byrne-angle:`yellow` and :byrne-angle:`blue` ) equal to two right angles; these straight lines lie in one continuous straight line.
+
+| For, if possible let :byrne-line:`yellow solid` , and not :byrne-line:`black solid` ,
+| be the continuation of :byrne-line:`blue solid` ,
+| then :byrne-angle:`yellow` + :byrne-angle:`blue+red` = :byrne-op:`two-right-angles`
+| but by the hypothesis :byrne-angle:`yellow` + :byrne-angle:`blue` = :byrne-op:`two-right-angles`
+| :byrne-op:`therefore` :byrne-angle:`blue+red` = :byrne-angle:`blue` , (ax. 3.); which is absurd (ax. 9.).
+
+| :byrne-op:`therefore` :byrne-line:`yellow solid` , is not the continuation of :byrne-line:`blue solid` , and
+| the like may be demonstrated of any other straight line
+| except :byrne-line:`black solid` , :byrne-op:`therefore` :byrne-line:`black solid` is the continuation
+| of :byrne-line:`blue solid` .
+
+Q. E. D.

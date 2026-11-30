@@ -1,0 +1,24 @@
+Folio 0075 (p. 41)
+==================
+
+.. rubric:: BOOK I. PROP. XL. THEOR.
+
+Equal triangles ( :byrne-tri:`yellow filled` and :byrne-tri:`red filled` ) on equal bases, and on the same side, are between the same parallels.
+
+| If :byrne-line:`blue solid` which joins the vertices of triangles
+| be not :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` ,
+| draw :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` (pr. 31.),
+| meeting :byrne-line:`black dotted` .
+
+Draw :byrne-line:`yellow solid` .
+
+| Because :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` (const.)
+| :byrne-tri:`yellow filled` = :byrne-tri:`blue filled` but :byrne-tri:`yellow filled` = :byrne-tri:`red filled`
+| :byrne-op:`therefore` :byrne-tri:`red filled` = :byrne-tri:`blue filled` , a part equal to the whole,
+| which is absurd.
+
+| :byrne-op:`therefore` :byrne-line:`red solid` ∦ :byrne-line:`black solid` : and in the same manner it
+| can be demonstrated, that no other line except
+| :byrne-line:`blue solid` is :byrne-op:`parallel` :byrne-line:`black solid` : :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`black solid` .
+
+Q. E. D.

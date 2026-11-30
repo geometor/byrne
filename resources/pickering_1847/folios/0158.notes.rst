@@ -1,0 +1,11 @@
+Folio 0158 Notes (p. 124)
+=========================
+
+- **Printed Page / Header**: Page ``124`` top left; running header *BOOK IV. DEFINITIONS.* centered in italic capitals.
+- **Content**: Book IV, Definitions V–VII (circle inscribed in a rectilinear figure, circle circumscribed about a rectilinear figure, straight line inscribed in a circle), followed by Byrne's editorial remark on the scope of Book IV and a definition of a regular polygon.
+- **Visual Layout & Color Register**:
+  - **Def. V diagram** (left of text): Solid blue regular hexagon with an unstroked white inscribed circle tangent to all six sides (forming six blue corner spandrels).
+  - **Def. VI diagram** (left of text): Black-outlined outer triangle circumscribing a black-outlined circle, inside which a solid blue triangle is inscribed with its vertices at the points of tangency. Below the right-hand text sits a matching inline solid blue triangle glyph followed by ``is circumscribed.``
+  - **Def. VII diagram** (left of text): Blue-outlined circle containing a solid black straight chord spanning the upper-right arc.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``ſaid``, ``inſcribed``, ``ſide``, ``circumſcribed``, ``paſſes``, ``ſolution``, ``inſcription``, ``circumſcription``, ``whoſe``, ``ſides``). Noticeable show-through of the red square from p. 123 (verso) at bottom left. Crisp blue and black ink impressions with clean registration.
+- **Errata / Editorial Notes**: In Def. VI, the inline caption reads ``[blue triangle] is circumscribed.`` (meaning circumscribed *by* the circle, i.e., inscribed in the circle, while the outer black triangle circumscribes the circle).

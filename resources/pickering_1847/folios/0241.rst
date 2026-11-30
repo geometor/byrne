@@ -1,0 +1,13 @@
+Folio 0241 (p. 207)
+===================
+
+.. rubric:: BOOK V. PROP. H. THEOR.
+
+| Because :math:`\frac{\mathrm{A} \times \mathrm{B} \times \mathrm{C} \times \mathrm{D} \times \mathrm{E} \times \mathrm{F} \times \mathrm{G}}{\mathrm{B} \times \mathrm{C} \times \mathrm{D} \times \mathrm{E} \times \mathrm{F} \times \mathrm{G} \times \mathrm{H}} = \frac{\mathrm{P} \times \mathrm{Q} \times \mathrm{R} \times \mathrm{S} \times \mathrm{T}}{\mathrm{Q} \times \mathrm{R} \times \mathrm{S} \times \mathrm{T} \times \mathrm{X}}` ,
+| or :math:`\frac{\mathrm{A} \times \mathrm{B} \times \mathrm{C} \times \mathrm{D}}{\mathrm{B} \times \mathrm{C} \times \mathrm{D} \times \mathrm{E}} \times \frac{\mathrm{E} \times \mathrm{F} \times \mathrm{G}}{\mathrm{F} \times \mathrm{G} \times \mathrm{H}} = \frac{\mathrm{P} \times \mathrm{Q}}{\mathrm{Q} \times \mathrm{R}} \times \frac{\mathrm{R} \times \mathrm{S} \times \mathrm{T}}{\mathrm{S} \times \mathrm{T} \times \mathrm{X}}` ,
+| and :math:`\frac{\mathrm{A} \times \mathrm{B} \times \mathrm{C} \times \mathrm{D}}{\mathrm{B} \times \mathrm{C} \times \mathrm{D} \times \mathrm{E}} = \frac{\mathrm{P} \times \mathrm{Q}}{\mathrm{Q} \times \mathrm{R}}` ,
+| :byrne-op:`therefore` :math:`\frac{\mathrm{E} \times \mathrm{F} \times \mathrm{G}}{\mathrm{F} \times \mathrm{G} \times \mathrm{H}} = \frac{\mathrm{R} \times \mathrm{S} \times \mathrm{T}}{\mathrm{S} \times \mathrm{T} \times \mathrm{X}}` ,
+| :byrne-op:`therefore` :math:`\frac{\mathrm{E}}{\mathrm{H}} = \frac{\mathrm{R}}{\mathrm{X}}` ,
+| :byrne-op:`therefore` E : H = R : X.
+
+:byrne-op:`therefore` If a ratio which, &c.

@@ -1,0 +1,35 @@
+Folio 0116 Notes (p. 82)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``82`` (top left, verso).
+- **Running Header**: ``BOOK III.   PROP. VIII.   THEOR.`` (italic capitals).
+- **Editorial Division Note**: Opens with Byrne's explicit note: *"The original text of this proposition is here divided into three parts."* Part ``I.`` begins here and continues on Folio 0117 (p. 83).
+- **Long-s Typography**: Long ``ſ`` in ``propoſition``, ``ſtraight``, ``thoſe``, ``greateſt``, ``paſſes``, ``ſince``, ``ſame`` (modernized to ``s`` in ``0116.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` set to the right of the diagram, opening ``IF from a point...``.
+- **Main Diagram** (left): Solid black outlined circle with an exterior vertex directly above it:
+  - Vertical secant through the centre to the bottom concave circumference: solid black (exterior point to centre) + dotted black (centre to bottom).
+  - Oblique secants from the exterior point to the lower-left concave circumference: solid red (nearer the centre line) and solid blue (more remote).
+  - Radii from the centre to the concave endpoints: blue dotted and red dotted.
+  - Angle wedges at the centre: yellow (between vertical black solid and blue dotted) and black (between blue dotted and red dotted).
+- **Inline Glyphs**:
+  - Three-line braced line group in the enunciation (``black solid-dotted``, ``red solid``, ``blue solid &c.``).
+  - Tall slender three-side outline triangles at bottom: left triangle (blue solid, black solid, blue dotted base) and right triangle (red solid, black solid, red dotted base).
+  - Solid, dotted, and solid-dotted bars in black, red, and blue; operators ``⊏`` and ``∴``.
+
+Registration & Print Notes
+--------------------------
+
+- Sharp registration on the converging apex where blue, red, and black secants meet above the circle, and cleanly aligned dots on the radii and inline triangles.
+- Minor ink dot in the far lower-left margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Elliptical subject before ``⊏``**: ``but ⊏ [red solid] (B. 1. pr. 20.)`` omits an explicit repetition of the left-hand sum ``[black solid] + [red dotted]`` immediately preceding the semicolon.

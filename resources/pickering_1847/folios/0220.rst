@@ -1,0 +1,23 @@
+Folio 0220 (p. 186)
+===================
+
+.. rubric:: BOOK V. PROP. XIX. THEOR.
+
+*If a whole magnitude be to a whole, as a magnitude taken from the first, is to a magnitude taken from the other; the remainder shall be to the remainder, as the whole to the whole.*
+
+| Let :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`red shield` : :byrne-mag:`blue square`,
+| then will :byrne-mag:`black shield` : :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond`,
+| For :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`red shield` :byrne-op:`prop` :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` : :byrne-mag:`blue square` (alter.),
+
+| :byrne-op:`therefore` :byrne-mag:`black shield` : :byrne-mag:`red shield` :byrne-op:`prop` :byrne-mag:`yellow diamond` : :byrne-mag:`blue square` (divid.),
+| again :byrne-mag:`black shield` : :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`red shield` : :byrne-mag:`blue square` (alter.),
+| but :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`red shield` : :byrne-mag:`blue square` hyp.);
+| therefore :byrne-mag:`black shield` : :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond`
+| (B. 5. pr. 11).
+
+:byrne-op:`therefore` If a whole magnitude be to a whole, &c.
+
+DEFINITION XVII.
+----------------
+
+THE term “convertendo,” by conversion, is made use of by geometricians, when there are four proportionals, and it is inferred, that the first is to its excess above the second, as the third is to its excess above the fourth. See the following proposition:—

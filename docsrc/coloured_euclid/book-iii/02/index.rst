@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition III.2 — Chord Lies Wholly Within the Circle
 :folio: 0109
+:folios: 0109
 :page: 75
 
 .. _byrne-iii-2:
-
-.. folio:: 0109
-   :page: 75
 
 Proposition III.2 — Chord Lies Wholly Within the Circle
 =======================================================
@@ -18,6 +16,28 @@ Proposition III.2 — Chord Lies Wholly Within the Circle
 .. rubric:: Book III, Proposition II. Theorem (*Pickering p. 75*)
 
 A straight line (:byrne-line:`red solid`) joining two points in the circumference of a circle :byrne-circle:`red`, lies wholly within the circle.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   A STRAIGHT *line* ( :byrne-line:`red solid` ) *joining two points in the circumference of a circle* :byrne-circle:`red solid` , *lies wholly within the circle.*
+
+   | Find the centre of :byrne-circle:`red solid` (B.3.pr.1.);
+   | from the centre draw :byrne-line:`black solid` to any point in :byrne-line:`red solid` ,
+   | meeting the circumference from the centre ;
+   | draw :byrne-line:`yellow solid` and :byrne-line:`blue solid` .
+
+   | Then :byrne-angle:`blue` = :byrne-angle:`black` (B. 1. pr. 5.)
+   | but :byrne-angle:`yellow` :byrne-op:`gt` :byrne-angle:`blue` or :byrne-op:`gt` :byrne-angle:`black` (B. 1. pr. 16.)
+   | :byrne-op:`therefore` :byrne-line:`yellow solid` :byrne-op:`gt` :byrne-line:`black solid` (B. 1. pr. 19.)
+   | but :byrne-line:`yellow solid` = :byrne-line:`black solid-dotted` ,
+   | :byrne-op:`therefore` :byrne-line:`black solid-dotted` :byrne-op:`gt` :byrne-line:`black solid` ;
+   | :byrne-op:`therefore` :byrne-line:`black solid` :byrne-op:`lt` :byrne-line:`black solid-dotted` ;
+   | :byrne-op:`therefore` every point in :byrne-line:`red solid` lies within the circle.
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +53,5 @@ See :ref:`Commentary on Proposition III.2 <byrne-iii-2-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,13 @@
+Folio 0074 Notes (p. 40)
+========================
+
+- **Printed Page & Header**: Page ``40`` (verso); running header ``BOOK I. PROP. XXXIX. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **E** (followed by upright capitals ``QUAL`` and upright roman ``triangles`` before the italic enunciation resumes at ``and``) in a double-ruled frame, placed upper right.
+- **Diagram & 4-Color Register**: Large upper-left multi-color triangle dissection on a horizontal **black solid** base. The left given triangle is filled solid **yellow**; the right given triangle combines the lower **yellow** overlap with a **black** filled upper-right triangle, its left side marked by a **black dotted** line produced upward to meet a hypothetical **red solid** parallel drawn from the left vertex. A horizontal **blue solid** line connects the two original vertices (enclosing a decorative **red** filled cavity triangle above the intersection), and a thin **yellow solid** outer right edge closes the extended triangle, adding a tall **blue** filled right wing.
+- **Inline Symbol Conventions**:
+  - Three distinct filled triangle silhouettes appear inline: the pure **yellow** left triangle (with a faint diagonal white dotted line across it in the proof; transcribed as ``:byrne-tri:`yellow filled```), the split **yellow+black** right triangle (``:byrne-tri:`black filled```), and the three-color **yellow+black+blue** extended triangle (``:byrne-tri:`blue filled```).
+  - Introduces Byrne's custom **not-parallel** operator (``∦``, printed as two vertical parallel bars crossed by a short horizontal stroke) in ``∴ [red] ∦ [black] ;``.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſame`` (four times), ``baſe``, ``ſide``, ``Becauſe``, ``conſt.``, ``abſurd``, and ``demonſtrated`` (modernized to ``s``).
+  - In ``it can be demonstrated``, the top arch of the ``n`` in ``can`` is lightly inked/broken.
+  - Registration is crisp across all four inks, with tiny white specks inside the black portion of the inline three-color triangle on the ``∴`` line and a soft brown foxing spot in the left margin.

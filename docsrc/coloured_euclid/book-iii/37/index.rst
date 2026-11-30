@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition III.37 — Converse of Tangent-Secant Power
 :folio: 0156
+:folios: 0156
 :page: 122
 
 .. _byrne-iii-37:
-
-.. folio:: 0156
-   :page: 122
 
 Proposition III.37 — Converse of Tangent-Secant Power
 =====================================================
@@ -18,6 +16,39 @@ Proposition III.37 — Converse of Tangent-Secant Power
 .. rubric:: Book III, Proposition XXXVII. Theorem (*Pickering p. 122*)
 
 If from a point outside of a circle two straight lines be drawn, the one (solid black + dotted black line) cutting the circle, the other :byrne-line:`red solid` meeting it, and if the rectangle contained by the whole cutting line (solid black + dotted black line) and its external segment :byrne-line:`black dotted` be equal to the square of the line meeting the circle, the latter :byrne-line:`red solid` is a tangent to the circle.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *If from a point outside of a circle two straight lines be drawn, the one* :byrne-line:`black solid-dotted` *cutting the circle, the other* :byrne-line:`red solid` *meeting it, and if the rectangle contained by the whole cutting line* :byrne-line:`black solid-dotted` *and its external segment* :byrne-line:`black dotted` *be equal to the square of the line meeting the circle, the latter* :byrne-line:`red solid` *is a tangent to the circle.*
+
+   Draw from the given point :byrne-line:`blue solid` , a tangent to the circle, and draw from the centre :byrne-line:`yellow solid` , :byrne-line:`red dotted` , and :byrne-line:`blue dashed` ,
+
+   :byrne-line:`blue solid squared` = :byrne-line:`black solid-dotted` :byrne-op:`rect-by` :byrne-line:`black dashed` (B. 3. pr. 36.)
+
+   but :byrne-line:`red solid squared` = :byrne-line:`black solid-dotted` :byrne-op:`rect-by` :byrne-line:`black dotted` (hyp.),
+
+   :byrne-op:`therefore` :byrne-line:`red solid squared` = :byrne-line:`blue solid squared` ,
+
+   and :byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`blue solid` ;
+
+   Then in :byrne-tri:`red/yellow/red` and :byrne-tri:`yellow/blue/blue`
+
+   :byrne-line:`red dotted` and :byrne-line:`red solid` = :byrne-line:`blue dashed` and :byrne-line:`blue solid` ,
+
+   and :byrne-line:`yellow solid` is common,
+
+   :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`red` (B. 1. pr. 8.);
+
+   but :byrne-angle:`red` = :byrne-op:`right-angle` a right angle (B. 3. pr. 18.),
+
+   :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-op:`right-angle` a right angle,
+
+   and :byrne-op:`therefore` :byrne-line:`red solid` is a tangent to the circle (B. 3. pr. 16.).
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +64,5 @@ See :ref:`Commentary on Proposition III.37 <byrne-iii-37-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

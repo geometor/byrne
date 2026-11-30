@@ -1,0 +1,22 @@
+Folio 0120 (p. 86)
+==================
+
+.. rubric:: 86 — BOOK III. PROP. X. THEOR.
+
+ONE *circle* :byrne-circle:`blue solid` *cannot intersect another* :byrne-circle:`red solid` *in more points than two.*
+
+| For, if it be possible, let it intersect in three points ;
+| from the centre of :byrne-circle:`blue solid` draw :byrne-line:`black solid` , :byrne-line:`yellow solid`
+| and :byrne-line:`blue solid` to the points of intersection ;
+| :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`yellow solid` = :byrne-line:`blue solid`
+| (B. 1. def. 15.),
+| but as the circles intersect, they have not the same
+| centre (B. 3. pr. 5.) :
+| :byrne-op:`therefore` the assumed point is not the centre of :byrne-circle:`red solid` , and
+| :byrne-op:`therefore` as :byrne-line:`black solid` , :byrne-line:`yellow solid` and :byrne-line:`blue solid` are drawn
+| from a point not the centre, they are not equal (B. 3.
+| prs. 7, 8) ; but it was shewn before that they were equal,
+| which is absurd ; the circles therefore do not intersect in
+| three points.
+
+Q. E. D.

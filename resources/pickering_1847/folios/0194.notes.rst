@@ -1,0 +1,14 @@
+Folio 0194 Notes (p. 160)
+=========================
+
+- **Printed page / header**: Printed page ``160`` (verso, Leaf 194; ``194 - 34 = 160``). Running header: ``BOOK V. PROP. C. THEOR.`` (italic capitals). First of two pages for Prop. C (continues on p. 161 / Folio 0195).
+- **Book V magnitude symbol legend**:
+  - :byrne-mag:`blue square` — first magnitude, printed in Pickering 1847 as a 2×2 quad-cluster of four solid blue squares to visually signify an equimultiple of the second magnitude.
+  - :byrne-mag:`black circle` — second magnitude, printed as a solid black circle (disk).
+  - :byrne-mag:`yellow diamond` — third magnitude, printed in Pickering 1847 as a 2×2 quad-cluster of four solid yellow vertical diamonds/lozenges to visually signify the same equimultiple of the fourth magnitude.
+  - :byrne-mag:`red pentagon` — fourth magnitude, printed as a solid red house-shaped upward-pointing pentagon (flat base, vertical sides, pitched triangular top).
+- **Equimultiple scalars**: Uppercase ``M`` is set in upright roman; lowercase ``m`` is set in italic.
+- **Initial & typography**: Opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by italic enunciation with long ``ſ`` (``firſt``, ``ſame``, ``ſecond``) and long ``ſ`` throughout body text (``firſt``, ``ſame``, ``ſecond``, ``becauſe``, ``hypotheſis``, ``propoſition``), modernized to ``s`` in ``0194.rst``. Crisp four-colour printing and tight registration on the 2×2 blue square and yellow diamond blocks.
+- **Pickering 1847 quirks / errata**:
+  - No trailing punctuation after the fourth magnitude on the display line ``Then [blue 2×2 squares] : [black circle] :: [yellow 2×2 diamonds] : [red pentagon]``.
+  - Slight vertical alignment variation among the individual blue squares and yellow diamonds in the 2×2 compound blocks (visible as slight hand-set kerning/baseline shifts between upper and lower pairs).

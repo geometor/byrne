@@ -1,0 +1,24 @@
+Folio 0188 (p. 154)
+===================
+
+.. rubric:: 154 — BOOK V. DEFINITION V.
+
+Then we infer that :byrne-mag:`red circle`, the first, has the same ratio to :byrne-mag:`yellow square`, the second, which :byrne-mag:`blue diamond`, the third, has to :byrne-mag:`black shield` the fourth : expressed in the succeeding demonstrations thus :
+
+:byrne-mag:`red circle` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`blue diamond` : :byrne-mag:`black shield`;
+
+or thus, :byrne-mag:`red circle` : :byrne-mag:`yellow square` = :byrne-mag:`blue diamond` : :byrne-mag:`black shield`;
+
+or thus, :byrne-mag:`red circle` / :byrne-mag:`yellow square` = :byrne-mag:`blue diamond` / :byrne-mag:`black shield` : and is read,
+
+"as :byrne-mag:`red circle` is to :byrne-mag:`yellow square`, so is :byrne-mag:`blue diamond` to :byrne-mag:`black shield`."
+
+And if :byrne-mag:`red circle` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`blue diamond` : :byrne-mag:`black shield` we shall infer if
+
+M :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` *m* :byrne-mag:`yellow square`, then will
+
+M :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` *m* :byrne-mag:`black shield`.
+
+That is, if the first be to the second, as the third is to the fourth ; then if M times the first be greater than, equal to, or less than *m* times the second, then shall M times the third be greater than, equal to, or less than *m* times the fourth, in which M and *m* are not to be considered particular multiples, but every pair of multiples whatever ; nor are such marks as :byrne-mag:`red circle`, :byrne-mag:`black shield`, :byrne-mag:`yellow square`, &c. to be considered any more than representatives of geometrical magnitudes.
+
+The student should thoroughly understand this definition before proceeding further.

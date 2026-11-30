@@ -1,0 +1,15 @@
+Folio 0201 Notes (p. 167)
+=========================
+
+- **Printed page / header**: Printed page ``167`` (recto, Leaf 201; ``201 - 34 = 167``). Running header: ``BOOK V. DEFINITION VII.`` (italic capitals). Second of three pages of Definition VII commentary (continues from p. 166 and carries onto p. 168 / Folio 0202).
+- **Book V magnitude symbol legend**:
+  - :byrne-mag:`red shield` — solid red pointed heraldic shield (cited alongside the other two tokens as exemplary representatives of geometrical magnitudes).
+  - :byrne-mag:`black shield` — black-outlined U-shaped shield with unshaded white interior.
+  - :byrne-mag:`blue square` — solid blue square.
+  - **Four-colour arithmetical correspondence**: Throughout the boxed table and surrounding prose, Byrne prints all numerals in the four primary Chiswick Press inks corresponding to the four magnitudes: First column / multiples of 8 in **red**, Second column / multiples of 7 in **black**, Third column / multiples of 10 in **blue** (pale/light slate-blue impression), and Fourth column / multiples of 9 in **yellow** (including trailing yellow punctuation ``18;``, ``27;``, ``72:`` and the period after ``9.``).
+- **Operators**: Further explicit confirmation of Byrne's Oughtred/Barrow inequality signs: ``16 ⊏ 14`` ("greater than", ``gt``) and ``16 ⊐ 21`` ("less than", ``lt``).
+- **Typography & registration**: Long ``ſ`` appears throughout (``conſidered``, ``muſt``, ``alſo``, ``obſerved``, ``ſymbols``, ``repreſentatives``, ``ſet``, ``Firſt``, ``Second``, ``firſt``, ``ſecond``, ``leſs``, ``ſame``), modernized to ``s`` in ``0201.rst``. Notice the pale/lightly inked blue impression on the numerals in the ``Third.`` column and in ``10,``, ``20``, ``90``; in particular, ``20`` at the end of line 1 of the bottom paragraph is partially faint/weakly struck.
+- **Pickering 1847 quirks / errata**:
+  - In the bottom row of the boxed table, the ``Third.`` column prints ``&c`` without a trailing period, whereas the other three columns print ``&c.``.
+  - In the bottom paragraph, ``72:`` (in yellow) is followed by a colon, whereas the earlier two clauses use semicolons (``18;``, ``27;``).
+  - Page breaks mid-word at the foot with ``equimul-`` (completed as ``tiples`` on p. 168).

@@ -1,0 +1,22 @@
+Folio 0151 (p. 117)
+===================
+
+.. rubric:: BOOK III. PROP. XXXII. THEOR.
+
+*If a right line* :byrne-line:`blue solid` *be a tangent to a circle, and from the point of contact a right line* :byrne-line:`red solid` *be drawn cutting the circle, the angle* :byrne-angle:`yellow` *made by this line with the tangent is equal to the angle* :byrne-angle:`yellow` *in the alterate segment of the circle.*
+
+If the chord should pass through the centre, it is evident the angles are equal, for each of them is a right angle. (B. 3. prs. 16, 31.)
+
+But if not, draw :byrne-line:`black solid` :byrne-op:`perp` :byrne-line:`blue solid` from the point of contact, it must pass through the centre of the circle, (B. 3. pr. 19.)
+
+:byrne-op:`therefore` :byrne-angle:`black` = :byrne-op:`right-angle` (B. 3. pr. 31.)
+
+:byrne-angle:`yellow` + :byrne-angle:`blue` = :byrne-op:`right-angle` = :byrne-angle:`blue+yellow` (B. 1. pr. 32.)
+
+:byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`yellow` (ax.).
+
+Again :byrne-op:`right-angle` :byrne-angle:`blue+yellow` = :byrne-op:`two-right-angles` = :byrne-angle:`yellow` + :byrne-angle:`red` (B. 3. pr. 22.)
+
+:byrne-op:`therefore` :byrne-op:`right-angle` :byrne-angle:`blue` = :byrne-angle:`red` , (ax.), which is the angle in the alternate segment.
+
+Q. E. D.

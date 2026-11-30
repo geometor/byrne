@@ -1,0 +1,16 @@
+Folio 0211 Notes (p. 177)
+=========================
+
+- **Printed page / header**: Printed page ``177`` (recto, Leaf 211; ``211 - 34 = 177``). Running header: ``BOOK V. PROP. XIII. THEOR.`` (italic capitals). Gathering signature ``AA`` (small capitals) printed at the foot. Complete proposition on a single page.
+- **Book V magnitude symbol legend** (six distinct tokens for three ratios):
+  - :byrne-mag:`blue shield` — first magnitude (solid blue pointed heraldic shield).
+  - :byrne-sq:`blue outline` — second magnitude, printed in Pickering 1847 as a **blue-outlined U-shaped shield** with unshaded white interior; encoded with ``byrne-sq`` ``blue outline`` to keep the hollow blue outline emblem visually and semantically distinct from the solid ``blue shield`` on the same page.
+  - :byrne-mag:`red square` — third magnitude (solid red square).
+  - :byrne-mag:`yellow diamond` — fourth magnitude (solid yellow vertical lozenge/diamond).
+  - :byrne-mag:`black diamond` — fifth magnitude (black-outlined vertical diamond/lozenge with unshaded interior).
+  - :byrne-mag:`black circle` — sixth magnitude (solid black circle).
+- **Equimultiple scalars & operators**: Primed particular multiples ``M'`` (upright roman) and ``m'`` (italic); heavy black ``=`` between equal ratios; Oughtred/Barrow ``⊏`` (``gt``) and ``⊐`` (``lt``). Citations: ``(B. 5. def. 5.)`` and ``(construction)`` (using the Caslon ``ct`` ligature).
+- **Initial & typography**: Opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by ``F`` and italic enunciation with long ``ſ`` (``firſt``, ``ſecond``, ``ſame``, ``ſixth``, ``ſhall``, ``alſo``). Long ``ſ`` appears throughout body text (``becauſe``, ``ſome``, ``ſuch``, ``ſeventh``, ``theſe``, ``ſame``, ``conſtruction``, ``firſt``, ``ſecond``), modernized to ``s`` in ``0211.rst``. Clean four-colour registration; tiny stray ink speck in the right margin near the bottom.
+- **Pickering 1847 quirks / errata**:
+  - Line 6 of the proof omits ``is`` (``but M' [black diamond] not ⊏ m' [black circle]``), whereas line 12 includes it (``but M' [black diamond] is not ⊏ m' [black circle] (construction);``).
+  - Semicolon follows the ``if``-clause (``if M' [blue shield] ⊏, =, or ⊐ m' [blue hollow shield];``) before ``then will...``.

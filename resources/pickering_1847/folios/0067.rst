@@ -1,0 +1,19 @@
+Folio 0067 (p. 33)
+==================
+
+.. rubric:: BOOK I. PROP. XXXII. THEOR.
+
+If any side ( :byrne-line:`black solid` ) of a triangle be produced, the external angle ( :byrne-angle:`red+black` ) is equal to the sum of the two internal and opposite angles ( :byrne-angle:`yellow` and :byrne-angle:`black` ), and the three internal angles of every triangle taken together are equal to two right angles.
+
+| Through the point :byrne-line:`black solid` :byrne-line:`yellow solid` draw
+| :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`red solid` (pr. 31.).
+
+| Then { :byrne-angle:`red` = :byrne-angle:`yellow`
+| :byrne-angle:`black` = :byrne-angle:`black` } (pr. 29.),
+| :byrne-op:`therefore` :byrne-angle:`yellow` + :byrne-angle:`black` = :byrne-angle:`red+black` (ax. 2.),
+
+| and therefore
+| :byrne-angle:`yellow` + :byrne-angle:`blue` + :byrne-angle:`black` = :byrne-angle:`red+black` :byrne-angle:`blue` = :byrne-op:`two-right-angles`
+| (pr. 13.).
+
+Q. E. D.

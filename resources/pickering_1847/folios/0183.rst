@@ -1,0 +1,18 @@
+Folio 0183 (p. 149)
+===================
+
+.. rubric:: BOOK V. PROP. III. THEOR. — 149
+
+*IF the first of four magnitudes be the same multiple of the second that the third is of the fourth, and if any equimultiples whatever of the first and third be taken, those shall be equimultiples ; one of the second, and the other of the fourth.*
+
+Let { (The First.) :byrne-mag:`yellow square` / :byrne-mag:`yellow square` :byrne-mag:`yellow square` / :byrne-mag:`yellow square` } be the same multiple of (The Second.) :byrne-mag:`red square`
+
+which { (The Third.) :byrne-mag:`black diamond` :byrne-mag:`black diamond` / :byrne-mag:`black diamond` :byrne-mag:`black diamond` } is of (The Fourth.) :byrne-mag:`blue diamond`;
+
+take { :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` / :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` / :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` / :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` } the same multiple of { :byrne-mag:`yellow square` / :byrne-mag:`yellow square` :byrne-mag:`yellow square` / :byrne-mag:`yellow square`,
+
+which { :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` / :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` / :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` / :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` } is of { :byrne-mag:`black diamond` :byrne-mag:`black diamond` / :byrne-mag:`black diamond` :byrne-mag:`black diamond`.
+
+Then it is evident,
+
+that { :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` / :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` / :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` / :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` :byrne-mag:`red square` } is the same multiple of (The Second.) :byrne-mag:`red square`

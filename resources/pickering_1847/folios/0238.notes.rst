@@ -1,0 +1,14 @@
+Folio 0238 Notes (p. 204)
+=========================
+
+- **Printed Page & Running Header**: Page ``204`` (``Leaf 0238 - 34 = 204``), header ``BOOK V. PROP. F. THEOR.`` (concluding verso page of Book V, Proposition F, covering the perturbed/reversed order case).
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: Occupies the upper half of the leaf with the lower half blank; continues the exact color-coding scheme established on p. 203:
+
+  - **Surviving outer terms (first series)**: ``A`` and ``E`` in **red**.
+  - **Surviving outer terms (second series)**: ``F`` and ``L`` in **blue**.
+  - **Cancelling intermediate terms (both series)**: ``B, C, D`` and ``G, H, K`` in **yellow**.
+  - Operators (``:``, ``×``, ``=``, vincula, ``∴``) and prose in black.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*same*). The yellow pass is noticeably lighter/uneven compared to p. 203 (especially ``K`` in ``K : L`` and ``H : K``, and ``C``, ``G`` in the opening paragraph), and small yellow letters in the compound fraction (``K``, ``H``, ``G``) print lightly. Registration of red, blue, and black passes is clean; a prominent brown foxing spot appears in the mid-left margin, with smaller spots at upper-left and two tiny dark flecks in the blank lower center.
+- **Pickering 1847 Errata**: None observed on p. 204.

@@ -9,6 +9,7 @@
 :author: Oliver Byrne
 :year: 1847
 :folio: 0007
+:folios: 0007
 :page: title
 :excerpt: Oliver Byrne's landmark 1847 Chiswick Press edition using brilliant four-color diagrams and symbols in place of letters for Euclid's Books I–VI.
 :kicker: Chiswick Press Edition · 1847 · Books I–VI · 186 Propositions
@@ -22,9 +23,6 @@ The First Six Books of the Elements of Euclid
 =============================================
 
 .. rubric:: *In Which Coloured Diagrams and Symbols Are Used Instead of Letters for the Greater Ease of Learners* — Oliver Byrne (1847)
-
-.. folio:: 0007
-   :page: title
 
 .. container:: title-page
 
@@ -114,6 +112,7 @@ Scholarly Apparatus
    :hidden:
    :caption: Scholarly Apparatus
 
+   summary
    concordance
    people/index
    glossary

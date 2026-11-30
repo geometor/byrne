@@ -1,0 +1,21 @@
+Folio 0141 Notes (p. 107)
+=========================
+
+- **Printed Page & Running Header**: Page `107` (Leaf 141; `141 - 34 = 107`, recto). Running header: `BOOK III. PROP. XXIV. THEOR.` Complete single-page proposition.
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **S** opening *SIMILAR segments...*.
+- **Diagram & Color Register**:
+  - Upper-right primary diagram: two large equal circular segments stacked vertically—an iconic color-field spread:
+
+    - Upper segment: **red filled** body bounded by a **blue solid** upper arc and a **black solid** horizontal base chord.
+    - Lower segment: **yellow filled** body bounded by a **red solid** upper arc and a **blue solid** horizontal base chord.
+
+  - Inline glyphs appear in three distinct visual forms (all encoded via ``:byrne-arc:`` with solid color tokens):
+
+    1. In the enunciation: miniature three-color bordered segments (**red filled** with blue arc & black base; **yellow filled** with red arc & blue base).
+    2. In line 1 of the proof: miniature unbordered filled circular domes (**yellow filled** applied to **red filled**).
+    3. In line 4 of the proof: open curved arcs (**red solid** arc at the same side as **blue solid** arc).
+
+- **Pickering 1847 Errata & Typography**:
+  - **Omitted preposition in line 3 of proof**: Prints *"may be on the extremities [black solid] and"* omitting the word *"of"* before `[black solid]` (intended: *"on the extremities of [black solid]"*).
+  - Long `ſ` modernized to `s` (*ſegments*, *ſtraight*, *ſo*, *ſame*, *ſide*, *becauſe*, *muſt*, *ſimilar*, *alſo*). Citation: `(B. 3. pr. 23.),`.
+- **Registration & Print Quality**: Exceptionally rich red and yellow woodblock ink coverage with tight registration between the colored fills and bounding arcs/bases; minor ink speck above the left side of the upper red segment.

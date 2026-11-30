@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.18 — Greater Side Subtends Greater Angle
 :folio: 0052
+:folios: 0052
 :page: 18
 
 .. _byrne-i-18:
-
-.. folio:: 0052
-   :page: 18
 
 Proposition I.18 — Greater Side Subtends Greater Angle
 ======================================================
@@ -18,6 +16,24 @@ Proposition I.18 — Greater Side Subtends Greater Angle
 .. rubric:: Book I, Proposition XVIII. Theorem (*Pickering p. 18*)
 
 In any triangle (triangle with red/dotted-red, blue, and black sides) if one side (dotted-red and red line) be greater than another :byrne-line:`blue solid`, the angle opposite to the greater side is greater than the angle opposite to the less.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   In any triangle :byrne-tri:`red/blue/black` if one side :byrne-line:`red solid-dotted` be greater than another :byrne-line:`blue solid` , the angle opposite to the greater side is greater than the angle opposite to the less.
+
+   i. e. :byrne-angle:`black+red` :byrne-op:`gt` :byrne-angle:`yellow`
+
+   Make :byrne-line:`red solid` = :byrne-line:`blue solid` (pr. 3.), draw :byrne-line:`yellow solid` .
+
+   | Then will :byrne-angle:`blue` = :byrne-angle:`black` (pr. 5.);
+   | but :byrne-angle:`blue` :byrne-op:`gt` :byrne-angle:`yellow` (pr. 16.)
+   | :byrne-op:`therefore` :byrne-angle:`black` :byrne-op:`gt` :byrne-angle:`yellow` and much more
+   | is :byrne-angle:`black+red` :byrne-op:`gt` :byrne-angle:`yellow` .
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +49,5 @@ See :ref:`Commentary on Proposition I.18 <byrne-i-18-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

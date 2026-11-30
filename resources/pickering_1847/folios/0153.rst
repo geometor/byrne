@@ -1,0 +1,22 @@
+Folio 0153 (p. 119)
+===================
+
+.. rubric:: BOOK III. PROP. XXXIV. PROB.
+
+*To cut off from a given circle* :byrne-circle:`blue solid` *a segment which shall contain an angle equal to a given angle* :byrne-angle:`red` .
+
+Draw :byrne-line:`red solid` (B. 3. pr. 17.), a tangent to the circle at any point; at the point of contact make
+
+:byrne-angle:`blue` = :byrne-angle:`red` the given angle;
+
+and :byrne-arc:`yellow solid` contains an angle = the given angle.
+
+Because :byrne-line:`red solid` is a tangent,
+
+and :byrne-line:`black solid` cuts it, the
+
+angle in :byrne-arc:`yellow solid` = :byrne-angle:`blue` (B. 3. pr. 32.),
+
+but :byrne-angle:`blue` = :byrne-angle:`red` (const.)
+
+Q. E. D.

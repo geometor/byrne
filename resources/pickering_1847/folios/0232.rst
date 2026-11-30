@@ -1,0 +1,24 @@
+Folio 0232 (p. 198)
+===================
+
+.. rubric:: BOOK V. PROP. XXIV. THEOR.
+
+*IF the first has to the second the same ratio which the third has to the fourth, and the fifth to the second the same which the sixth has to the fourth, the first and fifth together shall have to the second the same ratio which the third and sixth together have to the fourth.*
+
+| First. :byrne-mag:`red shield`   Second. :byrne-mag:`black shield`   Third. :byrne-mag:`blue square`   Fourth. :byrne-mag:`yellow diamond`
+| Fifth. :byrne-mag:`red pentagon`   Sixth. :byrne-mag:`blue circle`
+
+| Let :byrne-mag:`red shield` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`blue square` : :byrne-mag:`yellow diamond` ,
+| and :byrne-mag:`red pentagon` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`blue circle` : :byrne-mag:`yellow diamond` ,
+| then :byrne-mag:`red shield` + :byrne-mag:`red pentagon` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`blue square` + :byrne-mag:`blue circle` : :byrne-mag:`yellow diamond` .
+
+| For :byrne-mag:`red pentagon` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`blue circle` : :byrne-mag:`yellow diamond` (hyp.),
+| and :byrne-mag:`black shield` : :byrne-mag:`red shield` :byrne-op:`prop` :byrne-mag:`yellow diamond` : :byrne-mag:`blue square` (hyp.) and (invert.),
+| :byrne-op:`therefore` :byrne-mag:`red pentagon` : :byrne-mag:`red shield` :byrne-op:`prop` :byrne-mag:`blue circle` : :byrne-mag:`blue square` (B. 5. pr. 22);
+| and, because these magnitudes are proportionals, they are
+| proportionals when taken jointly,
+| :byrne-op:`therefore` :byrne-mag:`red shield` + :byrne-mag:`red pentagon` : :byrne-mag:`red pentagon` :byrne-op:`prop` :byrne-mag:`blue circle` + :byrne-mag:`blue square` : :byrne-mag:`blue circle` (B. 5. pr. 18),
+| but :byrne-mag:`red pentagon` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`blue circle` : :byrne-mag:`yellow diamond` (hyp.),
+| :byrne-op:`therefore` :byrne-mag:`red shield` + :byrne-mag:`red pentagon` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`blue circle` + :byrne-mag:`blue square` : :byrne-mag:`yellow diamond` (B. 5. pr. 22).
+
+:byrne-op:`therefore` If the first, &c.

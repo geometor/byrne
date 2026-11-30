@@ -1,0 +1,22 @@
+Folio 0019 (p. xv)
+==================
+
+.. rubric:: INTRODUCTION.
+
+this plainly appears from reasoning, similar to that just employed in defining, or rather describing a point and a line.
+
+The proposition which we have selected to elucidate the manner in which the principles are applied, is the fifth of the first Book.
+
+In an isosceles triangle ABC, the internal angles at the base ABC, ACB are equal, and when the sides AB, AC are produced, the external angles at the base BCE, CBD are also equal.
+
+| Produce :byrne-line:`red solid` and :byrne-line:`red solid`
+| make :byrne-line:`yellow solid` = :byrne-line:`yellow solid`
+| Draw :byrne-line:`blue solid` and :byrne-line:`blue solid`
+| (B. 1. pr. 3.)
+| in :byrne-tri:`yellow/red/blue` and :byrne-tri:`red/yellow/blue`
+| we have :byrne-line:`red solid` :byrne-line:`yellow solid` = :byrne-line:`red solid` :byrne-line:`yellow solid`
+| :byrne-line:`red solid` = :byrne-line:`red solid` and :byrne-angle:`black` common:
+| :byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`blue solid` , :byrne-angle:`blue+yellow` = :byrne-angle:`blue+yellow`
+| and :byrne-angle:`red` = :byrne-angle:`red` (B. 1. pr. 4.)
+| Again in :byrne-tri:`yellow/blue/black` and :byrne-tri:`blue/yellow/black` ,
+| :byrne-line:`yellow solid` = :byrne-line:`yellow solid` ,

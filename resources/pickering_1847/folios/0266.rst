@@ -1,0 +1,19 @@
+Folio 0266 (p. 232)
+===================
+
+.. rubric:: BOOK VI. PROP. XIV. THEOR.
+
+I.
+
+EQUAL *parallelograms* :byrne-rect:`blue filled` *and* :byrne-rect:`yellow filled` , *which have one angle in each equal, have the sides about the equal angles reciprocally proportional* ( :byrne-line:`red solid` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`blue solid` ).
+
+II.
+
+*And parallelograms which have one angle in each equal, and the sides about them reciprocally proportional, are equal.*
+
+Let :byrne-line:`red solid` and :byrne-line:`black solid` ; and :byrne-line:`yellow solid` and :byrne-line:`blue solid` , be so placed that :byrne-line:`red solid` :byrne-line:`black solid` and :byrne-line:`yellow solid` :byrne-line:`blue solid` may be continued right lines. It is evident that they may assume this position. (B. 1. prs. 13, 14, 15.)
+
+Complete :byrne-rect:`red filled` .
+
+| Since :byrne-rect:`yellow filled` = :byrne-rect:`blue filled` ;
+| :byrne-op:`therefore` :byrne-rect:`yellow filled` : :byrne-rect:`red filled` :byrne-op:`prop` :byrne-rect:`blue filled` : :byrne-rect:`red filled` (B. 5. pr. 7.)

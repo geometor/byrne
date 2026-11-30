@@ -1,0 +1,19 @@
+Folio 0082 (p. 48)
+==================
+
+.. rubric:: BOOK I. PROP. XLVII. THEOR.
+
+In a right angled triangle :byrne-tri:`yellow/blue/red` the square on the hypotenuse :byrne-line:`red solid` is equal to the sum of the squares of the sides, ( :byrne-line:`blue solid` and :byrne-line:`yellow solid` ).
+
+| On :byrne-line:`red solid` , :byrne-line:`blue solid` and :byrne-line:`yellow solid`
+| describe squares, (pr. 46.)
+
+| Draw :byrne-line:`black dotted` :byrne-op:`parallel` :byrne-line:`red dotted` (pr. 31.)
+| also draw :byrne-line:`black solid` and :byrne-line:`black solid` .
+
+| :byrne-angle:`yellow` = :byrne-angle:`yellow` ,
+| To each add :byrne-angle:`black` :byrne-op:`therefore` :byrne-angle:`black+yellow` = :byrne-angle:`black+yellow` ,
+| :byrne-line:`red solid` = :byrne-line:`red dotted` and :byrne-line:`blue solid` = :byrne-line:`blue dotted` ;
+| :byrne-op:`therefore` :byrne-tri:`blue filled` = :byrne-tri:`red filled` .
+
+Again, because :byrne-line:`yellow solid` :byrne-op:`parallel` :byrne-line:`blue dotted`

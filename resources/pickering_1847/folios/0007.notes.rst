@@ -1,0 +1,12 @@
+Folio 0007 Notes (p. title)
+===========================
+
+- **Printed page / header**: Unnumbered title page (recto; no running header).
+- **Layout & typography**: Centered Chiswick Press Caslon display typography in black ink. Top title block in five graduated lines of spaced capitals, separated by a centered horizontal floral fleuron from the author attribution (``BY OLIVER BYRNE`` and two lines of smaller capitals giving his Falkland Islands title), followed by the large central colour woodblock vignette and the three-line Pickering imprint (``LONDON / WILLIAM PICKERING / 1847``) in old-style figures. Notice slight type wear on the final ``S`` of ``ISLANDS``.
+- **Diagram & colour register (Book I, Prop. 47 vignette)**: Four-colour woodblock (black, red, blue, yellow) depicting the Pythagorean windmill construction on a central unfilled right triangle:
+  - Shorter left leg outlined in solid yellow carrying a solid **black** square.
+  - Longer right leg outlined in solid blue carrying a solid **red** square whose right-hand side is **blue dotted** and whose lower-right interior corner contains a **yellow** quarter-circle angle wedge.
+  - Hypotenuse outlined in solid red; a vertical **red dotted** altitude drops from the right-angle vertex through the triangle and divides the square on the hypotenuse into a narrow **blue** left rectangle and a wide **yellow** right rectangle, with a **black dotted** right vertical edge.
+  - At the right vertex of the central triangle, a **black** acute angle wedge sits between the **yellow** right-angle wedge inside the red square and a **blue** right-angle wedge inside the upper-right corner of the yellow rectangle.
+  - Two solid black crossing diagonals join the lower-left vertex of the triangle to the outer-right vertex of the red square, and the right-angle vertex to the bottom-right corner of the hypotenuse square.
+- **Pickering 1847 quirk (title-page colour transposition)**: Compared with the interior plate of Book I, Prop. 47, the **yellow** and **blue** ink blocks of the divided hypotenuse square (and corresponding corner angle sectors) are transposed on this title-page impression — here the narrow left rectangle is printed in **blue** and the wide right rectangle in **yellow** (with a blue corner sector). Registration is crisp overall, with minor hairline colour overlap at the blue-red border along the right leg and slight white trapping gaps along the yellow-black and blue-yellow seams.

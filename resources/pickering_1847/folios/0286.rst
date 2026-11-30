@@ -1,0 +1,13 @@
+Folio 0286 (p. 252)
+===================
+
+.. rubric:: BOOK VI. PROP. XXV. PROB.
+
+| but :byrne-rect:`blue filled` : :byrne-sq:`black outline` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black dotted` (B. 6. pr. 1);
+| :byrne-op:`therefore` :byrne-tri:`red filled` : :byrne-tri:`yellow filled` :byrne-op:`prop` :byrne-rect:`blue filled` : :byrne-sq:`black outline` (B. 5. pr. 11);
+| but :byrne-tri:`red filled` = :byrne-rect:`blue filled` (const.),
+| and :byrne-op:`therefore` :byrne-tri:`yellow filled` = :byrne-sq:`black outline` (B. 5. pr. 14);
+| and :byrne-sq:`black outline` = :byrne-mag:`blue pentagon` (const.); consequently,
+| :byrne-tri:`yellow filled` which is similar to :byrne-tri:`red filled` is also = :byrne-mag:`blue pentagon` .
+
+Q. E. D.

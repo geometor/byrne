@@ -1,0 +1,30 @@
+Folio 0111 Notes (p. 77)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``77`` (top right, recto; italic numerals).
+- **Running Header**: ``BOOK III.   PROP. IV.   THEOR.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``paſs``, ``biſect``, ``biſected``, ``interſection``, ``abſurd``; ``ct`` ligature in ``biſect``, ``biſected``, ``interſection`` (modernized to ``s`` in ``0111.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` on the left, opening ``IF in a circle...``.
+- **Main Diagram** (upper right): Large solid blue outlined circle containing two intersecting non-diametral chords (black solid sloping downward right, red solid sloping upward right), a black dotted segment from the centre to their intersection, and two adjacent angle wedges to the right of the dotted segment: blue (between black dotted and red chord) and yellow (between red chord and black chord).
+- **Inline Glyphs**:
+  - Black solid, red solid, and black dotted (short-dashed) line bars.
+  - Composite ``blue+yellow`` angle wedge and standalone ``blue`` angle wedge.
+  - Operators: perpendicular (``⊥``), therefore (``∴``), and Byrne's quadrant right-angle symbol (``:byrne-op:`` ``right-angle``).
+
+Registration & Print Notes
+--------------------------
+
+- Crisp color registration throughout; minor overlap of the yellow wedge slightly over the red chord in the main diagram.
+- Tiny stray black ink fleck in the left margin just below ``another.``.
+
+Pickering 1847 Errata
+---------------------
+
+- None observed on this folio (note the slightly uneven dot/dash spacing in the three inline occurrences of the ``black dotted`` bar: finely dotted in ``draw``, six short dashes in the two ``⊥`` lines).

@@ -1,0 +1,17 @@
+Folio 0191 Notes (p. 157)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK V. PROP. VI. THEOR.* centered in italic capitals; page ``157`` at top right.
+- **Content**: Book V, Proposition VI (Theorem) — if equimultiples of two magnitudes are taken from equimultiples of the same two magnitudes, the remainders are either equal to the two magnitudes or equimultiples of them.
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning four lines at the start of the enunciation.
+- **Visual Layout & Color Register (Book V Magnitude Emblems)**:
+  - Uses four distinct Book V magnitude emblems in two paired families:
+
+    1. **First multiple**: 1–2–1 lozenge cluster of four yellow-outlined pointed diamonds (``:byrne-mag:`yellow diamond```).
+    2. **First base magnitude**: Miniature solid red square (``:byrne-mag:`red square```).
+    3. **Second multiple**: Side-by-side pair of two black-outlined U-shaped shields/cups (``:byrne-mag:`black shield```).
+    4. **Second base magnitude**: Miniature solid blue equilateral triangle (``:byrne-tri:`blue filled```).
+
+  - Multipliers are denoted by primed Roman ``M′`` and primed italic ``m′`` with the English word ``minus`` for subtraction.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``theſe``, ``firſt``). Crisp four-color letterpress registration; subtle faint show-through of p. 158's text on the left side. Closes with ``∴ If two magnitudes be equimultiples, &c.`` (no ``Q. E. D.``).
+- **Errata**: None noted on p. 157.

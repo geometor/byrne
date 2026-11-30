@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition I.32 — Exterior Angle & Angle Sum of a Triangle
 :folio: 0067
+:folios: 0067
 :page: 33
 :featured_image: /_static/figures/i32.svg
 
 .. _byrne-i-32:
-
-.. folio:: 0067
-   :page: 33
 
 Proposition I.32 — Exterior Angle & Angle Sum of a Triangle
 ===========================================================
@@ -49,4 +47,5 @@ See :ref:`Commentary on Proposition I.32 <byrne-i-32-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

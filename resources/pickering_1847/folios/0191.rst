@@ -1,0 +1,18 @@
+Folio 0191 (p. 157)
+===================
+
+.. rubric:: BOOK V. PROP. VI. THEOR. — 157
+
+*IF two magnitudes be equimultiples of two others, and if equimultiples of these be taken from the first two, the remainders are either equal to these others, or equimultiples of them.*
+
+Let :byrne-mag:`yellow diamond` :byrne-mag:`yellow diamond` :byrne-mag:`yellow diamond` :byrne-mag:`yellow diamond` = M′ :byrne-mag:`red square`; and :byrne-mag:`black shield` :byrne-mag:`black shield` = M′ :byrne-tri:`blue filled`;
+
+then :byrne-mag:`yellow diamond` :byrne-mag:`yellow diamond` :byrne-mag:`yellow diamond` :byrne-mag:`yellow diamond` minus *m*′ :byrne-mag:`red square` =
+
+M′ :byrne-mag:`red square` minus *m*′ :byrne-mag:`red square` = (M′ minus *m*′) :byrne-mag:`red square`,
+
+and :byrne-mag:`black shield` :byrne-mag:`black shield` minus *m*′ :byrne-tri:`blue filled` = M′ :byrne-tri:`blue filled` minus *m*′ :byrne-tri:`blue filled` = (M′ minus *m*′) :byrne-tri:`blue filled`.
+
+Hence, (M′ minus *m*′) :byrne-mag:`red square` and (M′ minus *m*′) :byrne-tri:`blue filled` are equimultiples of :byrne-mag:`red square` and :byrne-tri:`blue filled`, and equal to :byrne-mag:`red square` and :byrne-tri:`blue filled`, when M′ minus *m*′ = 1.
+
+:byrne-op:`therefore` If two magnitudes be equimultiples, &c.

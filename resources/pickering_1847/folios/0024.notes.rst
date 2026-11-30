@@ -1,0 +1,11 @@
+Folio 0024 Notes (p. xx)
+========================
+
+- **Printed page / header**: Verso page numbered ``xx`` (top left), centered italic running header ``BOOK I. DEFINITIONS.``.
+- **Layout & colour register**: Seven definitions (``XVII.`` through ``XXIII.``) with centered Roman numerals, four left-aligned colour woodblock diagrams (beside Definitions XVII, XVIII, XIX, and XXII), and two inline coloured line symbols within the prose of Definition XXII (solid **blue** and solid **red** diagonals).
+- **Diagrams**:
+  - **Def. XVII (diameter)**: Solid **red** circle bisected horizontally by a solid **yellow** diameter.
+  - **Def. XVIII (semicircle)**: Circle with upper half in solid **yellow**, lower half in **yellow dotted**, and horizontal diameter in solid **blue**.
+  - **Def. XIX (segment of a circle)**: Circle with upper minor arc in solid **blue**, lower major arc in **blue dotted**, cut off by a horizontal solid **red** chord.
+  - **Def. XXII (quadrilateral and diagonals)**: Irregular four-sided figure with three solid **yellow** sides (left, top, right) and a solid **black** bottom base, crossed internally by a solid **blue** diagonal (top-left to bottom-right) and a solid **red** diagonal (bottom-left to top-right), directly matched by the inline ``:byrne-line:`blue solid``` and ``:byrne-line:`red solid``` tokens in the definition text.
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``rectilinear``, ``connecting``). Note the comma before the verb in Defs. XX and XXII (``only, is called``; ``figure, are called``), preserved diplomatically.

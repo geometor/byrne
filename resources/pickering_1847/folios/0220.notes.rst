@@ -1,0 +1,16 @@
+Folio 0220 Notes (p. 186)
+=========================
+
+- **Printed page / header**: Printed page ``186`` (verso, Leaf 220; ``220 - 34 = 186``). Running header: ``BOOK V. PROP. XIX. THEOR.`` (italic capitals). Contains the entire Prop. XIX plus centered ``DEFINITION XVII.`` (*convertendo*) at the foot of the page leading into Prop. E on p. 187.
+- **Book V magnitude symbol legend** (four emblems paired into two whole magnitudes):
+  - :byrne-mag:`red shield` — part taken from the first whole magnitude (solid red pointed heraldic shield).
+  - :byrne-mag:`black shield` — remainder of the first whole magnitude (black-outlined U-shaped shield with unshaded white interior); first whole is ``[red shield] + [black shield]``.
+  - :byrne-mag:`blue square` — part taken from the second whole magnitude (solid blue square).
+  - :byrne-mag:`yellow diamond` — remainder of the second whole magnitude (solid yellow vertical lozenge/diamond); second whole is ``[blue square] + [yellow diamond]``.
+- **Operators**: Consistent ``::`` (``byrne-op`` ``prop``) and heavy black ``+``. Citations: ``(alter.),``, ``(divid.),``, ``hyp.);``, ``(B. 5. pr. 11).``.
+- **Initial & typography**: Prop. XIX opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by ``F`` and italic enunciation with long ``ſ`` (``firſt``, ``ſhall``). ``DEFINITION XVII.`` opens with ``THE`` in cap + small caps and uses long ``ſ`` in ``converſion``, ``uſe``, ``firſt``, ``exceſs``, ``ſecond``, ``propoſition`` (modernized to ``s`` in ``0220.rst``).
+- **Pickering 1847 quirks / errata**:
+  - **Missing opening parenthesis** on line 6 of the proof: prints ``hyp.);`` instead of ``(hyp.);``.
+  - Line 2 of the proof ends with a comma (``,``) right before capitalized ``For`` on line 3.
+  - Small stray triangular red ink smudge/offset mark directly beneath ``THEOR.`` in the upper-right running header.
+  - Thin internal space inside the opening quotation mark of ``“ convertendo,”``.

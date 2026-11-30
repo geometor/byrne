@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition I.5 — Pons Asinorum
 :folio: 0039
+:folios: 0039
 :page: 5
 :featured_image: /_static/figures/i5.svg
 
 .. _byrne-i-5:
-
-.. folio:: 0039
-   :page: 5
 
 Proposition I.5 — Pons Asinorum
 ===============================
@@ -51,4 +49,5 @@ See :ref:`Commentary on Proposition I.5 <byrne-i-5-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

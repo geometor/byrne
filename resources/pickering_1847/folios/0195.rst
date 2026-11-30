@@ -1,0 +1,25 @@
+Folio 0195 (p. 161)
+===================
+
+.. rubric:: BOOK V. PROP. C. THEOR.
+
+| Therefore, if :math:`M` :byrne-mag:`blue square` be of :byrne-mag:`black circle` a greater multiple than
+| :math:`m` :byrne-mag:`black circle` is, then :math:`M` :byrne-mag:`yellow diamond` is a greater multiple of :byrne-mag:`red pentagon` than
+| :math:`m` :byrne-mag:`red pentagon` is; that is, if :math:`M` :byrne-mag:`blue square` be greater than :math:`m` :byrne-mag:`black circle`, then
+| :math:`M` :byrne-mag:`yellow diamond` will be greater than :math:`m` :byrne-mag:`red pentagon`; in the same manner
+| it can be shewn, if :math:`M` :byrne-mag:`blue square` be equal :math:`m` :byrne-mag:`black circle`, then
+| :math:`M` :byrne-mag:`yellow diamond` will be equal :math:`m` :byrne-mag:`red pentagon`.
+
+| And, generally, if :math:`M` :byrne-mag:`blue square` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`m` :byrne-mag:`black circle`
+| then :math:`M` :byrne-mag:`yellow diamond` will be :byrne-op:`gt`, = or :byrne-op:`lt` :math:`m` :byrne-mag:`red pentagon`;
+
+| :byrne-op:`therefore` by the fifth definition,
+| :byrne-mag:`blue square` : :byrne-mag:`black circle` :byrne-op:`prop` :byrne-mag:`yellow diamond` : :byrne-mag:`red pentagon`.
+
+| Next, let :byrne-mag:`black circle` be the same part of :byrne-mag:`blue square`
+| that :byrne-mag:`red pentagon` is of :byrne-mag:`yellow diamond`.
+
+In this case also :byrne-mag:`black circle` : :byrne-mag:`blue square` :byrne-op:`prop` :byrne-mag:`red pentagon` : :byrne-mag:`yellow diamond`.
+
+| For, because
+| :byrne-mag:`black circle` is the same part of :byrne-mag:`blue square` that :byrne-mag:`red pentagon` is of :byrne-mag:`yellow diamond`,

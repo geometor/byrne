@@ -1,0 +1,16 @@
+Folio 0058 Notes (p. 24)
+========================
+
+- **Printed Page & Header**: Page ``24`` (verso); running header ``BOOK I. PROP. XXIV. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, placed upper right beside the italic enunciation.
+- **Diagrams & 4-Color Register**: Two tall triangles side-by-side at upper left and center, again distinguishing corresponding sides by **thick vs. thin** stroke weight:
+  - *Left diagram (greater included angle)*: **red dotted** outer left side, **thick red solid** interior constructed leg, **thick blue solid** right side, **thick black solid** horizontal base, **heavy black dotted** lower right base connecting the constructed vertex to the right vertex, and a short **fine blue/black dotted** connector closing the lower-left isosceles base. The apex angle is split into a **red horizontally hatched** left sliver and a hollow **black dotted-arc** right sector; the lower-left vertex displays a composite **blue+red** filled angle wedge; the constructed lower vertex displays a composite **yellow+black** filled angle wedge.
+  - *Right diagram (lesser included angle)*: **thin red solid** left side, **thin blue solid** right side, **yellow solid** slanted base, and a hollow **black dotted-arc** apex angle.
+- **Inline Symbol Conventions**:
+  - The greater composite apex angle in the enunciation is printed as a custom V-angle combining red horizontal hatching on the left with a black dotted arc on the right (transcribed as ``:byrne-angle:`red` :byrne-angle:`black outline```); the lesser apex angle and both apex angles in ``Make ... = ... (pr. 23.),`` are hollow red/blue V-angles subtended by a black dotted arc (thick on left, thin on right; transcribed as ``:byrne-angle:`black outline```).
+  - Thick vs. thin rules distinguish equal sides across the two triangles: thick **blue** vs. thin **blue** in the enunciation, and thick **red** vs. thin **red** in line 2.
+  - On line 3, ``draw [blue dotted] and [black dotted] .`` contrasts the finer **blue dotted** isosceles base with the heavier **black dotted** (dash-dotted) base corresponding to the yellow base of the second triangle.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``reſpec- / tively``, ``ſides`` (three times), ``ſide`` (twice), ``oppoſite`` (twice), ``leſs``, ``Becauſe``, and ``conſt.`` (modernized to ``s``); ``contained`` is hyphenated ``contain- / ed``.
+  - Notice the lowercase ``and`` starting line 7 after the period at the end of line 6 (``but [red] ⊐ [yellow] .``).
+  - Registration is remarkably precise, including the fine red hatching inside the narrow apex wedge and the crisp multi-color junctions of the ``blue+red`` and ``yellow+black`` composite sectors.

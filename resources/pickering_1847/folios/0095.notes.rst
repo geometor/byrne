@@ -1,0 +1,37 @@
+Folio 0095 Notes (p. 61)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``61`` (top right, recto).
+- **Running Header**: ``BOOK II.   PROP. VII.   THEOR.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``ſquares``, ``ſquare``, ``Deſcribe``, ``poſt.``; ``ct`` ligature in ``rectangle`` (modernized to ``s`` in ``0095.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` on the left, opening ``IF a straight line...``.
+- **Main Diagram** (upper right): Large 2×2 four-color square on a divided base (blue left + red right) with a solid black diagonal running from lower-left to upper-right:
+  - Upper-left horizontal complement: solid yellow filled.
+  - Upper-right square (on the red part): solid blue filled.
+  - Lower-left square (on the blue part): solid red filled.
+  - Lower-right vertical complement: solid black filled.
+  - Interior dividers: vertical divider blue solid (lower) + black dotted (upper); horizontal divider black dotted (left) + red solid (right); right outer vertical edge solid yellow; bottom base solid blue + solid red.
+- **Inline Glyphs**:
+  - Miniature 2×2 four-color square (yellow/blue over red/black), horizontal strip (yellow + blue), vertical column (blue over black), standalone horizontal yellow and vertical black complements, blue small square, and red large square.
+  - Bicolor blue-red solid lines, single blue/red/yellow/black lines, squared lines (``²``), and dotted/solid composites in the ``and`` parallel brace.
+  - Operators: parallel (``∥``), centered dot (``·``), therefore (``∴``).
+
+Registration & Print Notes
+--------------------------
+
+- Exceptionally bold, crisp four-color registration across the main diagram and all miniature blocks; a small stray black ink speck appears above the red squared line in ``add [blue sq] = [red]² to both``.
+- Very faint show-through from verso p. 62 across the middle right margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Plural typo in enunciation**: The closing phrase reads ``with the square of the other parts.`` (plural ``parts``) instead of singular ``part.``.
+- **Anomalous elongated ``=`` / double-rule glyph in ``Describe`` line**: Between the miniature 2×2 square and the lower-left corner of the main diagram sits an unusually wide double horizontal black bar (resembling an elongated equals sign), immediately followed on the baseline by ``, (pr. 46, B. I.).`` — apparently a stray rule/equals glyph or truncated equating of the miniature square to the main diagram.
+- **Double punctuation / citation inconsistencies**: ``(pr. 46, B. I.).`` and ``(pr. 31, B. I.).`` have periods both inside and outside the closing parenthesis; ``(cor. 4, B. 2.)`` omits ``pr.`` and uses Arabic ``2.`` for Book II.

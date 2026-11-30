@@ -1,0 +1,24 @@
+Folio 0137 (p. 103)
+===================
+
+.. rubric:: BOOK III. PROP. XX. THEOR.
+
+Hence :byrne-angle:`red` + :byrne-angle:`red` + :byrne-angle:`yellow` + :byrne-angle:`yellow` = twice :byrne-angle:`red+yellow` .
+
+But :byrne-angle:`black` = :byrne-angle:`red` + :byrne-angle:`red` , and
+
+:byrne-angle:`blue` = :byrne-angle:`yellow` + :byrne-angle:`yellow` ,
+
+:byrne-op:`therefore` :byrne-angle:`black+blue` = twice :byrne-angle:`red+yellow` .
+
+FIGURE III.
+
+Let the centre be without :byrne-angle:`red` and draw :byrne-line:`red solid` , the diameter.
+
+Because :byrne-angle:`blue+yellow` = twice :byrne-angle:`black+red` ; and
+
+:byrne-angle:`blue` = twice :byrne-angle:`black` (case 1.);
+
+:byrne-op:`therefore` :byrne-angle:`yellow` = twice :byrne-angle:`red` .
+
+Q. E. D.

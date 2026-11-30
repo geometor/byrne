@@ -1,0 +1,36 @@
+Folio 0110 Notes (p. 76)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``76`` (top left, verso).
+- **Running Header**: ``BOOK III.   PROP. III.   THEOR.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``biſects``, ``paſs``; ``ct`` ligature in ``biſects`` (modernized to ``s`` in ``0110.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` set to the right of the circle diagram, opening ``IF a straight line...``.
+- **Main Diagram** (upper left): Large solid blue outlined circle containing:
+  - Vertical diameter: black dotted above the centre and below the chord, black solid from the centre to the horizontal chord.
+  - Horizontal non-diametral chord: red solid (left half) + red dotted (right half).
+  - Radii from the centre to the chord endpoints: yellow solid (left) and blue solid (right).
+  - Four angle wedges: blue (left base angle), red (right base angle), black (left right-angle sector at the chord midpoint), and yellow (right right-angle sector at the chord midpoint).
+- **Inline Glyphs**:
+  - Blue solid circle outline.
+  - Paired three-side colored outline right triangles: left triangle (yellow hypotenuse, black vertical leg, red solid base) and right triangle (black vertical leg, blue hypotenuse, red dotted base).
+  - Black and yellow quarter-circle wedges, blue and red acute base-angle wedges.
+  - Solid, dotted, and solid-dotted colored line bars; operators ``⊥`` and ``∴``.
+
+Registration & Print Notes
+--------------------------
+
+- Exceptionally crisp four-color registration throughout both the main diagram and the inline three-color triangles.
+- Very light ink speck/bleed above the red solid-dotted bar in the enunciation and slight show-through from recto p. 75 at lower right.
+
+Pickering 1847 Errata
+---------------------
+
+- **Definition number reference**: Cites ``(B. 1. def. 7.)`` for the definition of a perpendicular / right angle (matching Byrne's own Book I definition numbering rather than standard Euclid Book I Def. 10).
+- **Solid bar representing dotted-solid-dotted diameter**: The enunciation and proof refer to the diameter through the centre solely via its central ``black solid`` segment.

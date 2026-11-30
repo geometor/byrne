@@ -1,0 +1,22 @@
+Folio 0089 (p. 55)
+==================
+
+.. rubric:: BOOK II. PROP. III. THEOR. — 55
+
+*IF a straight line be divided into any two parts* :byrne-line:`blue solid` :byrne-line:`red solid` , *the rectangle contained by the whole line and either of its parts, is equal to the square of that part, together with the rectangle under the parts.*
+
+| :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`blue solid` = :byrne-line:`blue solid squared` + :byrne-line:`blue solid` · :byrne-line:`red solid` , or,
+| :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` = :byrne-line:`red solid squared` + :byrne-line:`blue solid` · :byrne-line:`red solid` .
+
+| Describe :byrne-sq:`red filled` (pr. 46, B. I.)
+| Complete :byrne-rect:`yellow filled` (pr. 31, B. I.)
+
+| Then :byrne-sq:`red filled` :byrne-rect:`yellow filled` = :byrne-sq:`red filled` + :byrne-rect:`yellow filled` , but
+| :byrne-sq:`red filled` :byrne-rect:`yellow filled` = :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`blue solid` and
+| :byrne-sq:`red filled` = :byrne-line:`blue solid squared` , :byrne-rect:`yellow filled` = :byrne-line:`blue solid` · :byrne-line:`red solid` ,
+| :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`blue solid` = :byrne-line:`blue solid squared` + :byrne-line:`blue solid` · :byrne-line:`red solid` :
+
+| In a similar manner it may be readily shown
+| that :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` = :byrne-line:`red solid squared` + :byrne-line:`blue solid` · :byrne-line:`red solid` .
+
+Q. E. D

@@ -1,0 +1,24 @@
+Folio 0300 Notes (p. 266)
+=========================
+
+- **Printed Page & Header**: ``266`` (Leaf 300, offset ``-34``); running header ``BOOK VI. PROP. C. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``I`` (followed by ``F``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-left circumcircle diagram:
+
+    - ``red solid`` circumcircle enclosing the main triangle: ``blue dotted`` left side, ``yellow solid`` right side, horizontal base split into ``red dotted`` (left) and ``red solid`` (right), and filled ``red`` apex angle.
+    - Vertical ``yellow dotted`` altitude from the apex to the base, with a filled ``blue`` right-angle quadrant at its foot (left side).
+    - ``blue solid`` diameter from the apex across the circle and ``black solid`` closing chord to the right base vertex; right angle in the semicircle split into an upper hollow-apex ``blue``-banded wedge and a lower filled ``yellow`` wedge (composite ``blue+yellow``).
+    - Inscribed equal angles standing on the arc of ``yellow solid``: hollow-apex ``yellow``-banded outline angle at the left base vertex and hollow-apex ``red``-banded outline angle at the lower end of the diameter.
+
+  - Inline glyphs: ``red solid`` circle; three three-side-colored outline triangles—main triangle (``blue dotted`` / ``yellow solid`` / ``red dotted+solid``) and left right sub-triangle (all three sides dotted: ``blue dotted`` / ``yellow dotted`` / ``red dotted``), both encoded ``:byrne-tri:`blue/yellow/red```, and the semicircle right triangle (``blue solid`` / ``yellow solid`` / ``black solid``, encoded ``:byrne-tri:`blue/yellow/black```); ``red`` and ``blue`` filled angles, composite ``blue+yellow`` right angle, ``yellow outline`` and ``red outline`` banded angles; ``yellow dotted``, ``red solid-dotted`` (printed dotted-left/solid-right), ``blue dotted``, ``yellow solid``, ``blue solid``, and ``black solid`` lines; operators ``⊥``, ``×``, ``∴``, ``::``.
+
+- **Registration & Print Notes**:
+
+  - Self-contained single-page proposition with crisp four-color registration.
+  - Long ``ſ`` appears in ``ſtraight``, ``baſe``, ``ſides``, ``deſcribed``, ``ſhall``, ``Deſcribe``, ``becauſe``, ``conſt.``; ``ct`` ligature in ``rectangle`` (modernized in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - Misplaced/compressed citation: ``(B. 6. pr. 4);`` is printed at the end of the ``is equiangular to`` line (which strictly follows from ``B. 1. pr. 32``), while the proportional-sides step immediately below (which actually uses ``B. 6. pr. 4``) carries no citation.

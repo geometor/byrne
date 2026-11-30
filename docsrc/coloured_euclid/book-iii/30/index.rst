@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition III.30 — Bisecting a Given Circumference
 :folio: 0148
+:folios: 0148
 :page: 114
 
 .. _byrne-iii-30:
-
-.. folio:: 0148
-   :page: 114
 
 Proposition III.30 — Bisecting a Given Circumference
 ====================================================
@@ -18,6 +16,35 @@ Proposition III.30 — Bisecting a Given Circumference
 .. rubric:: Book III, Proposition XXX. Problem (*Pickering p. 114*)
 
 To bisect a given arc (solid+dotted red arc).
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *To bisect a given arc* :byrne-arc:`red solid` :byrne-arc:`red dotted` .
+
+   Draw :byrne-line:`black solid-dotted` ;
+
+   make :byrne-line:`black solid` = :byrne-line:`black dotted` ,
+
+   draw :byrne-line:`yellow solid` :byrne-op:`perp` :byrne-line:`black solid-dotted` , and it bisects the arc.
+
+   Draw :byrne-line:`blue dotted` and :byrne-line:`blue solid` .
+
+   :byrne-line:`black solid` = :byrne-line:`black dashed` (const.),
+
+   :byrne-line:`yellow solid` is common,
+
+   and :byrne-angle:`blue` = :byrne-angle:`red` (const.)
+
+   :byrne-op:`therefore` :byrne-line:`blue dotted` = :byrne-line:`blue solid` (B. 1. pr. 4.)
+
+   :byrne-arc:`red solid` = :byrne-arc:`red dotted` (B. 3. pr. 28.),
+
+   and therefore the given arc is bisected.
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +60,5 @@ See :ref:`Commentary on Proposition III.30 <byrne-iii-30-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

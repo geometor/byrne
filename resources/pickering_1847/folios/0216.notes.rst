@@ -1,0 +1,15 @@
+Folio 0216 Notes (p. 182)
+=========================
+
+- **Printed page / header**: Printed page ``182`` (verso, Leaf 216; ``216 - 34 = 182``). Running header: ``BOOK V. DEFINITION XVI.`` (italic capitals), followed by centered roman capitals ``DEFINITION XVI.``. Placed directly before Prop. XVII (*dividendo*) on p. 183.
+- **Book V four-colour letter legend**: No geometric magnitude emblems appear on this page; Byrne instead prints upright Roman capital letters in his four Chiswick Press inks:
+  - **Red** ``A`` — first magnitude.
+  - **Black** ``B`` — second magnitude.
+  - **Blue** (pale slate-blue impression) ``C`` — third magnitude.
+  - **Yellow** ``D`` — fourth magnitude.
+- **Operators**: Uses ``::`` (``byrne-op`` ``prop``) for all proportions and the prose word ``minus`` for subtraction.
+- **Typography & registration**: Opens with ``DIVIDENDO`` in cap + small caps. Long ``ſ`` appears throughout (``diviſion``, ``exceſs``, ``firſt``, ``ſecond``, ``ſuppoſed``, ``caſe``, ``ſtand``, ``conſequents``), modernized to ``s`` in ``0216.rst``. Lower third of leaf is blank.
+- **Pickering 1847 quirks / errata**:
+  - Prints ``“invertion”`` (with ``t`` instead of ``s``) at the end of paragraph 2, without trailing punctuation before the display line ``B : A :: D : C;``.
+  - Weak/incomplete ink impression on the first red ``A`` (missing upper-left stroke) and pale blue ``C`` in ``A minus B : B :: C minus D : D.``.
+  - Notice quotation-mark spacing: ``“ dividendo ”`` and ``“ invertion ”`` have thin spaces inside the quotes, while ``“dividendo,”`` in the penultimate line sits flush with the comma inside.

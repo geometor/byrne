@@ -1,0 +1,14 @@
+Folio 0254 Notes (p. 220)
+=========================
+
+- **Printed Page & Running Header**: Page ``220`` (``Leaf 0254 - 34 = 220``), header ``BOOK VI. PROP. V. THEOR.`` (opening verso page of Book VI, Proposition 5—SSS triangle similarity).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink (upper right column) followed by Roman ``F`` and italicized enunciation (note ``and`` between the two parenthetical proportions is set upright Roman).
+- **Layout & Color Register**: Four-color main diagram at upper left depicts three triangles (a solid-sided upper triangle, an inverted auxiliary triangle sharing its black base, and a smaller dashed-sided triangle at lower right):
+
+  - **Upper solid triangle**: sides :byrne-line:`red solid` (left), :byrne-line:`blue solid` (right), :byrne-line:`black solid` (base); angles :byrne-angle:`black` (top apex), :byrne-angle:`yellow` (bottom left), and hollow red-arc band :byrne-angle:`red outline` (bottom right).
+  - **Lower inverted auxiliary triangle**: shared top base :byrne-line:`black solid`, sides :byrne-line:`yellow solid` (left) and :byrne-line:`yellow dashed` (right); downward-oriented angles :byrne-angle:`blue` (top left), :byrne-angle:`red` (top right), and :byrne-angle:`black` (bottom apex).
+  - **Smaller dashed triangle**: sides :byrne-line:`red dashed` (left), :byrne-line:`blue dashed` (right), :byrne-line:`black dashed` (base); upright angles :byrne-angle:`yellow` (apex), :byrne-angle:`blue` (bottom left), and :byrne-angle:`red` (bottom right).
+  - **Orientation-coded inline angle pairs**: In ``[blue] = [blue]`` and ``[red] = [red]``, Byrne distinguishes the congruent angles of the inverted auxiliary triangle from those of the smaller dashed triangle strictly by wedge orientation (downward-pointing wedge on the left of ``=`` vs upward-pointing wedge on the right of ``=``), and likewise prints a downward-pointing :byrne-angle:`black` equal to an upright :byrne-angle:`yellow`.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*sides*, *subtended*, *consequently*, *since*, *shown*). All four color blocks are richly inked and tightly registered; tiny white woodblock-grain pinholes appear in the upper black apex angle, with clean margins throughout.
+- **Pickering 1847 Errata**: None observed on p. 220.

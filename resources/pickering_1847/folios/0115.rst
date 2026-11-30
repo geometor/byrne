@@ -1,0 +1,26 @@
+Folio 0115 (p. 81)
+==================
+
+.. rubric:: BOOK III. PROP. VII. THEOR. — 81
+
+| than any other line drawn from the same point to the circumference. Again, in :byrne-tri:`black/red/red` and :byrne-tri:`black/blue/blue` ,
+| :byrne-line:`black solid` common, :byrne-angle:`black+yellow` :byrne-op:`gt` :byrne-angle:`yellow` , and :byrne-line:`red dotted` = :byrne-line:`blue dotted`
+| :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`blue solid` (B. 1. pr. 24.) and :byrne-line:`red solid`
+| may in like manner be proved greater than any other line
+| drawn from the same point to the circumference more
+| remote from :byrne-line:`black solid-dotted` .
+
+FIGURE II.
+----------
+
+| If :byrne-angle:`red` = :byrne-angle:`yellow` then :byrne-line:`blue solid-dotted` = :byrne-line:`red solid` , if not
+| take :byrne-line:`black solid` = :byrne-line:`red solid` draw :byrne-line:`yellow solid-dotted` , then
+| in :byrne-tri:`blue/black/yellow` and :byrne-tri:`black/red/red` , :byrne-line:`black solid` common,
+| :byrne-angle:`red` = :byrne-angle:`yellow` and :byrne-line:`red solid` = :byrne-line:`blue solid`
+| :byrne-op:`therefore` :byrne-line:`red dotted` = :byrne-line:`yellow solid` (B. 1. pr. 4.)
+| :byrne-op:`therefore` :byrne-line:`red dotted` = :byrne-line:`yellow solid-dotted` = :byrne-line:`yellow solid`
+| a part equal to the whole, which is absurd :
+| :byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`blue solid-dotted` ; and no other line is equal to
+| :byrne-line:`red solid` drawn from the same point to the circumference ; for if it were nearer to the one passing through the centre it would be greater, and if it were more remote it would be less.
+
+Q. E. D.

@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition IV.4 — Incircle of a Triangle
 :folio: 0163
+:folios: 0163
 :page: 129
 :featured_image: /_static/figures/iv4.svg
 
 .. _byrne-iv-4:
-
-.. folio:: 0163
-   :page: 129
 
 Proposition IV.4 — Incircle of a Triangle
 =========================================
@@ -51,4 +49,5 @@ See :ref:`Commentary on Proposition IV.4 <byrne-iv-4-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

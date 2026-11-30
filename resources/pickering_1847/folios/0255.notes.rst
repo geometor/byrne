@@ -1,0 +1,20 @@
+Folio 0255 Notes (p. 221)
+=========================
+
+- **Printed Page & Running Header**: Page ``221`` (``Leaf 0255 - 34 = 221``), header ``BOOK VI. PROP. V. THEOR.`` (concluding recto page of Book VI, Proposition 5).
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: No repeated diagram (refers to p. 220); occupies the upper 60% of the leaf using the exact line and orientation-coded angle tokens of p. 220:
+
+  - **Line**: :byrne-line:`black solid` (common base of the upper solid triangle and lower inverted auxiliary triangle).
+  - **Angles**:
+
+    - :byrne-angle:`yellow` appears in two distinct shapes—as the wider left base angle of the upper triangle (lines 2, 4) and as the narrower top apex angle of the smaller dashed triangle (line 6).
+    - :byrne-angle:`blue` appears in two orientations—downward-pointing (auxiliary triangle, lines 2 and 3 LHS) and upward-pointing (smaller dashed triangle, lines 3 RHS and 4).
+    - :byrne-angle:`red outline` — black-rayed hollow angle with thick curved **red** arc band (bottom-right angle of upper solid triangle, lines 2 and 5).
+    - :byrne-angle:`red` appears downward-pointing (auxiliary triangle, line 2) and upward-pointing (smaller dashed triangle, line 5).
+    - :byrne-angle:`black` — narrow acute black wedge (top apex of upper solid triangle, line 6).
+
+  - Concludes with right-aligned ``Q. E. D.``.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*base*, *sides*, *also*, *opposite*, *const.*, *same*, *reason*, *consequently*, *subtend*). Four-color woodblock registration is crisp, including the alignment of the red arc band against the black rays in :byrne-angle:`red outline`. Faint verso show-through from p. 222 appears in the blank lower margin.
+- **Pickering 1847 Errata**: None observed on p. 221.

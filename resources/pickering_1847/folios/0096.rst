@@ -1,0 +1,24 @@
+Folio 0096 (p. 62)
+==================
+
+.. rubric:: 62 — BOOK II. PROP. VIII. THEOR.
+
+*IF a straight line be divided into any two parts* :byrne-line:`blue solid` :byrne-line:`red solid` , *the square of the sum of the whole line and any one of its parts, is equal to four times the rectangle contained by the whole line, and that part together with the square of the other part.*
+
+| :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid squared` = 4 · :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` + :byrne-line:`blue solid squared` ,
+
+| Produce :byrne-line:`blue solid` :byrne-line:`red solid` and make :byrne-line:`yellow solid` = :byrne-line:`red solid`
+| Construct :byrne-sq:`black outline` (pr. 46, B. I.);
+| draw :byrne-line:`black solid` ,
+| :byrne-line:`blue solid` :byrne-line:`blue dotted` } :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`yellow solid` :byrne-line:`red solid` }
+| :byrne-line:`blue solid` :byrne-line:`black dotted` }                                                                                             } (pr. 31, B. I.)
+| :byrne-line:`black dotted` :byrne-line:`red solid` } :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` }
+| :byrne-line:`red dotted` :byrne-line:`red solid` }                                                                                                     }
+
+| :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid squared` = :byrne-line:`yellow solid squared` + :byrne-line:`blue solid` :byrne-line:`red solid squared` + 2 · :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`yellow solid`
+| (pr. 4, B. II.)
+| but :byrne-line:`red solid squared` + :byrne-line:`blue solid` :byrne-line:`red solid squared` = 2 · :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` + :byrne-line:`blue solid squared`
+| (pr. 7, B. II.)
+| :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid squared` = 4 · :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` + :byrne-line:`blue solid squared` .
+
+Q. E. D.

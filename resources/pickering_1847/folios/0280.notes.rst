@@ -1,0 +1,19 @@
+Folio 0280 Notes (p. 246)
+=========================
+
+- **Printed Page & Header**: ``246`` (Leaf 280, offset ``-34``); running header ``BOOK VI. PROP. XXI. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``R`` (followed by small-caps ``ECTILINEAR``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Left column displays three vertically stacked, similar filled right triangles in descending scale (left vertical leg, horizontal bottom base): top largest ``red`` filled triangle, middle ``blue`` filled triangle, bottom smallest ``yellow`` filled triangle.
+  - Inline glyphs: matching miniature ``red``, ``blue``, and ``yellow`` filled right triangles scaling with their diagram counterparts.
+
+- **Registration & Print Notes**:
+
+  - Self-contained single-page proposition with clean three-color registration (no black diagram borders).
+  - Small foxing mark above the upper vertex of the large ``red`` triangle; slight dark ink pooling near the center of the large ``blue`` triangle.
+  - Long ``ſ`` appears in ``ſimilar``, ``ſame``, ``alſo``, ``ſides``, ``ſince`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - None observed.

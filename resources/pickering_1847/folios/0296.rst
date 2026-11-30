@@ -1,0 +1,17 @@
+Folio 0296 (p. 262)
+===================
+
+.. rubric:: BOOK VI. PROP. XXXIII. THEOR.
+
+Then it is evident (B. 3. pr. 27),
+
+| if :byrne-angle:`black` :byrne-angle:`red` :byrne-angle:`blue` (or if *m* times :byrne-angle:`black` ) :byrne-op:`gt` , =, :byrne-op:`lt` :byrne-angle:`black outline` :byrne-angle:`red outline` :byrne-angle:`blue outline`
+|     (or *n* times :byrne-angle:`black outline` )
+| then :byrne-arc:`black solid` :byrne-arc:`red solid` :byrne-arc:`blue solid` (or *m* times :byrne-arc:`black solid` ) :byrne-op:`gt` , =, :byrne-op:`lt`
+|     :byrne-arc:`yellow dotted` :byrne-arc:`red dotted` :byrne-arc:`blue dotted` (or *n* times :byrne-arc:`yellow dotted` );
+
+:byrne-op:`therefore` :byrne-angle:`black` : :byrne-angle:`black outline` :byrne-op:`prop` :byrne-arc:`black solid` : :byrne-arc:`yellow dotted` , (B. 5. def. 5), or the angles at the centre are as the arcs on which they stand ; but the angles at the circumference being halves of the angles at the centre (B. 3. pr. 20) are in the same ratio (B. 5. pr. 15), and therefore are as the arcs on which they stand.
+
+It is evident, that sectors in equal circles, and on equal arcs are equal (B. 1. pr. 4; B. 3. prs. 24, 27, and def. 9). Hence, if the sectors be substituted for the angles in the above demonstration, the second part of the proposition will be established, that is, in equal circles the sectors have the same ratio to one another as the arcs on which they stand.
+
+Q. E. D.

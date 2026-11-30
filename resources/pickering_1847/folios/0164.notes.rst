@@ -1,0 +1,17 @@
+Folio 0164 Notes (p. 130)
+=========================
+
+- **Printed Page / Header**: Page ``130`` top left; running header *BOOK IV. PROP. V. PROB.* centered in italic capitals.
+- **Content**: Book IV, Proposition V (Problem) — circumscribing a circle about a given triangle (covering all three cases: acute, right, and obtuse triangles).
+- **Woodblock Initial**: Square black floral woodcut initial ``T`` spanning three lines at top of right column.
+- **Visual Layout & Color Register**:
+  - **Left column (three stacked diagrams)**: Three black-outlined circumcircles illustrating the three Euclidean cases: (top) circumcenter inside an acute triangle; (middle) circumcenter on the hypotenuse of a right triangle; (bottom) circumcenter outside an obtuse triangle. In all three diagrams:
+
+    - Left side bisected into upper solid blue and lower dotted blue; right side bisected into upper dotted red and lower solid red; third side solid red in cases 1 and 3 (whereas in case 2 the hypotenuse coincides with the two black circumradii).
+    - Perpendicular bisectors: solid yellow from the blue side (flanked by solid red and solid black right-angle wedges) and dotted yellow from the red side.
+    - Three circumradii distinguished by stroke weight and dash style: **thick solid black** (to lower-left vertex), **dotted black** (to upper vertex), and **thin solid black** (to lower-right vertex).
+
+  - **Stroke-weight convention in text**: Byrne visually distinguishes the two solid black circumradii by rule weight — **thick solid black** vs. **thin solid black** (in ``draw [thick black], [dotted black] and [thin black]``, ``∴ [thick black] = [dotted black]``, ``that [thin black] = [dotted black]``, and ``∴ [dotted black] = [thick black] = [thin black]``). Both are encoded as ``:byrne-line:`black solid``` within the valid role grammar.
+  - **Miniature congruent triangles** (``In [tri 1] and [tri 2]``): First triangle has dotted blue left leg, solid yellow upper-right leg, thick solid black hypotenuse, and interior solid black right-angle wedge; second triangle has solid blue left leg, dotted black vertical hypotenuse, solid yellow bottom leg, and interior solid red right-angle wedge.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``deſcribe``, ``biſection``, ``reſpectively``, ``concourſe``, ``conſt.``, ``ſhown``, ``theſe``, ``circumſcribe``). Crisp four-color registration across all three case diagrams; slight faint show-through from p. 129 in the upper-right margin.
+- **Errata**: Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

@@ -1,0 +1,13 @@
+Folio 0062 Notes (p. 28)
+========================
+
+- **Printed Page & Header**: Page ``28`` (verso); running header ``BOOK I. PROP. XXVII. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, placed upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-left reductio diagram showing two horizontal lines—**blue** above and **red** below—crossed by a descending **black** transversal. To illustrate the impossible assumption that they meet when produced, the left ends of both the blue and red lines bend sharply toward one another to intersect at a point on the far left. Four filled interior angles surround the transversal: upper-left **yellow** (obtuse), upper-right **red** (acute), lower-left **blue** (acute), and lower-right **yellow** (obtuse).
+- **Inline Symbol Conventions**:
+  - Both pairs of alternate interior angles are shown in the enunciation: acute (**blue** and **red**) and obtuse (**yellow** and **yellow**, oriented oppositely to mirror the diagram).
+  - The proof is set primarily in running prose rather than aligned equations, inserting inline colored bars, filled angle wedges, and ``∴`` (``:byrne-op:`therefore```).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſtraight`` (three times), ``theſe``, ``ſhall``, ``poſſible``, ``thoſe``, ``alſo``, ``abſurd``, ``ſame``, ``ſhown``, and ``ſide`` (modernized to ``s``); ``meeting`` is hyphenated ``meet- / ing``.
+  - Notice ``(pr. 16),`` lacks the usual period after the numeral ``16``.
+  - Clean registration across all four inks, with characteristic soft ink edges on the two inline yellow obtuse wedges and minor show-through from p. 27 in the upper whitespace.

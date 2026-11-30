@@ -1,0 +1,16 @@
+Folio 0135 Notes (p. 101)
+=========================
+
+- **Printed Page & Running Header**: Page `101` (Leaf 135; `135 - 34 = 101`, recto). Running header: `BOOK III. PROP. XIX. THEOR.` Complete single-page proposition forming a clean visual mirror spread with Prop. XVIII on facing verso p. 100.
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** (same block as pp. 87, 89, 100) opening *IF a straight line...*.
+- **Diagram & Color Register**:
+  - Right-side primary diagram: **red solid** circle with vertical **blue solid** tangent at the rightmost point extending upward.
+  - Horizontal **yellow solid** chord/diameter drawn perpendicular to the blue tangent from the point of contact across the circle.
+  - Oblique **red dotted** segment from a supposed centre (off the yellow line) to the point of contact.
+  - At the point of contact, the upper-left quadrant right angle is subdivided into a larger upper **yellow filled** sector and a narrow lower **blue filled** wedge (`yellow+blue`).
+  - Inline symbols: **blue solid**, **yellow solid**, **red dotted** lines; **yellow** and composite **yellow+blue** angles; Byrne's quadrant right-angle operator (`right-angle`) and `⊥` (`perp`).
+- **Pickering 1847 Errata & Typography**:
+  - **Word transposition in enunciation**: Prints *"from point of the contact"* instead of *"from the point of contact"*.
+  - Long `ſ` modernized to `s` (*ſtraight*, *paſſes*, *poſſible*, *ſuppoſed*, *Becauſe*, *abſurd*, *aſſumed*, *ſame*, *demonſtrated*).
+  - Citation: `(B. 3. pr. 18.)` and `(hyp.),`.
+- **Registration & Print Quality**: Crisp four-color registration; minor horizontal alignment softness where the red circle meets the yellow solid chord at the right point of contact.

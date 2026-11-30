@@ -1,0 +1,15 @@
+Folio 0252 Notes (p. 218)
+=========================
+
+- **Printed Page & Running Header**: Page ``218`` (``Leaf 0252 - 34 = 218``), header ``BOOK VI. PROP. IV. THEOR.`` (opening verso page of Book VI, Proposition 4).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink (upper right column) followed by Roman capital ``N`` and italicized remainder of the enunciation.
+- **Layout & Color Register**: Large four-color main diagram at upper left pairing two equiangular triangles (one solid-bordered, one dashed-bordered) beneath an extended upper parallelogram:
+
+  - **Smaller left triangle (solid sides)**: :byrne-line:`blue solid` (left), :byrne-line:`red solid` (right), :byrne-line:`black solid` (base); interior angles :byrne-angle:`yellow` (left), :byrne-angle:`blue` (right), and hollow black-arc band :byrne-angle:`black outline` (apex).
+  - **Larger right triangle (dashed sides)**: :byrne-line:`blue dashed` (left), :byrne-line:`red dashed` (right), :byrne-line:`black dashed` (base); interior angles :byrne-angle:`red` (left), :byrne-angle:`black` (right), and hollow red-arc band :byrne-angle:`red outline` (apex).
+  - **Enunciation inline triangles**: Both encoded as :byrne-tri:`blue/red/black`; in the 1847 print, the first has solid blue/red/black sides (smaller triangle) and the second has dotted/dashed blue/red/black sides (larger triangle).
+  - **Upper extensions & compound inline lines**: :byrne-line:`yellow dashed` (extending blue solid) and :byrne-line:`yellow solid` (extending red dashed). In the parallelism steps, Byrne prints compound two-color straight segments: :byrne-line:`yellow solid` joined to :byrne-line:`red dashed`, and :byrne-line:`blue solid` joined to :byrne-line:`yellow dashed`.
+  - **Inline 4-color parallelogram glyph** (encoded as :byrne-rect:`yellow outline`): printed as a slanted parallelogram whose four edges reproduce the plate colors—top **yellow dashed**, right **yellow solid**, bottom **blue dashed**, left **red solid**.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*sides*, *opposite*, *so*, *same*, *straight*, *side*, *because*, *reason*). Note the subtle distinction between solid sector angles (:byrne-angle:`red`, :byrne-angle:`black`) and hollow thick-arc-band angles (:byrne-angle:`red outline`, :byrne-angle:`black outline`). All four woodblock color passes register sharply with clean white margins.
+- **Pickering 1847 Errata**: None observed on p. 218.

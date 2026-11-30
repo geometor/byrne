@@ -1,0 +1,26 @@
+Folio 0136 (p. 102)
+===================
+
+.. rubric:: BOOK III. PROP. XX. THEOR.
+
+*The angle at the centre of a circle, is double the angle at the circumference, when they have the same part of the circumference for their base.*
+
+FIGURE I.
+
+Let the centre of the circle be on :byrne-line:`red solid-dotted` a side of :byrne-angle:`yellow` .
+
+Because :byrne-line:`black solid` = :byrne-line:`red solid` ,
+
+:byrne-angle:`yellow` = :byrne-angle:`red` (B. 1. pr. 5.).
+
+But :byrne-angle:`blue` = :byrne-angle:`yellow` + :byrne-angle:`red` ,
+
+or :byrne-angle:`blue` = twice :byrne-angle:`yellow` (B. 1. pr. 32).
+
+FIGURE II.
+
+Let the centre be within :byrne-angle:`red+yellow` , the angle at the circumference; draw :byrne-line:`black solid` from the angular point through the centre of the circle;
+
+then :byrne-angle:`red` = :byrne-angle:`red` , and :byrne-angle:`yellow` = :byrne-angle:`yellow` ,
+
+because of the equality of the sides (B. 1. pr. 5).

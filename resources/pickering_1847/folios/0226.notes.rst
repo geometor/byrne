@@ -1,0 +1,13 @@
+Folio 0226 Notes (p. 192)
+=========================
+
+- **Printed page / header**: Printed page ``192`` (verso, Leaf 226; ``226 - 34 = 192``). Running header: ``BOOK V. PROP. XXI. THEOR.`` (italic capitals). Second and concluding page of Prop. XXI (begun on p. 191 / Folio 0225).
+- **Book V magnitude symbol legend** (carried directly from p. 191):
+  - First triad: :byrne-mag:`yellow shield` (1st, solid yellow pointed shield), :byrne-mag:`red pentagon` (2nd, solid red house-shaped upward pentagon), :byrne-mag:`blue square` (3rd, solid blue square).
+  - Second triad: :byrne-mag:`blue diamond` (4th, solid blue vertical diamond), :byrne-mag:`red diamond` (5th, red-outlined pointed-top / rounded-bottom teardrop diamond), :byrne-mag:`yellow circle` (6th, solid yellow circle).
+- **Operators & citations**: Switches from ``::`` (used throughout p. 191) to heavy black ``=`` for all ratio equalities on this page; Oughtred/Barrow ``⊏`` (``gt``) and ``⊐`` (``lt``). Citations: ``(B. 5. pr. 7);``, ``(hyp.),``, ``(hyp. and inv.),``, ``(B. 5. pr. 11),``, ``(B. 5. pr. 9).``.
+- **Typography & registration**: Long ``ſ`` appears in ``ſhall``, ``becauſe``, ``ſhown``, ``firſt``, ``caſe`` (modernized to ``s`` in ``0226.rst``). Crisp three-colour plus black registration; small brownish foxing spot at the bottom centre edge (matching p. 191).
+- **Pickering 1847 quirks / errata**:
+  - Line 1 omits an explicit ``(B. 5. pr. 10)`` citation when inferring ``[yellow circle] ⊐ [blue diamond]`` from the final ratio inequality on p. 191.
+  - Line 2 omits a comma after ``that is`` (``that is [blue diamond] ⊏ [yellow circle].``), whereas line 15 includes it (``that is, [blue diamond] ⊐ [yellow circle].``).
+  - Ratio equality notation shifts mid-proposition from ``::`` on p. 191 to ``=`` on p. 192.

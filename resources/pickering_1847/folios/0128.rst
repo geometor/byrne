@@ -1,0 +1,28 @@
+Folio 0128 (p. 94)
+==================
+
+.. rubric:: BOOK III. PROP. XV. THEOR.
+
+*The diameter is the greatest straight line in a circle: and, of all others, that which is nearest to the centre is greater than the more remote.*
+
+FIGURE I.
+
+The diameter :byrne-line:`red solid` :byrne-line:`black solid` is :byrne-op:`gt` any line :byrne-line:`blue solid` .
+
+For draw :byrne-line:`yellow solid` and :byrne-line:`yellow dotted` .
+
+Then :byrne-line:`yellow dotted` = :byrne-line:`black solid`
+
+and :byrne-line:`yellow solid` = :byrne-line:`red solid` ,
+
+:byrne-op:`therefore` :byrne-line:`yellow solid` + :byrne-line:`yellow dashed` = :byrne-line:`red solid` :byrne-line:`black solid`
+
+but :byrne-line:`yellow solid` + :byrne-line:`yellow dotted` :byrne-op:`gt` :byrne-line:`blue solid` (B. 1. pr. 20.)
+
+:byrne-op:`therefore` :byrne-line:`red solid` :byrne-line:`black solid` :byrne-op:`gt` :byrne-line:`blue solid` .
+
+Again, the line which is nearer the centre is greater than the one more remote.
+
+First, let the given lines be :byrne-line:`blue solid` and :byrne-line:`red dotted` , which are at the same side of the centre and do not intersect;
+
+draw :byrne-line:`yellow dashed` , :byrne-line:`yellow solid` , :byrne-line:`black dotted` , :byrne-line:`blue dotted` .

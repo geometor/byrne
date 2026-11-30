@@ -1,0 +1,20 @@
+Folio 0060 (p. 26)
+==================
+
+.. rubric:: BOOK I. PROP. XXVI. THEOR.
+
+If two triangles have two angles of the one respectively equal to two angles of the other, ( :byrne-angle:`yellow` = :byrne-angle:`yellow` and :byrne-angle:`red` = :byrne-angle:`black+blue` ), and a side of the one equal to a side of the other similarly placed with respect to the equal angles, the remaining sides and angles are respectively equal to one another.
+
+CASE I.
+
+| Let :byrne-line:`blue solid` and :byrne-line:`blue solid` which lie between
+| the equal angles be equal,
+| then :byrne-line:`red solid` = :byrne-line:`red solid-dotted` .
+
+| For if it be possible, let one of them :byrne-line:`red solid-dotted` be
+| greater than the other;
+| make :byrne-line:`red solid` = :byrne-line:`red solid` , draw :byrne-line:`yellow solid` .
+
+| In :byrne-tri:`red/black/blue` and :byrne-tri:`red/yellow/blue` we have
+| :byrne-line:`red solid` = :byrne-line:`red solid` , :byrne-angle:`yellow` = :byrne-angle:`yellow` , :byrne-line:`blue solid` = :byrne-line:`blue solid` ;
+| :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`black` (pr. 4.)

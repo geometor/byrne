@@ -1,0 +1,12 @@
+Folio 0086 (p. 52)
+==================
+
+.. rubric:: 52 — BOOK II. DEFINITIONS.
+
+DEFINITION II.
+--------------
+
+IN a parallelogram, the figure composed of one of the parallelograms about the diagonal, together with the two complements, is called a *Gnomon*.
+
+| Thus :byrne-rect:`yellow filled` :byrne-rect:`blue filled` :byrne-rect:`yellow filled` and :byrne-rect:`yellow filled` :byrne-rect:`red filled` :byrne-rect:`yellow filled` are
+| called Gnomons.

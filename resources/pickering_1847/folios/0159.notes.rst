@@ -1,0 +1,11 @@
+Folio 0159 Notes (p. 125)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK IV. PROP. I. PROB.* centered in italic capitals; page ``125`` at top right.
+- **Content**: Book IV, Proposition I (Problem) — inscribing in a given circle a straight line equal to a given straight line not greater than the diameter.
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning three lines at the start of the enunciation.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top right): Given yellow-outlined circle with a horizontal diameter split into a red dotted left segment (the cut-off radius) and a red solid right remainder; a larger blue-outlined circle centered at the left endpoint of the diameter passes through the division point and intersects the yellow circle; a solid yellow chord connects the left endpoint to the upper intersection. Below right stands a detached horizontal solid blue segment (the given straight line).
+  - **Inline symbols**: Yellow circle, blue circle, red solid-dotted diameter, red dotted segment (printed as red dashed in ``with [red dashed] as radius``), solid blue segment, solid yellow chord, and Byrne's ``⊏`` greater-than operator.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``ſtraight``, ``ſolved``, ``deſcribe``, ``conſt.``). Notice that the red dotted segment appears with slightly varied dot/dash rules across the proof (``red solid-dotted`` in lines 1–4, fine ``red dotted`` in line 5 and final equation, and 6-dash ``red dashed`` in ``with [red dashed] as radius``). Faint center-dot visible just left of the left endpoint of the diameter inside the blue circle. Clean color registration across yellow, blue, and red passes.
+- **Errata**: The proposition is headed ``PROB.`` (Problem), yet closes with ``Q. E. D.`` rather than ``Q. E. F.``.

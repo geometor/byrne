@@ -1,0 +1,16 @@
+Folio 0197 Notes (p. 163)
+=========================
+
+- **Printed page / header**: Printed page ``163`` (recto, Leaf 197; ``197 - 34 = 163``). Running header: ``BOOK V. PROP. D. THEOR.`` (italic capitals). First of two pages for Prop. D (concludes on p. 164 / Folio 0198).
+- **Book V magnitude symbol legend** (six distinct tokens on this page, displayed explicitly in the central four-column ``First. / Second. / Third. / Fourth.`` tableau):
+  - :byrne-mag:`yellow circle` — First magnitude, printed as a triangular triad of three solid yellow circles.
+  - :byrne-mag:`black square` — Second magnitude, printed as a single solid black square.
+  - :byrne-mag:`red diamond` — Third magnitude, printed as a 2×2 quad-cluster of four solid red vertical diamonds.
+  - :byrne-mag:`blue shield` — Fourth magnitude, printed as a single solid blue pointed heraldic shield.
+  - :byrne-mag:`red shield` — Auxiliary magnitude placed beneath ``Second.`` (defined equal to the First), printed as a triangular triad of three red-outlined rounded shield/dome shapes (top rounded downward, bottom two rounded upward).
+  - :byrne-mag:`black diamond` — Auxiliary magnitude placed beneath ``Third.`` (equimultiple of the Fourth), printed as a 2×2 quad-cluster of four black-outlined rounded teardrop/diamond shapes (top two pointing down-inward, bottom two pointing up-inward).
+- **Initial & typography**: Opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by italic enunciation with long ``ſ`` (``firſt``, ``ſecond``, ``ſame``) and long ``ſ`` in body text (``firſt``, ``ſhall``, ``ſame``, ``becauſe``, ``ſecond``), modernized to ``s`` in ``0197.rst``. Crisp four-colour printing and clean registration across both solid and hollow outline emblems.
+- **Pickering 1847 quirks / errata**:
+  - Line 2 of the proof omits the preposition ``of``: ``and first, let [yellow triad] be a multiple [black square];``.
+  - On the final line, Byrne prints the solid yellow triad (``[yellow triad] and [black 2×2 outline]``) rather than the red-outlined auxiliary triad defined equal to it above (``Take [red 3-outline] = [yellow triad].``); compare Simson's Prop. D where the auxiliary magnitude equal to the first is cited as the equimultiple of the second.
+  - Parenthetical citation style: ``(B. 5. pr. 4),``.

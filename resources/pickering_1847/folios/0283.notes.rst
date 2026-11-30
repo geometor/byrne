@@ -1,0 +1,24 @@
+Folio 0283 Notes (p. 249)
+=========================
+
+- **Printed Page & Header**: ``249`` (Leaf 283, offset ``-34``); running header ``BOOK VI. PROP. XXIII. THEOR.``; gathering signature ``K K`` at bottom center.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``E`` (followed by small-caps ``QUIANGULAR``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-right figure of three contiguous slanted filled parallelograms meeting at a central vertex:
+
+    - Lower-left wide ``yellow`` filled parallelogram bounded above by ``blue solid`` and on the right by ``black solid``, with a filled ``red`` angle wedge at the upper-right vertex.
+    - Lower-right narrow ``red`` filled completing parallelogram bounded on the left by ``black solid`` and above by ``yellow dotted`` (collinear with ``blue solid``), with a filled ``yellow`` angle wedge at the upper-left vertex.
+    - Upper-right tall ``blue`` filled parallelogram bounded below by ``yellow dotted`` and on the left by ``red solid`` (collinear with ``black solid``), with a filled ``black`` angle wedge at the lower-left vertex.
+
+  - Inline glyphs: ``yellow``, ``blue`` (rotated horizontal in the inline block), and narrow ``red`` filled slanted parallelograms (encoded with ``:byrne-rect:``); ``blue``, ``red``, and ``black`` solid lines; ``yellow dotted`` line; ``red``, ``yellow``, and ``black`` filled angle wedges; Byrne's bisected semicircle operator ``two-right-angles``.
+
+- **Registration & Print Notes**:
+
+  - Faint show-through of the parallelogram diagram on verso (p. 250) visible in the upper-middle blank space to the left of the tall blue parallelogram.
+  - Crisp four-color block registration; note the ``yellow dotted`` horizontal line in the diagram prints slightly faint across the seam between the ``blue`` and ``red`` parallelograms, and the second inline ``yellow dotted`` glyph (on the ``Since`` line) is slightly blurred.
+  - Long ``ſ`` appears in ``ſides``, ``ſo``, ``ſtraight`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - None substantive; Byrne streamlines Simson's/Euclid's proof by omitting the auxiliary three-line compound-ratio construction (``K, L, M``) and appealing directly to the chaining of the two ratios via the completing ``red`` parallelogram.

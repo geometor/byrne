@@ -1,0 +1,31 @@
+Folio 0085 Notes (p. 51)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``51`` (centered at top; Book II opening page, no running header).
+- **Ornament**: Three-row Chiswick Press typographic fleuron/arabesque headpiece band in black ink beneath the page number.
+- **Headings**: ``BOOK II.`` followed by ``DEFINITION I.``.
+- **Long-s Typography**: Printed with historical long ``ſ`` in ``ſaid``, ``ſides``, ``deſignated``, ``expreſſion``, and ``ſquare`` (modernized to ``s`` in ``0085.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Ornate Chiswick Press four-line square floriated black-on-white woodcut initial ``A`` to the left of the opening definition text.
+- **Main Diagram** (upper right): Large solid blue filled rectangle with a vermilion red left vertical edge and a black bottom horizontal edge.
+- **Inline Glyphs**:
+  - Small solid blue filled rectangle.
+  - Horizontal black solid and red solid line bars paired with a raised centered dot (``·``) to denote the rectangle contained by two adjacent sides, plus squared red and black line bars (``²``).
+
+Registration & Print Notes
+--------------------------
+
+- Slight horizontal misregistration along the left edge of the large blue rectangle shows a thin vermilion border cleanly abutting the blue block, with dark overlap along the lower black edge.
+- Faint show-through from the verso (p. 52, Book II Definition II) appears as a subtle dotted V-shape near the top of the large blue rectangle.
+- Minor pale foxing/spotting near the lower margins.
+
+Pickering 1847 Errata
+---------------------
+
+- **Duplicate left-hand terms in closing brace**: Inside the closing curly brace, both lines print ``black · red`` on the left of ``or`` (``black · red or red²`` on the upper line, ``black · red or black²`` on the lower line). Conceptually, when ``black = red``, the two lines represent ``red · red or red²`` and ``black · black or black²`` (or simply a single ``black · red`` equated to both ``red²`` and ``black²``); the Pickering press repeated the mixed ``black · red`` term on both branches.

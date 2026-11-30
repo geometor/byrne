@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition V.11 — Transitivity of Ratios
 :folio: 0209
+:folios: 0209
 :page: 175
 
 .. _byrne-v-11:
-
-.. folio:: 0209
-   :page: 175
 
 Proposition V.11 — Transitivity of Ratios
 =========================================
@@ -18,7 +16,6 @@ Proposition V.11 — Transitivity of Ratios
 .. rubric:: Book V, Proposition XI. Theorem (*Pickering p. 175* · ``G.271``)
 
 *Ratios that are the same to the same ratio, are the same to each other.*
-
 
 .. picture:: /_static/figures/v11.svg
    :alt: Book V Proposition 11 — Chiswick Press colored magnitude tableau for transitivity of ratios.
@@ -55,4 +52,5 @@ See :ref:`Commentary on Proposition V.11 <byrne-v-11-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

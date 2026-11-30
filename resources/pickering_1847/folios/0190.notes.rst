@@ -1,0 +1,15 @@
+Folio 0190 Notes (p. 156)
+=========================
+
+- **Printed Page / Header**: Page ``156`` top left; running header *BOOK V. PROP. V. THEOR.* centered in italic capitals.
+- **Content**: Book V, Proposition V (Theorem) — if a whole is the same multiple of a whole as a subtracted part is of a subtracted part, then the remainder is the same multiple of the remainder.
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning four lines at the start of the enunciation.
+- **Visual Layout & Color Register (Book V Magnitude Emblems)**:
+  - Introduces a compact stacked-cluster notation for whole-and-part magnitudes without enclosing braces:
+
+    1. **First magnitude (whole)**: Three blue-outlined pointed diamonds/shields arranged in a 1–2 triangle (the remainder, ``:byrne-mag:`blue diamond```) stacked directly above one yellow-outlined cup/shield outline (the subtracted part, ``:byrne-mag:`yellow shield```).
+    2. **Second magnitude (whole)**: One miniature solid black equilateral triangle (the remainder, ``:byrne-tri:`black filled```) stacked directly above one miniature solid red square (the subtracted part, ``:byrne-mag:`red square```).
+
+  - Uses primed Roman capital ``M′`` as the arbitrary natural-number multiplier and the English word ``minus`` for subtraction.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``ſame``, ``firſt``, ``ſhall``). Very clean, airy composition with crisp four-color registration; tiny stray black ink dot beneath the ``d`` of ``and`` on line 2 and near bottom-left margin. Closes with ``∴ If one magnitude, &c.`` (no ``Q. E. D.``).
+- **Errata / Editorial Notes**: Byrne replaces Euclid's classical non-circular auxiliary construction for Book V Prop. V with a five-line algebraic proof that implicitly invokes distributivity over subtraction (``M′ X minus M′ Y = M′ (X minus Y)``) at line 4 — effectively assuming the very identity being proved.

@@ -1,0 +1,17 @@
+Folio 0046 Notes (p. 12)
+========================
+
+- **Printed Page & Header**: Page ``12`` (verso); running header ``BOOK I. PROP. XII. PROB.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **T** (``TO``) in a double-ruled frame, placed on the upper right beside the italic enunciation (mirroring recto Prop. XI).
+- **Diagram & 4-Color Register**: Upper-left construction showing an isosceles triangle with two **blue** oblique radii, a vertical **red** dropped perpendicular, and a horizontal base split into **black** (left) and **yellow** (right) with **black dotted** (left) and **yellow dotted** (right) indefinite extensions. A **red solid** circular arc bows downward beneath the base between the two endpoints, continuing upward beyond each intersection as **red dotted** arcs. At the foot of the perpendicular sit two adjacent filled right-angle quadrants: **yellow** (left) and **blue** (right).
+- **Inline Symbol Conventions**:
+  - The given indefinite straight line is rendered as a joined **black** + **yellow** horizontal segment.
+  - The given external point is printed twice as a custom 3-ray apex glyph (an open upward chevron of two **blue** oblique legs enclosing a short vertical **red** center stroke, transcribed via ``:byrne-angle:`blue outline` :byrne-line:`red solid```).
+  - The arbitrary radius in ``any distance`` is printed in **black**, whereas the two specific radii drawn to the arc intersections are printed in **blue**.
+  - The circular arc after ``describe`` is printed as a concave-up **red** arc.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſtraight``, ``ſide``, ``diſtance``, ``deſcribe``, ``ſince``, and ``conſt.`` (modernized to ``s``).
+  - In the enunciation, the opening parenthesis is mispositioned before ``point``: ``from a given (point [glyph] ) without.``
+  - Line 6 begins with lowercase ``then`` following a period on line 5 (``and [red] .``).
+  - As in Prop. XI, the closing formula is printed ``Q. E. D.`` despite the proposition heading ``PROB.``
+  - Clean registration across all four inks, with minor yellow-to-blue seam contact at the base quadrants and a faint stray speck in the left margin.

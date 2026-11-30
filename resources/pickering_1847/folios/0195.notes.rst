@@ -1,0 +1,15 @@
+Folio 0195 Notes (p. 161)
+=========================
+
+- **Printed page / header**: Printed page ``161`` (recto, Leaf 195; ``195 - 34 = 161``). Running header: ``BOOK V. PROP. C. THEOR.`` (italic capitals). Gathering signature ``Y`` printed centered at the foot beneath the final blue 2×2 block. Continuation of Prop. C from p. 160 (concludes on p. 162 / Folio 0196).
+- **Book V magnitude symbol legend** (carried directly from p. 160):
+  - :byrne-mag:`blue square` — multiple magnitude, printed as a 2×2 quad-cluster of four solid blue squares (first magnitude in Case 1; second magnitude in Case 2).
+  - :byrne-mag:`black circle` — unit/part magnitude, printed as a solid black circle (second magnitude in Case 1; first magnitude in Case 2).
+  - :byrne-mag:`yellow diamond` — multiple magnitude, printed as a 2×2 quad-cluster of four solid yellow vertical diamonds (third magnitude in Case 1; fourth magnitude in Case 2).
+  - :byrne-mag:`red pentagon` — unit/part magnitude, printed as a solid red house-shaped upward-pointing pentagon (fourth magnitude in Case 1; third magnitude in Case 2).
+- **Equimultiple scalars & operators**: Upright roman ``M``, italic lowercase ``m``. Printed inequality order is ``⊏, = or ⊐`` (greater than, equal, or less than in Byrne's Oughtred/Barrow convention; encoded as ``gt``, ``=``, ``lt``).
+- **Typography & registration**: Long ``ſ`` appears in ``ſame``, ``ſhewn``, ``caſe``, ``alſo``, ``becauſe`` (modernized to ``s`` in ``0195.rst``; British spelling ``shewn`` preserved verbatim). Small white ink void in the first black circle on line 1; faint stray ink speck between ``greater`` and ``multiple`` on line 2. Crisp four-colour alignment overall.
+- **Pickering 1847 quirks / errata**:
+  - Elliptical phrasing in lines 5–6 omits the preposition ``to``: ``if M [blue 2×2] be equal m [black circle], then M [yellow 2×2] will be equal m [red pentagon].``
+  - Note British spelling ``shewn`` here versus ``shown`` on p. 159.
+  - No trailing comma after ``m [black circle]`` at the end of the ``And, generally,`` conditional line.

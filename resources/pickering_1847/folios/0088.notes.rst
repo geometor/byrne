@@ -1,0 +1,37 @@
+Folio 0088 Notes (p. 54)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``54`` (top left, verso).
+- **Running Header**: ``BOOK II.   PROP. II.   THEOR.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``ſquare``, ``ſum``, ``Deſcribe``; ``ct`` ligature in ``rectangles`` (modernized to ``s`` in ``0088.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` (same block as p. 52), opening ``IF a straight line...``.
+- **Main Diagram** (upper left): Large square divided vertically into two filled rectangles:
+  - Left rectangle: solid red filled, with a solid blue top segment.
+  - Right rectangle: solid yellow filled, with a solid red top segment.
+  - Left and right outer vertical sides: dotted black lines.
+  - Interior vertical dividing line: solid black line.
+- **Inline Glyphs**:
+  - Bicolor solid line (blue + red) and its squared form (``²``).
+  - Composite red-yellow filled square and separate red and yellow filled vertical rectangles.
+  - Black solid line and black dashed line (six short dashes in ``parallel to``).
+  - Operators: centered dot (``·``) and therefore (``∴``).
+
+Registration & Print Notes
+--------------------------
+
+- Clean color registration across the large red and yellow blocks; the dark blue top edge over the red rectangle prints slightly dark where it overlaps the red upper edge.
+- Faint show-through of recto p. 53's red strip appears on the lower right margin.
+- Small ink ring/void on the centered dot in the lower line of the enunciation brace.
+
+Pickering 1847 Errata
+---------------------
+
+- **Color-form erratum in demonstration line 2**: In ``[red rect] = [black] · [blue] = [black][red] · [blue]``, the first segment of the divided whole line on the right-hand side is printed in **black** instead of **blue** (contrast line 3 immediately below and the closing conclusion, which correctly print blue + red).
+- **Missing period in citation**: ``(B. I. pr. 31 )`` omits the period after ``31``.

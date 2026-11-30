@@ -1,0 +1,19 @@
+Folio 0259 Notes (p. 225)
+=========================
+
+- **Printed Page & Running Header**: Page ``225`` (``Leaf 0259 - 34 = 225``), header ``BOOK VI. PROP. VII. THEOR.`` (concluding recto page of Book VI, Proposition 7).
+- **Signature**: Gathering signature ``G G`` centered at the foot of the page.
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: No repeated diagram (refers to p. 224); continues the line and angle color register from p. 224:
+
+  - **Lines**: :byrne-line:`red solid`, :byrne-line:`blue solid`, :byrne-line:`yellow solid`, :byrne-line:`red dashed`, and :byrne-line:`yellow dashed`.
+  - **Filled angles**:
+
+    - :byrne-angle:`red` appears in two distinct orientations matching the two base angles of the lower isosceles sub-triangle on p. 224—tilted wedge (bottom-left vertex: line 5 LHS, line 6, line 11, final paragraph) vs wide upright wedge (lower interior cut angle: line 5 RHS, line 7).
+    - :byrne-angle:`yellow` (upper interior cut angle, supplementary to the wide red wedge, line 7) and :byrne-angle:`blue` (top apex angle of the large triangle, line 10).
+
+  - **Hollow colored arc-band angles**: :byrne-angle:`red outline` (lines 8, 11, final paragraph), :byrne-angle:`black outline` (line 9), :byrne-angle:`blue outline` (line 9), and :byrne-angle:`yellow outline` (line 10).
+  - Concludes with right-aligned ``Q. E. D.``.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*less*, *must*, *absurd*, *since*, *assumed*, *sides*). Four-color woodblock registration is crisp and saturated throughout, with clean margins and only a faint trace of toning at the far right edge.
+- **Pickering 1847 Errata**: None observed on p. 225.
