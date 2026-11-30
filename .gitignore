@@ -16,3 +16,4 @@ docsrc/_build/
 .doctrees
 .doctrees/
 
+docsrc/_static/social/*.png.sha
