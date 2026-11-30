@@ -17,26 +17,9 @@ Oliver Byrne
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb plate-light
-
-      .. image:: coloured_euclid/book-i/47/0082.g1.png
-         :alt: Oliver Byrne 1847 Pickering polychrome plate for Proposition I.47 (Pythagorean Theorem)
-         :target: coloured_euclid/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Chiswick Press Edition · 1847 · Books I–VI · 186 Propositions
-
-      **The First Six Books of the Elements of Euclid** — Byrne's iconic four-color visual treatise, transcribed across Foundations and Books I–VI with **34 cropped 1847 polychrome plates**, **29 calibrated interactive vector diagrams**, inline SVG color tokens, and paired commentary tracks.
-
-      .. container:: home-actions
-
-         * :doc:`Open the Coloured Euclid → <coloured_euclid/index>`
-         * :doc:`Enter Book I → <coloured_euclid/book-i/index>`
-         * :doc:`Prop. I.47 (Pythagoras) → <coloured_euclid/book-i/47/index>`
-         * :doc:`Visual Pseudocode → <pseudocode/index>`
+.. card:: coloured_euclid/index
+   :layout: hero
+   :highlights: Enter Book I <coloured_euclid/book-i/index>, Prop. I.47 (Pythagoras) <coloured_euclid/book-i/47/index>, Visual Pseudocode <pseudocode/index>
 
 Key Features
 ------------

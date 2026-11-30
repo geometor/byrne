@@ -11,6 +11,10 @@
 :folio: 0007
 :page: title
 :excerpt: Oliver Byrne's landmark 1847 Chiswick Press edition using brilliant four-color diagrams and symbols in place of letters for Euclid's Books I–VI.
+:kicker: Chiswick Press Edition · 1847 · Books I–VI · 186 Propositions
+:description: Byrne's iconic four-color visual treatise, transcribed across Foundations and Books I–VI with 34 cropped 1847 polychrome plates, 29 calibrated interactive vector diagrams, inline SVG color…
+:card_image: coloured_euclid/book-i/47/0082.g1.png
+:media_style: matted-plate
 
 .. _coloured-euclid-index:
 
