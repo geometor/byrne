@@ -7319,20 +7319,45 @@
         "byrne-unit-7-summary"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/hoenen-1954": {
+      "id": "concordance/hoenen-1954",
+      "docname": "concordance/hoenen-1954",
+      "type": "reference",
+      "title": "Hoenen 1954",
+      "url": "https://geometor.github.io/byrne/concordance/hoenen-1954.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Petrus Hubertus Jacobus Hoenen, S.J. (1954) — De Noetica Geometriae: Origine Theoriae Cognitionis Petrus Hubertus Jacobus Hoenen, S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis Analecta Gregoriana…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "Hoenen 1954",
+      "facets": {
+        "year": "1954",
+        "year_sort": 1954,
+        "year_display": "1954",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hoenen_1954"
+      },
+      "labels": [
+        "cite-hoenen-1954"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/byrne/concordance.html",
+      "url": "https://geometor.github.io/byrne/concordance/",
       "kicker": "GEOMETOR • byrne",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following byrne.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "byrne-concordance",
-        "cite-hoenen-1954"
+        "byrne-concordance"
       ]
     },
     "index": {
@@ -7505,6 +7530,9 @@
         "languages": [
           "English"
         ]
+      },
+      "bib": {
+        "citation_key": "byrne_1847_pickering"
       },
       "labels": [
         "source-byrne-1847-pickering"
@@ -8090,8 +8118,8 @@
     "byrne-unit-7-notes": "coloured_euclid/visual_encoding/notes",
     "byrne-visual-encoding-summary": "coloured_euclid/visual_encoding/summary",
     "byrne-unit-7-summary": "coloured_euclid/visual_encoding/summary",
-    "byrne-concordance": "concordance",
-    "cite-hoenen-1954": "concordance",
+    "cite-hoenen-1954": "concordance/hoenen-1954",
+    "byrne-concordance": "concordance/index",
     "source-byrne-1847-pickering": "sources/byrne-1847-pickering",
     "sources": "sources/index",
     "cite-mclean-1963": "sources/mclean-1963",
