@@ -1,0 +1,34 @@
+Folio 0197 (p. 163)
+===================
+
+.. rubric:: BOOK V. PROP. D. THEOR.
+
+*If the first be to the second as the third to the fourth, and if the first be a multiple, or a part of the second; the third is the same multiple, or the same part of the fourth.*
+
+| Let :byrne-mag:`yellow circle` : :byrne-mag:`black square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue shield`;
+| and first, let :byrne-mag:`yellow circle` be a multiple :byrne-mag:`black square`;
+| :byrne-mag:`red diamond` shall be the same multiple of :byrne-mag:`blue shield`.
+
+.. list-table::
+   :header-rows: 1
+
+   * - First.
+     - Second.
+     - Third.
+     - Fourth.
+   * - :byrne-mag:`yellow circle`
+     - :byrne-mag:`black square`
+     - :byrne-mag:`red diamond`
+     - :byrne-mag:`blue shield`
+   * -
+     - :byrne-mag:`red shield`
+     - :byrne-mag:`black diamond`
+     -
+
+Take :byrne-mag:`red shield` = :byrne-mag:`yellow circle`.
+
+| Whatever multiple :byrne-mag:`yellow circle` is of :byrne-mag:`black square`
+| take :byrne-mag:`black diamond` the same multiple of :byrne-mag:`blue shield`,
+| then, because :byrne-mag:`yellow circle` : :byrne-mag:`black square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue shield`
+| and of the second and fourth, we have taken equimultiples,
+| :byrne-mag:`yellow circle` and :byrne-mag:`black diamond`, therefore (B. 5. pr. 4),

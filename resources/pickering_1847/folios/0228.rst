@@ -1,0 +1,29 @@
+Folio 0228 (p. 194)
+===================
+
+.. rubric:: BOOK V. PROP. XXII. THEOR.
+
+| :math:`M` :byrne-mag:`red shield`, :math:`m` :byrne-mag:`blue diamond`, :math:`N` :byrne-mag:`yellow square`,
+| and other three, :math:`M` :byrne-mag:`red diamond`, :math:`m` :byrne-mag:`blue pentagon`, :math:`N` :byrne-mag:`yellow circle`,
+| which, taken two and two, have the same ratio;
+
+| :byrne-op:`therefore` if :math:`M` :byrne-mag:`red shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`N` :byrne-mag:`yellow square`
+| then will :math:`M` :byrne-mag:`red diamond` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`N` :byrne-mag:`yellow circle`, by (B. 5. pr. 20);
+| and :byrne-op:`therefore` :byrne-mag:`red shield` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` (def. 5).
+
+| Next, let there be four magnitudes, :byrne-mag:`blue shield`, :byrne-mag:`black diamond`, :byrne-mag:`yellow square`, :byrne-mag:`red diamond`,
+| and other four, :byrne-mag:`blue pentagon`, :byrne-mag:`black circle`, :byrne-rect:`yellow filled`, :byrne-tri:`red filled`,
+| which, taken two and two, have the same ratio,
+| that is to say, :byrne-mag:`blue shield` : :byrne-mag:`black diamond` :byrne-op:`prop` :byrne-mag:`blue pentagon` : :byrne-mag:`black circle`,
+| :byrne-mag:`black diamond` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`black circle` : :byrne-rect:`yellow filled`,
+| and :byrne-mag:`yellow square` : :byrne-mag:`red diamond` :byrne-op:`prop` :byrne-rect:`yellow filled` : :byrne-tri:`red filled`,
+| then shall :byrne-mag:`blue shield` : :byrne-mag:`red diamond` :byrne-op:`prop` :byrne-mag:`blue pentagon` : :byrne-tri:`red filled`;
+| for, because :byrne-mag:`blue shield`, :byrne-mag:`black diamond`, :byrne-mag:`yellow square`, are three magnitudes,
+| and :byrne-mag:`blue pentagon`, :byrne-mag:`black circle`, :byrne-rect:`yellow filled`, other three,
+| which, taken two and two, have the same ratio;
+| therefore, by the foregoing case, :byrne-mag:`blue shield` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`blue pentagon` : :byrne-rect:`yellow filled`,
+| but :byrne-mag:`yellow square` : :byrne-mag:`red diamond` :byrne-op:`prop` :byrne-rect:`yellow filled` : :byrne-tri:`red filled`;
+| therefore again, by the first case, :byrne-mag:`blue shield` : :byrne-mag:`red diamond` :byrne-op:`prop` :byrne-mag:`blue pentagon` : :byrne-tri:`red filled`;
+| and so on, whatever the number of magnitudes be.
+
+:byrne-op:`therefore` If there be any number, &c.

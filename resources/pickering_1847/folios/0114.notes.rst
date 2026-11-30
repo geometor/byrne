@@ -1,0 +1,33 @@
+Folio 0114 Notes (p. 80)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``80`` (top left, verso).
+- **Running Header**: ``BOOK III.   PROP. VII.   THEOR.`` (italic capitals).
+- **Continuation**: Proposition VII spans two pages (pp. 80–81); the demonstration continues at the top of Folio 0115 (p. 81).
+- **Long-s & Archaic Spelling**: Long ``ſ`` in ``greateſt``, ``thoſe``, ``paſſes``, ``leaſt``, ``paſſing``, ``oppoſite``, ``ſides``, ``ſame``, ``ſhewn``, ``leſs`` (modernized to ``s`` in ``0114.rst``, preserving ``shewn``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` set to the right of ``FIGURE I.``, opening ``IF from any point...``.
+- **Main Diagrams** (left column, two stacked circles):
+  - **``FIGURE I.``** (upper left): Solid blue circle with a vertical diameter in three segments (upper black dotted from top to centre, middle black solid from centre to off-centre interior point, lower yellow solid to bottom); red solid and blue solid chords drawn from the interior point to the right circumference, joined to the centre by red dotted and blue dotted radii; black and yellow angle wedges at the centre between the radii and the black solid segment.
+  - **``FIGURE II.``** (middle left): Solid blue circle with vertical diameter (black dotted above centre, black solid below centre); from the off-centre point, a red solid line slopes up-right and a blue solid-dotted line slopes up-left (joined to the centre by a red dotted radius on the right and a yellow solid/dotted line on the left); red (left) and yellow (right) angle wedges at the off-centre point.
+- **Inline Glyphs**:
+  - Blue solid circle outline and three-line braced group (black solid-dotted, red solid, blue solid) in the enunciation.
+  - Solid, dotted/dashed, and solid-dotted line bars in black, red, blue, and yellow; operators ``⊏`` and ``∴``.
+
+Registration & Print Notes
+--------------------------
+
+- Clean four-color registration across both circular diagrams and inline line rules; standalone dotted radii in lines 1–2 and 7 of the proof are typeset with short dashes rather than fine dots.
+- Note that the enunciation prints the line through the centre with solid left + dotted right (``black solid-dotted``), while lines 3–4 of the proof reverse the halves to dotted left + solid right (``black dotted`` + ``black solid``).
+
+Pickering 1847 Errata
+---------------------
+
+- **Unnumbered axiom citation**: Line 8 prints ``(ax.),`` omitting the axiom number (Axiom 3: if equals be taken from unequals, the remainders are unequal — actually Euclid's Axiom 5 in Simson/Playfair).
+- **Capitalization**: ``Fig. 2.`` in the enunciation uses Arabic ``2`` and mixed case, whereas the diagram caption above it reads ``FIGURE II.``.

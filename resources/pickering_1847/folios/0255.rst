@@ -1,0 +1,17 @@
+Folio 0255 (p. 221)
+===================
+
+.. rubric:: BOOK VI. PROP. V. THEOR.
+
+Therefore, the two triangles having a common base :byrne-line:`black solid` , and their sides equal, have also equal angles opposite to equal sides, i. e.
+
+| :byrne-angle:`yellow` = :byrne-angle:`blue` and :byrne-angle:`red outline` = :byrne-angle:`red` (B. 1. pr. 8).
+
+| But :byrne-angle:`blue` = :byrne-angle:`blue` (const.)
+| and :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`blue` ; for the same
+| reason :byrne-angle:`red outline` = :byrne-angle:`red` , and
+| consequently :byrne-angle:`black` = :byrne-angle:`yellow` (B. 1. pr. 32);
+
+and therefore the triangles are equiangular, and it is evident that the homologous sides subtend the equal angles.
+
+Q. E. D.

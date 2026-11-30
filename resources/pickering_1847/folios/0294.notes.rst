@@ -1,0 +1,28 @@
+Folio 0294 Notes (p. 260)
+=========================
+
+- **Printed Page & Header**: ``260`` (Leaf 294, offset ``-34``); running header ``BOOK VI. PROP. XXXII. THEOR`` (missing trailing period after ``THEOR``).
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``I`` (followed by ``F``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-left pair of similar triangles meeting at a single vertex on the horizontal baseline:
+
+    - Left larger triangle: ``blue solid`` left side, ``red solid`` right side, ``yellow solid`` horizontal base, with interior filled angle wedges ``yellow`` (apex, pointing up), ``red`` (bottom-left), and ``blue`` (bottom-right).
+    - Right smaller triangle: ``blue dotted`` left side (parallel to ``blue solid``), ``red dotted`` right side (parallel to ``red solid``), ``yellow dotted`` horizontal base (collinear with ``yellow solid``), with filled ``black`` apex angle and hollow ``black outline`` bottom-left angle.
+    - Intermediate angle between the two triangles at the common vertex: downward-pointing filled ``yellow`` wedge.
+
+  - Inline glyphs:
+
+    - Two miniature triangular emblems in the enunciation: the first composed of the three colored corner angles (``yellow``/``red``/``blue``) connected by thin black edges (encoded via ``:byrne-tri:`blue/red/yellow```), the second showing the black apex + hollow black-outline lower-left angle in a thin black outline triangle (encoded via ``:byrne-tri:`black outline```).
+    - Two distinct ``yellow`` angle wedges distinguished in print by orientation: upward-pointing ``yellow`` apex angle of the left triangle vs. downward-pointing ``yellow`` intermediate angle between the triangles (both encoded ``:byrne-angle:`yellow```).
+    - Filled ``black``, hollow ``black outline``, filled ``red``, and filled ``blue`` angle wedges; ``blue solid``, ``red solid``, ``yellow solid``, ``blue dotted``, ``red dotted``, and ``yellow dotted`` lines; operators ``∥``, ``::``, ``∴``, ``two-right-angles``.
+
+- **Registration & Print Notes**:
+
+  - Self-contained single-page proposition with crisp four-color registration; slight ink blending/blur in the left half of the ``yellow dotted`` line inside the enunciation parentheses.
+  - Long ``ſ`` appears in ``ſides``, ``ſo``, ``alſo``, ``ſince``, ``ſame``, ``ſtraight`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - Running header omits the final period after ``THEOR``.
+  - Enunciation prints an extraneous period after ``proportional.`` directly before the parenthetical proportion ``( ... )``.

@@ -1,0 +1,31 @@
+Folio 0032 (p. xxviii)
+======================
+
+.. rubric:: SYMBOLS AND ABBREVIATIONS.
+
+| as A is to B, so is C to D;
+| or A is to B, as C is to D.
+
+| :byrne-op:`parallel` signifies *parallel to*.
+| :byrne-op:`perp` . . . . *perpendicular to*.
+| :byrne-angle:`black outline` . *angle*.
+| :byrne-op:`right-angle` . . *right angle*.
+| :byrne-op:`two-right-angles` *two right angles*.
+| *(three-ray vertex)* or *(two-ray vertex)* briefly designates a *point*.
+| :byrne-op:`gt` , =, or :byrne-op:`lt` signifies *greater, equal, or less than*.
+
+The square described on a line is concisely written thus,
+
+| :byrne-line:`black solid squared` .
+
+In the same manner twice the square of, is expressed by
+
+| 2 · :byrne-line:`black solid squared` .
+
+| def. signifies *definition*.
+| pos. . . . . *postulate*.
+| ax. . . . . *axiom*.
+| hyp. . . . . *hypothesis*. It may be necessary here to remark, that the *hypothesis* is the condition assumed or taken for granted. Thus, the hypothesis of the proposition given in the Introduction, is that the triangle is isosceles, or that its legs are equal.
+| const. . . . . *construction*. The *construction* is the change made in the original figure, by drawing lines, making angles, describing circles, &c. in order to adapt it to the argument of the demonstration or the solution of the problem. The conditions under which these changes are made, are as indisputable as those contained in the hypothesis. For instance, if we make an angle equal to a given angle, these two angles are equal by construction.
+| Q. E. D. . . . . *Quod erat demonstrandum.*
+|     Which was to be demonstrated.

@@ -1,0 +1,18 @@
+Folio 0192 Notes (p. 158)
+=========================
+
+- **Printed Page / Header**: Page ``158`` top left; running header *BOOK V. PROP. A. THEOR.* centered in italic capitals.
+- **Content**: Book V, Proposition A (Simson's inserted Theorem between Props. VI and VII — if ``A : B :: C : D`` and ``A > B``, then ``C > D``, and similarly for ``=`` and ``<``), followed by deferred **DEFINITION XIV.** (*Invertendo*).
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning four lines at the start of Prop. A's enunciation.
+- **Visual Layout & Color Register (Book V Magnitude Emblems & Colored Letters)**:
+  - **Prop. A magnitude emblems** (another four-color permutation of the canonical Book V shapes):
+
+    1. **First**: Solid red circle (``:byrne-mag:`red circle```).
+    2. **Second**: Solid black square (``:byrne-mag:`black square```).
+    3. **Third**: Solid blue shield (``:byrne-mag:`blue shield```).
+    4. **Fourth**: Solid yellow diamond (``:byrne-mag:`yellow diamond```).
+
+  - Uses doubled emblems (2-fold equimultiples) with ``:``, ``∷`` (``:byrne-op:`prop```), ``⊏`` (``:byrne-op:`gt```), ``⊐`` (``:byrne-op:`lt```), and ``∴``.
+  - **Definition XIV colored capital letters**: Introduces color-coded algebraic capitals in the final two lines — ``A`` printed in **red**, ``B`` in **black**, ``C`` in **blue**, and ``D`` in **yellow** — both in ``A : B :: C : D`` and its inversion ``B : A :: D : C``.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``firſt``, ``ſame``, ``ſecond``, ``alſo``, ``leſs``, ``uſe``, ``inverſion``). Opening word ``GEOMETRICIANS`` of Def. XIV set in small capitals after capital ``G``. Crisp four-color registration across both the solid emblems and the colored letterpress capitals ``A``, ``B``, ``C``, ``D``. Prop. A closes with ``∴ If the first of four, &c.`` (no ``Q. E. D.``).
+- **Errata**: None noted on p. 158 (note minor capitalization shift from ``"Invertendo,"`` in prose to lowercase ``"invertendo"`` in the example line).

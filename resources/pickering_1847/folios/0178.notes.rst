@@ -1,0 +1,15 @@
+Folio 0178 Notes (p. 144)
+=========================
+
+- **Printed Page / Header**: Page ``144`` top left; running header *BOOK IV. PROP. XVI. PROP.* centered in italic capitals (concluding Book IV).
+- **Content**: Book IV, Proposition XVI (Problem) — inscribing a regular quindecagon (15-gon) in a given circle.
+- **Woodblock Initial**: Square black floral woodcut initial ``T`` spanning three lines at top right.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top left): Blue-outlined circle containing both an inscribed regular pentagon (red solid upper-left side, blue solid lower-left side, and three black solid sides) and an inscribed equilateral triangle sharing the top vertex (yellow solid left side, black solid right and horizontal base sides). The short chord subtending the 1/15-circumference arc between the lower-left vertices of the triangle and pentagon is drawn as a thick black dotted/short-dashed segment.
+  - **Braced fractional subtraction display**: Two stacked equations enclosed by tall typographical braces — ``{ The arc subtended by / [red] and [blue] } = 2/5 = 6/15 { of the whole / circumference.`` and ``{ The arc subtended by / [yellow] } = 1/3 = 5/15 { of the whole / circumference.`` — followed by a horizontal rule under ``= 5/15`` and ``Their difference = 1/15``.
+  - **Inline symbols**: Solid red, blue, and yellow chords, black dotted quindecagon side, and ``∴``.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``inſcribe``, ``ſides``, ``inſcribed``, ``ſubtended``, ``ſtraight``). Crisp four-color registration; very faint show-through of p. 143's yellow/red circles on the left.
+- **Errata (Pickering 1847)**:
+  1. **Running header misprint**: Prints ``BOOK IV. PROP. XVI. PROP.`` (repeating ``PROP.`` instead of ``PROB.``).
+  2. **Spurious word in conclusion**: Prints ``∴ the arc subtended by [black dotted] = 1/15 difference of the whole circumference.`` — carrying over the extraneous word ``difference`` from the line above.
+  3. Closes with ``Q. E. D.`` despite being a Problem.

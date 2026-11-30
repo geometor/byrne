@@ -1,0 +1,29 @@
+Folio 0114 (p. 80)
+==================
+
+.. rubric:: 80 — BOOK III. PROP. VII. THEOR.
+
+*IF from any point within a circle* :byrne-circle:`blue solid` *which is not the centre, lines*
+
+| { :byrne-line:`black solid-dotted`
+| { :byrne-line:`red solid`
+| { :byrne-line:`blue solid`
+
+*are drawn to the circumference ; the greatest of those lines is that* ( :byrne-line:`black solid-dotted` ) *which passes through the centre, and the least is the remaining part* ( :byrne-line:`yellow solid` ) *of the diameter.*
+
+*Of the others, that* ( :byrne-line:`red solid` ) *which is nearer to the line passing through the centre, is greater than that* ( :byrne-line:`blue solid` ) *which is more remote.*
+
+Fig. 2. *The two lines* ( :byrne-line:`blue solid-dotted` *and* :byrne-line:`red solid` ) *which make equal angles with that passing through the centre, on opposite sides of it, are equal to each other ; and there cannot be drawn a third line equal to them, from the same point to the circumference.*
+
+FIGURE I.
+---------
+
+| To the centre of the circle draw :byrne-line:`red dotted` and :byrne-line:`blue dotted` ;
+| then :byrne-line:`black dotted` = :byrne-line:`red dotted` (B. 1. def. 15.)
+| :byrne-line:`black dotted` :byrne-line:`black solid` = :byrne-line:`black solid` + :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`red solid` (B. 1. pr. 20.)
+| in like manner :byrne-line:`black dotted` :byrne-line:`black solid` may be shewn to be greater than
+| :byrne-line:`blue solid` , or any other line drawn from the same point
+| to the circumference. Again, by (B. 1. pr. 20.)
+| :byrne-line:`black solid` + :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`blue dotted` = :byrne-line:`yellow solid` + :byrne-line:`black solid` ,
+| take :byrne-line:`black solid` from both ; :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`yellow solid` (ax.),
+| and in like manner it may be shewn that :byrne-line:`yellow solid` is less

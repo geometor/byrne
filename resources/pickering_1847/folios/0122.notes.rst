@@ -1,0 +1,13 @@
+Folio 0122 Notes (p. 88)
+========================
+
+- **Printed Page & Running Header**: Page `88` (Leaf 122; `122 - 34 = 88`, verso). Running header: `BOOK III. PROP. XI. THEOR.` Completes the demonstration of Book III, Proposition XI started on Folio 0121 (p. 87).
+- **Woodblock Initial**: None (continuation page).
+- **Diagram & Color Register**:
+  - No main geometric diagram on this verso page; relies on the diagram on the facing recto (p. 87).
+  - Inline colored symbols: **black solid**, **red solid**, **yellow solid-dotted**, and **yellow dashed** line segments, plus the **blue solid** circle glyph.
+  - Operators: `+`, `=`, Byrne's greater-than sign `⊏` (`gt`), and `∴` (`therefore`).
+- **Typography & Compositor Variations**:
+  - Long `ſ` modernized to `s` (*becauſe*, *abſurd*, *ſo*, *paſs*).
+  - **Compositor rule inconsistency**: For the compound yellow segment (inner radius plus gap between circles), line 1 prints solid-left / dotted-right (matching the left-to-right diagram order on p. 87), line 3 prints dashed-left / solid-right, and line 6 prints dotted-left / solid-right; meanwhile the standalone inner yellow radius on lines 4 and 6 is set with yellow dashes (``yellow dashed``) rather than the yellow dots drawn in the p. 87 diagram. All variants refer to the same geometric segments.
+- **Registration & Print Quality**: Clean verso impression with generous bottom margin below `Q. E. D.`; minor light foxing near left margin.

@@ -1,0 +1,18 @@
+Folio 0274 Notes (p. 240)
+=========================
+
+- **Printed Page & Header**: ``240`` (Leaf 274, offset ``-34``); running header ``BOOK VI. PROP. XVIII. THEOR.``.
+- **Layout & Color Register**:
+
+  - Conclusion of Book VI Proposition XVIII (no main diagram on this page—refers back to the paired pentagons on Folio 0273 / p. 239).
+  - Inline glyphs: two filled ``blue`` triangles (constructed vs. given central triangle); ``red solid``, ``blue dotted`` (top side of constructed pentagon), ``red dotted`` (same given-figure diagonal printed slightly more dashed on p. 239), ``yellow solid`` (top side of given pentagon), ``blue solid``, thin ``black solid`` (left side of given pentagon), and thick ``black solid`` (given base line); two composite three-triangle pentagon woodblocks (``yellow`` + ``blue`` + ``red`` filled triangles).
+
+- **Registration & Print Notes**:
+
+  - Clean printing across all four inks; faint show-through of the diagram on verso (p. 241) in the lower half of the page.
+  - Long ``ſ`` appears in ``becauſe``, ``ſhown``, ``ſides``, ``ſimilar``, ``ſimilarly``, ``ſituated`` (modernized to ``s`` in transcription). Preserves ``æ`` ligature in ``ex æquali``.
+
+- **Pickering 1847 Errata**:
+
+  - **Citation erratum**: Prints ``(B. 6. pr. 22.)`` for *ex æquali*, which is actually **Book V, Proposition 22** (``B. 5. pr. 22.``).
+  - **Header & closing erratum**: Continues the ``THEOR.`` misprint in the running header (should be ``PROB.``) and closes with ``Q. E. D.`` rather than ``Q. E. F.``.

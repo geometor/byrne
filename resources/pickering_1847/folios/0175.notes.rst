@@ -1,0 +1,13 @@
+Folio 0175 Notes (p. 141)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK IV. PROP. XIII. PROB.* centered in italic capitals; page ``141`` at top right.
+- **Content**: Book IV, Proposition XIII (Problem), page 2 of 2 (continuation from p. 140) — proving the five perpendicular apothems equal and concluding the inscription of the circle in the regular pentagon.
+- **Visual Layout & Color Register**:
+  - Proof-only page (no main diagram; refers back to facing verso p. 140).
+  - **Miniature right triangles** (line 3): First triangle has yellow solid left leg, blue dotted upper leg, black solid hypotenuse, with interior solid black right-angle wedge and solid blue acute wedge; second triangle has black solid hypotenuse, blue solid vertical right leg, yellow solid horizontal bottom leg, with interior solid blue acute wedge and solid black right-angle wedge.
+  - **Inline symbols**: Black solid line (erroneously printed in black instead of blue on line 1; correctly black on line 4 as the common angle-bisector hypotenuse), blue dotted and blue solid apothems, paired blue acute wedges, paired black right-angle wedges, yellow circle, and ``∴``.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``ſides``, ``conſt.``, ``ſame``, ``ſhown``, ``Deſcribe``, ``inſcribed``, ``abſurd``). Crisp registration; slight show-through of p. 140's pentagon diagram in the upper-right area.
+- **Errata (Pickering 1847)**:
+  1. **Color-pass erratum on line 1**: ``Draw [black solid], [blue dotted], &c. perpendicular to the sides of the pentagon.`` prints the first apothem in **black solid** (matching the angle bisector) instead of **blue solid** (as drawn on p. 140 and proved equal to ``[blue dotted]`` on line 6 of p. 141).
+  2. Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

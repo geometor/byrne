@@ -1,0 +1,15 @@
+Folio 0148 Notes (p. 114)
+=========================
+
+- **Printed Page & Running Header**: Page `114` (Leaf 148; `148 - 34 = 114`, verso). Running header: `BOOK III. PROP. XXX. PROB.` Complete single-page proposition.
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **T** (same block as pp. 94, 96, 98, 102, 104, 105) opening *TO bisect a given arc...*.
+- **Diagram & Color Register**:
+  - Upper-left primary diagram: circular arc greater than a semicircle split symmetrically at its apex into **red solid** (left) and **red dotted** (right), closed at the base by a horizontal chord split into **black solid** (left) and **black dotted** (right).
+  - Vertical perpendicular bisector in **yellow solid** flanked at its foot by **blue filled** (left) and **red filled** (right) right-angle quadrants.
+  - Sloping auxiliary chords from the apex to the base endpoints: **blue dotted** (left) and **blue solid** (right).
+  - **Inline arc glyphs**: In the enunciation, the given arc is printed as a single continuous inverted-U arc transitioning from **red solid** (left half) to **red dotted** (right half), encoded via ``:byrne-arc:`red solid` :byrne-arc:`red dotted```; in the proof conclusion, the two separate halves appear as shallow arches (**red solid** = **red dotted**).
+  - Minor compositor variation: the right half of the bisected black chord appears dotted in `make` and short-dashed (`black dashed`) in the `(const.),` equality line.
+- **Pickering 1847 Errata & Typography**:
+  - **Closing formula**: Prints `Q. E. D.` rather than `Q. E. F.` despite the `PROB.` running header (matching Book III Prop. XXV on p. 108).
+  - Long `ſ` modernized to `s` (*biſect*, *biſects*, *conſt.*, *biſected*). Citations: `(const.),`, `(const.)`, `(B. 1. pr. 4.)`, `(B. 3. pr. 28.),`.
+- **Registration & Print Quality**: Crisp four-color registration with clean symmetrical typography; faint show-through of the lower p. 113 circle in the left margin.

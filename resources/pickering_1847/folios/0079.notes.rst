@@ -1,0 +1,15 @@
+Folio 0079 Notes (p. 45)
+========================
+
+- **Printed Page & Header**: Page ``45`` (recto); running header ``BOOK I. PROP. XLIV. PROB.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **T** (``TO``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-right composite construction showing three groups: the detached **red** filled given triangle at upper left, the detached **yellow** filled given rectilinear angle at lower right, and the large four-quadrant parallelogram-complement figure in the center. Inside the grid, the upper-left **yellow** filled complement (constructed by Prop. 42 with **blue solid** top, **red dotted** left, **blue dotted** right, **black dotted** base, and **blue** lower-left angle) stands diagonally opposite the lower-right **blue** filled applied parallelogram (with **black solid** given top line, **yellow dotted** bottom parallel, and **black** lower-left angle). A **red solid** diagonal crosses the upper-right quadrant and continues downward across the lower-left quadrant as a thin **black** line (showing a brief gap/break) to the meeting point of the extended outer sides; a **red** filled angle wedge marks the intermediate angle below the black dotted line.
+- **Inline Symbol Conventions**:
+  - Uses six distinct line styles across all four colors to track every segment and extension of the complement grid, including a dotted-left / solid-right **black** horizontal line in line 6 (``:byrne-line:`black solid-dotted```).
+  - ``(pr. 42.)`` is set tucked beneath ``= [red tri]`` on line 1 of the construction.
+- **Typography & Pickering 1847 Quirks**:
+  - **Citation erratum**: The final line cites ``(pr. 19. and const.)``, a clear Pickering 1847 misprint for ``pr. 29.`` (and/or ``pr. 15.`` for vertical opposite angles); Book I, Prop. 19 concerns opposite sides and angles of triangles. Transcribed verbatim as ``(pr. 19. and const.)``.
+  - Long ``ſ`` appears in ``ſtraight``, ``ſides``, and ``conſt.`` (twice) (modernized to ``s``); ``ct`` ligature appears in ``rectilinear``; ``apply``, ``parallelogram``, and ``triangle`` are hyphenated across lines in the enunciation.
+  - Line 5 omits a comma or conjunction between ``draw [red solid]`` and ``produce it``.
+  - Prints ``Q. E. D.`` despite the heading ``PROB.``
+  - Registration is crisp across all four colors, with slight verso show-through from p. 44 behind the proof and minor foxing near the right margin.

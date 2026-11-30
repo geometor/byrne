@@ -1,0 +1,30 @@
+Folio 0107 Notes (p. 73)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``73`` (top right, recto; italic numerals).
+- **Running Header**: ``DEFINITIONS.`` (italic capitals).
+- **Signature Mark**: Gathering signature ``L`` printed at bottom center.
+- **Long-s Typography**: Long ``ſ`` in ``ſegments``, ``thoſe``, ``ſame`` (modernized to ``s`` in ``0107.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Diagram for Def. X** (upper right): Two stacked similar circular segments (large above, smaller below), each bounded above by a black solid circular arc enclosing an inscribed solid red filled obtuse triangle whose base forms the chord of the segment.
+- **Diagram for Concentric Circles** (middle right): Iconic three-ring concentric target/roundel:
+  - Innermost disc: solid blue filled circle.
+  - Middle ring: uninked paper ring enclosed by a thick solid black circle outline.
+  - Outermost annulus: solid red filled concentric band surrounding the black circle.
+
+Registration & Print Notes
+--------------------------
+
+- Clean registration on the red-and-black segments (tiny hairline gap between the red obtuse vertex and the black arc in both segments) and on the concentric red/black/blue roundel (subtle slight offset of the black ring inside the red band at lower right).
+- Small foxing spots near the right margin and lower-left corner; light show-through from verso p. 74 in the lower half.
+
+Pickering 1847 Errata
+---------------------
+
+- **Unnumbered final definition**: The closing definition (*"Circles which have the same centre are called concentric circles."*) appears without a Roman numeral heading (``XI.`` is omitted; in Euclid's Greek text concentric circles are not a separate numbered definition, though several 19th-century English textbooks appended it).

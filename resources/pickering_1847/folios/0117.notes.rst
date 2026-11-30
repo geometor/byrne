@@ -1,0 +1,32 @@
+Folio 0117 Notes (p. 83)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``83`` (top right, recto; italic numerals).
+- **Running Header**: ``BOOK III.   PROP. VIII.   THEOR.`` (italic capitals).
+- **Continuation**: Finishes Part ``I.`` begun on Folio 0116 (p. 82), gives all of Part ``II.``, and begins Part ``III.``, which concludes on Folio 0118 (p. 84).
+- **Long-s & Archaic Spelling**: Long ``ſ`` in ``ſhewn``, ``thoſe``, ``leaſt``, ``paſs``, ``leſs``, ``ſince``, ``ſo``, ``Alſo``, ``paſſes``, ``ſame`` (modernized to ``s`` in ``0117.rst``, preserving ``shewn``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Two Main Diagrams** (right column):
+  - **Part II Diagram** (middle right): Solid black circle with an exterior vertex directly above it; vertical line from vertex to centre (black dotted outside + black solid radius inside); nearer exterior line in red dotted meeting a red solid radius; more remote exterior line in blue dotted meeting a blue solid radius.
+  - **Part III Diagram** (bottom right): Solid black circle with a vertical solid black line from the exterior vertex to the centre; yellow (left) and blue (right) acute angle wedges at the vertex; left exterior line in blue dotted meeting a blue solid radius; right exterior line in red dotted (upper) + yellow solid (lower) meeting a yellow dotted radius; line from the centre to the exterior red/yellow cut-off point rendered black dotted inside the circle + red solid outside.
+- **Inline Glyphs**:
+  - Composite ``yellow+black`` wedge vs. single ``yellow`` wedge (Part I); acute ``yellow`` and ``blue`` wedges (Part III).
+  - Dotted, solid, solid-dotted, and bicolor dotted-solid line bars across all four colors; operators ``⊏``, ``⊐``, and ``∴``.
+
+Registration & Print Notes
+--------------------------
+
+- Sharp four-color registration across both vertical circular figures; very light blue-ink dot smudge near the left side of the apex in the Part III diagram.
+- Faint show-through from verso p. 84 visible near the left margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Pleonastic operator usage**: Part I line 3 reads ``may be shewn ⊏ than any``, pairing ``⊏`` ("is greater than") with the redundant word ``than``.
+- **Mixed dot/dash weights**: In Part II, the standalone exterior red and blue dotted segments alternate between fine dots (lines 1, 4–5, 7) and short dashes (lines 3 and 7).

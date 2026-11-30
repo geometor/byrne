@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition II.2 — Sum of Rectangles on Parts Equals Square
 :folio: 0088
+:folios: 0088
 :page: 54
 
 .. _byrne-ii-2:
-
-.. folio:: 0088
-   :page: 54
 
 Proposition II.2 — Sum of Rectangles on Parts Equals Square
 ===========================================================
@@ -18,6 +16,27 @@ Proposition II.2 — Sum of Rectangles on Parts Equals Square
 .. rubric:: Book II, Proposition II. Theorem (*Pickering p. 54*)
 
 IF a straight line be divided into any two parts (blue-red line), the square of the whole line is equal to the sum of the rectangles contained by the whole line and each of its parts. (blue-red line)² = { (blue-red line) · :byrne-line:`blue solid` + (blue-red line) · :byrne-line:`red solid` }.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *IF a straight line be divided into any two parts* :byrne-line:`blue solid` :byrne-line:`red solid` , *the square of the whole line is equal to the sum of the rectangles contained by the whole line and each of its parts.*
+
+   | :byrne-line:`blue solid` :byrne-line:`red solid squared` = { :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`blue solid`
+   |                                                           { + :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid`
+
+   | Describe :byrne-rect:`red filled` :byrne-rect:`yellow filled` (B. I. pr. 46.)
+   | Draw :byrne-line:`black solid` parallel to :byrne-line:`black dashed` (B. I. pr. 31 )
+
+   | :byrne-rect:`red filled` :byrne-rect:`yellow filled` = :byrne-line:`blue solid` :byrne-line:`red solid squared`
+   | :byrne-rect:`red filled` = :byrne-line:`black solid` · :byrne-line:`blue solid` = :byrne-line:`black solid` :byrne-line:`red solid` · :byrne-line:`blue solid`
+   | :byrne-rect:`yellow filled` = :byrne-line:`black solid` · :byrne-line:`red solid` = :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid`
+   | :byrne-rect:`red filled` :byrne-rect:`yellow filled` = :byrne-rect:`red filled` + :byrne-rect:`yellow filled`
+   | :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-line:`red solid squared` = :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`blue solid` + :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` .
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +52,5 @@ See :ref:`Commentary on Proposition II.2 <byrne-ii-2-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition III.25 — Completing a Circle from a Given Segment
 :folio: 0142
+:folios: 0142
 :page: 108
 
 .. _byrne-iii-25:
-
-.. folio:: 0142
-   :page: 108
 
 Proposition III.25 — Completing a Circle from a Given Segment
 =============================================================
@@ -18,6 +16,25 @@ Proposition III.25 — Completing a Circle from a Given Segment
 .. rubric:: Book III, Proposition XXV. Problem (*Pickering p. 108*)
 
 A segment of a circle being given, to describe the circle of which it is the segment.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *A segment of a circle being given, to describe the circle of which it is the segment.*
+
+   From any point in the segment draw :byrne-line:`blue solid` and :byrne-line:`black solid` bisect them, and from the points of bisection
+
+   draw :byrne-line:`yellow solid` :byrne-op:`perp` :byrne-line:`blue solid`
+
+   and :byrne-line:`red solid` :byrne-op:`perp` :byrne-line:`black solid`
+
+   where they meet is the centre of the circle.
+
+   Because :byrne-line:`blue solid` terminated in the circle is bisected perpendicularly by :byrne-line:`yellow solid` , it passes through the centre (B. 3. pr. 1.), likewise :byrne-line:`red solid` passes through the centre, therefore the centre is in the intersection of these perpendiculars.
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +50,5 @@ See :ref:`Commentary on Proposition III.25 <byrne-iii-25-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

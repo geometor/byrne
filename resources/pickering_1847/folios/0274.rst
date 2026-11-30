@@ -1,0 +1,18 @@
+Folio 0274 (p. 240)
+===================
+
+.. rubric:: BOOK VI. PROP. XVIII. THEOR.
+
+| Again, because :byrne-tri:`blue filled` and :byrne-tri:`blue filled` are equiangular,
+| :byrne-line:`red solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`red dotted` : :byrne-line:`yellow solid` ;
+| :byrne-op:`therefore` ex æquali,
+| :byrne-line:`blue solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`yellow solid`
+| (B. 6. pr. 22.)
+
+In like manner it may be shown that the remaining sides of the two figures are proportional.
+
+| :byrne-op:`therefore` by (B. 6. def. 1.)
+| :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled` is similar to :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled`
+| and similarly situated ; and on the given line :byrne-line:`black solid` .
+
+Q. E. D.

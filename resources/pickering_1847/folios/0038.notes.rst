@@ -1,0 +1,14 @@
+Folio 0038 Notes (p. 4)
+=======================
+
+- **Printed page / header**: Verso page numbered ``4`` (top left), centered italic running header ``BOOK I. PROP. IV. THEOR.``.
+- **Drop-cap & enunciation**: Three-line square black-ground floral woodcut drop-cap ``I`` followed by roman ``F`` and italic enunciation wrapped to the right of and beneath the main diagram, interwoven with inline coloured line and angle symbols.
+- **Main diagram (upper left — Book I, Prop. 4, SAS congruence)**:
+  - Four-colour woodblock showing two congruent triangles side by side in identical orientation: left leg solid **red**, right leg solid **blue**, sloped base solid **black**.
+  - Interior angle sectors in each triangle: **yellow** at the top vertex, **blue** at the lower-left vertex (opposite the blue side), and **red** at the lower-right vertex (opposite the red side).
+- **Inline coloured symbols**:
+  - Solid **red**, **blue**, and **black** lines; filled **yellow**, **blue**, and **red** angle wedges mirroring the vertices of the two triangles; two three-colour outline triangles (``red/blue/black``) in the closing sentence.
+- **Pickering 1847 quirks & misprints**:
+  - **Enunciation misprints (two notable compositor errors, preserved diplomatically)**: prints ``their bases or their sides`` (for *their bases or third sides*) and the dittography ``and the remaining and their remaining angles`` (for *and the remaining angles*). Neither error was caught on the Corrigenda leaf (p. xxix).
+  - Prints ``(ax. 10)`` without a period after ``10``; slight stray red ink dot immediately before the first red line in line 3 of the proof.
+  - Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``respectively``, ``respect``).

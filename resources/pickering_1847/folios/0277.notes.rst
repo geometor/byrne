@@ -1,0 +1,24 @@
+Folio 0277 Notes (p. 243)
+=========================
+
+- **Printed Page & Header**: ``243`` (Leaf 277, offset ``-34``); running header ``BOOK VI. PROP. XX. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``S`` (followed by small-caps ``IMILAR``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Two large similar pentagons stacked on the right (upper = larger polygon, lower = smaller polygon), each divided into three filled triangles (upper-left ``blue``, central ``red``, lower-right ``yellow``):
+
+    - **Upper (larger) pentagon**: diagonals are thick ``black solid`` (between blue and red) and thick ``black dotted`` (between red and yellow); yellow triangle outer sides are ``blue solid`` (bottom) and ``blue dotted`` (right); upper-right edge of red triangle is ``yellow solid``. Angles shown: large filled ``black`` wedge at bottom-right vertex; large composite ``blue+red`` wedge at rightmost vertex (``blue`` in red triangle, ``red`` in yellow triangle).
+    - **Lower (smaller) pentagon**: diagonals are thin ``black solid`` (between blue and red) and thin ``black dashed`` (between red and yellow); yellow triangle outer sides are ``red solid`` (bottom) and ``red dashed`` (right); upper-right edge of red triangle is ``yellow solid``. Angles shown: corresponding smaller ``black``, ``blue+red``, ``blue``, and ``red`` wedges.
+
+  - Inline glyphs: paired larger vs. smaller blocks throughout to distinguish the two similar polygons—thick vs. thin ``black solid`` lines, thick ``black dotted`` vs. thin ``black dashed`` lines, larger vs. smaller ``black``, ``red``, ``blue``, and ``blue+red`` angle wedges, and larger vs. smaller ``yellow`` filled triangles, alongside ``blue solid``, ``blue dotted``, ``red solid``, and ``red dashed`` lines.
+
+- **Registration & Print Notes**:
+
+  - Both filled ``blue`` triangles exhibit faint tonal seam lines/mottling inside the blue block (characteristic of pieced/plugged Chiswick Press woodblocks or uneven blue ink coverage).
+  - Crisp four-color registration along the dotted diagonals separating the red and yellow triangles.
+  - Long ``ſ`` appears in ``ſame``, ``ſimilar``, ``ſides``, ``reſolving``, ``becauſe`` (modernized to ``s`` in transcription).
+  - Proposition XX continues onto Folios 0278–0279 (pp. 244–245).
+
+- **Pickering 1847 Errata**:
+
+  - None noted on this page (note minor variation in the red broken line printing slightly finer/more dotted on the ``hence`` line than on the ``and`` line above).

@@ -1,0 +1,22 @@
+Folio 0198 (p. 164)
+===================
+
+.. rubric:: BOOK V. PROP. D. THEOR.
+
+| :byrne-mag:`yellow circle` : :byrne-mag:`red shield` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`black diamond`, but (const.),
+| :byrne-mag:`yellow circle` = :byrne-mag:`red shield` :byrne-op:`therefore` (B. 5. pr. A.) :byrne-mag:`red diamond` = :byrne-mag:`black diamond`
+| and :byrne-mag:`black diamond` is the same multiple of :byrne-mag:`blue shield`
+| that :byrne-mag:`yellow circle` is of :byrne-mag:`black square`.
+
+| Next, let :byrne-mag:`black square` : :byrne-mag:`yellow circle` :byrne-op:`prop` :byrne-mag:`blue shield` : :byrne-mag:`red diamond`,
+| and also :byrne-mag:`black square` a part of :byrne-mag:`yellow circle`;
+| then :byrne-mag:`blue shield` shall be the same part of :byrne-mag:`red diamond`.
+
+| Inversely (B. 5.), :byrne-mag:`yellow circle` : :byrne-mag:`black square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue shield`,
+| but :byrne-mag:`black square` is a part of :byrne-mag:`yellow circle`;
+| that is, :byrne-mag:`yellow circle` is a multiple of :byrne-mag:`black square`;
+| :byrne-op:`therefore` by the preceding case, :byrne-mag:`red diamond` is the same multiple of :byrne-mag:`blue shield`
+| that is, :byrne-mag:`blue shield` is the same part of :byrne-mag:`red diamond`
+| that :byrne-mag:`black square` is of :byrne-mag:`yellow circle`.
+
+:byrne-op:`therefore` If the first be to the second, &c.

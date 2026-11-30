@@ -1,0 +1,23 @@
+Folio 0236 (p. 202)
+===================
+
+.. rubric:: BOOK V. DEFINITION A.
+
+A to D is said to be compounded of the ratios of A to B, B to C, and C to D.
+
+And if A has to B the same ratio which E has to F, and B to C the same ratio that G has to H, and C to D the same that K has to L ; then by this definition, A is said to have to D the ratio compounded of ratios which are the same with the ratios of E to F, G to H, and K to L. And the same thing is to be understood when it is more briefly expressed by saying, A has to D the ratio compounded of the ratios of E to F, G to H, and K to L.
+
+In like manner, the same things being supposed; if M has to N the same ratio which A has to D, then for shortness sake, M is said to have to N the ratio compounded of the ratios of E to F, G to H, and K to L.
+
+This definition may be better understood from an arithmetical or algebraical illustration; for, in fact, a ratio compounded of several other ratios, is nothing more than a ratio which has for its antecedent the continued product of all the antecedents of the ratios compounded, and for its consequent the continued product of all the consequents of the ratios compounded.
+
+| Thus, the ratio compounded of the ratios of
+| 2 : 3, 4 : 7, 6 : 11, 2 : 5,
+| is the ratio of 2 × 4 × 6 × 2 : 3 × 7 × 11 × 5,
+| or the ratio of 96 : 1155, or 32 : 385.
+
+And of the magnitudes A, B, C, D, E, F, of the same kind, A : F is the ratio compounded of the ratios of
+
+| A : B, B : C, C : D, D : E, E : F;
+| for A × B × C × D × E : B × C × D × E × F,
+| or :math:`\frac{\mathrm{A} \times \mathrm{B} \times \mathrm{C} \times \mathrm{D} \times \mathrm{E}}{\mathrm{B} \times \mathrm{C} \times \mathrm{D} \times \mathrm{E} \times \mathrm{F}} = \frac{\mathrm{A}}{\mathrm{F}}` , or the ratio of A : F.

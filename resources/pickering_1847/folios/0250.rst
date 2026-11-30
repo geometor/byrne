@@ -1,0 +1,26 @@
+Folio 0250 (p. 216)
+===================
+
+.. rubric:: BOOK VI. PROP. III. THEOR.
+
+.. note::
+
+   Main diagram (upper left): Triangle with left side :byrne-line:`red solid` (produced upward as :byrne-line:`red dashed`), right side :byrne-line:`yellow solid`, base divided into :byrne-line:`black solid` (left) and :byrne-line:`black dashed` (right), interior angle bisector :byrne-line:`blue solid`, and auxiliary parallel :byrne-line:`blue dashed` from the right base vertex to the produced red side. Colored angles: bisected vertex angles :byrne-angle:`yellow` (left) and :byrne-angle:`black` (right), unfilled black arc for the exterior vertex angle, upper auxiliary angle :byrne-angle:`blue`, and lower-right auxiliary angle :byrne-angle:`red`.
+
+A RIGHT *line* ( :byrne-line:`blue solid` ) *bisecting the angle of a triangle, divides the opposite side into segments* ( :byrne-line:`black solid` , :byrne-line:`black dashed` ) *proportional to the conterminous sides* ( :byrne-line:`red solid` , :byrne-line:`yellow solid` ).
+
+*And if a straight line* ( :byrne-line:`blue solid` ) *drawn from any angle of a triangle divide the opposite side* ( :byrne-line:`black solid-dotted` ) *into segments* ( :byrne-line:`black solid` , :byrne-line:`black dashed` ) *proportional to the conterminous sides* ( :byrne-line:`red solid` , :byrne-line:`yellow solid` ), *it bisects the angle.*
+
+PART I.
+-------
+
+| Draw :byrne-line:`blue dashed` :byrne-op:`parallel` :byrne-line:`blue solid` , to meet :byrne-line:`red dashed` ;
+| then, :byrne-angle:`yellow` = :byrne-angle:`blue` (B. 1. pr. 29),
+| :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`blue` ; but :byrne-angle:`black` = :byrne-angle:`red` , :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`blue` ,
+| :byrne-op:`therefore` :byrne-line:`red dashed` = :byrne-line:`yellow solid` (B. 1. pr. 6);
+| and because :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`blue dashed` ,
+| :byrne-line:`red dashed` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`black dashed` : :byrne-line:`black solid`
+| (B. 6. pr. 2);
+| but :byrne-line:`red dashed` = :byrne-line:`yellow solid` ;
+| :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`black dashed` : :byrne-line:`black solid`
+| (B. 5. pr. 7).

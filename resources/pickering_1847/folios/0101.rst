@@ -1,0 +1,22 @@
+Folio 0101 (p. 67)
+==================
+
+.. rubric:: BOOK II. PROP. XII. THEOR. — 67
+
+*IN any obtuse angled triangle, the square of the side subtending the obtuse angle exceeds the sum of the squares of the sides containing the obtuse angle, by twice the rectangle contained by either of these sides and the produced parts of the same from the obtuse angle to the perpendicular let fall on it from the opposite acute angle.*
+
+| :byrne-line:`blue solid squared` :byrne-op:`gt` :byrne-line:`black solid squared` + :byrne-line:`red solid squared` by
+| 2 :byrne-line:`black solid` · :byrne-line:`black dotted` .
+
+| By pr. 4, B. 2.
+| :byrne-line:`black solid-dotted squared` = :byrne-line:`black solid squared` + :byrne-line:`black dotted squared` + 2 :byrne-line:`black solid` · :byrne-line:`black dotted` :
+| add :byrne-line:`yellow solid squared` to both
+| :byrne-line:`black solid-dotted squared` + :byrne-line:`yellow solid squared` = :byrne-line:`blue solid squared` (pr. 47, B. I.)
+| = 2 · :byrne-line:`black solid` · :byrne-line:`black dotted` + :byrne-line:`black solid squared` + { :byrne-line:`black dotted squared` } or
+|                                                                                                   { :byrne-line:`yellow solid squared` }
+| + :byrne-line:`red solid squared` (pr. 47, B. I.). Therefore,
+| :byrne-line:`blue solid squared` = 2 · :byrne-line:`black solid` · :byrne-line:`black dotted` + :byrne-line:`black solid squared` +
+| :byrne-line:`red solid squared` : hence :byrne-line:`blue solid squared` :byrne-op:`gt` :byrne-line:`red solid squared` + :byrne-line:`black solid squared`
+| by 2 · :byrne-line:`black solid` · :byrne-line:`black dotted` .
+
+Q. E. D.

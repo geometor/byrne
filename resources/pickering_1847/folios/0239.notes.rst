@@ -1,0 +1,18 @@
+Folio 0239 Notes (p. 205)
+=========================
+
+- **Printed Page & Running Header**: Page ``205`` (``Leaf 0239 - 34 = 205``), header ``BOOK V. PROP. G. THEOR.`` (complete single-page proof of Simson's Book V, Proposition G).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink opening *IF several ratios be the same...* (same Chiswick Press woodblock ``I`` as pp. 195, 198, 199).
+- **Layout & Color Register**: Below the italicized enunciation sits a wide black-ruled rectangular table grouping four alphabetic series by color, followed by a three-column proportion grid (separated by two thin vertical rules) and stacked fractional equalities:
+
+  - ``A B C D E F G H`` in **blue** Roman capitals (1st ratio antecedents/consequents).
+  - *``a b c d e f g h``* in **black** italic lowercase (2nd ratio antecedents/consequents).
+  - ``P Q R S T`` in **red** Roman capitals (compound-ratio chain for the first ratios).
+  - ``V W X Y Z`` in **yellow** Roman capitals (compound-ratio chain for the second ratios).
+  - Note Byrne uses bold ``=`` rather than ``::`` in ``then P : T = V : Z.`` and ``or P : T = V : Z.``.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*several*, *same*, *first*, *shall*). Registration across the four color passes is generally tight, though the yellow pass is slightly light on fine strokes (e.g., ``Z`` in the box and ``X`` in the compound numerator). The fraction bar of ``S/T`` is partially broken/under-inked. A warm brown foxing spot sits in the mid-right margin, with a small ink speck left of ``Q/R``.
+- **Pickering 1847 Errata (Color-Forme Mis-Assignments)**:
+
+  1. In the second equality row (``Q/R = C/D = c/d = W/X``), the numerator ``C`` is printed in **red** instead of **blue** (while its denominator ``D`` is correctly blue).
+  2. In the compound product fraction numerator ``P × Q × R × S``, the outer letters ``P`` and ``S`` are printed in **blue** instead of **red** (while ``Q``, ``R``, the entire denominator ``Q × R × S × T``, and the reduced ``P/T`` are correctly red).

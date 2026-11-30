@@ -1,0 +1,22 @@
+Folio 0158 (p. 124)
+===================
+
+.. rubric:: 124 — BOOK IV. DEFINITIONS.
+
+V\.
+
+A CIRCLE is said to be *inscribed in* a rectilinear figure, when each side of the figure is a tangent to the circle.
+
+VI\.
+
+A CIRCLE is said to be *circumscribed about* a rectilinear figure, when the circumference passes through the vertex of each angle of the figure.
+
+:byrne-tri:`blue filled` is circumscribed.
+
+VII\.
+
+A STRAIGHT line is said to be *inscribed in* a circle, when its extremities are in the circumference.
+
+*The Fourth Book of the Elements is devoted to the solution of problems, chiefly relating to the inscription and circumscription of regular polygons and circles.*
+
+A regular polygon is one whose angles and sides are equal.

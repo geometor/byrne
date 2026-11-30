@@ -1,0 +1,13 @@
+Folio 0066 Notes (p. 32)
+========================
+
+- **Printed Page & Header**: Page ``32`` (verso); running header ``BOOK I. PROP. XXXI. PROB.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **F** (``FROM``) in a double-ruled frame, placed upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-left Z-shaped parallel construction consisting of an upper horizontal **red solid** line (extended rightward as **red dotted**), a lower horizontal **blue solid** given line, and an oblique **black solid** transversal connecting them. Two alternate interior acute angle wedges are filled in **yellow** (upper) and **red** (lower).
+- **Inline Symbol Conventions**:
+  - Both key points are rendered as custom two-color vertex corners: the upper given point is a ``7``-shaped corner of horizontal **red** meeting descending **black** (transcribed as ``:byrne-line:`red solid` :byrne-line:`black solid```), and the arbitrary point on the given line is an ``∠``-shaped corner of descending **black** meeting horizontal **blue** (transcribed as ``:byrne-line:`black solid` :byrne-line:`blue solid```).
+  - The constructed parallel line is shown on line 4 as ``red solid-dotted``, matching its leftward solid construction and rightward dotted extension.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſtraight`` (twice, modernized to ``s``).
+  - As in earlier construction problems (Props. XI, XII, XXIII), the closing formula is printed ``Q. E. D.`` despite the proposition heading ``PROB.``
+  - Exceptionally clean registration across all four inks, with soft ink-edge feathering characteristic of the inline yellow angle block.

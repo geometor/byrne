@@ -1,0 +1,24 @@
+Folio 0270 Notes (p. 236)
+=========================
+
+- **Printed Page & Header**: ``236`` (Leaf 270, offset ``-34``); running header ``BOOK VI. PROP. XVI. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``I`` (followed by ``F``) opening Part I of the enunciation.
+- **Diagram & Color Register**:
+
+  - Two large orthogonal filled rectangles plus two stacked given broken lines:
+
+    - Left vertical ``yellow`` filled rectangle bounded on its left edge by ``red solid`` and on its bottom edge by ``blue solid``.
+    - Directly below the yellow rectangle, two horizontal broken reference segments: upper ``red dotted`` and lower ``black dotted`` (the printed black brass rule transitions from fine dots on the left to short dashes on the right).
+    - Central wide horizontal ``red`` filled rectangle bounded on its left edge by ``black solid`` and on its bottom edge by ``yellow solid``.
+
+  - Inline glyphs: ``yellow``, ``blue``, ``red``, and ``black`` solid lines; ``red dotted`` and ``black dotted`` broken lines (printing as short dashes/dots depending on the line); wide horizontal ``red`` filled rectangle and tall vertical ``yellow`` filled rectangle; operators ``×``, ``⊥``, ``::``, ``∴``.
+
+- **Registration & Print Notes**:
+
+  - Rich, solid yellow and red color fills; very slight vertical overprint where the ``red solid`` and ``black solid`` left borders meet the filled rectangles.
+  - Long ``ſ`` appears in ``ſtraight``, ``reſpectively``, ``ſince``, ``conſt.``; ligature ``ct`` appears in ``rectangle`` (modernized in transcription).
+  - Proposition XVI continues onto Folio 0271 (p. 237).
+
+- **Pickering 1847 Errata**:
+
+  - None observed on this page.

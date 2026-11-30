@@ -1,0 +1,15 @@
+Folio 0142 Notes (p. 108)
+=========================
+
+- **Printed Page & Running Header**: Page `108` (Leaf 142; `142 - 34 = 108`, verso). Running header: `BOOK III. PROP. XXV. PROB.` Complete single-page proposition.
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **A** opening *A SEGMENT of a circle...* (followed by roman capitals `SEGMENT` before the italic continuation).
+- **Diagram & Color Register**:
+  - Upper-left primary diagram: open **blue solid** circular arc (~265°, open at bottom).
+  - Two chords drawn from a common upper point on the arc: **blue solid** (left) and **black solid** (right).
+  - Two perpendicular bisectors meeting at the centre: **yellow solid** perpendicular to the blue chord, and **red solid** perpendicular to the black chord.
+  - Note Byrne's streamlined alternative construction (using two chords and their perpendicular bisectors rather than Euclid's traditional three-case base-chord method).
+- **Pickering 1847 Errata & Typography**:
+  - **Closing formula**: Prints `Q. E. D.` at bottom right despite the running header `PROB.` (a construction problem normally closed with `Q. E. F.`).
+  - **Omitted punctuation**: Missing semicolon/comma between `draw [blue solid] and [black solid]` and `bisect them`, and between `[black solid]` and `where they meet`. Also, Byrne leaves the final step ("with that centre describe the circle") implicit.
+  - Long `ſ` modernized to `s` (*deſcribe*, *ſegment*, *biſect*, *biſection*, *Becauſe*, *biſected*, *paſſes*, *likewiſe*, *interſection*, *theſe*). Citation: `(B. 3. pr. 1.),` (referring to the Corollary of III.1).
+- **Registration & Print Quality**: Exceptionally clean, minimalist four-color presswork with crisp perpendicular junctions; slight show-through of a small yellow mark in the right half.

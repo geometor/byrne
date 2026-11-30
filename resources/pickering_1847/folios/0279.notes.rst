@@ -1,0 +1,18 @@
+Folio 0279 Notes (p. 245)
+=========================
+
+- **Printed Page & Header**: ``245`` (Leaf 279, offset ``-34``); running header ``BOOK VI. PROP. XX. THEOR.``.
+- **Layout & Color Register**:
+
+  - Conclusion of Book VI Proposition XX (continuing mid-sentence from Folio 0278 / p. 244). No main diagram on this page.
+  - Inline glyphs: thick vs. thin ``black solid`` lines; paired large/small ``yellow``, ``red``, and ``blue`` filled triangles; ``blue solid`` and ``red solid`` homologous polygon bases; large and small composite three-triangle pentagon woodblocks (``blue`` + ``red`` + ``yellow`` filled triangles, encoded via their three constituent ``:byrne-tri:`` glyphs).
+
+- **Registration & Print Notes**:
+
+  - Noticeable show-through of the three polygons on verso (p. 246) visible along the right half of the page.
+  - Slight downward/rightward color misregistration of the ``yellow`` pass in both inline composite pentagon glyphs near the bottom of the page, creating a slight orange overlap along the ``red``/``yellow`` seam.
+  - Long ``ſ`` appears in ``conſequents``, ``ſo``, ``ſum``, ``ſay``, ``ſimilar``, ``ſame`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - Closing tag prints ``Q. E. D`` without the final period.

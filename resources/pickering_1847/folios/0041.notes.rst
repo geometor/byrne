@@ -1,0 +1,15 @@
+Folio 0041 Notes (p. 7)
+=======================
+
+- **Printed page / header**: Recto page numbered ``7`` (top right), centered italic running header ``BOOK I. PROP. VII. THEOR.``.
+- **Drop-cap & enunciation**: Three-line square black-ground floral woodcut drop-cap ``O`` (same block as p. 1) followed by roman ``N`` and italic enunciation embedding solid **black**, **red**, and **blue** line symbols.
+- **Main diagram (right — Book I, Prop. 7, combined Cases 1 and 2)**:
+  - Ingenious unified four-colour woodblock sharing a single horizontal solid **black** base for both cases simultaneously:
+  - **Upper half (Case 1 — vertex outside)**: Two solid **red** rays from the left base endpoint and two solid **blue** rays from the right base endpoint meet at two upper vertices joined by a horizontal **black dotted** line. At the upper-left vertex sit adjacent **black** and **red** angle wedges; at the upper-right vertex sit adjacent **blue** and **yellow** angle wedges.
+  - **Lower half (Case 2 — vertex within, reflected downward)**: Two solid **red** rays from the left base endpoint (both produced beyond the vertices as **red dotted** lines) and two solid **blue** rays from the right base endpoint meet at two lower vertices joined by a vertical **black dotted** line. Corresponding **black**, **red**, **blue**, and **yellow** angle wedges allow the exact same four symbolic lines to prove both cases simultaneously.
+- **Inline coloured symbols**:
+  - Tall curly braces enclosing the stacked equal-sides hypothesis (``red = red`` over ``blue = blue``) and a tall right brace pairing the final two contradictory lines beside ``which is absurd,``.
+  - Dotted **black** line; composite **red** + **black** wedge, **blue** wedge, **red** wedge, and composite **blue** + **yellow** wedge.
+- **Pickering 1847 quirk (sign reversal error)**:
+  - On lines 2 and 3 of the symbolic deduction, the printer set ``⊏`` (opening right, defined on p. xxvii as *greater than*, encoded diplomatically as ``:byrne-op:`gt```) where the geometric argument requires ``⊐`` (*less than*): since ``(red + black) = blue``, the part ``red`` is **less than** ``blue``, and hence **less than** ``(blue + yellow)``, contradicting ``red = (blue + yellow)``. This sign reversal is not noted on the Corrigenda leaf (p. xxix).
+  - Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligature in ``constructed``.

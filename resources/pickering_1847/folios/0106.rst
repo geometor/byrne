@@ -1,0 +1,24 @@
+Folio 0106 (p. 72)
+==================
+
+.. rubric:: 72 — DEFINITIONS.
+
+V.
+
+And the straight line on which the greater perpendicular falls is said to be farther from the centre.
+
+VI.
+
+A segment of a circle is the figure contained by a straight line and the part of the circumference it cuts off.
+
+VII.
+
+An angle in a segment is the angle contained by two straight lines drawn from any point in the circumference of the segment to the extremities of the straight line which is the base of the segment.
+
+VIII.
+
+An angle is said to stand on the part of the circumference, or the arch, intercepted between the right lines that contain the angle.
+
+IX.
+
+A sector of a circle is the figure contained by two radii and the arch between them.

@@ -1,0 +1,13 @@
+Folio 0171 Notes (p. 137)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK IV. PROP. XI. PROB.* centered in italic capitals; page ``137`` at top right; gathering signature ``T`` centered in bottom margin.
+- **Content**: Book IV, Proposition XI (Problem) — inscribing a regular (equilateral and equiangular) pentagon in a given circle.
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning three lines at top left.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top right): Blue-outlined circle enclosing a solid yellow golden isosceles triangle (36°–72°–72°) whose horizontal base is solid black. The remaining four sides of the regular pentagon are solid red (lower left), solid blue (upper left), solid yellow (upper right), and dashed red (lower right). Thin black chords trace the angle bisectors (crossing the solid yellow triangle in white knockout) and the horizontal upper diagonal, with thin black concentric angle arcs marking the equal inscribed pentagon angles. The five equal 36° wedges inside the golden triangle are solid black (top apex), upper-half yellow/olive-overprinted + lower-half solid blue (bottom left), and upper-half hollow thick-black-arc outline + lower-half solid red (bottom right).
+  - **Inline symbols**: Blue circle, solid yellow triangle, composite angles ``yellow+blue`` and ``black+red`` (printed with a hollow white interior and thick black arc on its upper half, matching the standalone ``black outline`` wedge below), individual 36° angle wedges (``yellow``, ``blue``, ``black``, ``red``, ``black outline``), pentagon side segments (``black solid``, ``red solid``, ``blue solid``, ``yellow solid``, ``red dashed``), and ``∴``.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``inſcribe``, ``Conſtruct``, ``iſoſceles``, ``baſe``, ``ſhall``, ``Biſect``, ``Becauſe``, ``ſtand``, ``ſubtend``, ``theſe``, ``alſo``). Note the fascinating overprint effect in the main diagram at the bottom-left yellow half-wedge: because a yellow wedge on a solid yellow triangle would otherwise be invisible, the press/block prints a darker greenish-olive tint (overprinting blue/black ink onto yellow) in the diagram while keeping pure yellow in the inline glyphs.
+- **Errata / Editorial Notes**:
+  1. Penultimate line reads ``each of its angles stand upon equal arcs.`` (plural verb ``stand`` with ``each``).
+  2. Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

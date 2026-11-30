@@ -1,0 +1,14 @@
+Folio 0193 Notes (p. 159)
+=========================
+
+- **Printed page / header**: Printed page ``159`` (recto, Leaf 193; ``193 - 34 = 159``). Running header: ``BOOK V. PROP. B. THEOR.`` (italic capitals).
+- **Book V magnitude symbol legend**:
+  - :byrne-mag:`blue shield` — first magnitude (printed as a solid blue heraldic shield tapering to a lower point).
+  - :byrne-mag:`black shield` — second magnitude (printed as a black-outlined U-shaped shield with unshaded white interior).
+  - :byrne-mag:`red square` — third magnitude (printed as a solid red square).
+  - :byrne-mag:`yellow diamond` — fourth magnitude (printed as a solid yellow vertical lozenge/diamond).
+- **Equimultiple scalars & operators**: Uppercase ``M`` is set in upright roman; lowercase ``m`` is set in italic. Following William Oughtred and Isaac Barrow (explicitly confirmed by Byrne's Definition VII on p. 166 / Folio 0200), ``⊏`` denotes *greater than* (``byrne-op`` ``gt``) and ``⊐`` denotes *less than* (``byrne-op`` ``lt``).
+- **Initial & typography**: Opens with a woodcut floral historiated drop-cap ``I`` in a double-ruled black square frame, followed by italic enunciation with long ``ſ`` (``alſo``, ``inverſely``) and long ``ſ`` in body text (``inverſely``, ``ſame``, ``ſhown``), modernized to ``s`` in ``0193.rst``. Clean four-colour registration across black, red, blue, and yellow impressions; slight show-through from verso p. 160 in the lower margin.
+- **Pickering 1847 quirks / errata**:
+  - In the penultimate proof line (``that [black shield] : [blue shield] : [yellow diamond] : [red square].``), the central proportion operator is misprinted as a single colon ``:`` instead of the double colon ``::`` (``byrne-op`` ``prop``).
+  - Minor punctuation inconsistency: ``= or ⊐`` (no comma after ``=``) on the first conditional line vs. ``=, or ⊐`` (comma after ``=``) on the immediately following line.

@@ -1,0 +1,14 @@
+Folio 0055 Notes (p. 21)
+========================
+
+- **Printed Page & Header**: Page ``21`` (recto); running header ``BOOK I. PROP. XXI. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-right triangle with **blue solid** left side, right side divided into upper **red solid** and lower **red dotted** portions, and **black dotted** horizontal base. From an interior vertex, a **black solid** line descends to the bottom-left vertex (extended upward and right as **black dotted** to meet the red side) and a **yellow solid** line descends to the bottom-right vertex. Three filled angle sectors appear: **yellow** (top apex), **blue** (interior angle at the red-side intersection), and **red** (obtuse interior angle at the point within the triangle).
+- **Inline Symbol Conventions**:
+  - The interior point in the enunciation is printed as an upward-pointing two-color chevron (**black** left arm, **yellow** right arm; transcribed as ``:byrne-line:`black solid` :byrne-line:`yellow solid```).
+  - The inline triangle in the enunciation mirrors the diagram's exact side styling (**blue** solid left, **red** solid-then-dotted right, **black** dotted base).
+  - Extensive use of solid-to-dotted composite line glyphs (``black solid-dotted`` and ``red solid-dotted``) distinguishes partial segments from whole sides.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſtraight``, ``ſide``, ``theſe``, ``muſt`` (twice), ``leſs``, ``ſides``, ``ſame``, ``ſhown``, and ``alſo`` (modernized to ``s``); ``together`` is hyphenated ``toge- / ther``.
+  - The first half concludes with the English phrase ``which was to be proved.`` before transitioning to the three-line angle proof ending in ``Q. E. D.``.
+  - Registration is crisp across all four colors, with tiny white seams where the red solid/dotted transition meets the black dotted extension in the diagram.

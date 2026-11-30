@@ -1,0 +1,10 @@
+Folio 0137 Notes (p. 103)
+=========================
+
+- **Printed Page & Running Header**: Page `103` (Leaf 137; `137 - 34 = 103`, recto). Running header: `BOOK III. PROP. XX. THEOR.` Concludes Book III, Proposition XX (finishing `FIGURE II.` from p. 102 and presenting `FIGURE III.`).
+- **Woodblock Initial**: None (continuation page).
+- **Diagrams & Color Register**:
+  - **Top equations (Case 2 continuation)**: Oriented pairs of **red** and **yellow** single angle wedges summing to the **black** and **blue** central angles and finally to the composite **black+blue** central angle equalling twice the composite **red+yellow** inscribed angle.
+  - **FIGURE III.** (middle right): **blue solid** circle with a gently inclined **red solid** diameter drawn from the left circumference through the centre to the inscribed-angle vertex on the right. Thin black chords and radii subtend the lower arc, creating four filled angle wedges: **blue** and **yellow** adjacent sectors at the centre (composite **blue+yellow**) and **black** and **red** adjacent sectors at the circumference vertex (composite **black+red**).
+- **Typography & Citations**: Long `ſ` modernized to `s` (*Becauſe*, *caſe*). Internal cross-reference citation `(case 1.);` points to `FIGURE I.` on p. 102. Small-caps `FIGURE III.` appears over both the text column and the right-hand diagram.
+- **Registration & Print Quality**: Excellent four-color presswork and tight multi-sector alignment (`black+blue`, `blue+yellow`, `black+red`, `red+yellow`); faint show-through from p. 104 in the lower right margin. No errata.

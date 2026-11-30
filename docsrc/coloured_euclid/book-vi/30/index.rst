@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition VI.30 — Extreme & Mean Ratio by Application of Areas
 :folio: 0292
+:folios: 0292
 :page: 258
 :featured_image: /_static/figures/vi30.svg
 
 .. _byrne-vi-30:
-
-.. folio:: 0292
-   :page: 258
 
 Proposition VI.30 — Extreme & Mean Ratio by Application of Areas
 ================================================================
@@ -51,4 +49,5 @@ See :ref:`Commentary on Proposition VI.30 <byrne-vi-30-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,13 @@
+Folio 0241 Notes (p. 207)
+=========================
+
+- **Printed Page & Running Header**: Page ``207`` (``Leaf 0241 - 34 = 207``), header ``BOOK V. PROP. H. THEOR.`` (concluding recto page of Simson's Book V, Proposition H).
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: Six centered algebraic fraction lines occupying the upper half of the leaf (lower half blank), continuing the two-color alphabetic partition of p. 206 (no yellow ink):
+
+  - **First ratio chain (LHS)**: ``A, B, C, D, E, F, G, H`` printed consistently in **red**.
+  - **Second ratio chain (RHS)**: ``P, Q, R, S, T, X`` printed consistently in **blue**.
+  - Vincula, ``×`` (noticeably larger bold ``×`` between the factored fractions on line 2), bold ``=``, colons, and ``∴`` (:byrne-op:`therefore`) in **black**.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*Because*). Red registration and inking are crisp, while the blue pass on the small fraction capitals (``P, Q, R, S, T, X``) and final ``X`` is light/delicate with occasional thin strokes. A warm-brown foxing spot sits in the mid-right margin and another near the bottom-left edge.
+- **Pickering 1847 Errata**: None observed on p. 207.

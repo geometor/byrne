@@ -1,0 +1,33 @@
+Folio 0102 Notes (p. 68)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``68`` (top left, verso).
+- **Running Header**: ``BOOK II.   PROP. XIII.   THEOR.`` (italic capitals).
+- **Continuation**: Proposition XIII spans two pages (pp. 68–69); the demonstration continues at the top of Folio 0103 (p. 69).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſquare``, ``ſide``, ``ſubtending``, ``leſs``, ``ſum``, ``ſquares``, ``ſides``, ``theſe``, ``oppoſite``, ``Firſt``, ``ſuppoſe``; ``ct`` ligature in ``rectangle`` (modernized to ``s`` in ``0102.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` set to the right of the two diagrams, opening ``IN any triangle...``.
+- **Main Diagrams** (upper left): Two side-by-side wireframe triangles labeled ``FIRST,`` and ``SECOND.``:
+  - ``FIRST,`` (acute triangle with interior perpendicular): red solid left side, blue solid right side, yellow solid interior vertical altitude, and divided horizontal base (black solid left segment + black dotted right segment).
+  - ``SECOND.`` (obtuse triangle with exterior perpendicular): red solid left side, blue solid interior sloping side, black solid triangle base extended rightward by a black dotted segment to the yellow solid exterior vertical altitude.
+- **Inline Glyphs**:
+  - Blue, red, yellow, black solid, black dotted, and black solid-dotted squared lines (``²``).
+  - Byrne less-than operator ``⊐`` (``:byrne-op:`` ``lt``), centered dot ``·``, and therefore ``∴``.
+
+Registration & Print Notes
+--------------------------
+
+- Very crisp four-color registration across both wireframe triangles and inline line bars.
+- Faint show-through from recto p. 67 in the right margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Caption punctuation inconsistency**: The diagram caption on the left prints ``FIRST,`` (with a comma) while the right caption prints ``SECOND.`` (with a period); below the enunciation both use periods (``FIRST.`` and ``SECOND.``).
+- **Comma placement**: ``add to each [yellow]² then,`` places the comma after ``then`` rather than before it.

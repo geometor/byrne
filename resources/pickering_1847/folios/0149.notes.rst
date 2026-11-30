@@ -1,0 +1,11 @@
+Folio 0149 Notes (p. 115)
+=========================
+
+- **Printed Page & Running Header**: Page `115` (Leaf 149; `149 - 34 = 115`, recto). Running header: `BOOK III. PROP. XXXI. THEOR.` Begins Book III, Proposition XXXI (Thales's theorem and the major-segment acute-angle case; minor-segment obtuse-angle case continues on Folio 0150, p. 116).
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** opening *IN a circle...*.
+- **Diagrams & Color Register (Two Figures)**:
+  - **FIGURE I.** (upper right): **black solid** circle with horizontal diameter split at the centre into **blue solid** (left radius) and **black solid** (right radius). An inscribed triangle in the upper semicircle (thin black legs) is split by a **red solid** radius into two isosceles triangles with angles **red** = **yellow** (left) and **blue** = **black** (right), forming the composite inscribed right angle **yellow+black**.
+  - **FIGURE II.** (lower right): **blue solid** circle enclosing a thin-black triangle in a major segment with **blue filled** apex angle. A **red solid** diameter is drawn from the lower-left vertex and joined to the apex by a **blue solid** chord, adding an adjacent **red filled** angle so the composite **blue+red** angle stands in a semicircle.
+  - Inline symbols set the two-color diameter of `FIGURE I.` as contiguous **blue solid** + **black solid**.
+- **Typography & Citations**: Long `ſ` modernized to `s` (*ſemicircle*, *ſegment*, *leſs*, *obtuſe*). Citations: `(B. 1. pr. 5.)` and `(B. 1. pr. 32.)`. Notice that Byrne omits trailing punctuation on the two `Draw ...` construction lines and on `∴ [blue+red] = a right angle`.
+- **Registration & Print Quality**: Crisp four-color presswork with tight multi-sector alignment (`yellow+black` and `blue+red`); tiny stray ink dot immediately left of the blue solid line in `FIGURE II.`. No mathematical errata.

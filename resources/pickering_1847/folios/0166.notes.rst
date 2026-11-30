@@ -1,0 +1,12 @@
+Folio 0166 Notes (p. 132)
+=========================
+
+- **Printed Page / Header**: Page ``132`` top left; running header *BOOK IV. PROP. VII. PROB.* centered in italic capitals.
+- **Content**: Book IV, Proposition VII (Problem) — circumscribing a square about a given circle.
+- **Woodblock Initial**: Square black criblé/floral woodcut initial ``A`` spanning three lines at top right.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top left): Blue-outlined circle divided by a horizontal blue dotted diameter and a vertical red dotted diameter, circumscribed by an upright four-color square (black top, yellow right, blue bottom, red left). Right-angle quadrants appear in solid black (lower-left at center), solid yellow (bottom tangency, left of vertical diameter), and solid red at all four interior corners of the square.
+  - **Inline four-color upright square**: Appears three times (encoded as ``:byrne-sq:`black outline```), printed with black top, yellow right, blue bottom, and red left sides matching the main diagram.
+  - **Inline symbols**: Blue circle, four solid colored tangent lines, blue and red dotted diameters (with slightly longer short-dash rules on two occurrences), yellow and black right-angle wedges, Byrne's hollow black-outlined quadrant right-angle symbol (``:byrne-op:`right-angle```), four variously oriented solid red corner quadrants, and ``∴``, ``∥`` operators.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``circumſcribe``, ``ſquare``, ``alſo``, ``conſt.``, ``ſame``, ``demonſtrated``, ``becauſe``). Very clean registration; slight horizontal misregistration of the red corner quadrants at top-left/bottom-left leaving tiny white slivers against the red left edge.
+- **Errata**: Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

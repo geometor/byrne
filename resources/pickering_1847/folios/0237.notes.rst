@@ -1,0 +1,14 @@
+Folio 0237 Notes (p. 203)
+=========================
+
+- **Printed Page & Running Header**: Page ``203`` (``Leaf 0237 - 34 = 203``), header ``BOOK V. PROP. F. THEOR.`` (opening page of Simson's Book V, Proposition F on compound ratios).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``R`` in black ink followed by Roman capitals ``ATIOS`` and the italicized remainder of the enunciation.
+- **Layout & Color Register**: A thin black-ruled rectangular table sits to the right of the opening proportion list, displaying two five-letter magnitude rows whose colors visually encode telescoping cancellation:
+
+  - **Surviving outer terms (first series)**: ``A`` and ``E`` in **red**.
+  - **Surviving outer terms (second series)**: ``F`` and ``L`` in **blue**.
+  - **Cancelling intermediate terms (both series)**: ``B, C, D`` and ``G, H, K`` in **yellow** (bold ochre-yellow impression, much more legible than on pp. 200–202).
+  - All colons, ``::`` (:byrne-op:`prop`), fraction bars, ``×``, ``=``, and ``∴`` (:byrne-op:`therefore`) are printed in black.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*same*, *demonstrated*, *so*, *circumstanced*). Color registration across red, yellow, blue, and black passes is remarkably crisp and evenly aligned in the tall fraction array. A small warm-brown foxing spot appears in the right margin beside the ``D/E = K/L`` line, with a faint spot at upper right.
+- **Pickering 1847 Errata**: None observed on p. 203. (Note that the fourth line of the bottom block omits ``and`` before ``D : E :: F : G.``.)

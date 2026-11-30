@@ -1,0 +1,15 @@
+Folio 0262 Notes (p. 228)
+=========================
+
+- **Printed Page & Running Header**: Page ``228`` (``Leaf 0262 - 34 = 228``), header ``BOOK VI. PROP. X. PROB.`` (complete single-page construction and proof of Book VI, Proposition 10).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``T`` in black ink (upper right column) followed by Roman ``O`` and italicized enunciation.
+- **Layout & Color Register**: Main diagram at upper left employs **stroke weight (thin vs thick)** in addition to color and dashing to distinguish the target divided line from the model divided line, and the outer parallel from the inner parallel:
+
+  - **Line to be divided (thin tri-color horizontal base)**: thin :byrne-line:`blue solid` + thin :byrne-line:`red solid` + thin :byrne-line:`yellow solid` (first tri-color line in the enunciation, construction line 2, LHS of the ``const.`` proportions, and line 17).
+  - **Given divided model line (thick tri-color horizontal bar above the triangle)**: thick :byrne-line:`blue solid` + thick :byrne-line:`red solid` + thick :byrne-line:`yellow solid` (second tri-color line in the enunciation, individual thick segments on construction lines 6–7, RHS of the ``const.`` proportions on lines 13 and 16, and line 18).
+  - **Auxiliary slanted ray**: :byrne-line:`blue dashed` + :byrne-line:`red dashed` + :byrne-line:`yellow dashed`, continuing upward in the diagram with a short thick black solid tail.
+  - **Three parallel transversals**: outer thin :byrne-line:`black solid`, middle :byrne-line:`black dashed`, and inner thick :byrne-line:`black solid`—printed vertically stacked inside curly braces in ``Since { [thin black] / [dashed black] / [thick black] } are ∥,``.
+  - Concludes with right-aligned ``Q. E. D.`` (despite being a ``PROB.``).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*straight*, *similarly*, *respectively*, *const.*). Four-color woodblock registration is clean and tight, making the thin-vs-thick contrast clearly legible in every proportion. A light-brown foxing spot appears above the woodcut initial ``T``; tiny specks appear near the lower-left margin and beneath the final yellow segment.
+- **Pickering 1847 Errata**: None observed on p. 228. (Note that Byrne applies ``B. 6. pr. 2`` directly to three parallel lines without adding Euclid's auxiliary internal parallelogram line.)

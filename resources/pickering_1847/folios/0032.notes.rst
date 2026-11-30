@@ -1,0 +1,12 @@
+Folio 0032 Notes (p. xxviii)
+============================
+
+- **Printed page / header**: Verso page numbered ``xxviii`` (top left), centered italic running header ``SYMBOLS AND ABBREVIATIONS.``.
+- **Layout & colour register**: Monochrome black letterpress continuing the table of geometric symbols and scholarly abbreviations from p. xxvii.
+- **Custom 1847 geometric woodcut symbols**:
+  - ``∥`` (*parallel to*) and ``⊥`` (*perpendicular to*).
+  - Outlined black acute circular-sector wedge (*angle*), outlined black quarter-circle quadrant (*right angle*), and outlined black bisected semicircle (*two right angles*).
+  - Two bespoke vertex/point woodcut glyphs designating *a point*: a three-ray downward fork meeting at a sharp apex (representing three concurrent lines meeting at a point) ``or`` a two-ray asymmetric apex (vertical left stem and inclined right leg meeting at a point).
+  - ``⊏ , =, or ⊐`` (*greater, equal, or less than*).
+  - Solid black horizontal bar with superscript ``2`` (square on a line) and ``2 ·`` followed by the squared black bar (twice the square of a line).
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligature in ``construction``. Note ``pos.`` for *postulate* (elsewhere in Book I often printed ``post.``), a small ink speck after ``The`` on line 10, and the comma in ``twice the square of, is expressed by``.

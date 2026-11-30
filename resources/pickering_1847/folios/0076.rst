@@ -1,0 +1,13 @@
+Folio 0076 (p. 42)
+==================
+
+.. rubric:: BOOK I. PROP. XLI. THEOR.
+
+If a parallelogram :byrne-rect:`yellow filled` and a triangle :byrne-tri:`red filled` are upon the same base :byrne-line:`black solid` and between the same parallels :byrne-line:`black dotted` and :byrne-line:`black solid` , the parallelogram is double the triangle.
+
+| Draw :byrne-line:`red solid` the diagonal;
+| Then :byrne-tri:`blue filled` = :byrne-tri:`red filled` (pr. 37.)
+| :byrne-rect:`yellow filled` = twice :byrne-tri:`blue filled` (pr. 34.)
+| :byrne-op:`therefore` :byrne-rect:`yellow filled` = twice :byrne-tri:`red filled` .
+
+Q. E. D.

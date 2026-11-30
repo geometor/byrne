@@ -1,0 +1,18 @@
+Folio 0140 (p. 106)
+===================
+
+.. rubric:: BOOK III. PROP. XXIII. THEOR.
+
+*Upon the same straight line, and upon the same side of it, two similar segments of circles cannot be constructed which do not coincide.*
+
+For if it be possible, let two similar segments :byrne-arc:`blue solid` and :byrne-arc:`red solid` be constructed; draw any right line :byrne-line:`red solid` cutting both the segments, draw :byrne-line:`blue solid` and :byrne-line:`yellow solid` .
+
+Because the segments are similar,
+
+:byrne-angle:`yellow` = :byrne-angle:`blue` (B. 3. def. 10.),
+
+but :byrne-angle:`yellow` :byrne-op:`gt` :byrne-angle:`blue` (B. 1. pr. 16.)
+
+which is absurd: therefore no point in either of the segments falls without the other, and therefore the segments coincide.
+
+Q. E. D.

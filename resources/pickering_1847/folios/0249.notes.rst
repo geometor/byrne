@@ -1,0 +1,16 @@
+Folio 0249 Notes (p. 215)
+=========================
+
+- **Printed Page & Running Header**: Page ``215`` (``Leaf 0249 - 34 = 215``), header ``BOOK VI. PROP. II. THEOR.`` (concluding recto page of Book VI, Proposition 2, presenting Part II—the converse theorem).
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: No repeated main diagram (refers back to the three plates on p. 214); uses the identical 8-segment and 3-triangle color register from p. 214:
+
+  - Line tokens: :byrne-line:`black solid`, :byrne-line:`black dashed`, :byrne-line:`yellow solid`, :byrne-line:`yellow dashed`, :byrne-line:`red dashed`, and :byrne-line:`blue dashed`.
+  - Inline 3-side colored triangles: :byrne-tri:`yellow/red/black` (inverted, black top, yellow left, red diagonal), :byrne-tri:`blue/yellow/black` (inverted, black top, blue diagonal, yellow dashed right), and :byrne-tri:`red/blue/black` (upright, black solid base, red dashed left, blue dashed hypotenuse).
+  - A tall vertical right-hand curly brace groups the ``because`` and ``and`` ratio lines together under a single ``(B. 6. pr. 1);`` citation.
+  - Concludes with right-aligned ``Q. E. D.``.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*same*, *construction*, *because*, *base*, *side*); ``ct`` ligature appears in *construction*. All four ink passes align tightly with crisp saturation and clean margins; lower third of the leaf is blank.
+- **Pickering 1847 Errata**:
+
+  - On the line ``but they are on the same base [black dashed] , and at the same side of it, and``, Pickering prints :byrne-line:`black dashed` instead of :byrne-line:`black solid`. The two equal triangles :byrne-tri:`yellow/red/black` and :byrne-tri:`blue/yellow/black` share the **solid black** transversal as their common base, with their opposite vertices lying on the **dashed black** base of the outer triangle.

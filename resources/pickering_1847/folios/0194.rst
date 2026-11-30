@@ -1,0 +1,20 @@
+Folio 0194 (p. 160)
+===================
+
+.. rubric:: BOOK V. PROP. C. THEOR.
+
+*If the first be the same multiple of the second, or the same part of it, that the third is of the fourth; the first is to the second, as the third is to the fourth.*
+
+| Let :byrne-mag:`blue square`, the first, be the same multiple of :byrne-mag:`black circle`, the second,
+| that :byrne-mag:`yellow diamond`, the third, is of :byrne-mag:`red pentagon`, the fourth.
+
+| Then :byrne-mag:`blue square` : :byrne-mag:`black circle` :byrne-op:`prop` :byrne-mag:`yellow diamond` : :byrne-mag:`red pentagon`
+| take :math:`M` :byrne-mag:`blue square`, :math:`m` :byrne-mag:`black circle`, :math:`M` :byrne-mag:`yellow diamond`, :math:`m` :byrne-mag:`red pentagon`;
+| because :byrne-mag:`blue square` is the same multiple of :byrne-mag:`black circle`
+| that :byrne-mag:`yellow diamond` is of :byrne-mag:`red pentagon` (according to the hypothesis);
+| and :math:`M` :byrne-mag:`blue square` is taken the same multiple of :byrne-mag:`blue square`
+| that :math:`M` :byrne-mag:`yellow diamond` is of :byrne-mag:`yellow diamond`,
+
+| :byrne-op:`therefore` (according to the third proposition),
+| :math:`M` :byrne-mag:`blue square` is the same multiple of :byrne-mag:`black circle`
+| that :math:`M` :byrne-mag:`yellow diamond` is of :byrne-mag:`red pentagon`.

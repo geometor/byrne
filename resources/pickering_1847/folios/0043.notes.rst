@@ -1,0 +1,12 @@
+Folio 0043 Notes (p. 9)
+=======================
+
+- **Printed page / header**: Recto page numbered ``9`` (top right), centered italic running header ``BOOK I. PROP. IX. PROB.``, and gathering signature ``c`` (lowercase/small-cap ``C``) at the foot.
+- **Drop-cap & enunciation**: Three-line square black-ground floral woodcut drop-cap ``T`` (same block as p. vii) followed by roman ``O`` and italic enunciation embedding the split **blue** + **yellow** given angle wedge.
+- **Main diagram (upper right — Book I, Prop. 9, angle bisection)**:
+  - Four-colour kite/lozenge woodblock: two **red solid-dotted** rays descend from the top apex (solid **red** for the equal cut-off upper segments, continuing as **red dotted** below the chord); horizontal solid **yellow** chord joins the cut-off points; two solid **blue** legs complete the downward equilateral triangle; a thick vertical solid **black** bisector connects top and bottom vertices, splitting the top angle into a filled **blue** left half and a filled **yellow** right half.
+- **Inline coloured symbols**:
+  - Composite **blue** + **yellow** given angle wedge in the enunciation; inverted miniature equilateral triangle with **yellow** horizontal top base and two **blue** lower sides (encoded as ``:byrne-tri:`blue/blue/yellow```); solid **red**, **yellow**, **black**, and **blue** lines; separate **blue** (left-facing) and **yellow** (right-facing) half-angle wedges in the conclusion.
+- **Pickering 1847 quirks**:
+  - Prints ``Q. E. D.`` at the close of a Problem (``PROP. IX. PROB.``).
+  - Omits trailing commas/periods after ``(pr. 3.)``, ``(const.)`` (first occurrence), and ``(pr. 8.)``; archival long ``ſ`` in ``biſect``, ``deſcribe``, ``Becauſe``, ``conſt.`` (modernized to ``s``) and ``ct`` ligatures in ``biſect`` and ``rectilinear``.

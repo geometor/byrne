@@ -1,0 +1,20 @@
+Folio 0143 Notes (p. 109)
+=========================
+
+- **Printed Page & Running Header**: Page `109` (Leaf 143; `143 - 34 = 109`, recto). Running header: `BOOK III. PROP. XXVI. THEOR.` Begins Book III, Proposition XXVI (concludes on Folio 0144, p. 110).
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** (same block as pp. 87, 89, 100, 101) opening *IN equal circles...*.
+- **Diagrams & Color Register**:
+  - Right column displays two stacked equal circles:
+
+    - Upper circle: **blue solid** major arc and **black solid** minor bottom arc enclosing a **yellow filled** minor segment below a **black solid** chord; central triangle has **blue solid** (left) and **red solid** (right) radii with a **yellow filled** central angle; inscribed angle at the apex is **red filled** (thin black chords).
+    - Lower circle: **red solid** major arc and **black solid** minor bottom arc enclosing a **yellow filled** minor segment below a **black dotted** chord; central triangle has **blue dotted** (left) and **red dotted** (right) radii with a **black filled** central angle; inscribed angle at the apex is **blue filled** (thin black chords).
+
+  - **Inline visual forms**:
+
+    - Enunciation prints two concave-up **black solid** arcs (``:byrne-arc:`black solid```).
+    - Central triangles appear as one solid **blue/red/black** triangle and one all-dotted **blue/red/black** triangle.
+    - Major circular segments near the bottom appear as a closed **blue solid** major arc with a **black solid** base and a closed **red solid** major arc with a **black dotted** base (encoded via ``:byrne-arc:`blue solid``` and ``:byrne-arc:`red solid```).
+    - The dotted black chord is set with square dots in the construction and short dashes (`black dashed`) in the `(B. 1. pr. 4.).` line.
+
+- **Typography & Citations**: Long `ſ` modernized to `s` (*ſtand*, *Firſt*, *ſince*, *ſimilar*, *alſo*). Citations: `(B. 1. pr. 4.).`, `(B. 3. pr. 20.);`, `(B. 3. def. 10.);`, `(B. 3. pr. 24.)`.
+- **Registration & Print Quality**: Crisp four-color presswork with vivid yellow minor segments anchoring both circles; minor stray speck between the two circles on the left. No errata.

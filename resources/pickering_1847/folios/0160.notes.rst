@@ -1,0 +1,12 @@
+Folio 0160 Notes (p. 126)
+=========================
+
+- **Printed Page / Header**: Page ``126`` top left; running header *BOOK IV. PROP. II. PROB.* centered in italic capitals.
+- **Content**: Book IV, Proposition II (Problem) — inscribing in a given circle a triangle equiangular to a given triangle.
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning three lines on the right beside the diagrams.
+- **Visual Layout & Color Register**:
+  - **Left diagram** (given circle): Black-outlined circle with a horizontal solid red tangent line at its lowest point. An inscribed triangle is formed by two black chords ascending from the point of tangency and a horizontal solid yellow top chord. At the bottom tangency point sit three contiguous angle wedges: yellow (left, tangent-to-chord), red (center, interior vertex of inscribed triangle), and blue (right, tangent-to-chord). At the top of the inscribed triangle sit a solid black angle wedge (top left) and a black-outlined hollow angle wedge (top right).
+  - **Middle diagram** (given triangle): Detached black-sided triangle with colored angle wedges at its vertices: solid blue (upper left), solid yellow (upper right), and solid red (bottom). Note that the blue and yellow wedges slightly extend past the black outline vertices, typical of Byrne's oversized woodcut angle blocks.
+  - **Inline symbols**: Black circle, solid red tangent line, solid yellow chord, paired blue/yellow/red angle wedges differentiated in the printed page by orientation (tangent-chord orientation vs. given-triangle vertex orientation), solid black angle wedge, black-outlined hollow angle wedge, and ``∴`` operators.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``inſcribe``, ``Becauſe``, ``conſt.``, ``alſo``, ``ſame``, ``reaſon``, ``inſcribed``). Good ink density; slight upward shift of the yellow tangent-chord wedge relative to the red tangent baseline.
+- **Errata**: Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

@@ -1,0 +1,14 @@
+Folio 0053 Notes (p. 19)
+========================
+
+- **Printed Page & Header**: Page ``19`` (recto); running header ``BOOK I. PROP. XIX. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, positioned upper left beside the italic enunciation.
+- **Diagram & Color Register**: Upper-right scalene triangle printed in **three colors only** (no yellow ink on this folio): **red** shorter left side, **blue** longer right side, and **black** horizontal base. Two filled base angle sectors are color-matched to their opposite sides: **blue** (larger angle at lower left, opposite the blue side) and **red** (smaller angle at lower right, opposite the red side).
+- **Inline Symbol Conventions**:
+  - Uses Byrne's compact color-matching pedagogy: each angle shares the color of its opposite side (``blue`` angle opposite ``blue`` line; ``red`` angle opposite ``red`` line).
+  - Uses both ``⊐`` (``:byrne-op:`lt```) and ``⊏`` (``:byrne-op:`gt```), including the hybrid symbolic phrase ``= or ⊐``.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſide`` (twice), ``oppoſite`` (twice), ``leſs`` (twice), ``muſt``, and ``hypotheſis`` (twice) (modernized to ``s``).
+  - Note the subtle phrasing variation in the enunciation: ``opposite to the greater angle`` vs. ``opposite the less`` (omitting ``to``).
+  - Punctuation varies between the two parallel reductio lines: ``which is contrary to the hypothesis.`` (period) and ``which is contrary to the hypothesis:`` (colon).
+  - Crisp registration across red, blue, and black inks, with a tiny stray ink fleck just after ``Q. E. D.`` and one minor red speck above ``(pr. 5.)``.

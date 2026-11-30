@@ -1,0 +1,21 @@
+Folio 0132 Notes (p. 98)
+========================
+
+- **Printed Page & Running Header**: Page `98` (Leaf 132; `132 - 34 = 98`, verso). Running header printed as `BOOK III. PROP. XVII. THEOR.` Begins Book III, Proposition XVII (demonstration continues on Folio 0133, p. 99).
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **T** (same block as pp. 94, 96) opening *TO draw a tangent to a given circle...*.
+- **Diagram & Color Register**:
+  - Upper-left diagram: two concentric circles—inner given **red solid** circle and outer auxiliary **yellow solid** circle.
+  - Two radii from the common centre to the outer yellow circle: horizontal radius split into inner **black dotted** and outer **black solid**; oblique upper-right radius split into inner **red dotted** and outer **red solid**.
+  - Two tangent/chord lines touching the inner red circle: vertical **blue solid** (drawn from the inner-red intersection of the horizontal radius up to the outer-yellow endpoint of the oblique red radius) and sloped **blue dotted** (perpendicular to the red dotted radius at the inner red circle, extending to the outer-yellow endpoint of the horizontal black radius).
+  - Three colored angle sectors: **blue filled** central angle between the two radii, and two **yellow filled** right angles at the two points of tangency on the inner red circle.
+  - **Two inline vertex-point glyphs**:
+
+    1. `as at [black dotted][blue solid]` prints a right-angle corner formed by horizontal **black dotted** meeting vertical **blue solid** (designating the point on the red circumference).
+    2. `given point [red solid][blue solid]` prints an acute peak formed by sloped **red solid** meeting vertical **blue solid** (designating the exterior point on the yellow circumference).
+
+  - Both occurrences of the compound red radius (`red solid-dotted`) are printed dotted-left / solid-right.
+- **Pickering 1847 Errata & Editorial Notes**:
+  - **Running header erratum**: Printed `THEOR.` instead of `PROB.` (Book III, Prop. XVII is a geometric construction problem, *"To draw a tangent..."*).
+  - **Compressed/omitted construction steps**: In the exterior-point construction, Byrne jumps directly from describing the concentric yellow circle (`radius = [red solid-dotted]`) to `then [blue solid] will be the tangent required`, omitting the intermediate steps of joining the centre to where `[blue dotted]` meets the yellow circle (`[black dotted][black solid]`) and drawing `[blue solid]` from the given exterior point to where that radius cuts the inner red circle.
+  - Long `ſ` modernized to `s` (*outſide*, *ſtraight*, *deſcribe*). Minor worn `i` in `in` (line 3 of enunciation lacks its tittle).
+- **Registration & Print Quality**: Good four-color registration; the yellow right-angle sectors show soft woodblock-ink feathering near their curved arcs.

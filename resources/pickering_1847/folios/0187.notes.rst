@@ -1,0 +1,11 @@
+Folio 0187 Notes (p. 153)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK V. DEFINITION V.* centered in italic capitals; page ``153`` at top right; gathering signature ``X`` (small-cap ``x``) centered in bottom margin.
+- **Content**: Book V, Definition V (page 3 of 4; continues from pp. 151–152 and onto p. 154) — 4-multiple comparison tables, Euclid's full verbal statement of Definition V, and the introduction of Byrne's general symbolic shorthand using Roman ``M`` and italic ``m`` multipliers with the four colored magnitude emblems.
+- **Visual Layout & Color Register (Book V Magnitude Emblems)**:
+  - **Upper comparison tables**: Two 5-row left-braced displays (``If {`` and ``then will {``) comparing 4-fold multiples of `red circle` and `blue diamond` against left-aligned staircases of 2, 3, 4, 5, and 6-fold multiples of `yellow square` and `black shield` via ``⊏, = or ⊐``, each column captioned ``&c.`` beneath.
+  - **General shorthand debut** (bottom): ``If M [red circle] ⊏, = or ⊐ m [yellow square], / when M [blue diamond] ⊏, = or ⊐ m [black shield]`` (continues directly onto p. 154).
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``ſame``, ``expreſſes``, ``firſt``, ``ſaid``, ``ſecond``, ``whatſoever``, ``leſs``, ``alſo``, ``ſhall``, ``expreſs``; note Chiswick's short ``s`` in ``so``). The top hook of the ``f`` in ``future`` is slightly broken/uninked, making it visually resemble ``t``. Crisp four-color registration throughout.
+- **Errata (Pickering 1847)**:
+  1. Line 9 of Euclid's verbal Definition V prints ``or, ir the multiple of the first be`` — foul-case ``r`` for ``f`` in ``if``.

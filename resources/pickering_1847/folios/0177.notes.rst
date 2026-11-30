@@ -1,0 +1,12 @@
+Folio 0177 Notes (p. 143)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK IV. PROP. XV. PROB.* centered in italic capitals; page ``143`` at top right.
+- **Content**: Book IV, Proposition XV (Problem) — inscribing a regular (equilateral and equiangular) hexagon in a given circle.
+- **Woodblock Initial**: Square black floral woodcut initial ``T`` spanning three lines at top left.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top right): Given yellow-outlined circle intersected below by an equal red-outlined circle centered at the bottom vertex of the yellow circle and passing through its center (forming a vesica piscis). Three diameters of the yellow circle are drawn in solid black (vertical, continuing downward as a solid red radius of the lower circle), solid blue, and solid yellow. The inscribed regular hexagon has solid black sides on upper left, upper right, and left vertical, and dashed/dotted sides on lower left (black), lower right (red), and right vertical (blue). Around the center sits a small thin black circle enclosing three contiguous 60° wedges in solid red (lower left), solid blue (lower right), and solid black (right), with three white vertically opposite 60° wedges above/left.
+  - **Miniature equilateral triangles** (line 9): First triangle has blue solid upper-left side, black solid vertical right side, black dotted lower-left side, and solid red interior 60° angle; second triangle has black solid vertical left side, yellow solid upper-right side, red dotted lower-right side, and solid blue interior 60° angle.
+  - **Three-color straight-angle semicircle** (line 11): Printed as a single unified 180° semicircle composed of three 60° wedges (red + blue + black) set equal to Byrne's bisected-semicircle two-right-angles glyph (encoded as ``:byrne-angle:`red+blue` :byrne-angle:`black``` to stay within the two-color composite angle syntax while preserving all three wedges).
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``inſcribe``, ``deſcribe``, ``paſſing``, ``inſcribed``, ``paſſes``, ``oppoſite``, ``theſe``, ``ſtand``, ``ſubtended``, ``ſince``, ``alſo``). Note the archaic spelling ``arches`` (for ``arcs``) on line 16. Crisp four-color registration; minor thin horizontal white seam visible across the blue/black central wedges in the main diagram.
+- **Errata**: Closes with ``Q. E. D.`` despite the ``PROB.`` heading. (Also omits Euclid's explicit Cor. to IV.15 stating that the side of the hexagon equals the radius.)

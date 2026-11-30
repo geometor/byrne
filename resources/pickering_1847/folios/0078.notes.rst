@@ -1,0 +1,14 @@
+Folio 0078 Notes (p. 44)
+========================
+
+- **Printed Page & Header**: Page ``44`` (verso); running header ``BOOK I. PROP. XLIII. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **T** (followed by upright capitals ``HE``) in a double-ruled frame, placed upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Iconic upper-left four-color slanted parallelogram divided into four solid-filled sub-parallelograms meeting at a point on the main diagonal (top-left to bottom-right): **yellow** (top-left, about the diagonal), **blue** (top-right complement), **black** (bottom-left complement), and **red** (bottom-right, about the diagonal, showing a faint uninked diagonal hairline crease across the red block).
+- **Inline Symbol Conventions**:
+  - One of Byrne's purest "proofs without words": only ``and``, ``∴``, ``=``, and three parenthetical citations appear in the proof.
+  - Line 1 depicts the two congruent half-parallelogram triangles cut along the main diagonal as composite three-color silhouettes: upright **yellow+black+red** triangle on the left and inverted **yellow+blue+red** triangle on the right (transcribed as ``:byrne-tri:`yellow filled` :byrne-rect:`black filled` :byrne-tri:`red filled``` and ``:byrne-tri:`yellow filled` :byrne-rect:`blue filled` :byrne-tri:`red filled```).
+  - Line 2 removes the complements, depicting the pairs of congruent diagonal half-triangles (**yellow** + **red** touching vertex-to-vertex) on each side of the diagonal.
+  - Line 3 subtracts line 2 from line 1 to equate the upright **black** complement with the horizontal **blue** complement.
+- **Typography & Pickering 1847 Quirks**:
+  - Contains no medial ``s`` words, hence no long ``ſ`` on the page.
+  - Registration is vivid and extraordinarily crisp across all four color blocks; two tiny stray red ink marks appear just above the blue complement on line 3, with mild show-through from p. 43 and light foxing near the left margin.

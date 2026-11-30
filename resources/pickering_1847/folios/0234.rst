@@ -1,0 +1,29 @@
+Folio 0234 (p. 200)
+===================
+
+.. rubric:: BOOK V. DEFINITION X.
+
+DEFINITION X.
+-------------
+
+WHEN three magnitudes are proportionals, the first is said to have to the third the duplicate ratio of that which it has to the second.
+
+For example, if A, B, C, be continued proportionals, that is, A : B :byrne-op:`prop` B : C, A is said to have to C the duplicate ratio of A : B ;
+
+| or :math:`\frac{\mathrm{A}}{\mathrm{C}} =` the square of :math:`\frac{\mathrm{A}}{\mathrm{B}}` .
+
+This property will be more readily seen of the quantities
+
+| :math:`ar^2` , :math:`ar` , :math:`a` , for :math:`ar^2` : :math:`ar` :byrne-op:`prop` :math:`ar` : :math:`a` ;
+| and :math:`\frac{ar^2}{a} = r^2 =` the square of :math:`\frac{ar^2}{ar} = r` ,
+| or of :math:`a` , :math:`ar` , :math:`ar^2` ;
+| for :math:`\frac{a}{ar^2} = \frac{1}{r^2} =` the square of :math:`\frac{a}{ar} = \frac{1}{r}` .
+
+DEFINITION XI.
+--------------
+
+WHEN four magnitudes are continual proportionals, the first is said to have to the fourth the triplicate ratio of that which it has to the second; and so on, quadruplicate, &c. increasing the denomination still by unity, in any number of proportionals.
+
+For example, let A, B, C, D, be four continued proportionals, that is, A : B :byrne-op:`prop` B : C :byrne-op:`prop` C : D; A is said to have to D, the triplicate ratio of A to B ;
+
+| or :math:`\frac{\mathrm{A}}{\mathrm{D}} =` the cube of :math:`\frac{\mathrm{A}}{\mathrm{B}}` .

@@ -1,0 +1,37 @@
+Folio 0245 (p. 211)
+===================
+
+.. rubric:: BOOK VI. DEFINITIONS.
+
+BOOK VI.
+--------
+
+DEFINITIONS.
+
+I.
+~~
+
+RECTILINEAR figures are said to be similar, when they have their several angles equal, each to each, and the sides about the equal angles proportional.
+
+.. note::
+
+   Diagram (right): Two similar filled blue triangles (small upper-left, large lower-right) above two similar filled red parallelograms (small lower-left, large lower-right).
+
+II.
+~~~
+
+Two sides of one figure are said to be reciprocally proportional to two sides of another figure when one of the sides of the first is to the second, as the remaining side of the second is to the remaining side of the first.
+
+III.
+~~~~
+
+A STRAIGHT line is said to be cut in extreme and mean ratio, when the whole is to the greater segment, as the greater segment is to the less.
+
+IV.
+~~~
+
+THE altitude of any figure is the straight line drawn from its vertex perpendicular to its base, or the base produced.
+
+.. note::
+
+   Diagram strip (bottom, left to right): (1) filled yellow acute triangle with white dotted interior altitude; (2) filled blue parallelogram with white dotted interior altitude and dashed exterior altitude to the dashed produced base; (3) filled black obtuse triangle with black dashed exterior altitude to the black dashed produced base; (4) filled red regular pentagon with white dotted vertical altitude from apex to base.

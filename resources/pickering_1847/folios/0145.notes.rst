@@ -1,0 +1,17 @@
+Folio 0145 Notes (p. 111)
+=========================
+
+- **Printed Page & Running Header**: Page `111` (Leaf 145; `145 - 34 = 111`, recto). Running header: `BOOK III. PROP. XXVII. THEOR.` Complete single-page proposition.
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** (same block as pp. 87, 89, 100, 101, 109) opening *IN equal circles...*.
+- **Diagrams & Color Register**:
+  - Right column displays two stacked equal circles:
+
+    - Upper circle: **red solid** major arc, **black solid** subtended lower arc extended rightward by a short **red dotted** arc extension; both the inscribed angle at the top and the central angle are split into **yellow filled** (left) + **blue filled** (right sliver, composite ``yellow+blue``).
+    - Lower circle: **blue solid** major arc and **black dotted** lower subtended arc, with **red filled** inscribed angle at the top and **red filled** central angle.
+
+  - **Compound two-color inline arc**: The enlarged arc in the upper circle is printed inline as a single concave-up curve transitioning seamlessly from **black solid** to a short **red dotted** tail on the right (encoded via ``:byrne-arc:`black solid` :byrne-arc:`red dotted```), contrasted with the pure **black solid** and **black dotted** concave-up arcs.
+- **Pickering 1847 Errata & Typography**:
+  - **Typographical error in enunciation**: Line 1 prints *an* instead of *and* between the two circle glyphs (*"In equal circles, [red circle] an [blue circle]"*).
+  - **Terminology**: Uses *"arches"* in the enunciation for circular arcs (archaic 19th-century usage, contrasting with *"arcs"* in Prop. XXVI on p. 109).
+  - Long `ſ` modernized to `s` (*ſtand*, *poſſible*, *abſurd*). Citations: `(B. 3. pr. 26.)` and `(hyp.)`. Note that the right foot of `m` in `them` (line 1 of proof) is lightly inked.
+- **Registration & Print Quality**: Clean four-color presswork; slight vertical gap/overprint between the red dotted arc tail and the black solid arc on line 7.

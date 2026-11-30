@@ -1,0 +1,8 @@
+Folio 0016 Notes (p. xii)
+=========================
+
+- **Printed page / header**: Verso page numbered ``xii`` (top left), centered italic running header ``INTRODUCTION.``.
+- **Layout & colour register**: Monochrome black letterpress. Continues the final paragraph of p. xi, followed by a second paragraph with a four-line indented roman verse quotation (from Isaac Watts / popular mnemonic expansion of Horace) and an opening third paragraph continuing onto p. xiii.
+- **Typography & quirks**:
+  - Archival long ``ſ`` throughout (modernized to ``s`` in body text), ``ct`` ligatures (``object``, ``facts``, ``pictures``, ``fact``), and ``Æ`` ligature in ``Æſop``.
+  - **Orthography**: Printed ``plain geometry`` (rather than *plane geometry*) in the third paragraph, and ``The experience of all ... agree`` in the second paragraph; both retained diplomatically.

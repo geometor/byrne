@@ -1,0 +1,17 @@
+Folio 0222 (p. 188)
+===================
+
+.. rubric:: BOOK V. DEFINITION XIX.
+
+DEFINITION XIX.
+---------------
+
+“Ex æquali,” from equality. This term is used simply by itself, when the first magnitude is to the second of the first rank, as the first to the second of the other rank; and as the second is to the third of the first rank, so is the second to the third of the other; and so on in order: and the inference is as mentioned in the preceding definition; whence this is called ordinate proportion. It is demonstrated in Book 5. pr. 22.
+
+| Thus, if there be two ranks of magnitudes,
+| A, B, C, D, E, F, the first rank,
+| and L, M, N, O, P, Q, the second,
+| such that A : B :byrne-op:`prop` L : M, B : C :byrne-op:`prop` M : N,
+| C : D :byrne-op:`prop` N : O, D : E :byrne-op:`prop` O : P, E : F :byrne-op:`prop` P : Q;
+| we infer by the term “ex æquali” that
+| A : F :byrne-op:`prop` L : Q.

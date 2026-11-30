@@ -1,0 +1,14 @@
+Folio 0251 Notes (p. 217)
+=========================
+
+- **Printed Page & Running Header**: Page ``217`` (``Leaf 0251 - 34 = 217``), header ``BOOK VI. PROP. III. THEOR.`` (concluding recto page of Book VI, Proposition 3, Part II—the converse theorem).
+- **Signature**: Gathering signature ``F F`` centered at the foot of the page.
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: No repeated main diagram (refers to p. 216); uses the same line and angle color register from p. 216 and introduces the composite two-color vertex angle:
+
+  - **Lines**: :byrne-line:`red solid`, :byrne-line:`red dashed`, :byrne-line:`yellow solid`, :byrne-line:`black solid`, :byrne-line:`black dashed`, :byrne-line:`blue solid`, and :byrne-line:`blue dashed`.
+  - **Angles**: :byrne-angle:`blue`, :byrne-angle:`red`, :byrne-angle:`black`, :byrne-angle:`yellow`, and the composite split angle :byrne-angle:`yellow+black` (yellow wedge left, black wedge right joined at the vertex).
+  - Concludes with right-aligned ``Q. E. D.``.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*same*, *construction*, *since*, *bisects*); ``ct`` ligature appears in *construction* and *bisects*. Four-color registration is crisp, with clean abutment between the yellow and black halves of :byrne-angle:`yellow+black`. Two tiny specks appear in the lower-right blank area, along with soft show-through from p. 218.
+- **Pickering 1847 Errata**: None observed on p. 217.

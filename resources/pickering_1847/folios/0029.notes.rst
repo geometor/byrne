@@ -1,0 +1,9 @@
+Folio 0029 Notes (p. xxv)
+=========================
+
+- **Printed page / header**: Recto page numbered ``xxv`` (top right), centered italic running header ``BOOK I. ELUCIDATIONS.``, and gathering signature ``e`` at the foot.
+- **Layout & colour register**: Monochrome black letterpress; six paragraphs continuing the explanation of the six-ray rosette diagram from p. xxiv and defining standard Euclidean terminology (*vertically opposite*, *Superposition*, *produced* / *produced part* / *production*, *perimeter*, *radius*, *sides*, *hypotenuse*, *oblong*, *rectangle*, *straight-edge*, and *compasses*), breaking onto p. xxvi.
+- **Typography & quirks**:
+  - Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``exactly``, ``production``, ``rectangle``).
+  - **Pickering 1847 misprint (line 4)**: Missing full stop after ``DCF`` (``angle FCD or DCF  The lines``); retained diplomatically.
+  - **Orthography**: ``plain figures`` in paragraph 5 contrasts with ``same plane`` at the close of the same paragraph. Note also the raised ink speck between ``to`` and ``its`` on line 24 and a small stray horizontal mark in the left margin beside line 19.

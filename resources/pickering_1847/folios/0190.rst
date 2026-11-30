@@ -1,0 +1,18 @@
+Folio 0190 (p. 156)
+===================
+
+.. rubric:: 156 — BOOK V. PROP. V. THEOR.
+
+*IF one magnitude be the same multiple of another, which a magnitude taken from the first is of a magnitude taken from the other, the remainder shall be the same multiple of the remainder, that the whole is of the whole.*
+
+Let :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`yellow shield` = M′ :byrne-tri:`black filled` :byrne-mag:`red square`
+
+and :byrne-mag:`yellow shield` = M′ :byrne-mag:`red square`,
+
+:byrne-op:`therefore` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`yellow shield` minus :byrne-mag:`yellow shield` = M′ :byrne-tri:`black filled` :byrne-mag:`red square` minus M′ :byrne-mag:`red square`,
+
+:byrne-op:`therefore` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` = M′ (:byrne-tri:`black filled` :byrne-mag:`red square` minus :byrne-mag:`red square`),
+
+and :byrne-op:`therefore` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` = M′ :byrne-tri:`black filled`.
+
+:byrne-op:`therefore` If one magnitude, &c.

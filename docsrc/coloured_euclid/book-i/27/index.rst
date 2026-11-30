@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.27 — Equal Alternate Angles Imply Parallels
 :folio: 0062
+:folios: 0062
 :page: 28
 
 .. _byrne-i-27:
-
-.. folio:: 0062
-   :page: 28
 
 Proposition I.27 — Equal Alternate Angles Imply Parallels
 =========================================================
@@ -18,6 +16,19 @@ Proposition I.27 — Equal Alternate Angles Imply Parallels
 .. rubric:: Book I, Proposition XXVII. Theorem (*Pickering p. 28*)
 
 If a straight line (:byrne-line:`black solid`) meeting two other straight lines, (:byrne-line:`red solid` and :byrne-line:`blue solid`) makes with them the alternate angles (:byrne-angle:`blue` and :byrne-angle:`red`; :byrne-angle:`yellow` and :byrne-angle:`yellow`) equal, these two straight lines are parallel.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   If a straight line ( :byrne-line:`black solid` ) meeting two other straight lines, ( :byrne-line:`red solid` and :byrne-line:`blue solid` ) makes with them the alternate angles ( :byrne-angle:`blue` and :byrne-angle:`red` ; :byrne-angle:`yellow` and :byrne-angle:`yellow` ) equal, these two straight lines are parallel.
+
+   If :byrne-line:`blue solid` be not parallel to :byrne-line:`red solid` they shall meet when produced.
+
+   If it be possible, let those lines be not parallel, but meet when produced; then the external angle :byrne-angle:`red` is greater than :byrne-angle:`blue` (pr. 16), but they are also equal (hyp.), which is absurd: in the same manner it may be shown that they cannot meet on the other side; :byrne-op:`therefore` they are parallel.
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +44,5 @@ See :ref:`Commentary on Proposition I.27 <byrne-i-27-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

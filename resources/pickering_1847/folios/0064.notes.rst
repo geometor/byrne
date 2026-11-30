@@ -1,0 +1,15 @@
+Folio 0064 Notes (p. 30)
+========================
+
+- **Printed Page & Header**: Page ``30`` (verso); running header ``BOOK I. PROP. XXIX. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **A** (followed by upright capitals ``STRAIGHT`` and italic ``line``) in a double-ruled frame, positioned upper right beside the enunciation.
+- **Diagram & 4-Color Register**: Upper-left parallel-lines diagram with an upper horizontal **yellow** line, a lower horizontal **red** line, and a steeply ascending **blue** transversal. A slightly inclined hypothetical straight line passes through the upper intersection (**black solid** to the left, **black dotted** to the right). Filled sectors mark the upper-right exterior **red** acute angle, the upper-right interior **black** obtuse angle, the upper-left interior composite **blue+yellow** acute angle (split by the black solid line), and the lower-right interior **black** acute angle.
+- **Inline Symbol Conventions**:
+  - Uses composite **blue+yellow** acute wedges (``:byrne-angle:`blue+yellow```) for the whole upper-left alternate angle and pure **yellow** acute wedge for its constructed sub-angle.
+  - Uses a composite **red+black** straight-angle semicircle (``:byrne-angle:`red+black```) along the right side of the transversal to show the sum of the two adjacent angles equals ``:byrne-op:`two-right-angles```.
+  - Distinguishes the two **black** angles by wedge shape: the lower-right acute wedge vs. the upper-right obtuse sector.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſtraight`` (three times), ``alſo``, ``oppoſite`` (twice), ``ſame`` (five times), ``ſide`` (four times), ``interſect`` (with ``ct`` ligature), ``impoſſible``, and ``ſay`` (modernized to ``s``); ``internal`` (twice) and ``therefore`` are hyphenated across lines.
+  - **Playfair's Axiom**: Byrne explicitly proves Prop. XXIX via Playfair's uniqueness of parallels, citing it as ``(ax. 12)`` rather than Euclid's original Fifth Postulate wording.
+  - Note inconsistent internal periods in parenthetical citations on this page: ``(pr. 23).``, ``(ax. 12).``, ``(pr. 15);``, and ``(pr. 13).`` omit the period after the numeral, whereas ``(pr. 27.)`` retains it.
+  - Registration is notably tight, with clean alignment of the thin blue sliver atop the yellow wedge in both the diagram and the three inline ``blue+yellow`` glyphs.

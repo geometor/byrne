@@ -1,0 +1,18 @@
+Folio 0182 Notes (p. 148)
+=========================
+
+- **Printed Page / Header**: Page ``148`` top left; running header *BOOK V. PROP. II. THEOR.* centered in italic capitals.
+- **Content**: Book V, Proposition II (Theorem) — if the first is the same multiple of the second as the third of the fourth, and the fifth of the second as the sixth of the fourth, then first + fifth is the same multiple of second as third + sixth is of fourth (illustrated with multiples 3 and 4, yielding 7).
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning four lines at the start of the enunciation.
+- **Visual Layout & Color Register (Book V Magnitude Emblems)**:
+  - **Four color-coded magnitude emblems** grouped by shape family (solid circles for the first/second/fifth pair; outlined pointed lozenge/diamond-drop shapes for the third/fourth/sixth pair):
+
+    1. **Yellow filled circle** (``:byrne-mag:`yellow circle```): 3 = first, 1 = second.
+    2. **Blue filled circle** (``:byrne-mag:`blue circle```): 4 = fifth (each equal to the yellow circle).
+    3. **Red-outlined pointed diamond/lozenge** (``:byrne-mag:`red diamond```): 3 = third, 1 = fourth.
+    4. **Black-outlined pointed diamond/lozenge** (``:byrne-mag:`black diamond```): 4 = sixth (each equal to the red diamond).
+
+  - Tall curly braces stack the 3-emblem and 4-emblem rows vertically to display their sums (``{ 3 yellow / 4 blue }`` and ``{ 3 red / 4 black }``).
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``firſt``, ``ſame``, ``ſecond``, ``ſixth``, ``ſhall``, ``becauſe``). Noticeable brown foxing spot in the left margin (reverse of p. 147 spot) and small dark ink smudge near ``together`` in enunciation line 5. Crisp registration across yellow, blue, red, and black passes. Closes with ``∴ If the first magnitude, &c.`` (no ``Q. E. D.``).
+- **Errata (Pickering 1847)**:
+  1. Lines 13–14 print ``the third and sixth together, is of / the same multiple of [red diamond], the fourth;`` — a dittographic compositorial error inserting ``the same multiple of`` after ``is of`` (should read ``is of [red diamond], the fourth;``).

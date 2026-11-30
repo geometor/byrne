@@ -1,0 +1,15 @@
+Folio 0049 Notes (p. 15)
+========================
+
+- **Printed Page & Header**: Page ``15`` (recto); running header ``BOOK I. PROP. XV. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame (same woodcut block as p. 14), placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-right X-intersection of a descending **black** straight line and an ascending **red** straight line, surrounded by a complete circle of four filled angle sectors: **red** (top obtuse), **blue** (bottom obtuse), **yellow** (left acute), and **black** (right acute).
+- **Inline Symbol Conventions**:
+  - Each of the four angle sectors appears inline matching its exact orientation in the diagram: left-facing **yellow** wedge, right-facing **black** wedge, upward-domed obtuse **red** sector, and downward-domed obtuse **blue** sector.
+  - Uses the hollow black bisected-semicircle operator (``:byrne-op:`two-right-angles```) twice.
+- **Typography & Pickering 1847 Quirks**:
+  - Uses the phrase ``two right lines`` in the enunciation instead of ``two straight lines``.
+  - Long ``ſ`` appears in ``interſect`` (with ``ct`` ligature), ``ſame``, and ``ſhown`` (modernized to ``s``).
+  - Entirely omits parenthetical citations (neither ``(pr. 13.)`` nor ``(ax. 3.)`` is printed) and omits the two standard corollaries to Book I, Prop. 15 (angles at a point equal four right angles).
+  - Notice the tiny hollow/open ring-like dot (or ink-voided period) following the black wedge on the ``∴`` line; no trailing period follows the final ``[red] = [blue]`` line.
+  - Registration is notably tight across all four color passes; slight show-through from p. 16 is visible in the lower whitespace.

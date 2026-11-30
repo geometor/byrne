@@ -1,0 +1,11 @@
+Folio 0023 Notes (p. xix)
+=========================
+
+- **Printed page / header**: Recto page numbered ``xix`` (top right), centered italic running header ``BOOK I. DEFINITIONS.``.
+- **Layout & colour register**: Seven definitions (``X.`` through ``XVI.``) with centered Roman numerals and four right-aligned woodblock diagrams beside Definitions X, XI, XII, and XV in four colours (black, red, blue, yellow).
+- **Diagrams**:
+  - **Def. X (right angle / perpendicular)**: Monochrome **black** diagram showing a horizontal straight line, an erect perpendicular line, and a heavy black semicircular arc spanning both adjacent right angles (the graphic archetype for Byrne’s two-right-angles operator).
+  - **Def. XI (obtuse angle)**: Three-colour diagram with a **yellow** ray inclined upward-left, a horizontal **blue** ray to the right, and a large filled **red** obtuse sector between them.
+  - **Def. XII (acute angle)**: Three-colour diagram with a **yellow** ray inclined upward-right, a horizontal **red** ray to the right, and a filled **blue** acute sector between them.
+  - **Def. XV (circle)**: Four-colour diagram with a solid **red** circumference, a horizontal solid **blue** diameter, and three radii drawn from the centre in **red** (upper-left), **black** (upper-right), and **yellow** (lower-right, slightly detached at the blue centre seam).
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text). Italics used on ``right angle`` and ``perpendicular`` in Def. X; ``any thing`` set as two words in Def. XIII.

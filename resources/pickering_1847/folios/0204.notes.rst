@@ -1,0 +1,16 @@
+Folio 0204 Notes (p. 170)
+=========================
+
+- **Printed page / header**: Printed page ``170`` (verso, Leaf 204; ``204 - 34 = 170``). Running header: ``BOOK V. PROP. VIII. THEOR.`` (italic capitals). Concludes the symbolic proof of Prop. VIII (begun on p. 169) and opens a numerical scholium illustrating the multiple-finding contrivance (continued on p. 171 / Folio 0205).
+- **Book V magnitude symbol legend** (carried directly from p. 169):
+  - :byrne-mag:`red square` :byrne-tri:`black filled` — greater magnitude (solid red square topped by a small solid black upright triangle).
+  - :byrne-mag:`red square` — part equal to the lesser magnitude (solid red square).
+  - :byrne-tri:`black filled` — excess of the greater over the lesser magnitude (small solid black upright triangle).
+  - :byrne-mag:`yellow square` — lesser magnitude (solid yellow square).
+  - :byrne-mag:`blue circle` — third magnitude (solid blue circle).
+  - **Colour-coded numerals in the scholium**: ``9`` (black) = ``8`` (red) + ``1`` (black), representing the greater magnitude split into equal part + excess; ``8`` (yellow) = lesser magnitude; ``7`` (pale blue) = third magnitude.
+- **Typography & registration**: Long ``ſ`` appears in ``ſeventh``, ``ſhall``, ``leſs``, ``ſame``, ``firſt``, ``caſe``, ``ſuch``, ``leaſt``, ``conſequently``, ``propoſition``, ``ſecond``, ``illuſtrated`` (modernized to ``s`` in ``0204.rst``). Crisp colour printing across the symbolic proof.
+- **Pickering 1847 quirks / errata**:
+  - In the final numerical line (``that is, 9 : 7 ⊏ 8 : 7; or, 8 + 1 : 7 ⊏ 8 : 7.``), the two yellow ``8`` figures sit noticeably high above the text baseline (vertical misregistration on the yellow pass), and the first yellow ``8`` appears slightly clipped/faint on its right loop.
+  - Line 2 mixes English prose with a colon ratio symbol at the end: ``has to [blue circle] a greater ratio than [yellow square] : [blue circle].``.
+  - The closing line uses ``8 + 1 : 7 ⊏ 8 : 7.`` without parentheses around ``8 + 1``.

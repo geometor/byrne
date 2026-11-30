@@ -1,0 +1,13 @@
+Folio 0015 Notes (p. xi)
+========================
+
+- **Printed page / header**: Recto page numbered ``xi`` (top right), centered italic running header ``INTRODUCTION.``.
+- **Layout & colour register**: Continues the coloured symbolic demonstration list from p. x with items 4–6 in four-colour letterpress (black text/operators + red, blue, and yellow inline angle and line woodblocks), followed by three paragraphs of monochrome black prose continuing onto p. xii.
+- **Inline symbols & colour blocks**:
+  - Item 4: Red angle wedge ``or`` blue angle wedge ``⊐`` (Byrne’s open-left square-bracket symbol for *less than*) yellow right-angle wedge.
+  - Item 5: Yellow right-angle wedge ``minus`` (set in roman words rather than ``−``) blue angle wedge ``=`` red angle wedge.
+  - Item 6: Horizontal solid **yellow** line with italic superscript ``2`` = horizontal solid **blue** line with superscript ``2`` + horizontal solid **red** line with superscript ``2`` (representing the Pythagorean relation from p. ix).
+- **Typography & quirks**:
+  - Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``practice``, ``fact``, ``lecturing``).
+  - Uninflected verb ``equal`` in item 5 (``made less by the blue angle equal the red angle``).
+  - **Pickering 1847 quirk (final line)**: Printed ``the figure EGKt`` with a lowercase ``t`` at the end of the four-letter figure name ``EGKt`` (retained diplomatically).

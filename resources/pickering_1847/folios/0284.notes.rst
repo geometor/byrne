@@ -1,0 +1,24 @@
+Folio 0284 Notes (p. 250)
+=========================
+
+- **Printed Page & Header**: ``250`` (Leaf 284, offset ``-34``); running header ``BOOK VI. PROP. XXIV. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``I`` (followed by ``N``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-left slanted parallelogram subdivided into four sub-parallelograms around a bottom-left-to-top-right diagonal:
+
+    - Upper-left complement: ``yellow`` filled, bounded on the left by ``red dotted``, on top by ``blue solid``, and below by ``red solid``.
+    - Lower-left parallelogram about the diagonal: upper-left half ``blue`` filled triangle, lower-right half unfilled with thin ``black`` outline; left outer side ``yellow solid``, top side ``red solid``.
+    - Upper-right parallelogram about the diagonal: upper-left half ``red`` filled triangle, lower-right half unfilled with thin ``black`` outline; top outer side ``blue dotted``.
+    - Lower-right complement: unfilled with thin ``black`` outline.
+
+  - Inline glyphs: composite four-quadrant slanted parallelogram woodblock (encoded via ``:byrne-sq:`yellow filled` :byrne-sq:`red half` :byrne-sq:`blue half` :byrne-sq:`black outline```); diagonal half-filled ``red`` and ``blue`` parallelograms (``:byrne-sq:`red half```, ``:byrne-sq:`blue half```); ``blue`` filled triangle and composite three-color upper triangle (``blue`` + ``yellow`` + ``red``); ``red solid``, ``yellow solid``, joined ``yellow solid`` + ``red dotted``, and ``blue solid-dotted`` lines; operators ``∥``, ``∴``, ``::``.
+
+- **Registration & Print Notes**:
+
+  - Self-contained single-page proposition with crisp four-color registration; a tiny uninked break appears in the bottom horizontal black outline of the large diagram between the two lower sub-parallelograms.
+  - Long ``ſ`` appears in ``ſimilar``, ``becauſe``, ``oppoſite``, ``ſides``, ``thoſe``, ``ſame``, ``demonſtrated`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - None substantive (omits explicit citations for ``B. 1. pr. 29``, ``B. 1. pr. 34``, and ``B. 6. pr. 21``, which are left implicit in the text).

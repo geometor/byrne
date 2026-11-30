@@ -1,0 +1,18 @@
+Folio 0246 (p. 212)
+===================
+
+.. rubric:: BOOK VI. PROP. I. THEOR.
+
+TRIANGLES *and parallelograms having the same altitude are to one another as their bases.*
+
+.. note::
+
+   Main diagram (upper left): Striped composite triangle fan sharing a common vertex and horizontal baseline—from left to right, five equal-base triangles alternating black and white (3 black, 2 white), the filled :byrne-tri:`red filled` triangle on a :byrne-line:`blue solid` base, the filled :byrne-tri:`blue filled` triangle on a :byrne-line:`red solid` base, and four equal-base triangles alternating white and yellow (2 white, 2 yellow).
+
+Let the triangles :byrne-tri:`red filled` and :byrne-tri:`blue filled` have a common vertex, and their bases :byrne-line:`blue solid` and :byrne-line:`red solid` in the same straight line.
+
+Produce :byrne-line:`blue solid` :byrne-line:`red solid` both ways, take successively on :byrne-line:`red solid` produced lines equal to it; and on :byrne-line:`blue solid` produced lines successively equal to it; and draw lines from the common vertex to their extremities.
+
+The triangles :byrne-tri:`black/red/black` thus formed are all equal to one another, since their bases are equal. (B. 1. pr. 38.)
+
+:byrne-op:`therefore` :byrne-tri:`black/red/black` and its base are respectively equimultiples of :byrne-tri:`red filled` and the base :byrne-line:`blue solid` .

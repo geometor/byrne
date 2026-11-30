@@ -1,0 +1,12 @@
+Folio 0150 Notes (p. 116)
+=========================
+
+- **Printed Page & Running Header**: Page `116` (Leaf 150; `150 - 34 = 116`, verso). Running header: `BOOK III. PROP. XXXI. THEOR.` Concludes Book III, Proposition XXXI (`FIGURE III.`, the minor-segment obtuse-angle case).
+- **Woodblock Initial**: None (continuation page).
+- **Diagram & Color Register (`FIGURE III.`)**:
+  - Upper-left diagram labeled `FIGURE III.`: **red solid** circle circumscribing a cyclic quadrilateral whose upper two sides are thin **black solid** chords (enclosing the obtuse **red filled** inscribed angle) and whose lower two chords are **red solid** (left) and **blue solid** (right), enclosing the acute **yellow filled** opposite angle. The two remaining lateral vertices bear thin **black outline** angle arcs.
+  - Inline operators showcase three hallmark Byrne geometric glyphs together: bisected semicircle ``two-right-angles``, less-than sign `⊐` (``lt``), and quadrant ``right-angle`` (here oriented with the vertical leg on the right and arc on the upper-left).
+- **Pickering 1847 Errata & Typography**:
+  - **Omitted indefinite article**: Line 1 prints *"in a segment less than semicircle"* omitting *"a"* before *"semicircle"*.
+  - Long `ſ` modernized to `s` (*ſegment*, *leſs*, *ſemicircle*, *obtuſe*, *oppoſite*, *Becauſe*). Citations: `(B. 3. pr. 22.)` and `(part 2.),`. Note that Byrne omits Euclid's traditional corollary/remark on the horn-like curvilinear angles of segments.
+- **Registration & Print Quality**: Crisp four-color presswork with generous lower whitespace; tiny stray ink speck immediately above-right of `draw`, and faint show-through of `FIGURE II.` from p. 115 in the lower-left margin.

@@ -1,0 +1,19 @@
+Folio 0216 (p. 182)
+===================
+
+.. rubric:: BOOK V. DEFINITION XVI.
+
+DEFINITION XVI.
+---------------
+
+DIVIDENDO, by division, when there are four proportionals, and it is inferred, that the excess of the first above the second is to the second, as the excess of the third above the fourth, is to the fourth.
+
+| Let A : B :byrne-op:`prop` C : D;
+| by “dividendo” it is inferred
+| A minus B : B :byrne-op:`prop` C minus D : D.
+
+According to the above, A is supposed to be greater than B, and C greater than D; if this be not the case, but to have B greater than A, and D greater than C, B and D can be made to stand as antecedents, and A and C as consequents, by “invertion”
+
+| B : A :byrne-op:`prop` D : C;
+| then, by “dividendo,” we infer
+| B minus A : A :byrne-op:`prop` D minus C : C.

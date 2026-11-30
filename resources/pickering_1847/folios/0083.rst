@@ -1,0 +1,14 @@
+Folio 0083 (p. 49)
+==================
+
+.. rubric:: BOOK I. PROP. XLVII. THEOR.
+
+| :byrne-sq:`red filled` = twice :byrne-tri:`red filled` ,
+| and :byrne-rect:`blue filled` = twice :byrne-tri:`blue filled` ;
+| :byrne-op:`therefore` :byrne-sq:`red filled` = :byrne-rect:`blue filled` .
+
+| In the same manner it may be shown
+| that :byrne-sq:`black filled` = :byrne-rect:`yellow filled` ;
+| hence :byrne-sq:`black filled` :byrne-sq:`red filled` = :byrne-rect:`yellow filled` :byrne-rect:`blue filled` .
+
+Q. E. D.

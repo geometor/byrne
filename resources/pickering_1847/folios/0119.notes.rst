@@ -1,0 +1,34 @@
+Folio 0119 Notes (p. 85)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``85`` (top right, recto; italic numerals).
+- **Running Header**: ``BOOK III.   PROP. IX.   THEOR.`` (italic capitals).
+- **Long-s Typography**: Long ``ſ`` in ``ſtraight``, ``muſt``, ``ſuppoſed``, ``ſome``, ``theſe``, ``ſince``, ``leaſt``, ``ſame``, ``ſide``, ``greateſt``, ``paſſes``, ``abſurd``, ``demonſtrated`` (modernized to ``s`` in ``0119.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` on the left, opening ``IF a point be taken...``.
+- **Main Diagram** (upper right): Large solid blue circle containing:
+  - An interior point from which three equal lines radiate to the circumference: yellow dotted (leftward-up), yellow solid (vertically downward), and blue solid (downward-right).
+  - A diameter passing through both that interior point and an assumed other centre, segmented into red solid (lower-left circumference to interior point), black solid (between the two points), and red dotted (assumed centre to upper-right circumference).
+- **Custom Inline Point-Vertex Glyphs**:
+  - Paragraph 1 denotes the interior point by a two-ray downward vertex (vertical yellow solid + oblique blue solid, before the red line is introduced) and the assumed other centre by a tiny ``black solid + red dotted`` junction bar.
+  - Paragraphs 2 and 3 denote the same interior point by a three-ray downward vertex / crow's-foot (left red solid, vertical yellow solid, right blue solid).
+  - Transcribed with matching ``:byrne-line:`` color tokens.
+
+Registration & Print Notes
+--------------------------
+
+- Light / dry inking across the upper-left area of the type form leaves gaps in the upper-left arc of the inline blue circle, the ``c`` of ``circle``, ``o`` of ``more``, and ``e`` of ``be``.
+- Terminal punctuation after ``centre of the circle`` prints with a slight comma-like downward tail.
+- Minor pale foxing spot in the right margin and faint show-through from verso p. 86.
+
+Pickering 1847 Errata
+---------------------
+
+- **Wrong proposition citation (``B. 3. pr. 8.`` instead of ``B. 3. pr. 7.``)**: Paragraph 2 cites ``(B. 3. pr. 8.);`` for comparing lines drawn from an interior non-centre point to the circumference, whereas Book III Prop. 8 treats an *exterior* point; the correct citation for an *interior* point is ``(B. 3. pr. 7.)``.
+- **Alternative proof**: Byrne uses Euclid's second (alternative/Simson) proof via III.7 rather than the primary Greek proof via perpendicular bisectors and III.1.

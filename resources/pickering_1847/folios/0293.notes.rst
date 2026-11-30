@@ -1,0 +1,23 @@
+Folio 0293 Notes (p. 259)
+=========================
+
+- **Printed Page & Header**: ``259`` (Leaf 293, offset ``-34``); running header ``BOOK VI. PROP. XXXI. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``I`` (followed by ``F``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-right generalized Pythagorean diagram showing an unfilled right-angled triangle (right angle at top) with three similar filled rectangles constructed externally on its sides:
+
+    - Left leg ``yellow solid`` carrying a small tilted ``blue`` filled rectangle.
+    - Right leg ``red solid`` carrying a medium tilted ``yellow`` filled rectangle.
+    - Horizontal hypotenuse split by the vertical ``black solid`` altitude from the right angle into left shorter ``blue dotted`` and right longer ``blue solid`` segments (inline ``blue solid-dotted``, printed dotted on the left half and solid on the right half), carrying a large horizontal ``red`` filled rectangle below.
+
+  - Inline glyphs: three-side-colored outline right triangle (``yellow`` left, ``red`` right, ``blue dotted`` + ``blue solid`` base, encoded via ``:byrne-tri:`yellow/red/blue```); ``blue solid-dotted``, ``blue solid``, ``blue dotted``, ``red solid``, and ``black solid`` lines; three scaled horizontal filled rectangles (large ``red``, medium ``yellow``, small ``blue``).
+
+- **Registration & Print Notes**:
+
+  - Self-contained single-page proposition with vivid, tight four-color registration; a slight thin white gap/overlap appears along the right edge of the ``yellow`` leg where it meets the ``blue`` rectangle.
+  - Long ``ſ`` appears in ``ſimilar``, ``ſimilarly``, ``deſcribed``, ``ſides``, ``ſide``, ``ſubtending``, ``ſum``; ``ct`` ligature in ``rectilinear`` (modernized in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - None substantive; omits explicit citations for ``(B. 5. pr. 4 / B. 5. pr. 24)`` on the ``Hence`` addition-of-ratios line, and prints lowercase ``but`` after the period of ``(B. 6. pr. 20).``.

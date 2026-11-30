@@ -1,0 +1,9 @@
+Folio 0012 Notes (p. viii)
+==========================
+
+- **Printed page / header**: Verso page numbered ``viii`` (top left) with centered italic running header ``INTRODUCTION.``.
+- **Layout & colour register**: Monochrome black letterpress; single indented prose paragraph followed by a four-line centered quotation (two italic Latin hexameters from Horace’s *Ars Poetica* followed by a two-line roman English rhyming couplet).
+- **Typography & quirks**:
+  - Extensive archival long ``ſ`` throughout (modernized to ``s`` in body text), plus ``ct`` ligatures in ``ſubject``, ``object``, and ``ſubjecta``.
+  - **Pickering 1847 misprint (line 28)**: Printed ``and its pre-eminence to imprint it  subject on the mind is`` — the ``s`` of ``its`` is dropped, leaving a visible blank letterspace between ``it`` and ``ſubject``. Transcribed diplomatically as ``imprint it subject``.
+  - Grave accent on ``Quàm`` and ``æ`` ligature in ``quæ``. Spaced punctuation before semicolons and colons in the 1847 Chiswick style.

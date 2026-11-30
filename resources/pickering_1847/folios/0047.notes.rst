@@ -1,0 +1,13 @@
+Folio 0047 Notes (p. 13)
+========================
+
+- **Printed Page & Header**: Page ``13`` (recto); running header ``BOOK I. PROP. XIII. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **W** (``WHEN``) in a double-ruled frame, occupying 4 lines alongside the italic enunciation on the upper left.
+- **Diagram & 4-Color Register**: Upper-right diagram showing a horizontal **red** base line, a vertical **black** perpendicular rising from its center, and an oblique **yellow** ray inclined upward to the right. A filled colored semicircle spans the upper side of the base: a **yellow** left quadrant, an upper-right **red** acute wedge between the black perpendicular and yellow ray, and a lower-right **blue** acute wedge between the yellow ray and red base.
+- **Inline Symbol Conventions**:
+  - Introduces Byrne's iconic hollow black bisected-semicircle operator (``:byrne-op:`two-right-angles```) for "two right angles".
+  - Uses filled single-color wedges (``yellow`` quadrant, ``red`` acute wedge, ``blue`` acute wedge) and two-color composite wedges (``yellow+red`` obtuse angle, ``red+blue`` right-angle quadrant) with crisp chromatic alignment.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſtraight``, ``ſtanding``, and ``conſt.`` (modernized to ``s``).
+  - **Corrigendum / citation quirk**: Line 2 cites ``(def. 7.),`` where right angles / perpendicularity is ``def. 10.`` (as cited on pp. 11–12); transcribed verbatim as printed.
+  - Registration is remarkably sharp across all four color passes, with only hair-thin white separation at the yellow/red oblique seam in the inline composite wedges.

@@ -1,0 +1,13 @@
+Folio 0174 Notes (p. 140)
+=========================
+
+- **Printed Page / Header**: Page ``140`` top left; running header *BOOK IV. PROP. XIII. PROB.* centered in italic capitals.
+- **Content**: Book IV, Proposition XIII (Problem), page 1 of 2 (continues on p. 141) — inscribing a circle in a given regular pentagon.
+- **Woodblock Initial**: Square black floral woodcut initial ``T`` spanning three lines at top right.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top left): Regular pentagon enclosing a yellow-outlined inscribed circle. Two lower sides are bipartite: lower-left side is black dotted (upper) + yellow solid (lower), bottom side is yellow solid (left) + black dotted (right); the remaining three sides are thin black solid. Five rays connect the center to the vertices (black solid to bottom-left, yellow dotted to bottom-right, red solid to upper-left, red dotted to upper-right, thin black to top), and perpendicular apothems descend to the side midpoints (blue solid to bottom with solid black right-angle wedge, blue dotted to lower-left with solid black right-angle wedge, and thin black lines to the upper sides). Vertex angle wedges appear in blue (bottom left), red (bottom right), yellow (upper left), and hollow thick-black-arc outline (upper right).
+  - **Inline miniature pentagon**: ``Let [pentagon]`` prints a small outlined pentagon matching the main diagram's black/yellow/dotted sides (encoded ``:byrne-mag:`black pentagon```).
+  - **Inline miniature triangles**: ``[tri 1] and [tri 2]`` depict the two congruent side-bisector triangles: first has bipartite black-dotted/yellow-solid left side, red solid top-right side, black solid lower-right side, with yellow and blue interior angles; second has black solid left side, yellow dotted right side, bipartite yellow-solid/black-dotted base, with blue and red interior angles.
+  - **Inline angle glyphs**: Whole 108° obtuse pentagon angles (yellow, red, and bisected thick-arc black outline) are visually distinguished in print by size/shape from their 54° half-angle wedges (blue, red, yellow).
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``inſcribe``, ``Becauſe``, ``becauſe``, ``biſected``, ``demonſtrated``, ``ſimilar``). The comma after ``yellow dotted`` in ``Draw ...`` has a worn/missing descender tail, appearing like a period. Notice also that the fourth drawn line is printed as ``red dashed`` in ``Draw ...`` and ``red dotted`` at bottom. Clean four-color registration.
+- **Errata / Editorial Notes**: None on p. 140 (note elliptical continuation ``∴ = twice [yellow],`` carrying the subject from the line above; proposition concludes on p. 141).

@@ -1,0 +1,33 @@
+Folio 0089 Notes (p. 55)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``55`` (top right, recto; set in italic numerals).
+- **Running Header**: ``BOOK II.   PROP. III.   THEOR.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``ſquare``, ``Deſcribe``, ``ſimilar``, ``ſhown``; ``ct`` ligature in ``rectangle`` (modernized to ``s`` in ``0089.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` on the left, opening ``IF a straight line...``.
+- **Main Diagram** (upper right): Horizontal rectangle divided vertically into:
+  - Left: large solid red filled square framed on all four sides by a solid blue outline.
+  - Right: solid yellow filled vertical rectangle with a solid red bottom base segment (unstroked top and right edges).
+- **Inline Glyphs**:
+  - Bicolor blue-red solid line, separate blue and red solid lines, and squared forms (``²``).
+  - Solid red filled square, solid yellow filled vertical rectangle, and composite red-yellow rectangle.
+  - Operators: centered dot (``·``) and therefore (``∴``).
+
+Registration & Print Notes
+--------------------------
+
+- Crisp color registration across the red square, blue framing border, and yellow complement rectangle.
+- Very light show-through of verso p. 56's diagram in the right margin and slight foxing near the lower center.
+
+Pickering 1847 Errata
+---------------------
+
+- **Missing period in ``Q. E. D``**: The closing formula at bottom right is printed ``Q. E. D`` without the terminal period.
+- **Citation punctuation shift**: Parenthetical citations here use a comma before the book number (``(pr. 46, B. I.)``, ``(pr. 31, B. I.)``), contrasting with the period style used on p. 53–54.

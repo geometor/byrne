@@ -1,21 +1,16 @@
 :type: section
 :order: 1
 :title: Title Page & Dedication
-:folio: 0007
+:folio: 0005
+:folios: 0005, 0007, 0009
 :page: title
 
 .. _byrne-foundations-title:
-
-.. folio:: 0007
-   :page: title
 
 Title Page & Dedication
 =======================
 
 .. rubric:: Half-Title, Polychrome Title Page & Dedication to Earl Fitzwilliam (Leaves 5–9)
-
-.. folio:: 0005
-   :page: half-title
 
 **Half-Title (Leaf 5):** *BYRNE'S EUCLID. THE FIRST SIX BOOKS OF THE ELEMENTS OF EUCLID, IN WHICH COLOURED DIAGRAMS AND SYMBOLS ARE USED INSTEAD OF LETTERS FOR THE GREATER EASE OF LEARNERS.*
 
@@ -29,9 +24,6 @@ Title Page & Dedication
    :alt: Calibrated 5-layer vector diagram of Byrne's 1847 Title Page Pythagorean emblem preserving the yellow/blue transposition.
    :caption: **Calibrated Vector Emblem (0007.g1).** Theme-adaptive 5-layer ``.euclid-graphic`` faithful to Leaf 7 (blue left strip, yellow right rectangle).
 
-.. folio:: 0009
-   :page: dedication
-
 **Dedication (Leaf 9):** *"To the Right Honorable Charles William, Earl Fitzwilliam... This Work is Respectfully Inscribed by His Lordship's Obliged and Grateful Servant, Oliver Byrne."*
 
 ----
@@ -41,4 +33,5 @@ See :ref:`Commentary <byrne-foundations-title-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

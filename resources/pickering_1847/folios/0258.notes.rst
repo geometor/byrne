@@ -1,0 +1,14 @@
+Folio 0258 Notes (p. 224)
+=========================
+
+- **Printed Page & Running Header**: Page ``224`` (``Leaf 0258 - 34 = 224``), header ``BOOK VI. PROP. VII. THEOR.`` (opening verso page of Book VI, Proposition 7).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink (upper right column) followed by Roman ``F`` and italicized enunciation.
+- **Layout & Color Register**: Main four-color diagram at upper left pairs a large solid-sided triangle cut internally by a blue segment with a smaller dashed-sided triangle:
+
+  - **Large solid triangle** (:byrne-tri:`black/red/yellow`): solid sides :byrne-line:`black solid` (left), :byrne-line:`red solid` (right), :byrne-line:`yellow solid` (base), with interior segment :byrne-line:`blue solid`. Angles: :byrne-angle:`blue` (top apex), :byrne-angle:`red` (bottom left), :byrne-angle:`yellow` (above interior cut) and :byrne-angle:`red` (below interior cut), and at bottom right a hollow :byrne-angle:`black outline` arc-band (between red and blue) paired with a filled :byrne-angle:`black` lower sub-wedge (between blue and yellow).
+  - **Smaller dashed triangle** (:byrne-tri:`blue/red/yellow`, printed with dotted/dashed sides): :byrne-line:`blue dashed` (left), :byrne-line:`red dashed` (right), :byrne-line:`yellow dashed` (base); all three angles are black-rayed hollow colored arc-bands—:byrne-angle:`yellow outline` (apex), :byrne-angle:`red outline` (bottom left), and :byrne-angle:`blue outline` (bottom right).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*sides*, *less*, *those*, *First*, *assumed*, *supposed*, *const.*). All four woodblock color passes register sharply with saturated inks and clean margins.
+- **Pickering 1847 Errata / Visual-Notation Notes**:
+
+  - In the proof (lines 3–6), Byrne prints the same hollow black arc-band token (:byrne-angle:`black outline`) both for the **whole** angle contained by :byrne-line:`red solid` and :byrne-line:`yellow solid` (lines 3–4, where the diagram shows the union of the hollow black arc-band and the filled black wedge) and—slightly rotated—for the constructed **upper sub-angle** between :byrne-line:`red solid` and :byrne-line:`blue solid` (lines 5–6).

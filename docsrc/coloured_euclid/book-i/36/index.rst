@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.36 — Parallelograms on Equal Bases and Parallels
 :folio: 0071
+:folios: 0071
 :page: 37
 
 .. _byrne-i-36:
-
-.. folio:: 0071
-   :page: 37
 
 Proposition I.36 — Parallelograms on Equal Bases and Parallels
 ==============================================================
@@ -18,6 +16,24 @@ Proposition I.36 — Parallelograms on Equal Bases and Parallels
 .. rubric:: Book I, Proposition XXXVI. Theorem (*Pickering p. 37*)
 
 Parallelograms (:byrne-rect:`red filled` and :byrne-rect:`yellow filled`) on equal bases, and between the same parallels, are equal.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   Parallelograms ( :byrne-rect:`red filled` and :byrne-rect:`yellow filled` ) on equal bases, and between the same parallels, are equal.
+
+   | Draw :byrne-line:`yellow solid` and :byrne-line:`black dotted` ,
+   | :byrne-line:`black solid` = :byrne-line:`blue solid` = :byrne-line:`red solid` , by (pr. 34, and hyp.);
+   | :byrne-op:`therefore` :byrne-line:`black solid` = and :byrne-op:`parallel` :byrne-line:`red solid` ;
+   | :byrne-op:`therefore` :byrne-line:`yellow solid` = and :byrne-op:`parallel` :byrne-line:`black dotted` (pr. 33.)
+
+   | And therefore :byrne-rect:`blue filled` is a parallelogram:
+   | but :byrne-rect:`red filled` = :byrne-rect:`blue filled` = :byrne-rect:`yellow filled` (pr. 35.)
+   | :byrne-op:`therefore` :byrne-rect:`red filled` = :byrne-rect:`yellow filled` (ax. 1.).
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +49,5 @@ See :ref:`Commentary on Proposition I.36 <byrne-i-36-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

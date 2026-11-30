@@ -1,0 +1,25 @@
+Folio 0285 Notes (p. 251)
+=========================
+
+- **Printed Page & Header**: ``251`` (Leaf 285, offset ``-34``); running header ``BOOK VI. PROP. XXV. PROB.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``T`` (followed by ``O``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-right triad of geometric figures:
+
+    - Upper-left ``yellow`` filled triangle resting on a ``blue solid`` base (the constructed target figure).
+    - Upper-right ``blue`` filled pentagon (the given area figure).
+    - Lower composite figure: ``red`` filled triangle on a ``yellow solid`` base, with a wide ``blue`` filled rectangle directly beneath it (having a filled ``red`` angle quadrant in its upper-left corner and a ``red solid`` vertical right edge), joined on the right to a hollow ``black``-outlined square/rectangle having a ``black dotted`` top edge (collinear with ``yellow solid``) and a filled ``yellow`` angle quadrant in its upper-left corner.
+
+  - Inline glyphs: ``red`` and ``yellow`` filled triangles; ``blue`` filled pentagon (``:byrne-mag:`blue pentagon```); ``blue`` filled rectangle; hollow ``black``-outlined square bearing a tiny ``yellow`` angle quadrant in its upper-left corner (encoded via ``:byrne-sq:`black outline```); ``yellow`` and ``red`` filled angle quadrants; ``yellow solid``, ``red solid``, ``blue solid``, and ``black dotted`` lines.
+
+- **Registration & Print Notes**:
+
+  - Crisp four-color block work; tiny registration notch visible at the lower-left edge of the ``blue`` rectangle below the ``red`` angle quadrant.
+  - Long ``ſ`` appears in ``deſcribe``, ``ſhall``, ``ſimilar``, ``ſame``, ``ſtraight``, ``ſimilarly``, ``ſituated``, ``ſince``, ``conſt.``; ``ct`` ligature in ``rectilinear`` (modernized in transcription).
+  - Proposition XXV continues onto Folio 0286 (p. 252).
+
+- **Pickering 1847 Errata**:
+
+  - Minor punctuation: ``(B. 1. prs. 29, 14),`` ends with a comma before the capitalized new paragraph ``Between``.
+  - Also note the citation ``(B. 6. pr. 20);`` applies the general polygon theorem (or Prop. 19 cor. for triangles).

@@ -1,0 +1,12 @@
+Folio 0013 Notes (p. ix)
+========================
+
+- **Printed page / header**: Recto page numbered ``ix`` (top right), centered italic running header ``INTRODUCTION.``, and gathering signature ``c`` at the foot.
+- **Layout & colour register**: Two full-width paragraphs followed by text wrapped along the left column beside an inset three-colour right-triangle diagram (red, blue, yellow) with black letter labels ``A``, ``B``, ``C`` at its vertices; the final line resumes full width below the diagram and runs directly onto p. x (``...let us take a right`` / ``angled triangle...``).
+- **Diagram description (right triangle ABC)**:
+  - Side ``AB`` (left sloped leg): solid **blue**.
+  - Side ``BC`` (right sloped leg): solid **red**.
+  - Side ``AC`` (horizontal hypotenuse at base): solid **yellow**.
+  - Interior angle sectors paired by colour with the opposite sides: **red** angle wedge at ``A``, **yellow** right-angle wedge at ``B``, **blue** angle wedge at ``C``.
+  - Registration is tight with slight blue/yellow overprint at vertex ``C`` and red/blue overlap at vertex ``A``.
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``effect``, ``object``, ``fact``). Minor paper foxing in the margins.

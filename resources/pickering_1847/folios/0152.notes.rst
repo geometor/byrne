@@ -1,0 +1,16 @@
+Folio 0152 Notes (p. 118)
+=========================
+
+- **Printed Page & Running Header**: Page `118` (Leaf 152; `152 - 34 = 118`, verso). Running header: `BOOK III. PROP. XXXIII. PROB.` Complete single-page proposition.
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **O** (same block as p. 90) opening *ON a given straight line...*.
+- **Diagram & Color Register**:
+  - Upper-left primary diagram: **blue solid** circle tangent at the bottom to a horizontal **red solid** line, with a vertical diameter split at the centre into **blue dotted** (upper) and **blue solid** (lower) radii.
+  - Given chord in **black solid** rising from the bottom point of contact to ~2:30, met there by a **yellow solid** radius from the centre.
+  - Angles: at the bottom contact point, a **black outline** left right-angle quadrant, an interior **red filled** angle (between vertical blue radius and black chord), and an exterior acute **yellow filled** angle (between black chord and red tangent); at the upper-right endpoint of the black chord, a matching **red filled** angle ensuring `yellow solid = blue solid`.
+  - **Three given-angle archetypes in the enunciation**: quadrant right angle (``:byrne-op:`right-angle```), hollow **black outline** obtuse angle (``:byrne-angle:`black outline```), and **black filled** acute angle (``:byrne-angle:`black```).
+  - **Fused obtuse angle glyph**: Near the bottom, the obtuse angle formed by the tangent and chord is printed as a fused **black outline** right-angle quadrant joined to the **red filled** acute sector (encoded via ``:byrne-op:`right-angle` :byrne-angle:`red```).
+- **Pickering 1847 Errata & Editorial Notes**:
+  - **Closing formula**: Prints `Q. E. D.` rather than `Q. E. F.` despite the `PROB.` running header (matching Book III Props. XXV and XXX).
+  - **Compressed obtuse-case wording**: The construction explicitly sets only `[yellow] = [black]` (acute case), yet the conclusion asserts that `[right-angle][red]` and `[yellow]` *"were made respectively equal to [black outline] and [black]"*—treating both acute and obtuse cases simultaneously from the single diagram.
+  - Long `ſ` modernized to `s` (*ſtraight*, *deſcribe*, *ſegment*, *ſhall*, *biſect*, *ſemicircle*, *obtuſe*, *ſegments*, *reſpectively*). Citations: `(B. 3. pr. 31.)`, `(B. 3. pr. 16.)`, `(B. 3. pr. 32.)`.
+- **Registration & Print Quality**: Crisp four-color presswork; the word `the` in `If the given angle be acute` is noticeably more heavily inked than surrounding text.

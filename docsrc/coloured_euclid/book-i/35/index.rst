@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.35 — Parallelograms on the Same Base and Parallels
 :folio: 0070
+:folios: 0070
 :page: 36
 
 .. _byrne-i-35:
-
-.. folio:: 0070
-   :page: 36
 
 Proposition I.35 — Parallelograms on the Same Base and Parallels
 ================================================================
@@ -18,6 +16,25 @@ Proposition I.35 — Parallelograms on the Same Base and Parallels
 .. rubric:: Book I, Proposition XXXV. Theorem (*Pickering p. 36*)
 
 Parallelograms on the same base, and between the same parallels, are (in area) equal.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   Parallelograms on the same base, and between the same parallels, are (in area) equal.
+
+   | On account of the parallels,
+   | :byrne-angle:`red` = :byrne-angle:`blue` ; (pr. 29.)
+   | :byrne-angle:`black` = :byrne-angle:`black outline` ; (pr. 29.)
+   | and :byrne-line:`blue solid` = :byrne-line:`red solid` (pr. 34.)
+
+   | But, :byrne-tri:`yellow filled` = :byrne-tri:`yellow filled` (pr. 8.)
+   | :byrne-op:`therefore` :byrne-rect:`yellow filled` :byrne-tri:`blue filled` minus :byrne-tri:`yellow filled` = :byrne-rect:`yellow filled` ,
+   | and :byrne-rect:`yellow filled` :byrne-tri:`blue filled` minus :byrne-tri:`yellow filled` = :byrne-rect:`yellow filled` ;
+   | :byrne-op:`therefore` :byrne-rect:`yellow filled` = :byrne-rect:`yellow filled` .
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +50,5 @@ See :ref:`Commentary on Proposition I.35 <byrne-i-35-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,9 @@
+Folio 0186 Notes (p. 152)
+=========================
+
+- **Printed Page / Header**: Page ``152`` top left; running header *BOOK V. DEFINITION V.* centered in italic capitals.
+- **Content**: Book V, Definition V (page 2 of 3; continues from p. 151 and onto p. 153) — verbal paraphrase of the 2-multiple comparison table from p. 151, followed by the 3-multiple comparison tables and their verbal paraphrase.
+- **Visual Layout & Color Register (Book V Magnitude Emblems)**:
+  - Continues the canonical quartet (`red circle`, `yellow square`, `blue diamond`, `black shield`) in two 5-row left-braced comparison blocks (``If {`` and ``then will {``) comparing 3-fold multiples of the first and third magnitudes against right-aligned staircases of 2, 3, 4, 5, and 6-fold multiples of the second and fourth magnitudes via ``⊏, = or ⊐``. Each column of blocks carries ``&c.`` beneath.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``firſt``, ``leſs``, ``ſecond``, ``expreſſed``; note Chiswick's short ``s`` in ``so`` on lines 6 and 20). Crisp color registration across all four inks; slight ink lightness on the period of the bottom-right ``&c.``; light foxing spot in the left margin (reverse of p. 151).
+- **Errata**: None noted on p. 152 (Definition V concludes on p. 153).

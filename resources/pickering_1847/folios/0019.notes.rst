@@ -1,0 +1,18 @@
+Folio 0019 Notes (p. xv)
+========================
+
+- **Printed page / header**: Recto page numbered ``xv`` (top right), centered italic running header ``INTRODUCTION.``.
+- **Layout & colour register**: Two introductory full-width prose paragraphs followed by a specimen demonstration of Book I, Prop. 5 (*Pons Asinorum*). The enunciation and construction steps occupy the left column beside a large four-colour woodblock diagram on the right; the symbolic proof lines continue beneath in four colours (black, red, blue, yellow) and run onto p. xvi.
+- **Main diagram (right — Book I, Prop. 5, *Pons Asinorum*)**:
+  - Four-colour woodblock with black letter labels ``A`` (apex), ``B`` (left base), ``C`` (right base), ``D`` (lower-left extension), and ``E`` (lower-right extension, partially clipped at the outer right scan margin).
+  - Equal sides ``AB`` and ``AC``: solid **red**.
+  - Produced equal extensions ``BD`` and ``CE``: solid **yellow**.
+  - Base ``BC``: solid **black**.
+  - Crossing diagonals ``BE`` and ``CD``: solid **blue**.
+  - Angle sectors: **black** at apex ``A``; **blue** internal base angles ``ABC`` and ``ACB`` above ``BC``; **yellow** sub-angles ``CBE`` and ``BCD`` directly beneath ``BC`` (bounded by ``BC`` and the blue diagonals); **red** angles at ``D`` and ``E``.
+- **Inline symbolic glyphs**:
+  - Two compound-leg miniature triangles (``ACD`` and ``ABE``) each showing a bi-coloured red+yellow outer leg, red inner leg, blue base, and embedded black apex angle wedge; transcribed with ``:byrne-tri:`` using their primary three-colour sides.
+  - Compound collinear lines rendered as abutting red + yellow horizontal bars (representing ``AD`` and ``AE``).
+  - Composite bi-coloured diamond-like split angle wedges (upper **blue** + lower **yellow**, representing angles ``ACD`` and ``ABE``).
+  - Two inverted miniature triangles (``BCD`` and ``CBE``) with top black base, outer yellow side, and blue diagonal.
+- **Typography & quirks**: Archival long ``ſ`` throughout prose (modernized to ``s``) and ``ct`` ligature in ``selected``. Note the subtle scan-edge clipping of the right-hand letter ``E`` on the diagram.

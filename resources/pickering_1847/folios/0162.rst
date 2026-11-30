@@ -1,0 +1,24 @@
+Folio 0162 (p. 128)
+===================
+
+.. rubric:: 128 — BOOK IV. PROP. III. PROB.
+
+but :byrne-angle:`black` and :byrne-angle:`black` are right angles (const.)
+
+:byrne-op:`therefore` :byrne-angle:`red` + :byrne-angle:`yellow` = :byrne-op:`two-right-angles`, two right angles
+
+but :byrne-angle:`yellow+red` = :byrne-op:`two-right-angles` (B. 1. pr. 13.)
+
+and :byrne-angle:`yellow` = :byrne-angle:`yellow` (const.)
+
+and :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`red`.
+
+In the same manner it can be demonstrated that
+
+:byrne-angle:`black outline` = :byrne-angle:`black outline`;
+
+:byrne-op:`therefore` :byrne-angle:`red+blue` = :byrne-angle:`red+blue` (B. 1. pr. 32.)
+
+and therefore the triangle circumscribed about the given circle is equiangular to the given triangle.
+
+Q\. E\. D\.

@@ -1,0 +1,16 @@
+Folio 0141 (p. 107)
+===================
+
+.. rubric:: BOOK III. PROP. XXIV. THEOR.
+
+*Similar segments* :byrne-arc:`red solid` *and* :byrne-arc:`yellow solid` , *of circles upon equal straight lines* ( :byrne-line:`black solid` *and* :byrne-line:`blue solid` ) *are each equal to the other.*
+
+For, if :byrne-arc:`yellow solid` be so applied to :byrne-arc:`red solid` , that :byrne-line:`blue solid` may fall on :byrne-line:`black solid` , the extremities of :byrne-line:`blue solid` may be on the extremities :byrne-line:`black solid` and :byrne-arc:`red solid` at the same side as :byrne-arc:`blue solid` ;
+
+because :byrne-line:`blue solid` = :byrne-line:`black solid` ,
+
+:byrne-line:`blue solid` must wholly coincide with :byrne-line:`black solid` ;
+
+and the similar segments being then upon the same straight line and at the same side of it, must also coincide (B. 3. pr. 23.), and are therefore equal.
+
+Q. E. D.

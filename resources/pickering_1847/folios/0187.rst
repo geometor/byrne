@@ -1,0 +1,32 @@
+Folio 0187 (p. 153)
+===================
+
+.. rubric:: BOOK V. DEFINITION V. — 153
+
+| If {
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| &c. &c.
+
+| then will {
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| &c. &c.
+
+And so on, with any other equimultiples of the four magnitudes, taken in the same manner.
+
+Euclid expresses this definition as follows :—
+
+The first of four magnitudes is said to have the same ratio to the second, which the third has to the fourth, when any equimultiples whatsoever of the first and third being taken, and any equimultiples whatsoever of the second and fourth ; if the multiple of the first be less than that of the second, the multiple of the third is also less than that of the fourth ; or, if the multiple of the first be equal to that of the second, the multiple of the third is also equal to that of the fourth ; or, ir the multiple of the first be greater than that of the second, the multiple of the third is also greater than that of the fourth.
+
+In future we shall express this definition generally, thus :
+
+If M :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` *m* :byrne-mag:`yellow square`,
+
+when M :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` *m* :byrne-mag:`black shield`

@@ -1,0 +1,18 @@
+Folio 0290 Notes (p. 256)
+=========================
+
+- **Printed Page & Header**: ``256`` (Leaf 290, offset ``-34``); running header ``BOOK VI. PROP. XXVIII. PROB.``.
+- **Layout & Color Register**:
+
+  - Conclusion of Book VI Proposition XXVIII (no main diagram on this page—refers back to Folio 0289 / p. 255).
+  - Inline glyphs: ``red dotted``, ``blue solid-dotted``, ``red dotted`` + ``blue solid-dotted`` (three-part whole line), ``blue solid``, ``red solid``, and ``yellow dotted`` lines, with squared notation (``^2``) on ``blue solid``, ``red solid``, and ``yellow dotted``; operators ``∴`` and ``×``.
+
+- **Registration & Print Notes**:
+
+  - Faint show-through from Folio 0289 (p. 255) on the left and from verso (p. 257) across the lower blank half.
+  - The two ``yellow dotted`` glyphs on the final lines print slightly pale and soft compared to the crisp ``red`` and ``blue`` lines.
+  - Long ``ſ`` appears in ``conſt.``, ``ſo`` (modernized to ``s`` in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - Closes a problem (``PROB.``) with ``Q. E. D.`` rather than ``Q. E. F.``.

@@ -1,0 +1,15 @@
+Folio 0260 Notes (p. 226)
+=========================
+
+- **Printed Page & Running Header**: Page ``226`` (``Leaf 0260 - 34 = 226``), header ``BOOK VI. PROP. VIII. THEOR.`` (complete single-page proof of Book VI, Proposition 8—altitude to the hypotenuse of a right triangle).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink (upper right column) followed by Roman ``N`` and italicized enunciation.
+- **Layout & Color Register**: Bold primary-color four-ink diagram at upper left with solid filled sub-triangles and matching miniature inline triangle and angle woodcuts throughout the proof:
+
+  - **Main diagram**: Large right triangle divided by vertical :byrne-line:`black solid` perpendicular into a filled **yellow** left right-triangle (:byrne-tri:`yellow filled`) and a filled **red** right right-triangle (:byrne-tri:`red filled`). Vertex angles: composite right angle :byrne-angle:`red+yellow` at the top (red sub-angle contrasting against the yellow fill, yellow sub-angle contrasting against the red fill), filled :byrne-angle:`black` at bottom left, filled quarter-circle right angle :byrne-angle:`blue` at the foot of the perpendicular, and hollow black-edged blue-arc-band :byrne-angle:`blue outline` at bottom right.
+  - **Inline composite whole triangle** (encoded as :byrne-tri:`yellow/red/yellow`): printed as a miniature filled two-tone right triangle combining the solid yellow left and solid red right triangles directly without a black dividing stroke.
+  - **Inline single sub-triangles**: solid :byrne-tri:`yellow filled` and solid :byrne-tri:`red filled` right-triangle wedges matching their exact plate proportions.
+  - **Inline angles**: composite :byrne-angle:`red+yellow` right angle, quarter-circle :byrne-angle:`blue`, acute :byrne-angle:`black`, hollow arc-band :byrne-angle:`blue outline`, and acute :byrne-angle:`red`.
+  - Concludes with right-aligned ``Q. E. D.``.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*opposite*, *side*, *similar*, *Because*, *consequently*, *sides*, *shewn*). Note the variant spelling ``shewn`` (vs ``shown`` on earlier pages). Saturated, vivid color fills throughout; the first inline composite whole triangle in the final paragraph (``is similar to [whole] ;``) shows a slight ~1 mm horizontal registration gap between the yellow and red woodblocks.
+- **Pickering 1847 Errata**: None observed on p. 226.

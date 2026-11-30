@@ -1,0 +1,33 @@
+Folio 0093 Notes (p. 59)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``59`` (top right, recto; italic numerals).
+- **Running Header**: ``BOOK II.   PROP. V.   THEOR.`` (italic capitals; correctly prints ``THEOR.`` here, contrasting with ``PROB.`` on facing verso p. 58).
+- **Continuation**: Completes Book II Proposition V begun on Folio 0092 (p. 58).
+- **Long-s Typography**: Long ``ſ`` in ``(conſt.)`` (modernized to ``(const.)`` in ``0093.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **No Main Diagram**: Uses inline color-printed miniature blocks referring to the main diagram on facing p. 58.
+- **Inline Glyphs**:
+  - Solid red filled square.
+  - Miniature 2×2 assembled whole square (upper-left vertical yellow, upper-right red square, lower-left blue square, lower-right horizontal yellow).
+  - Miniature L-shaped composite figure on the right of line 3: red square stacked directly above the horizontal yellow complement, joined at right to the horizontal black rectangle.
+  - Red, blue, yellow, and black solid lines and squared lines (``²``).
+  - Operators: therefore (``∴``) and centered dot (``·``).
+
+Registration & Print Notes
+--------------------------
+
+- Clean four-color registration across the miniature composite blocks in lines 2 and 3.
+- Light amber foxing spot just beneath ``Q. E. D.`` and faint show-through from verso p. 60 across the lower page.
+
+Pickering 1847 Errata
+---------------------
+
+- **Color-form erratum in line 4**: In the final conclusion ``∴ [red] · [blue][yellow] + [black]² = [yellow]² = [red][blue]²``, the squared line after ``+`` is printed in **black** instead of **blue** (contrast line 1 above and the enunciation on p. 58, where the square of the line between the points of section is properly blue).
+- **Unprinted corollary citation**: Line 1 cites ``(cor. pr. 4. B. 2.)`` (using Arabic ``2.`` for Book II), referring to the standard Euclidean corollary to II.4 (that parallelograms about the diagonal of a square are squares), although Byrne did not print an explicit corollary block at the close of Prop. IV on p. 57.

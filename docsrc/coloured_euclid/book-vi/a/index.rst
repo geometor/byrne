@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition VI.A — External Angle Bisector Divides Base Externally Proportionally
 :folio: 0297
+:folios: 0297
 :page: 263
 
 .. _byrne-vi-a:
-
-.. folio:: 0297
-   :page: 263
 
 Proposition VI.A — External Angle Bisector Divides Base Externally Proportionally
 =================================================================================
@@ -18,6 +16,29 @@ Proposition VI.A — External Angle Bisector Divides Base Externally Proportiona
 .. rubric:: Book VI, Proposition A. Theorem (*Pickering p. 263*)
 
 IF the right line (:byrne-line:`red dotted`), bisecting an external angle :byrne-angle:`blue` of the triangle (triangle with dotted black, yellow, and solid black sides) meet the opposite side (:byrne-line:`blue solid`) produced, that whole produced side (:byrne-line:`blue solid-dotted`), and its external segment (:byrne-line:`blue dotted`) will be proportional to the sides (:byrne-line:`black solid-dotted` and :byrne-line:`yellow solid`), which contain the angle adjacent to the external bisected angle.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   IF *the right line* ( :byrne-line:`red dotted` ), *bisecting an external angle* :byrne-angle:`black+blue` *of the triangle* :byrne-tri:`black/yellow/blue` *meet the opposite side* ( :byrne-line:`blue solid` ) *produced, that whole produced side* ( :byrne-line:`blue solid-dotted` ), *and its external segment* ( :byrne-line:`blue dotted` ) *will be proportional to the sides* ( :byrne-line:`black solid-dotted` *and* :byrne-line:`yellow solid` ), *which contain the angle adjacent to the external bisected angle.*
+
+   | For if :byrne-line:`red solid` be drawn :byrne-op:`parallel` :byrne-line:`red dotted` ,
+   |     then :byrne-angle:`blue` = :byrne-angle:`blue outline` , (B. 1. pr. 29);
+   |         = :byrne-angle:`black` , (hyp.),
+   |         = :byrne-angle:`yellow` , (B. 1. pr. 29);
+   |     and :byrne-op:`therefore` :byrne-line:`black dotted` = :byrne-line:`yellow solid` , (B. 1. pr. 6),
+   | and :byrne-line:`black solid-dotted` : :byrne-line:`yellow solid` :byrne-op:`prop` :byrne-line:`black solid-dotted` : :byrne-line:`black dotted` ,
+   | (B. 5. pr. 7);
+   | But also,
+   | :byrne-line:`blue solid-dotted` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`black solid-dotted` : :byrne-line:`black dotted` ,
+   | (B. 6. pr. 2);
+   | and therefore
+   | :byrne-line:`blue solid-dotted` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`black solid-dotted` : :byrne-line:`yellow solid` ,
+   | (B. 5. pr. 11).
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +54,5 @@ See :ref:`Commentary on Proposition VI.A <byrne-vi-a-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

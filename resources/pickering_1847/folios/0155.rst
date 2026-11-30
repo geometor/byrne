@@ -1,0 +1,30 @@
+Folio 0155 (p. 121)
+===================
+
+.. rubric:: BOOK III. PROP. XXXVI. THEOR.
+
+*If from a point without a circle two straight lines be drawn to it, one of which* :byrne-line:`blue solid` *is a tangent to the circle, and the other* :byrne-line:`black solid` :byrne-line:`red solid-dotted` *cuts it; the rectangle under the whole cutting line* :byrne-line:`black solid` :byrne-line:`red solid-dotted` *and the external segment* :byrne-line:`red solid` *is equal to the square of the tangent* :byrne-line:`blue solid` .
+
+FIGURE I.
+
+Let :byrne-line:`black solid` :byrne-line:`red solid-dotted` pass through the centre;
+
+draw :byrne-line:`yellow solid` from the centre to the point of contact;
+
+:byrne-line:`blue solid squared` = :byrne-line:`red solid-dotted squared` minus :byrne-line:`yellow solid squared` (B. 1. pr. 47),
+
+or :byrne-line:`blue solid squared` = :byrne-line:`red solid-dotted squared` minus :byrne-line:`red dotted squared` ,
+
+:byrne-op:`therefore` :byrne-line:`blue solid squared` = :byrne-line:`black solid` :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red solid` (B. 2. pr. 6).
+
+FIGURE II.
+
+If :byrne-line:`red solid-dotted` do not pass through the centre, draw :byrne-line:`yellow dotted` and :byrne-line:`blue dotted` .
+
+Then :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red solid` = :byrne-line:`black solid squared` minus :byrne-line:`blue dotted squared` (B. 2. pr. 6), that is,
+
+:byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red solid` = :byrne-line:`black solid squared` minus :byrne-line:`yellow solid squared` ,
+
+:byrne-op:`therefore` :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red solid` = :byrne-line:`blue solid squared` (B. 3. pr. 18).
+
+Q. E. D.

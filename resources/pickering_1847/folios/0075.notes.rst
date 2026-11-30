@@ -1,0 +1,15 @@
+Folio 0075 Notes (p. 41)
+========================
+
+- **Printed Page & Header**: Page ``41`` (recto); running header ``BOOK I. PROP. XL. THEOR.`` in italic capitals. Signature mark ``G`` appears centered in the bottom margin.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **E** (followed by upright capitals ``QUAL``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-right figure with two separated triangles standing on equal horizontal **black solid** bases linked by a **blue dotted** collinear gap: a solid **yellow** triangle on the left and a solid **red** right-angled triangle on the right whose vertical left side is a **black dotted** line produced upward above its apex. A horizontal **blue solid** segment connects the two vertices, a rising **red solid** parallel meets the upward black dotted extension, and a closing **yellow** hypotenuse (overprinting the edge of the **blue** wedge with a slight greenish tint) encloses a narrow **blue** triangular strip atop the red triangle.
+- **Inline Symbol Conventions**:
+  - In lines 2, 3, and 6, the composite common baseline is printed as a three-part horizontal bar (**black solid** + **blue dotted** + **black solid**), before simplifying to a single **black solid** bar in the concluding three lines.
+  - All inline triangles include a crisp **black solid** base stroke; the enlarged triangle combining the **red** triangle with the **blue** upper strip is transcribed as ``:byrne-tri:`blue filled``` to keep each triangle a single distinct token.
+  - Again uses Byrne's custom crossed-parallel **not-parallel** operator ``∦`` on the antepenultimate line.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``baſes``, ``ſame`` (three times), ``ſide``, ``Becauſe``, ``conſt.``, ``abſurd``, and ``demonſtrated`` (modernized to ``s``); ``triangles`` is hyphenated ``trian- / gles``.
+  - Line 1 omits the definite article before ``triangles`` (``which joins the vertices of triangles``).
+  - Line 7 omits parenthetical citations for both equalities (neither ``(pr. 38.)`` nor ``(hyp.)`` is printed).
+  - Notice minor yellow-over-blue overprinting (producing a thin green edge) along the outer hypotenuse of the main diagram, plus light foxing spots in the right margin and slight verso show-through from p. 42.

@@ -1,0 +1,18 @@
+Folio 0145 (p. 111)
+===================
+
+.. rubric:: BOOK III. PROP. XXVII. THEOR.
+
+*In equal circles,* :byrne-circle:`red solid` *an* :byrne-circle:`blue solid` *the angles* :byrne-angle:`yellow` *and* :byrne-angle:`red` *which stand upon equal arches are equal, whether they be at the centres or at the circumferences.*
+
+For if it be possible, let one of them :byrne-angle:`red` be greater than the other :byrne-angle:`yellow` and make
+
+:byrne-angle:`yellow+blue` = :byrne-angle:`red`
+
+:byrne-op:`therefore` :byrne-arc:`black solid` :byrne-arc:`red dotted` = :byrne-arc:`black dotted` (B. 3. pr. 26.)
+
+but :byrne-arc:`black solid` = :byrne-arc:`black dotted` (hyp.)
+
+:byrne-op:`therefore` :byrne-arc:`black solid` = :byrne-arc:`black solid` :byrne-arc:`red dotted` a part equal to the whole, which is absurd; :byrne-op:`therefore` neither angle is greater than the other, and :byrne-op:`therefore` they are equal.
+
+Q. E. D.

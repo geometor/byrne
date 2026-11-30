@@ -1,0 +1,6 @@
+Folio 0202 (p. 168)
+===================
+
+.. rubric:: BOOK V. DEFINITION VII.
+
+tiples might be selected, which would tend to show that the numbers 8, 7, 10, 9, were proportionals, but they are not, for we can find a multiple of the first :byrne-op:`gt` a multiple of the second, but the same multiple of the third that has been taken of the first not :byrne-op:`gt` the same multiple of the fourth which has been taken of the second; for instance, 9 times the first is :byrne-op:`gt` 10 times the second, but 9 times the third is not :byrne-op:`gt` 10 times the fourth, that is, 72 :byrne-op:`gt` 70, but 90 not :byrne-op:`gt` 90, or 8 times the first we find :byrne-op:`gt` 9 times the second, but 8 times the third is not greater than 9 times the fourth, that is, 64 :byrne-op:`gt` 63, but 80 is not :byrne-op:`gt` 81. When any such multiples as these can be found, the first (8) is said to have to the second (7) a greater ratio than the third (10) has to the fourth (9), and on the contrary the third (10) is said to have to the fourth (9) a less ratio than the first (8) has to the second (7).

@@ -1,0 +1,26 @@
+Folio 0179 (p. 145)
+===================
+
+.. rubric:: [145] — BOOK V. DEFINITIONS.
+
+BOOK V.
+
+DEFINITIONS.
+
+I\.
+
+A LESS magnitude is said to be an aliquot part or submultiple of a greater magnitude, when the less measures the greater; that is, when the less is contained a certain number of times exactly in the greater.
+
+II\.
+
+A GREATER magnitude is said to be a multiple of a less, when the greater is measured by the less; that is, when the greater contains the less a certain number of times exactly.
+
+III\.
+
+RATIO is the relation which one quantity bears to another of the same kind, with respect to magnitude.
+
+IV\.
+
+MAGNITUDES are said to have a ratio to one another, when they are of the same kind; and the one which is not the greater can be multiplied so as to exceed the other.
+
+*The other definitions will be given throughout the book where their aid is first required.*

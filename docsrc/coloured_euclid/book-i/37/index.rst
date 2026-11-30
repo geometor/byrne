@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.37 — Triangles on the Same Base and Parallels
 :folio: 0072
+:folios: 0072
 :page: 38
 
 .. _byrne-i-37:
-
-.. folio:: 0072
-   :page: 38
 
 Proposition I.37 — Triangles on the Same Base and Parallels
 ===========================================================
@@ -18,6 +16,27 @@ Proposition I.37 — Triangles on the Same Base and Parallels
 .. rubric:: Book I, Proposition XXXVII. Theorem (*Pickering p. 38*)
 
 Triangles :byrne-tri:`yellow filled` and (yellow-and-black triangle) on the same base (:byrne-line:`black solid`) and between the same parallels are equal.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   Triangles :byrne-tri:`yellow filled` and :byrne-tri:`black filled` on the same base ( :byrne-line:`black solid` ) and between the same parallels are equal.
+
+   | Draw :byrne-line:`red dotted` :byrne-op:`parallel` :byrne-line:`red solid`
+   | :byrne-line:`blue dotted` :byrne-op:`parallel` :byrne-line:`blue solid` (pr. 31.)
+   | Produce :byrne-line:`black dotted` .
+
+   | :byrne-rect:`blue filled` and :byrne-rect:`red filled` are parallelograms
+   | on the same base, and between the same parallels,
+   | and therefore equal. (pr. 35.)
+
+   | :byrne-op:`therefore` { :byrne-rect:`blue filled` = twice :byrne-tri:`yellow filled`
+   | :byrne-rect:`red filled` = twice :byrne-tri:`black filled` } (pr. 34.)
+   | :byrne-op:`therefore` :byrne-tri:`yellow filled` = :byrne-tri:`black filled` .
+
+   Q. E D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +52,5 @@ See :ref:`Commentary on Proposition I.37 <byrne-i-37-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

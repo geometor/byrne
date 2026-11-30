@@ -1,0 +1,22 @@
+Folio 0270 (p. 236)
+===================
+
+.. rubric:: BOOK VI. PROP. XVI. THEOR.
+
+PART I.
+
+IF *four straight lines be proportional* ( :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red dotted` : :byrne-line:`black dotted` ), *the rectangle* ( :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`black dotted` ) *contained by the extremes, is equal to the rectangle* ( :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`red dotted` ) *contained by the means.*
+
+PART II.
+
+*And if the rectangle contained by the extremes be equal to the rectangle contained by the means, the four straight lines are proportional.*
+
+PART I.
+
+From the extremities of :byrne-line:`yellow solid` and :byrne-line:`blue solid` draw :byrne-line:`black solid` and :byrne-line:`red solid` :byrne-op:`perp` to them and = :byrne-line:`black dotted` and :byrne-line:`red dotted` respectively : complete the parallelograms :byrne-rect:`red filled` and :byrne-rect:`yellow filled` .
+
+And since,
+
+| :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red dotted` : :byrne-line:`black dotted` (hyp.)
+| :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`black solid` (const.)
+| :byrne-op:`therefore` :byrne-rect:`red filled` = :byrne-rect:`yellow filled` (B. 6. pr. 14),

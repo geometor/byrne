@@ -1,0 +1,13 @@
+Folio 0236 Notes (p. 202)
+=========================
+
+- **Printed Page & Running Header**: Page ``202`` (``Leaf 0236 - 34 = 202``), header ``BOOK V. DEFINITION A.`` (continuation and conclusion of Definition A on compound ratio).
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: No geometric plates; prose and centered numerical/algebraic examples use four-color letterpress type:
+
+  - **Top three paragraphs (continuing the boxed legend on p. 201)**: ``A, B, C, D`` in **red**; ``E, F, G, H, K, L`` in **blue**; ``M, N`` in **yellow**.
+  - **Numerical example**: four ratios color-coded by pair—``2 : 3`` in **red**, ``4 : 7`` in **yellow**, ``6 : 11`` in **blue**, and ``2 : 5`` in **black**—preserving each ratio's color in the antecedent product ``2 × 4 × 6 × 2`` and consequent product ``3 × 7 × 11 × 5`` (all ``×`` and ``:`` operators and the reduced ratios ``96 : 1155`` and ``32 : 385`` in black).
+  - **Algebraic telescoping example**: six magnitudes color-coded in adjacent pairs—``A, B`` in **red**, ``C, D`` in **yellow**, ``E, F`` in **blue**—carried consistently through ``A : B, B : C, C : D, D : E, E : F``, the continued product ratio, and the cancelling fraction ``(A × B × C × D × E) / (B × C × D × E × F) = A / F``.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*said*, *same*, *understood*, *expressed*, *saying*, *supposed*, *shortness*, *sake*, *illustration*, *several*, *consequent*, *consequents*); interestingly, ``said`` on line 3 of paragraph 2 is printed with a short ``s`` in the 1847 original while surrounding instances use ``ſ``. Classical ``ct`` ligature appears in *product*. Yellow numerals (especially ``7`` in ``4 : 7``) and yellow capitals (``M``, ``N``, ``C``, ``D``) are light in impression; registration across all four color passes is clean. Two light foxing marks appear in the left margin and one at upper left.
+- **Pickering 1847 Errata**: None observed on p. 202.

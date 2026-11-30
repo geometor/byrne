@@ -1,0 +1,37 @@
+Folio 0100 Notes (p. 66)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``66`` (top left, verso).
+- **Running Header**: ``BOOK II.   PROP. XI.   PROB.`` (italic capitals; golden ratio / medial section construction).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``ſuch``, ``ſquare``, ``Deſcribe``, ``deſcribe``, ``poſt.``; ``ct`` ligature in ``rectangle`` (modernized to ``s`` in ``0100.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``T`` to the right of the diagram, opening ``TO divide a given straight line...``.
+- **Main Diagram** (upper left): Golden-section construction built on the divided horizontal base (red solid left + red dotted right):
+  - Upper square (on ``red solid-dotted``): partitioned vertically by a black dotted line into a left solid yellow filled rectangle and a right solid blue filled vertical rectangle.
+  - Left vertical edge of upper square: bisected into an upper blue dotted half and a lower blue solid half.
+  - Diagonal chord from the left midpoint to the lower-right corner of the upper square: solid black.
+  - Lower attached square (on the produced yellow solid left segment, equal to the larger golden segment): solid blue filled, sharing the red solid horizontal edge with the yellow rectangle and bordered on the right by the downward continuation of the black dotted line.
+- **Inline Glyphs**:
+  - Red solid-dotted, blue dotted + blue solid + yellow solid, and black dotted lines.
+  - Vertical composite block (yellow rectangle stacked atop blue square) equated to horizontal composite square (yellow rectangle beside tall blue rectangle), reducing to ``blue square = tall blue rectangle``.
+  - Operators: centered dot (``·``) and therefore (``∴``).
+
+Registration & Print Notes
+--------------------------
+
+- The ``red solid-dotted`` inline bar at the end of line 1 of the enunciation is heavily/darkly inked (appearing dark brownish-red compared to the brighter vermilion of the subsequent red solid-dotted bars).
+- Tiny stray black ink fleck just above ``describe`` and slightly open-centered period after the final squared red bar.
+- Clean color registration across the large yellow and blue blocks and diagonal black rule.
+
+Pickering 1847 Errata
+---------------------
+
+- **Wrong closing formula (``Q. E. D.`` instead of ``Q. E. F.``)**: Although Proposition XI is properly headed ``PROB.`` (a geometric construction problem), it closes with ``Q. E. D.`` (*quod erat demonstrandum*) instead of ``Q. E. F.`` (*quod erat faciendum*).
+- **Omitted Pythagorean citation**: In the equality chain ``[black]² = [red solid-dotted]² + [blue]²``, ``(pr. 47, B. I.)`` is not cited.
+- **Double period on citation**: ``(post. 2.).`` has periods both inside and outside the closing parenthesis.

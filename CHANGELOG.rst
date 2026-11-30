@@ -2,6 +2,14 @@
 Changelog
 =========
 
+0.3.0 (2026-11-30)
+------------------
+
+- **added**: Complete 306-folio auditable archival layer under ``resources/pickering_1847/``: canonical ``structure_map.json`` (294 visually transcribed content folios + 12 cover, blank, and archive boilerplate leaves), ``resources/folio_reviews.json``, and direct 1-folio-per-turn multimodal scan-vision transcriptions (``<NNNN>.rst`` + ``<NNNN>.notes.rst``) covering all 294 printed pages from Half-Title through Book VI Prop. D and Whittingham's Chiswick Press colophon, logging Pickering 1847 compositorial errata and color-forme quirks.
+- **added**: Deterministic ``geometor.byrne.assemble`` pipeline (wired to ``publish assemble``) and ``tests/test_assemble.py`` enriching all 165 previously-stubbed propositions with live four-color ``:byrne-*:`` visual demonstrations (186/186 propositions complete), syncing all 34 un-inverted full-RGB polychrome plates (``invert_png: false``) and 34 paired calibrated ``.euclid-graphic`` SVGs, and injecting auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every ``commentary.rst`` and ``notes.rst``.
+- **added**: Complete 3-track ``summary.rst`` coverage across all 207 codex units (book root, 7 Foundations sections, 13 Book II–VI definition/axiom leaves, and all 186 propositions).
+- **changed**: Migrated all 528 inline ``.. folio::`` directives across ``docsrc/coloured_euclid/`` to footer-only ``:folios:`` frontmatter rendered exclusively in ``nav.book-footer-folios`` (zero inline folio badges, zero top-bar folio pills), retired legacy OCR dumps (``extracted_text/``) and 33 duplicate root ``.jpg`` scans.
+
 0.2.1 (2026-11-15)
 ------------------
 

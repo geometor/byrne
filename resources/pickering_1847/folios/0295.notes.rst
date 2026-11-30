@@ -1,0 +1,23 @@
+Folio 0295 Notes (p. 261)
+=========================
+
+- **Printed Page & Header**: ``261`` (Leaf 295, offset ``-34``); running header ``BOOK VI. PROP. XXXIII. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``I`` (followed by ``N``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Two equal circles stacked vertically on the right:
+
+    - **Upper circle** (drawn with a thin double-line ``red`` circumference): consecutive solid colored bottom arcs ``black solid``, ``red solid``, ``blue solid``, ``yellow solid`` subtending contiguous filled central angles (``black``, ``red``, ``blue``, ``yellow``) plus an adjacent unfilled angle; an inscribed angle at upper-left standing on ``black solid`` is marked with a filled ``yellow`` wedge.
+    - **Lower circle** (drawn with a ``blue solid`` circumference): consecutive dotted bottom arcs ``yellow dotted``, ``red dotted``, ``blue dotted`` subtending contiguous hollow-apex central angles with colored outer bands (``black``, ``red``, ``blue``) plus an adjacent unfilled angle; an inscribed angle at upper-left standing on ``yellow dotted`` is marked with a hollow-apex ``yellow``-banded wedge.
+
+  - Inline glyphs: ``red`` and ``blue`` circles; individual ``black``, ``red``, and ``blue`` solid arcs and ``yellow``, ``red``, and ``blue`` dotted arcs; three-segment curved composite arcs (``black``+``red``+``blue`` solid; ``yellow``+``red``+``blue`` dotted); filled ``black``, ``red``, and ``blue`` central angles; hollow-apex ``black``-banded angle (encoded via ``:byrne-angle:`black outline```); composite three-sector solid (``black``+``red``+``blue``) and hollow-apex banded (``black``+``red``+``blue`` outer bands, encoded via ``outline``) multiple angles.
+
+- **Registration & Print Notes**:
+
+  - Exceptionally delicate four-color woodblock work on the miniature radial fan angles and curved multi-color arcs; ``yellow dotted`` arcs print slightly pale.
+  - Long ``ſ`` appears in ``ſame``, ``ſtand``, ``ſo``, ``alſo``, ``ſectors``, ``ſince``; ``ct`` ligature in ``sectors`` (modernized in transcription).
+  - Proposition XXXIII continues onto Folio 0296 (p. 262).
+
+- **Pickering 1847 Errata**:
+
+  - Minor punctuation: comma splice before ``draw the radii`` (``each = [yellow dotted], draw the radii``).

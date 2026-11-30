@@ -1,0 +1,15 @@
+Folio 0049 (p. 15)
+==================
+
+.. rubric:: BOOK I. PROP. XV. THEOR.
+
+If two right lines ( :byrne-line:`black solid` and :byrne-line:`red solid` ) intersect one another, the vertical angles :byrne-angle:`yellow` and :byrne-angle:`black` , :byrne-angle:`red` and :byrne-angle:`blue` are equal.
+
+| :byrne-angle:`yellow` + :byrne-angle:`red` = :byrne-op:`two-right-angles`
+| :byrne-angle:`black` + :byrne-angle:`red` = :byrne-op:`two-right-angles`
+| :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`black` .
+
+| In the same manner it may be shown that
+| :byrne-angle:`red` = :byrne-angle:`blue`
+
+Q. E. D.

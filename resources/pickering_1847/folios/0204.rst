@@ -1,0 +1,30 @@
+Folio 0204 (p. 170)
+===================
+
+.. rubric:: BOOK V. PROP. VIII. THEOR.
+
+| :math:`M'` :byrne-mag:`yellow square` is not :byrne-op:`gt` :math:`m'` :byrne-mag:`blue circle`, therefore, by the seventh definition,
+| :byrne-mag:`red square` :byrne-tri:`black filled` has to :byrne-mag:`blue circle` a greater ratio than :byrne-mag:`yellow square` : :byrne-mag:`blue circle`.
+
+| Next we shall prove that :byrne-mag:`blue circle` has a greater ratio to :byrne-mag:`yellow square`, the
+| less, than it has to :byrne-mag:`red square` :byrne-tri:`black filled`, the greater;
+| or, :byrne-mag:`blue circle` : :byrne-mag:`yellow square` :byrne-op:`gt` :byrne-mag:`blue circle` : :byrne-mag:`red square` :byrne-tri:`black filled`.
+
+| Take :math:`m'` :byrne-mag:`blue circle`, :math:`M'` :byrne-mag:`yellow square`, :math:`m'` :byrne-mag:`blue circle`, and :math:`M'` :byrne-mag:`red square` :byrne-tri:`black filled`,
+| the same as in the first case, such, that
+| :math:`M'` :byrne-tri:`black filled` and :math:`M'` :byrne-mag:`red square` will be each :byrne-op:`gt` :byrne-mag:`blue circle`, and :math:`m'` :byrne-mag:`blue circle` the least
+| multiple of :byrne-mag:`blue circle`, which first becomes greater
+| than :math:`M'` :byrne-mag:`red square` = :math:`M'` :byrne-mag:`yellow square`.
+
+| :byrne-op:`therefore` :math:`m'` :byrne-mag:`blue circle` minus :byrne-mag:`blue circle` is not :byrne-op:`gt` :math:`M'` :byrne-mag:`red square`,
+| and :byrne-mag:`blue circle` is not :byrne-op:`gt` :math:`M'` :byrne-tri:`black filled`; consequently
+| :math:`m'` :byrne-mag:`blue circle` minus :byrne-mag:`blue circle` + :byrne-mag:`blue circle` is :byrne-op:`lt` :math:`M'` :byrne-mag:`red square` + :math:`M'` :byrne-tri:`black filled`;
+
+| :byrne-op:`therefore` :math:`m'` :byrne-mag:`blue circle` is :byrne-op:`lt` :math:`M'` :byrne-mag:`red square` :byrne-tri:`black filled`, and :byrne-op:`therefore` by the seventh definition,
+| :byrne-mag:`blue circle` has to :byrne-mag:`yellow square` a greater ratio than :byrne-mag:`blue circle` has to :byrne-mag:`red square` :byrne-tri:`black filled`.
+
+:byrne-op:`therefore` Of unequal magnitudes, &c.
+
+The contrivance employed in this proposition for finding among the multiples taken, as in the fifth definition, a multiple of the first greater than the multiple of the second, but the same multiple of the third which has been taken of the first, not greater than the same multiple of the fourth which has been taken of the second, may be illustrated numerically as follows:—
+
+The number 9 has a greater ratio to 7 than 8 has to 7: that is, 9 : 7 :byrne-op:`gt` 8 : 7; or, 8 + 1 : 7 :byrne-op:`gt` 8 : 7.

@@ -1,0 +1,16 @@
+Folio 0005 (p. half-title)
+==========================
+
+.. rubric:: HALF-TITLE
+
+| BYRNE’S EUCLID
+|
+| —
+|
+| THE FIRST SIX BOOKS OF
+|
+| **THE ELEMENTS OF EUCLID**
+|
+| WITH COLOURED DIAGRAMS
+|
+| AND SYMBOLS

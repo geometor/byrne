@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.23 — Copying a Rectilineal Angle
 :folio: 0057
+:folios: 0057
 :page: 23
 
 .. _byrne-i-23:
-
-.. folio:: 0057
-   :page: 23
 
 Proposition I.23 — Copying a Rectilineal Angle
 ==============================================
@@ -18,6 +16,24 @@ Proposition I.23 — Copying a Rectilineal Angle
 .. rubric:: Book I, Proposition XXIII. Problem (*Pickering p. 23*)
 
 At a given point ((yellow-and-black vertex)) in a given straight line (:byrne-line:`black solid-dotted`), to make an angle equal to a given rectilineal angle (:byrne-angle:`red`).
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   At a given point ( :byrne-line:`yellow solid` :byrne-line:`black solid` ) in a given straight line ( :byrne-line:`black solid-dotted` ), to make an angle equal to a given rectilineal angle ( :byrne-angle:`red` ).
+
+   | Draw :byrne-line:`red solid` between any two points
+   | in the legs of the given angle.
+
+   | Construct :byrne-tri:`yellow/red/black` (pr. 22.).
+   | so that :byrne-line:`black solid` = :byrne-line:`black solid` , :byrne-line:`yellow solid` = :byrne-line:`blue solid`
+   | and :byrne-line:`red solid` :byrne-line:`red solid` .
+
+   Then :byrne-angle:`blue` = :byrne-angle:`red` (pr. 8.).
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +49,5 @@ See :ref:`Commentary on Proposition I.23 <byrne-i-23-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

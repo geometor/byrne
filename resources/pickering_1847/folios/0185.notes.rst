@@ -1,0 +1,17 @@
+Folio 0185 Notes (p. 151)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK V. DEFINITION V.* centered in italic capitals; page ``151`` at top right; centered section title ``DEFINITION V.`` below.
+- **Content**: Book V, Definition V (page 1 of 3; continues on pp. 152–153) — Eudoxus's definition of equal ratios / four proportional magnitudes, introduced right before Prop. IV as promised on p. 145.
+- **Visual Layout & Color Register (Canonical Book V Magnitude Emblems)**:
+  - Introduces the canonical four-emblem Eudoxian quartet:
+
+    1. **First**: Solid red circle (``:byrne-mag:`red circle```).
+    2. **Second**: Solid yellow square (``:byrne-mag:`yellow square```).
+    3. **Third**: Solid blue diamond (``:byrne-mag:`blue diamond```).
+    4. **Fourth**: Solid black shield (``:byrne-mag:`black shield```).
+
+  - **Four right-aligned staircase arrays** arranged in a 2×2 grid (`of the first`, `of the third`, `of the second`, `of the fourth`), each displaying rows of 2, 3, 4, 5, and 6 emblems above ``&c.``
+  - **Lower comparison tables**: Two 5-row left-braced displays (``If {`` and ``then will {``) pitting 2-fold multiples of the first/third against 2-, 3-, 4-, 5-, and 6-fold multiples of the second/fourth via Byrne's trichotomy operators ``⊏, = or ⊐`` (``:byrne-op:`gt```, ``=``, ``:byrne-op:`lt```).
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``ſaid``, ``firſt``, ``ſecond``). Opening word ``FOUR`` set in small capitals after capital ``F``. Remarkable multi-color presswork with crisp alignment across dozens of repeated woodcut emblems in all four colors; light foxing spot in upper-right margin and faint show-through of p. 152's staircases on the left.
+- **Errata**: None noted on p. 151 (Definition V continues on pp. 152–153).

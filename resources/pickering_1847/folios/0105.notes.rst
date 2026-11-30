@@ -1,0 +1,29 @@
+Folio 0105 Notes (p. 71)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: Unnumbered ``[71]`` (recto, opening page of Book III; contrasts with Book II p. 51 which carried a centered folio number above the headpiece).
+- **Ornament**: Three-row Chiswick Press typographic fleuron/arabesque headpiece band in black ink across the top.
+- **Headings**: ``BOOK III.`` / ``DEFINITIONS.``, followed by Roman-numeral definitions ``I.`` through ``IV.``.
+- **Long-s Typography**: Long ``ſ`` in ``thoſe``, ``whoſe``, ``ſaid``, ``diſtant`` (modernized to ``s`` in ``0105.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``E`` opening ``EQUAL circles...`` under Definition I.
+- **Diagram for Def. II** (upper right): Large black-outlined circle tangent at its bottom point to a horizontal solid black tangent line.
+- **Diagram for Def. III** (middle right): Iconic three-circle color plate illustrating both internal and external tangency — a large solid yellow filled circle, a smaller solid red filled circle (black-outlined) internally tangent near the top of the yellow circle, and a medium solid blue filled circle externally adjacent at the lower-left of the yellow circle.
+- **Diagram for Def. IV** (lower right): Black-outlined circle containing two oblique black solid chords meeting near the bottom, with two equal perpendiculars dropped from the center to the chords: left perpendicular in solid red, right perpendicular in solid blue.
+
+Registration & Print Notes
+--------------------------
+
+- Clean three-color registration on the Def. III circle plate; a narrow uninked hairline separates the external blue circle from the yellow circle (visualizing near-tangency without color overlap).
+- Minor amber foxing spot in the upper-right margin and bottom-left margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Unnumbered Book III opening page**: Page ``71`` omits the folio number above the ornamental headpiece (whereas Book II p. 51 prints ``51``).

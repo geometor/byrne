@@ -1,0 +1,17 @@
+Folio 0035 Notes (p. 1)
+=======================
+
+- **Printed page / header**: Unnumbered opening page of Book I (recto, p. 1; gathering signature ``B`` centered at the foot). Headed by the wide Chiswick Press floral arabesque headpiece (matching p. vii), Gothic blackletter display title ``Euclid.``, and centered roman capital subheadings ``BOOK I.`` / ``PROPOSITION I. PROBLEM.``.
+- **Drop-cap & enunciation**: Three-line square black-ground floral woodcut drop-cap ``O`` followed by roman ``N`` and italic enunciation wrapped on the left beside the main diagram, containing a parenthetical solid **black** line symbol.
+- **Main diagram (upper right — Book I, Prop. 1)**:
+  - Four-colour woodblock showing two intersecting equal circles — left circle in solid **blue**, right circle in solid **red** — each centred on an endpoint of the horizontal solid **black** base segment.
+  - Upper equilateral triangle formed inside the lens: solid **black** base, solid **yellow** left leg, solid **red** right leg.
+  - Registration: Clean overall; the apex of the yellow and red sides sits just inside the upper blue/red intersection, with slight colour overprint at the two circle crossings.
+- **Inline coloured symbols**:
+  - Two bespoke circle-with-radius woodblocks: a solid **blue** circle enclosing a rightward horizontal **black** radius, and a solid **red** circle enclosing a leftward horizontal **black** radius (encoded via ``:byrne-circle:`blue solid``` and ``:byrne-circle:`red solid```).
+  - Solid **black**, **yellow**, and **red** straight lines.
+  - Miniature three-colour outline equilateral triangle (``yellow`` left / ``red`` right / ``black`` base).
+- **Pickering 1847 quirks**:
+  - Prints ``Q. E. D.`` (*Quod erat demonstrandum*) at the close of a ``PROBLEM.`` (rather than *Q. E. F.*).
+  - Prints ``(axiom. 1.);`` with an unusual period after the unabbreviated word ``axiom.``, and mixes ``(postulate 3.)`` with ``(post. 1.)`` on the same sentence.
+  - Archival long ``ſ`` in ``ſtraight``, ``deſcribe``, ``Deſcribe``, ``poſtulate``, ``poſt.`` (modernized to ``s`` in body text).

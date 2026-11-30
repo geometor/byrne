@@ -1,0 +1,28 @@
+Folio 0148 (p. 114)
+===================
+
+.. rubric:: BOOK III. PROP. XXX. PROB.
+
+*To bisect a given arc* :byrne-arc:`red solid` :byrne-arc:`red dotted` .
+
+Draw :byrne-line:`black solid-dotted` ;
+
+make :byrne-line:`black solid` = :byrne-line:`black dotted` ,
+
+draw :byrne-line:`yellow solid` :byrne-op:`perp` :byrne-line:`black solid-dotted` , and it bisects the arc.
+
+Draw :byrne-line:`blue dotted` and :byrne-line:`blue solid` .
+
+:byrne-line:`black solid` = :byrne-line:`black dashed` (const.),
+
+:byrne-line:`yellow solid` is common,
+
+and :byrne-angle:`blue` = :byrne-angle:`red` (const.)
+
+:byrne-op:`therefore` :byrne-line:`blue dotted` = :byrne-line:`blue solid` (B. 1. pr. 4.)
+
+:byrne-arc:`red solid` = :byrne-arc:`red dotted` (B. 3. pr. 28.),
+
+and therefore the given arc is bisected.
+
+Q. E. D.

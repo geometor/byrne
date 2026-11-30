@@ -1,0 +1,24 @@
+Folio 0291 (p. 257)
+===================
+
+.. rubric:: BOOK VI. PROP. XXIX. PROB.
+
+TO *produce a given straight line* ( :byrne-line:`blue solid-dotted` ), *so that the rectangle contained by the segments between the extremities of the given line and the point to which it is produced, may be equal to a given area, i. e. equal to the square on* :byrne-line:`black solid` .
+
+| Make :byrne-line:`blue solid` = :byrne-line:`blue dotted` , and
+| draw :byrne-line:`red dotted` :byrne-op:`perp` :byrne-line:`blue dotted` = :byrne-line:`black solid` ;
+| draw :byrne-line:`red solid` ; and
+| with the radius :byrne-line:`red solid` , describe a circle meeting :byrne-line:`blue solid-dotted` produced.
+
+| Then :byrne-line:`blue solid-dotted` :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`yellow solid` + :byrne-line:`blue dotted squared` =
+|     :byrne-line:`blue dotted` :byrne-line:`yellow solid squared` (B. 2. pr. 6.) = :byrne-line:`red solid squared` .
+
+| But :byrne-line:`red solid squared` = :byrne-line:`red dotted squared` + :byrne-line:`blue dotted squared` (B. 1. pr. 47.)
+| :byrne-op:`therefore` :byrne-line:`blue solid-dotted` :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`yellow solid` + :byrne-line:`blue dotted squared` =
+|     :byrne-line:`red dotted squared` + :byrne-line:`blue dotted squared` ,
+| from both take :byrne-line:`blue dotted squared` ,
+| and :byrne-line:`blue solid-dotted` :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`yellow solid` = :byrne-line:`red dotted squared` ;
+| but :byrne-line:`red dotted` = :byrne-line:`black solid` ,
+| :byrne-op:`therefore` :byrne-line:`red dotted squared` = the given area.
+
+Q. E. D.

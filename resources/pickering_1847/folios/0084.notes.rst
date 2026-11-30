@@ -1,0 +1,14 @@
+Folio 0084 Notes (p. 50)
+========================
+
+- **Printed Page & Header**: Page ``50`` (verso); running header ``BOOK I. PROP. XLVIII. THEOR.`` in italic capitals. Concluding proposition of Book I (Converse of the Pythagorean Theorem).
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, placed upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-left symmetrical twin right-triangle figure sharing a vertical **blue solid** altitude: on the right sits the given triangle (**blue solid** vertical leg, **black solid** horizontal base, **red solid** oblique hypotenuse, with a filled **red** quadrant at the right-angle vertex); on the left sits the auxiliary constructed right triangle (**blue solid** shared leg, **black dotted** left base equal and perpendicular to the blue leg, **red dotted** oblique hypotenuse, with a filled **yellow** right-angle quadrant).
+- **Inline Symbol Conventions**:
+  - Introduces Byrne's algebraic superscript-squared line notation (``[line]²`` -> ``:byrne-line:`<color> <style> squared```) across lines 4–8 to express the Pythagorean sum of squares compactly without drawing full squares.
+  - Broken lines appear finely dotted in the main diagram and slightly dash-dotted inline (``black dotted``, ``red dotted``).
+- **Typography & Pickering 1847 Quirks**:
+  - **Color erratum in enunciation**: In the enunciation, the angle subtended by the given **red solid** side is erroneously printed as the **yellow** quadrant (the constructed auxiliary right angle on the left) instead of the **red** quadrant (the angle of the given triangle on the right, correctly printed as **red** in the conclusion ``consequently [red] is a right angle.``). Transcribed verbatim as ``:byrne-angle:`yellow``` in the enunciation.
+  - Long ``ſ`` appears in ``ſquare``, ``ſide`` (twice), ``ſquares``, ``ſides``, ``ſubtended``, ``alſo``, ``conſt.``, and ``conſequently`` (modernized to ``s``).
+  - Note the compressed plural citation ``(prs. 11. 3.)`` on line 1 (without a comma between ``11.`` and ``3.``).
+  - Clean four-color registration throughout, with crisp vertical alignment of the superscript ``²`` exponents.

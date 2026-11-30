@@ -1,0 +1,18 @@
+Folio 0139 (p. 105)
+===================
+
+.. rubric:: BOOK III. PROP. XXII. THEOR.
+
+*The opposite angles* :byrne-angle:`red+blue` *and* :byrne-angle:`yellow+black` , :byrne-angle:`black+blue` *and* :byrne-angle:`yellow+red` *of any quadrilateral figure inscribed in a circle, are together equal to two right angles.*
+
+Draw :byrne-line:`red solid` and :byrne-line:`black solid` the diagonals; and because angles in the same segment are equal :byrne-angle:`blue` = :byrne-angle:`blue` ,
+
+and :byrne-angle:`red` = :byrne-angle:`red` ;
+
+add :byrne-angle:`yellow+black` to both.
+
+:byrne-op:`therefore` :byrne-angle:`red+blue` + :byrne-angle:`yellow+black` = :byrne-angle:`yellow+black` + :byrne-angle:`blue` = :byrne-angle:`red` = two right angles (B. 1. pr. 32.). In like manner it may be shown that,
+
+:byrne-angle:`black+blue` + :byrne-angle:`yellow+red` = :byrne-op:`two-right-angles` .
+
+Q. E. D.

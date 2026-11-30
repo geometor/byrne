@@ -1,0 +1,22 @@
+Folio 0147 (p. 113)
+===================
+
+.. rubric:: BOOK III. PROP. XXIX. THEOR.
+
+*In equal circles* :byrne-circle:`yellow solid` *and* :byrne-circle:`black solid` *the chords* :byrne-line:`red solid` *and* :byrne-line:`red dotted` *which subtend equal arcs are equal.*
+
+If the equal arcs be semicircles the proposition is evident. But if not,
+
+let :byrne-line:`black solid` , :byrne-line:`blue solid` , and :byrne-line:`black dotted` , :byrne-line:`blue dotted` be drawn to the centres;
+
+because :byrne-arc:`blue solid` = :byrne-arc:`red solid` (hyp.)
+
+and :byrne-angle:`red` = :byrne-angle:`yellow` (B. 3. pr. 27.);
+
+but :byrne-line:`black solid` and :byrne-line:`blue solid` = :byrne-line:`black dotted` and :byrne-line:`blue dotted`
+
+:byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`red dotted` (B. 1. pr. 4.);
+
+but these are the chords subtending the equal arcs.
+
+Q. E. D.

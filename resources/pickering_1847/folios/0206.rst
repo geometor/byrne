@@ -1,0 +1,12 @@
+Folio 0206 (p. 172)
+===================
+
+.. rubric:: BOOK V. PROP. VIII. THEOR.
+
+:math:`\frac{13}{15}`, and, according to what has been above shown, 17 has to 19 a greater ratio than 13 has to 15.
+
+So that the general terms upon which a greater, equal, or less ratio exists are as follows:—
+
+If :math:`\frac{\mathrm{A}}{\mathrm{B}}` be greater than :math:`\frac{\mathrm{C}}{\mathrm{D}}`, A is said to have to B a greater ratio than C has to D; if :math:`\frac{\mathrm{A}}{\mathrm{B}}` be equal to :math:`\frac{\mathrm{C}}{\mathrm{D}}`, then A has to B the same ratio which C has to D; and if :math:`\frac{\mathrm{A}}{\mathrm{B}}` be less than :math:`\frac{\mathrm{C}}{\mathrm{D}}`, A is said to have to B a less ratio than C has to D.
+
+The student should understand all up to this proposition perfectly before proceeding further, in order fully to comprehend the following propositions of this book. We therefore strongly recommend the learner to commence again, and read up to this slowly, and carefully reason at each step, as he proceeds, particularly guarding against the mischievous system of depending wholly on the memory. By following these instructions, he will find that the parts which usually present considerable difficulties will present no difficulties whatever, in prosecuting the study of this important book.

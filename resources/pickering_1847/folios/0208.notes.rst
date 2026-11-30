@@ -1,0 +1,14 @@
+Folio 0208 Notes (p. 174)
+=========================
+
+- **Printed page / header**: Printed page ``174`` (verso, Leaf 208; ``208 - 34 = 174``). Running header: ``BOOK V. PROP. X. THEOR.`` (italic capitals). Complete proposition on a single page.
+- **Book V magnitude symbol legend**:
+  - :byrne-mag:`blue shield` — greater compared magnitude (solid blue pointed heraldic shield).
+  - :byrne-mag:`yellow square` — common ("same") magnitude (solid yellow square).
+  - :byrne-mag:`red circle` — lesser compared magnitude (solid red circle).
+- **Operators**: Uses heavy black ``=`` between equal ratios and Oughtred/Barrow ``⊏`` (``gt``) and ``⊐`` (``lt``) for greater/less than. Parenthetical citations: ``(B. 5. pr. 7)``, ``(B. 5. pr. 8)``, ``(invert.)``, ``(hyp.)``.
+- **Initial & typography**: Opens with a floral woodcut historiated drop-cap ``T`` in a double-ruled black square frame, followed by upright roman capitals ``HAT`` and italic enunciation with long ``ſ`` (``ſame``, ``leſs``). Long ``ſ`` appears in body text (``abſurd``, ``hypotheſis``, ``muſt``), modernized to ``s`` in ``0208.rst``. Crisp registration across blue, yellow, red, and black passes.
+- **Pickering 1847 quirks / errata**:
+  - In both halves of the proof, Byrne writes ``(B. 5. pr. 8) and (invert.)`` where ``(invert.)`` means reading the inequality of V.8 in reverse direction (``a < b`` from ``b > a``), rather than Book V inversion of ratios (*invertendo*).
+  - Tight kerning on the second occurrence of ``(B. 5. pr. 7)`` in line 11 (compressed to fit ``which is absurd (hyp.);`` on the same measure).
+  - Notice that line 11 reads ``= or ⊐`` in Case 1 versus ``⊏ or =`` in Case 2.

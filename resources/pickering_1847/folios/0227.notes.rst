@@ -1,0 +1,23 @@
+Folio 0227 Notes (p. 193)
+=========================
+
+- **Printed page / header**: Printed page ``193`` (recto, Leaf 227; ``227 - 34 = 193``). Running header: ``BOOK V. PROP. XXII. THEOR.`` (italic capitals). Gathering signature ``CC`` (small capitals) printed at the foot. First of two pages for Prop. XXII (*Ex æquali*; continues onto p. 194 / Folio 0228).
+- **Book V magnitude symbol legend** (six distinct tokens paired by colour across the two triads):
+
+  - First triad:
+
+    - :byrne-mag:`red shield` — first magnitude (solid red pointed heraldic shield).
+    - :byrne-mag:`blue diamond` — second magnitude (solid blue horizontal lozenge/diamond, wider than tall).
+    - :byrne-mag:`yellow square` — third magnitude (solid yellow square).
+
+  - Second triad:
+
+    - :byrne-mag:`red diamond` — fourth magnitude (solid red vertical lozenge/diamond).
+    - :byrne-mag:`blue pentagon` — fifth magnitude, printed in Pickering 1847 as a **blue-outlined upward-peaked teardrop/shield** with unshaded white interior; encoded with ``byrne-mag`` ``blue pentagon`` to keep it distinct from the solid ``blue diamond`` on the same page.
+    - :byrne-mag:`yellow circle` — sixth magnitude (solid yellow circle).
+- **Equimultiple scalars & operators**: Introduces a third equimultiple scalar ``N`` (upright roman) alongside upright roman ``M`` and italic lowercase ``m``; consistent ``::`` (``byrne-op`` ``prop``) for all proportions.
+- **Initial & typography**: Opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by ``F`` and italic enunciation with long ``ſ`` (``ſame``, ``firſt``, ``ſhall``, ``laſt``), then upright ``N.B.—`` followed by italic note with long ``ſ`` (``uſually``) and Latin ligature ``æ`` (``“ex æquali,”``, ``“ex æquo.”``). Long ``ſ`` appears throughout body text (``Firſt``, ``ſuch``, ``ſhall``, ``theſe``, ``conſequents``, ``ſtand``, ``becauſe``, ``ſame``, ``reaſon``), modernized to ``s`` in ``0227.rst``. Clean three-colour plus black registration; tiny stray ink dash below the space between ``::`` and the red diamond on line 6.
+- **Pickering 1847 quirks / errata**:
+  - Parenthetical citation prints ``(B. 5. p. 4).`` (abbreviating proposition as ``p.`` instead of the usual ``pr.``).
+  - Slight downward baseline shift on the final ``s`` of ``equimultiples`` on line 7.
+  - Sentence continues across the page foot onto p. 194 (Folio 0228).

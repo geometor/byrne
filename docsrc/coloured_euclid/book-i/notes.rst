@@ -2,6 +2,7 @@
 :type: notes
 :title: Book I Notes — Windmill Geometry & Chromatic Registers
 :folio: 0035
+:folios: 0035
 :page: 1
 
 .. _byrne-book-i-notes:
@@ -11,9 +12,6 @@ Book I Notes: Windmill Geometry, Stroke Disambiguation & The 1847 Title-Page Ano
 ====================================================================================
 
 .. rubric:: Archival & Symbolic Commentary on Book I
-
-.. folio:: 0035
-   :page: 1
 
 Archival Note: The 1847 Title-Page Transposition of ``I.47``
 ------------------------------------------------------------
@@ -32,3 +30,23 @@ Across Book I's seven showcase plates, Byrne demonstrates every core idiom of hi
 * **Congruence-twin pairing** in :ref:`I.4 <byrne-i-4>` and :ref:`I.5 <byrne-i-5>`, assigning identical ink colors to symmetric segments and angles so ``SAS`` superposition becomes self-evident.
 * **Additive sector equations** in :ref:`I.15 <byrne-i-15>` and :ref:`I.32 <byrne-i-32>`, treating colored angle wedges as algebraic summands equal to :byrne-op:`two-right-angles`.
 * **Boundary stroke modulation** in :ref:`I.47 <byrne-i-47>`, using :byrne-line:`blue dotted` and :byrne-line:`red dashed` edges to cite individual sides of solid colored polygons without adding a fifth ink.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0035``
+     - 1
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0035.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0035.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0035.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0035.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-i <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-i>`_.

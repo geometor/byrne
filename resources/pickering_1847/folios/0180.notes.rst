@@ -1,0 +1,9 @@
+Folio 0180 Notes (p. 146)
+=========================
+
+- **Printed Page / Header**: Page ``146`` centered at top above centered heading ``AXIOMS.``
+- **Content**: Book V, Axioms I–III (Simson/Lardner axioms of equimultiples and equisubmultiples), illustrated algebraically with letters ``A``, ``B``, numeric multiples, stacked vulgar fractions ``1/2`` and ``1/3``, and italic multiplier ``m``.
+- **Woodblock Initial**: Square black criblé/floral woodcut initial ``E`` spanning three lines at Axiom I.
+- **Visual Layout & Color Register**: Monochrome black letterpress only. Heavy bold Byrne ``=`` and greater-than ``⊏`` (``:byrne-op:`gt```) display symbols align down the center of each equation/inequality block. Opening words set in small capitals (``QUIMULTIPLES``, ``MULTIPLE``, ``THAT``).
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``equiſubmultiples``, ``ſame``, ``leſs``). Light foxing spot in the upper-left margin (reverse of p. 145 spot). Crisp black impression throughout.
+- **Errata**: None noted on p. 146.

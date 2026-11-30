@@ -1,0 +1,22 @@
+Folio 0156 Notes (p. 122)
+=========================
+
+- **Printed Page & Running Header**: Page `122` (Leaf 156; `156 - 34 = 122`, verso). Running header: `BOOK III. PROP. XXXVII. THEOR.` Complete single-page proposition concluding Book III.
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** opening *IF from a point outside of a circle...*.
+- **Diagram & Color Register**:
+  - Upper-left primary diagram: **black solid** circle with exterior point to upper-right.
+  - Secant from the exterior point cutting the circle: interior chord **black solid** and external segment **black dotted** (``black solid-dotted``).
+  - Upper line meeting the circle (proved tangent): **red solid**, joined to the centre by a **red dotted** radius with a **blue filled** corner angle.
+  - Constructed lower tangent: **blue solid**, joined to the centre by a **blue dotted** radius with a **red filled** right-angle sector.
+  - Common hypotenuse from centre to exterior point: **yellow solid**.
+  - **Two miniature inline triangles** (`Then in ... and ...`):
+
+    1. First triangle: left **red dotted** radius, top **red solid** line, right **yellow solid** hypotenuse (encoded via ``:byrne-tri:`red/yellow/red```).
+    2. Second triangle: left **yellow solid** hypotenuse, right **blue solid** tangent, bottom **blue dotted** radius (encoded via ``:byrne-tri:`yellow/blue/blue```).
+
+  - Inline operators include `×` (``rect-by``), `∴` (``therefore``), squared segments (`²`), and Byrne's quadrant ``right-angle`` (used twice with the gloss `a right angle`).
+- **Typography & Citations**:
+  - Long `ſ` modernized to `s` (*outſide*, *ſtraight*, *ſegment*, *ſquare*).
+  - Citations: `(B. 3. pr. 36.)`, `(hyp.),`, `(B. 1. pr. 8.);`, `(B. 3. pr. 18.),`, `(B. 3. pr. 16.).`.
+  - Compositor rule variation: the **blue dotted** radius appears inline as **blue dashed**, and the external **black dotted** secant segment appears as dotted in the enunciation and `(hyp.),` line but short-dashed in the `(B. 3. pr. 36.)` line.
+- **Registration & Print Quality**: Crisp four-color presswork closing Book III cleanly; minor ink nick/break near the left end of the inline **yellow solid** rule in `draw from the centre [yellow solid],`. No mathematical or textual errata.

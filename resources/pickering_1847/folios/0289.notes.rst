@@ -1,0 +1,26 @@
+Folio 0289 Notes (p. 255)
+=========================
+
+- **Printed Page & Header**: ``255`` (Leaf 289, offset ``-34``); running header ``BOOK VI. PROP. XXVIII. PROB.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``T`` (followed by ``O``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-right line-and-circle construction diagram:
+
+    - Horizontal given straight line partitioned into three segments (left to right): ``red dotted``, ``blue solid`` (together forming the left half), and ``blue dotted`` (forming the equal right half).
+    - Vertical perpendicular at the midpoint consisting of ``red solid`` above the horizontal line (equal to the side ``yellow dotted`` of the given square) and ``black dotted`` extending downward below the midpoint to the arc.
+    - Circular arc in ``red solid`` centered at the upper apex of ``red solid`` with radius ``red solid + black dotted`` (equal to half the given line), cutting the horizontal line at the junction of ``red dotted`` and ``blue solid``.
+    - Slanted ``yellow solid`` radius/hypotenuse connecting the upper apex to the intersection of the red arc with the horizontal line.
+
+  - Inline glyphs: composite three-part line ``red dotted`` + ``blue solid-dotted``, composite half-line ``red dotted`` + ``blue solid``, composite radius ``red solid`` + ``black dotted``, ``yellow dotted`` (side of given square), ``yellow solid``, ``red solid``, ``blue solid``, ``blue dotted``; squared-line notation (``^2``) on single and composite lines; operators ``≠`` (printed as an equals sign crossed vertically), ``⊏`` (``gt``), ``⊥``, ``×``.
+
+- **Registration & Print Notes**:
+
+  - Clean four-color registration; slight yellow thickening along the sloped ``yellow solid`` hypotenuse.
+  - Long ``ſ`` appears in ``ſtraight``, ``ſo``, ``ſegments``, ``ſquare``, ``Biſect``, ``ſolved``, ``muſt``, ``deſcribe`` (modernized to ``s`` in transcription).
+  - Proposition XXVIII continues onto Folio 0290 (p. 256).
+
+- **Pickering 1847 Errata**:
+
+  - Editorial simplification (consistent with Prop. XXVII on p. 254): replaces Euclid's general defective-parallelogram application problem with the rectangular/quadratic-division problem solved by Book II Prop. 5 and Book I Prop. 47.
+  - Note the slightly compressed phrasing ``Draw [red solid] ⊥ [red dotted + blue solid] = [yellow dotted];`` meaning draw ``red solid`` perpendicular to ``red dotted + blue solid`` (at the midpoint) and equal to ``yellow dotted``.

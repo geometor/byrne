@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.30 — Transitivity of Parallelism
 :folio: 0065
+:folios: 0065
 :page: 31
 
 .. _byrne-i-30:
-
-.. folio:: 0065
-   :page: 31
 
 Proposition I.30 — Transitivity of Parallelism
 ==============================================
@@ -18,6 +16,20 @@ Proposition I.30 — Transitivity of Parallelism
 .. rubric:: Book I, Proposition XXX. Theorem (*Pickering p. 31*)
 
 Straight lines ((red and blue lines)) which are parallel to the same straight line (:byrne-line:`yellow solid`), are parallel to one another.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   Straight lines ( :byrne-line:`red solid` :byrne-line:`blue solid` ) which are parallel to the same straight line ( :byrne-line:`yellow solid` ), are parallel to one another.
+
+   | Let :byrne-line:`black solid` intersect { :byrne-line:`red solid` , :byrne-line:`yellow solid` , :byrne-line:`blue solid` };
+   | Then, :byrne-angle:`yellow` = :byrne-angle:`blue` = :byrne-angle:`red` (pr. 29.),
+   | :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`red`
+   | :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`blue solid` (pr. 27.)
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +45,5 @@ See :ref:`Commentary on Proposition I.30 <byrne-i-30-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

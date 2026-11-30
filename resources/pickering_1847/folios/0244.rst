@@ -1,0 +1,23 @@
+Folio 0244 (p. 210)
+===================
+
+.. rubric:: BOOK V. PROP. K. THEOR.
+
+| and :math:`\frac{\mathrm{O} \times \mathrm{Q} \times \mathrm{S} \times \mathrm{V} \times \mathrm{X}}{\mathrm{P} \times \mathrm{R} \times \mathrm{T} \times \mathrm{W} \times \mathrm{Y}} = \frac{h \times k \times l \times m \times n}{k \times l \times m \times n \times p}` ,
+| by the composition of the ratios ;
+| :byrne-op:`therefore` :math:`\frac{a \times b \times c \times d \times e \times f}{b \times c \times d \times e \times f \times g} = \frac{h \times k \times l \times m \times n}{k \times l \times m \times n \times p}` (hyp.),
+| or :math:`\frac{a \times b}{b \times c} \times \frac{c \times d \times e \times f}{d \times e \times f \times g} = \frac{h \times k \times l}{k \times l \times m} \times \frac{m \times n}{n \times p}` ,
+| but :math:`\frac{a \times b}{b \times c} = \frac{\mathrm{A} \times \mathrm{C}}{\mathrm{B} \times \mathrm{D}} = \frac{\mathrm{O} \times \mathrm{Q} \times \mathrm{S}}{\mathrm{P} \times \mathrm{R} \times \mathrm{T}} = \frac{\mathrm{a} \times \mathrm{b} \times \mathrm{c}}{\mathrm{b} \times \mathrm{c} \times \mathrm{d}} = \frac{h \times k \times l}{k \times l \times m}` ;
+| :byrne-op:`therefore` :math:`\frac{c \times d \times e \times f}{d \times e \times f \times g} = \frac{m \times n}{n \times p}` .
+
+| And :math:`\frac{c \times d \times e \times f}{d \times e \times f \times g} = \frac{\mathrm{h} \times \mathrm{k} \times \mathrm{m} \times \mathrm{n}}{\mathrm{k} \times \mathrm{m} \times \mathrm{n} \times \mathrm{s}}` (hyp.),
+| and :math:`\frac{m \times n}{n \times p} = \frac{\mathrm{e} \times \mathrm{f}}{\mathrm{f} \times \mathrm{g}}` (hyp.),
+| :byrne-op:`therefore` :math:`\frac{\mathrm{h} \times \mathrm{k} \times \mathrm{m} \times \mathrm{n}}{\mathrm{k} \times \mathrm{m} \times \mathrm{n} \times \mathrm{s}} = \frac{\mathrm{e}\mathrm{f}}{\mathrm{f}\mathrm{g}}` ,
+| :byrne-op:`therefore` :math:`\frac{\mathrm{h}}{\mathrm{s}} = \frac{\mathrm{e}}{\mathrm{g}}` ,
+| :byrne-op:`therefore` h : s = e : g.
+
+:byrne-op:`therefore` If there be any number, &c.
+
+----
+
+⁂ Algebraical and Arithmetical expositions of the Fifth Book of Euclid are given in Byrne’s Doctrine of Proportion; published by WILLIAMS and Co. London. 1841.

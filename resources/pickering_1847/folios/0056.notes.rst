@@ -1,0 +1,15 @@
+Folio 0056 Notes (p. 22)
+========================
+
+- **Printed Page & Header**: Page ``22`` (verso); running header printed as ``BOOK I. PROP. XXII. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **G** (``GIVEN``) in a double-ruled frame, placed upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-left construction showing two intersecting circles: a larger **blue** circle on the left (with a downward-left **blue** radius) and a smaller **red** circle on the right (with an upward-right **red** radius). A horizontal **black solid** line connects their centers; from the upper intersection of the circles, a **yellow dotted** segment descends to the left center and a **yellow solid** segment descends to the right center. Beneath the circles, the three given line lengths are displayed as a stacked triad of right-aligned dotted bars: **black** (top, longest), **red** (middle, shortest), and **blue** (bottom, intermediate).
+- **Inline Symbol Conventions**:
+  - In the enunciation, a vertical left curly brace ``{`` groups the three stacked dotted bars (**black**, **red**, **blue**).
+  - Two vertical right curly braces ``}`` group multi-line citations in the proof: a 2-line brace joins ``Draw [blue] = [blue dotted]`` and ``and [red] = [red dotted]`` to ``(pr. 2.).``, and a 3-line brace joins the final three equality lines to ``(const.)``.
+  - The two inline circle glyphs after ``describe`` each contain an internal radius matching the main diagram's orientation (**blue** circle with downward-left radius; **red** circle with upward-right radius).
+  - The inline triangle glyph after ``then will`` shows a **yellow dotted** left side, **yellow solid** right side, and **black solid** base (``:byrne-tri:`yellow/yellow/black```).
+- **Typography & Pickering 1847 Quirks**:
+  - **Header & closing erratum**: Book I, Prop. XXII is a geometric construction problem (``PROB.`` / ``Q. E. F.``), but Pickering 1847 prints ``THEOR.`` in the running header and ``Q. E. D.`` at lower right.
+  - Long ``ſ`` appears in ``ſum``, ``conſtruct`` (with ``ct`` ligature), ``whoſe``, ``ſides``, ``ſhall``, ``re- / ſpectively`` (with ``ct`` ligature), ``Aſſume``, ``deſcribe``, ``poſt.``, and ``conſt.`` (modernized to ``s``); ``triangle`` is hyphenated ``tri- / angle``.
+  - Color registration is crisp, with clean circular crossings and minor dot-to-dash variation in the inline broken segments (e.g. ``For [black] = [black dashed/dotted]`` uses six short rectangular dashes).

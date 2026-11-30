@@ -1,0 +1,36 @@
+Folio 0108 Notes (p. 74)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``74`` (top left, verso).
+- **Running Header**: ``BOOK III.   PROP. I.   PROB.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``biſect``, ``biſection``, ``poſſible``, ``concourſe``, ``Becauſe``, ``conſt.``, ``abſurd``, ``aſſumed``, ``ſame``, ``biſected``; ``ct`` ligature in ``biſection`` (modernized to ``s`` in ``0108.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``T`` to the right of the circle diagram, opening ``TO find the centre...``.
+- **Main Diagram** (upper left): Large blue solid circle containing:
+  - Oblique chord bisected into an upper red solid half and lower red dotted half.
+  - Perpendicular bisecting diameter in solid black, marked at its midpoint with a short perpendicular cross-tick.
+  - Three lines converging at an assumed false centre to the right of the diameter: blue solid (from upper chord endpoint), blue dotted (horizontally from chord midpoint), and black dotted (from lower chord endpoint).
+  - Colored angle wedges clustered around the chord midpoint: blue (above the black diameter), yellow (between black diameter and horizontal blue dotted line), and black (below the blue dotted line).
+- **Inline Glyphs**:
+  - Blue solid circle outline in the enunciation.
+  - Two three-side colored outline triangles in ``Because in``: first upright-slanted with red solid left side, blue solid right side, and blue dotted base; second inverted with all three sides dotted (blue dotted top, red dotted left, black dotted right).
+  - Composite angle wedges (``blue+yellow`` and ``yellow+black``), single ``black`` wedge, and Byrne's quadrant right-angle operator (``:byrne-op:`` ``right-angle``).
+
+Registration & Print Notes
+--------------------------
+
+- Slight upward and hazy ink offset on the yellow portion of the two ``yellow+black`` inline composite angle wedges in the ``angles ; but ...`` line.
+- Slight ink bridging on the right end of the ``blue dotted`` bar in ``concourse of [blue solid], [blue dotted]``.
+
+Pickering 1847 Errata
+---------------------
+
+- **Wrong closing formula (``Q. E. D.`` instead of ``Q. E. F.``)**: Although Proposition I of Book III is headed ``PROB.``, it closes with ``Q. E. D.`` instead of ``Q. E. F.``.
+- **Omitted connector before final angle contradiction**: Between ``(const.)`` and ``[black] = [yellow+black] (ax. 11.)``, a logical connector (such as ``∴`` or ``hence``) and comma/semicolon are omitted.
+- **Unproved final step**: The closing clause asserts that the midpoint of the black diameter is the centre without citing the definition of a circle (that all radii are equal, hence the centre bisects every diameter).

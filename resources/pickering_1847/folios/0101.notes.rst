@@ -1,0 +1,38 @@
+Folio 0101 Notes (p. 67)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``67`` (top right, recto; italic numerals).
+- **Running Header**: ``BOOK II.   PROP. XII.   THEOR.`` (italic capitals).
+- **Long-s Typography**: Long ``ſ`` in ``obtuſe``, ``ſquare``, ``ſide``, ``ſubtending``, ``ſum``, ``ſquares``, ``ſides``, ``theſe``, ``ſame``, ``oppoſite`` (modernized to ``s`` in ``0101.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` on the left, opening ``IN any obtuse angled triangle...``.
+- **Main Diagram** (upper right): Wireframe obtuse-angled triangle with dropped exterior altitude:
+  - Longest side subtending the obtuse angle: solid blue.
+  - Interior oblique side containing the obtuse angle: solid red (tiny break in inking/join near upper third).
+  - Horizontal base side containing the obtuse angle: solid black.
+  - Produced part of the base from the obtuse vertex to the foot of the perpendicular: dotted black.
+  - Exterior vertical perpendicular from the opposite acute vertex: solid yellow.
+- **Inline Glyphs**:
+  - Squared solid lines in blue, black, red, yellow, black dotted, and black solid-dotted.
+  - Byrne greater-than operator ``⊏`` (``:byrne-op:`` ``gt``), centered dot ``·``, and paired curly braces grouping ``[black dotted]²`` and ``[yellow]²``.
+
+Registration & Print Notes
+--------------------------
+
+- Sharp four-color registration on the triangular apex where blue, red, and yellow lines converge.
+- Small stray dark vertical fleck/scratch in the lower right margin to the right of ``Q. E. D.``.
+- Faint show-through from verso p. 68 visible near the lower margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Plural typo in enunciation**: Prints ``and the produced parts of the same`` (plural ``parts``) instead of singular ``part``.
+- **Missing ``+`` inside curly brace**: Inside ``{ [black dotted]² / [yellow]² } or + [red]²``, the sum of the two squares inside the brace is implied without a ``+`` sign between rows.
+- **Double period on citation**: ``(pr. 47, B. I.).`` has periods both inside and outside the closing parenthesis.
+- **Inconsistent dot after ``2``**: Uses ``2 [black] · [black dotted]`` without a dot after ``2`` in the enunciation and line 1, then switches to ``2 · [black] · [black dotted]`` in the remaining lines.

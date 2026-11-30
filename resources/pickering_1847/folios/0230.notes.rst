@@ -1,0 +1,17 @@
+Folio 0230 Notes (p. 196)
+=========================
+
+- **Printed Page & Running Header**: Page ``196`` (``Leaf 0230 - 34 = 196``), header ``BOOK V. PROP. XXIII. THEOR.`` (continuation of Book V, Proposition 23).
+- **Woodblock Initial**: None (mid-proposition verso page).
+- **Layout & Color Register**: Centered symbolic proof rows extending the 6 Book V magnitude tokens from p. 195 and introducing two additional solid black magnitude tokens for the four-magnitude inductive step:
+
+  - :byrne-mag:`yellow shield` (solid yellow downward shield), :byrne-mag:`blue shield` (hollow blue-outlined downward shield), :byrne-mag:`red square` (solid red square), :byrne-mag:`yellow diamond` (solid yellow vertical lozenge), :byrne-mag:`blue pentagon` (hollow blue-outlined upward shield/pentagon), and :byrne-mag:`red circle` (solid red circle).
+  - :byrne-rect:`black filled` — solid black horizontal bar/rectangle (7th magnitude, 3rd of the second quadruple).
+  - :byrne-tri:`black filled` — solid black upright triangle (8th magnitude, 4th of the second quadruple).
+  - Byrne typographic operators: ``∴`` (:byrne-op:`therefore`), ``::`` (:byrne-op:`prop`), ``⊏`` (:byrne-op:`gt`, greater than), ``=``, and ``⊐`` (:byrne-op:`lt`, less than).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*because*, *cross*, *same*, *shall*). Registration of yellow, blue, and red tokens against black letterpress is well-aligned; light foxing spots appear in the left margin and lower center, with a tiny stray ink speck above the yellow shield in the four-magnitudes listing and beneath ``taken``.
+- **Pickering 1847 Errata**:
+
+  1. **Line 1** prints ``∴ M [yellow shield] : M [blue shield] :: [blue pentagon] : [red circle] (B. 5. pr. 11);`` omitting the italic equimultiple prefixes ``m`` before both :byrne-mag:`blue pentagon` and :byrne-mag:`red circle` (the required equimultiple proportion from p. 195 is ``M [yellow shield] : M [blue shield] :: m [blue pentagon] : m [red circle]``).
+  2. **Line 3** prints ``∴ M [blue shield] : m [red square] :: [yellow diamond] : m [blue pentagon] (B. 5. pr. 4);`` omitting the upright Roman ``M`` before :byrne-mag:`yellow diamond` (applying B. 5. pr. 4 to ``[blue shield] : [red square] :: [yellow diamond] : [blue pentagon]`` requires ``M [yellow diamond] : m [blue pentagon]``).

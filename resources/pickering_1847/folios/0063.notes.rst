@@ -1,0 +1,14 @@
+Folio 0063 Notes (p. 29)
+========================
+
+- **Printed Page & Header**: Page ``29`` (recto); running header ``BOOK I. PROP. XXVIII. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-right parallel-lines diagram with an upper horizontal **red** line, a lower horizontal **yellow** line, and a steeply slanted **black** transversal. Six filled colored angle sectors mark the intersections: at the upper intersection, a complete circle of **black** (upper-left acute), **yellow** (upper-right obtuse), **red** (lower-left obtuse), and **blue** (lower-right acute); at the lower intersection, an upper semicircle of **blue** (upper-left acute) and **red** (upper-right obtuse).
+- **Inline Symbol Conventions**:
+  - Introduces Byrne's vertical double-bar parallel operator ``∥`` (``:byrne-op:`parallel```).
+  - Distinguishes corresponding vs. alternate angles of the same ink color by **wedge orientation**: e.g., the lower-left interior **blue** acute wedge (curving up-left) vs. the upper-right interior **blue** acute wedge (flat-topped, pointing downward).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſtraight`` (three times), ``oppoſite``, ``ſame`` (twice), ``ſide`` (twice), ``thoſe``, and ``Firſt`` (modernized to ``s``); ``cutting`` is hyphenated ``cut- / ting``.
+  - **Block-orientation quirk**: In the enunciation's parenthetical enumeration of same-side interior angles, the first printed pair displays the upper-left **red** obtuse wedge paired with the *upper-right* **blue** acute wedge (instead of the lower-left blue wedge), while the second pair displays the lower-left **blue** wedge paired with the *upper-left* **red** wedge (instead of the lower-right red wedge). In the ``Secondly`` proof below, however, the orientations match the geometry correctly.
+  - **Citation placement quirk**: ``(ax. 3.)`` is printed on the sum-equality line (where ``ax. 1.`` applies) rather than on the following subtraction line ``∴ [blue] = [blue]``.
+  - Registration is tight across all four colors, with tiny white gaps along the black transversal dividing the red and blue sectors.

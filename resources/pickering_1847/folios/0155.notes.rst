@@ -1,0 +1,18 @@
+Folio 0155 Notes (p. 121)
+=========================
+
+- **Printed Page & Running Header**: Page `121` (Leaf 155; `155 - 34 = 121`, recto). Running header: `BOOK III. PROP. XXXVI. THEOR.` Gathering signature `R` centered at foot of page. Complete single-page proposition (Tangent-Secant Theorem / Power of an Exterior Point).
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** opening *IF from a point without a circle...*.
+- **Diagrams & Color Register (Two Figures)**:
+  - **FIGURE I.** (upper right): **black solid** circle with exterior point to upper-right; **blue solid** tangent, **yellow solid** radius to the point of contact, and secant through the centre partitioned into three segments—**black solid** (far radius), **red dotted** (near radius), and **red solid** (external segment).
+  - **FIGURE II.** (lower right): **black solid** circle with exterior point to lower-right; **blue solid** tangent, **yellow solid** radius to the point of contact, **black solid** line from the centre to the exterior point, off-centre secant split into interior **red dotted** chord and exterior **red solid** segment, and **yellow dotted** and **blue dotted** radii to the secant's two circle intersections.
+  - **Inline visual notation**:
+
+    - All occurrences of ``red solid-dotted`` (and ``red solid-dotted squared``) are printed dotted-left / solid-right, matching the interior-to-exterior direction of the secants; the full three-segment central secant appears contiguously as **black solid** + **red dotted** + **red solid**.
+    - Subtraction is spelled out in roman text as `minus` (contrast the printed minus rule `-` on facing verso p. 120), alongside `×` (``rect-by``) and squared superscripts (`²`).
+
+- **Editorial & Citation Notes**:
+  - Long `ſ` modernized to `s` (*ſtraight*, *ſegment*, *ſquare*, *paſs*).
+  - Citations omit internal periods after proposition numbers: `(B. 1. pr. 47),`, `(B. 2. pr. 6).`, `(B. 2. pr. 6),`, `(B. 3. pr. 18).`.
+  - In `FIGURE II.`, Byrne leaves the drawing of `[black solid]` and `[yellow solid]` implicit in the text and invokes `(B. 2. pr. 6)` directly for the exterior-secant isosceles-triangle identity (paralleling his compressed II.6 shortcut in Prop. XXXV on p. 120), and cites `(B. 3. pr. 18).` while leaving `(B. 1. pr. 47)` implicit on the final Pythagorean substitution.
+- **Registration & Print Quality**: Crisp four-color presswork with clean alignment on the multi-segment secants and tangent vertices; no typographical errata.

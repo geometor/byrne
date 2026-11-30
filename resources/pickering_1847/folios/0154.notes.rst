@@ -1,0 +1,21 @@
+Folio 0154 Notes (p. 120)
+=========================
+
+- **Printed Page & Running Header**: Page `120` (Leaf 154; `154 - 34 = 120`, verso). Running header: `BOOK III. PROP. XXXV. THEOR.` Complete single-page proposition (Intersecting Chords / Power of an Interior Point).
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** opening *IF two chords...*.
+- **Diagrams & Color Register (Three Figures)**:
+  - **FIGURE I.** (upper left): **yellow solid** circle with two intersecting diameters—**blue solid-dotted** and **black solid-dotted** (bisected at the centre).
+  - **FIGURE II.** (middle left): **red solid** circle with one diameter partitioned into three collinear segments by the off-centre chord intersection and the centre: **black dotted** (left segment to intersection), **red dotted** (intersection to centre), and **black solid** (right radius). The non-diameter chord is **blue solid** (upper-left segment) and **blue dotted** (lower-right segment), joined to the centre by **yellow solid** and **red solid** radii.
+  - **FIGURE III.** (lower left): **blue solid** circle with two non-diameter intersecting chords (**blue solid-dotted** and **black solid-dotted**) and an auxiliary diameter drawn through their intersection (**red dotted** upper segment, **red solid** lower segment).
+  - **Inline visual notation**:
+
+    - Enunciation stacks the two chords inside curly braces (`blue solid-dotted` above `black dotted-solid`).
+    - Introduces Byrne's rectangle operator `×` (``:byrne-op:`rect-by```) alongside squared segments (`²`) and subtraction (`-`).
+    - The three-part diameter of `FIGURE II.` is set contiguously as **black dotted** + **red dotted** + **black solid**, its squared half-radius as `[black dotted][red dotted]²`, and its longer segment as `[red dotted][black solid]`.
+    - Minor compositor variations between dotted and short-dashed rules occur for the dotted blue and black chord segments across `FIGURE II.` and `FIGURE III.`.
+
+- **Editorial & Citation Notes**:
+  - Long `ſ` modernized to `s` (*interſect*, *ſegments*, *paſs*, *biſected*, *interſection*, *ſquares*, *alſo*).
+  - Citations: `(B. 2. pr. 6.),`, `(B. 2. pr. 5.).`, `(Part. 2.),`, `(Part. 2.);` (with a period after `Part.`).
+  - Note Byrne's compressed algebraic jump in `FIGURE II.`: he asserts `[blue solid] × [blue dashed] = [yellow solid]² - [red dotted]² (B. 2. pr. 6.)` directly for the cevian of an isosceles triangle (standardly derived from a dropped perpendicular plus I.47 and II.5, not II.6 directly; Byrne appears to rely on a known corollary to II.5/II.6—note also that the case where the diameter bisects the chord perpendicularly is collapsed into this single diagram).
+- **Registration & Print Quality**: Rich, dense, well-registered four-color typography across all three diagrams and multi-segment equations; tiny ink speck above `the centre` in `FIGURE II.`.

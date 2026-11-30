@@ -1,0 +1,24 @@
+Folio 0297 Notes (p. 263)
+=========================
+
+- **Printed Page & Header**: ``263`` (Leaf 297, offset ``-34``); running header ``BOOK VI. PROP. A. THEOR.`` (first of Simson's four supplementary Book VI propositions A–D).
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``I`` (followed by ``F``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-right external-angle-bisector diagram:
+
+    - Main triangle on the left with ``blue solid`` horizontal base, ``black solid-dotted`` left slanted side (lower ``black solid``, upper ``black dotted``, extended up-right as ``yellow dotted``), and ``yellow solid`` right slanted side.
+    - External angle at the apex split into filled ``black`` (upper) and filled ``blue`` (lower) wedges by the ``red dotted`` external bisector, which meets ``blue solid`` produced along ``blue dotted``.
+    - Auxiliary parallel ``red solid`` drawn parallel to ``red dotted`` from the right end of ``blue solid`` to the ``black solid`` / ``black dotted`` junction.
+    - Auxiliary angles in the diagram: filled ``yellow`` angle between ``black dotted`` and ``red solid``; hollow ``blue``-banded outline angle (``:byrne-angle:`blue outline```) between ``red solid`` and ``yellow solid``; additional unreferenced ``black``-banded interior apex angle, filled ``red`` angle, and far-right filled ``yellow`` angle.
+
+  - Inline glyphs: composite ``black+blue`` external angle; three-side-colored outline triangle (``black solid-dotted`` left, ``yellow solid`` right, ``blue solid`` base, encoded via ``:byrne-tri:`black/yellow/blue```); ``blue``, ``black``, ``yellow`` filled angles and ``blue outline`` (hollow-apex blue-banded) angle; ``red dotted``, ``red solid``, ``blue solid``, ``blue solid-dotted``, ``blue dotted``, ``black solid-dotted``, ``black dotted``, and ``yellow solid`` lines.
+
+- **Registration & Print Notes**:
+
+  - Self-contained single-page proposition with crisp four-color registration; a small pale foxing spot appears in the right margin beside the ``then`` line.
+  - Long ``ſ`` appears in ``biſecting``, ``oppoſite``, ``ſide``, ``ſegment``, ``ſides``, ``biſected``, ``alſo``; ``ct`` ligature in ``bisecting``, ``bisected`` (modernized in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - None substantive (note the three decorative/supplementary angles in the diagram—inner ``black``-banded apex angle, lower-right ``red`` wedge, and far-right ``yellow`` wedge—are not called out in the proof text).

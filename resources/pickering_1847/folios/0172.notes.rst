@@ -1,0 +1,15 @@
+Folio 0172 Notes (p. 138)
+=========================
+
+- **Printed Page / Header**: Page ``138`` top left; running header *BOOK IV. PROP. XII. PROB.* centered in italic capitals.
+- **Content**: Book IV, Proposition XII (Problem), page 1 of 2 (continues on p. 139) — circumscribing a regular pentagon about a given circle.
+- **Woodblock Initial**: Square black floral woodcut initial ``T`` spanning three lines at top right.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top left): Red-outlined circle circumscribed by a regular pentagon whose sides are black solid (top-left, top-right, right), blue dotted (upper half of left side) + black solid (lower half of left side), and red solid (left half of bottom side) + yellow solid (right half of bottom side). Radiating from the center: red dotted left radius, blue solid join to bottom-left vertex, black dotted vertical radius (with thin blue right-angle semicircle at bottom tangency), black solid join to bottom-right vertex, and yellow dotted right radius. Central angles: four contiguous wedges (solid red, solid yellow, solid blue, solid red). Bottom-left pentagon angle: hollow white with yellow arc (upper) + solid black (lower); bottom-right pentagon angle: solid black (left) + hollow black-outlined (right).
+  - **Inline braced group**: ``Draw { ... }.`` stacks four horizontal line rules inside tall typographical braces: red dashed, blue solid, black dashed, and yellow dotted (note: the black solid center-to-bottom-right-vertex line shown in the diagram is omitted from the brace group).
+  - **Miniature right triangles**: ``In [tri 1] and [tri 2]`` show the two congruent tangent right triangles (first: solid black, solid blue, dotted red; second: solid blue, dotted black, solid red).
+  - **Composite vertex angles**: Line 10 shows the bottom-left vertex angle as hollow-with-yellow-arc + solid black (encoded ``:byrne-angle:`yellow+black```), whereas its isolated upper half on line 9 is printed with a plain black outline (``:byrne-angle:`black outline```). Line 12 shows the bottom-right vertex angle as solid black + hollow black outline (encoded ``:byrne-angle:`black+black``` to distinguish the whole angle from its solid black half).
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``deſcribe``, ``inſcribed``, ``Theſe``, ``ſame``, ``demonſtrated``). Crisp registration across all four colors; faint show-through on left margin from p. 137.
+- **Errata / Editorial Notes**:
+  1. The braced ``Draw { ... }`` list omits the solid black join from the center to the bottom-right pentagon vertex, although it is drawn in the diagram and needed for the symmetric right-hand proof ("In the same manner...").
+  2. Line 9 prints the hollow half-angle of the bottom-left pentagon vertex with a black arc rather than the yellow arc shown in the diagram and on line 10.

@@ -1,0 +1,12 @@
+Folio 0068 Notes (p. 34)
+========================
+
+- **Printed Page & Header**: Page ``34`` (verso); running header ``BOOK I. PROP. XXXIII. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **S** (``STRAIGHT``) in a double-ruled frame (same block as p. 31), placed upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-left parallelogram divided by a **black solid** diagonal running from top-left to bottom-right. Opposite sides are **red solid** (top) and **red dotted** (bottom), joined by **blue solid** (left) and **yellow solid** (right). Four filled angle sectors flank the diagonal: **red** and **yellow** at the top-left vertex, and **black** and **blue** at the bottom-right vertex.
+- **Inline Symbol Conventions**:
+  - Uses solid vs. dotted **red** bars to distinguish the two given equal and parallel lines, paired with **blue** and **yellow** for the joining sides.
+  - Uses ``∥`` (``:byrne-op:`parallel```) in the final conclusion.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſtraight`` and ``themſelves`` (modernized to ``s``).
+  - Crisp registration across all four inks, with very slight horizontal ink smudge along the middle dots of the inline ``red dotted`` bar in the enunciation and clean alignment of all four filled sectors along the black diagonal.

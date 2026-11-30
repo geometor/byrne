@@ -1,0 +1,20 @@
+Folio 0081 (p. 47)
+==================
+
+.. rubric:: BOOK I. PROP. XLVI. PROB.
+
+Upon a given straight line ( :byrne-line:`black solid` ) to construct a square.
+
+| Draw :byrne-line:`blue solid` :byrne-op:`perp` and = :byrne-line:`black solid`
+| (pr. 11. and 3.)
+
+| Draw :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`black solid` , and meeting :byrne-line:`yellow solid` drawn :byrne-op:`parallel` :byrne-line:`blue solid` .
+
+| In :byrne-sq:`black outline` :byrne-line:`blue solid` = :byrne-line:`black solid` (const.)
+| :byrne-angle:`yellow` = a right angle (const.)
+| :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`yellow` = a right angle (pr. 29.),
+| and the remaining sides and angles must
+| be equal, (pr. 34.)
+| and :byrne-op:`therefore` :byrne-sq:`black outline` is a square. (def. 27.)
+
+Q. E. D.

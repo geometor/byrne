@@ -1,0 +1,1838 @@
+{
+  "pickering_1847/0001": {
+    "status": "reviewed",
+    "folio_status": "cover",
+    "unit": "",
+    "page": ""
+  },
+  "pickering_1847/0002": {
+    "status": "reviewed",
+    "folio_status": "archive_boilerplate",
+    "unit": "",
+    "page": ""
+  },
+  "pickering_1847/0003": {
+    "status": "reviewed",
+    "folio_status": "blank",
+    "unit": "",
+    "page": ""
+  },
+  "pickering_1847/0004": {
+    "status": "reviewed",
+    "folio_status": "blank",
+    "unit": "",
+    "page": ""
+  },
+  "pickering_1847/0005": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/title",
+    "page": "half-title"
+  },
+  "pickering_1847/0006": {
+    "status": "reviewed",
+    "folio_status": "blank",
+    "unit": "",
+    "page": ""
+  },
+  "pickering_1847/0007": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/title",
+    "page": "title"
+  },
+  "pickering_1847/0008": {
+    "status": "reviewed",
+    "folio_status": "blank",
+    "unit": "",
+    "page": ""
+  },
+  "pickering_1847/0009": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/title",
+    "page": "dedication"
+  },
+  "pickering_1847/0010": {
+    "status": "reviewed",
+    "folio_status": "archive_boilerplate",
+    "unit": "",
+    "page": ""
+  },
+  "pickering_1847/0011": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/introduction",
+    "page": "vii"
+  },
+  "pickering_1847/0012": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/introduction",
+    "page": "viii"
+  },
+  "pickering_1847/0013": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/introduction",
+    "page": "ix"
+  },
+  "pickering_1847/0014": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/introduction",
+    "page": "x"
+  },
+  "pickering_1847/0015": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/introduction",
+    "page": "xi"
+  },
+  "pickering_1847/0016": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/introduction",
+    "page": "xii"
+  },
+  "pickering_1847/0017": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/introduction",
+    "page": "xiii"
+  },
+  "pickering_1847/0018": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/introduction",
+    "page": "xiv"
+  },
+  "pickering_1847/0019": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/introduction",
+    "page": "xv"
+  },
+  "pickering_1847/0020": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/introduction",
+    "page": "xvi"
+  },
+  "pickering_1847/0021": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/introduction",
+    "page": "xvii"
+  },
+  "pickering_1847/0022": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/definitions",
+    "page": "xviii"
+  },
+  "pickering_1847/0023": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/definitions",
+    "page": "xix"
+  },
+  "pickering_1847/0024": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/definitions",
+    "page": "xx"
+  },
+  "pickering_1847/0025": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/definitions",
+    "page": "xxi"
+  },
+  "pickering_1847/0026": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/definitions",
+    "page": "xxii"
+  },
+  "pickering_1847/0027": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/postulates-axioms",
+    "page": "xxiii"
+  },
+  "pickering_1847/0028": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/elucidations",
+    "page": "xxiv"
+  },
+  "pickering_1847/0029": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/elucidations",
+    "page": "xxv"
+  },
+  "pickering_1847/0030": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/elucidations",
+    "page": "xxvi"
+  },
+  "pickering_1847/0031": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/symbols",
+    "page": "xxvii"
+  },
+  "pickering_1847/0032": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/symbols",
+    "page": "xxviii"
+  },
+  "pickering_1847/0033": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "foundations/corrigenda",
+    "page": "xxix"
+  },
+  "pickering_1847/0034": {
+    "status": "reviewed",
+    "folio_status": "blank",
+    "unit": "",
+    "page": ""
+  },
+  "pickering_1847/0035": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/01",
+    "page": "1"
+  },
+  "pickering_1847/0036": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/02",
+    "page": "2"
+  },
+  "pickering_1847/0037": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/03",
+    "page": "3"
+  },
+  "pickering_1847/0038": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/04",
+    "page": "4"
+  },
+  "pickering_1847/0039": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/05",
+    "page": "5"
+  },
+  "pickering_1847/0040": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/06",
+    "page": "6"
+  },
+  "pickering_1847/0041": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/07",
+    "page": "7"
+  },
+  "pickering_1847/0042": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/08",
+    "page": "8"
+  },
+  "pickering_1847/0043": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/09",
+    "page": "9"
+  },
+  "pickering_1847/0044": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/10",
+    "page": "10"
+  },
+  "pickering_1847/0045": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/11",
+    "page": "11"
+  },
+  "pickering_1847/0046": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/12",
+    "page": "12"
+  },
+  "pickering_1847/0047": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/13",
+    "page": "13"
+  },
+  "pickering_1847/0048": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/14",
+    "page": "14"
+  },
+  "pickering_1847/0049": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/15",
+    "page": "15"
+  },
+  "pickering_1847/0050": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/16",
+    "page": "16"
+  },
+  "pickering_1847/0051": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/17",
+    "page": "17"
+  },
+  "pickering_1847/0052": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/18",
+    "page": "18"
+  },
+  "pickering_1847/0053": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/19",
+    "page": "19"
+  },
+  "pickering_1847/0054": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/20",
+    "page": "20"
+  },
+  "pickering_1847/0055": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/21",
+    "page": "21"
+  },
+  "pickering_1847/0056": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/22",
+    "page": "22"
+  },
+  "pickering_1847/0057": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/23",
+    "page": "23"
+  },
+  "pickering_1847/0058": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/24",
+    "page": "24"
+  },
+  "pickering_1847/0059": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/25",
+    "page": "25"
+  },
+  "pickering_1847/0060": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/26",
+    "page": "26"
+  },
+  "pickering_1847/0061": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/26",
+    "page": "27"
+  },
+  "pickering_1847/0062": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/27",
+    "page": "28"
+  },
+  "pickering_1847/0063": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/28",
+    "page": "29"
+  },
+  "pickering_1847/0064": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/29",
+    "page": "30"
+  },
+  "pickering_1847/0065": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/30",
+    "page": "31"
+  },
+  "pickering_1847/0066": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/31",
+    "page": "32"
+  },
+  "pickering_1847/0067": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/32",
+    "page": "33"
+  },
+  "pickering_1847/0068": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/33",
+    "page": "34"
+  },
+  "pickering_1847/0069": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/34",
+    "page": "35"
+  },
+  "pickering_1847/0070": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/35",
+    "page": "36"
+  },
+  "pickering_1847/0071": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/36",
+    "page": "37"
+  },
+  "pickering_1847/0072": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/37",
+    "page": "38"
+  },
+  "pickering_1847/0073": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/38",
+    "page": "39"
+  },
+  "pickering_1847/0074": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/39",
+    "page": "40"
+  },
+  "pickering_1847/0075": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/40",
+    "page": "41"
+  },
+  "pickering_1847/0076": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/41",
+    "page": "42"
+  },
+  "pickering_1847/0077": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/42",
+    "page": "43"
+  },
+  "pickering_1847/0078": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/43",
+    "page": "44"
+  },
+  "pickering_1847/0079": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/44",
+    "page": "45"
+  },
+  "pickering_1847/0080": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/45",
+    "page": "46"
+  },
+  "pickering_1847/0081": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/46",
+    "page": "47"
+  },
+  "pickering_1847/0082": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/47",
+    "page": "48"
+  },
+  "pickering_1847/0083": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/47",
+    "page": "49"
+  },
+  "pickering_1847/0084": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-i/48",
+    "page": "50"
+  },
+  "pickering_1847/0085": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/definitions",
+    "page": "51"
+  },
+  "pickering_1847/0086": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/definitions",
+    "page": "52"
+  },
+  "pickering_1847/0087": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/01",
+    "page": "53"
+  },
+  "pickering_1847/0088": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/02",
+    "page": "54"
+  },
+  "pickering_1847/0089": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/03",
+    "page": "55"
+  },
+  "pickering_1847/0090": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/04",
+    "page": "56"
+  },
+  "pickering_1847/0091": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/04",
+    "page": "57"
+  },
+  "pickering_1847/0092": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/05",
+    "page": "58"
+  },
+  "pickering_1847/0093": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/05",
+    "page": "59"
+  },
+  "pickering_1847/0094": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/06",
+    "page": "60"
+  },
+  "pickering_1847/0095": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/07",
+    "page": "61"
+  },
+  "pickering_1847/0096": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/08",
+    "page": "62"
+  },
+  "pickering_1847/0097": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/09",
+    "page": "63"
+  },
+  "pickering_1847/0098": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/10",
+    "page": "64"
+  },
+  "pickering_1847/0099": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/10",
+    "page": "65"
+  },
+  "pickering_1847/0100": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/11",
+    "page": "66"
+  },
+  "pickering_1847/0101": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/12",
+    "page": "67"
+  },
+  "pickering_1847/0102": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/13",
+    "page": "68"
+  },
+  "pickering_1847/0103": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/13",
+    "page": "69"
+  },
+  "pickering_1847/0104": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-ii/14",
+    "page": "70"
+  },
+  "pickering_1847/0105": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/definitions",
+    "page": "71"
+  },
+  "pickering_1847/0106": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/definitions",
+    "page": "72"
+  },
+  "pickering_1847/0107": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/definitions",
+    "page": "73"
+  },
+  "pickering_1847/0108": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/01",
+    "page": "74"
+  },
+  "pickering_1847/0109": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/02",
+    "page": "75"
+  },
+  "pickering_1847/0110": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/03",
+    "page": "76"
+  },
+  "pickering_1847/0111": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/04",
+    "page": "77"
+  },
+  "pickering_1847/0112": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/05",
+    "page": "78"
+  },
+  "pickering_1847/0113": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/06",
+    "page": "79"
+  },
+  "pickering_1847/0114": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/07",
+    "page": "80"
+  },
+  "pickering_1847/0115": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/07",
+    "page": "81"
+  },
+  "pickering_1847/0116": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/08",
+    "page": "82"
+  },
+  "pickering_1847/0117": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/08",
+    "page": "83"
+  },
+  "pickering_1847/0118": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/08",
+    "page": "84"
+  },
+  "pickering_1847/0119": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/09",
+    "page": "85"
+  },
+  "pickering_1847/0120": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/10",
+    "page": "86"
+  },
+  "pickering_1847/0121": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/11",
+    "page": "87"
+  },
+  "pickering_1847/0122": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/11",
+    "page": "88"
+  },
+  "pickering_1847/0123": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/12",
+    "page": "89"
+  },
+  "pickering_1847/0124": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/13",
+    "page": "90"
+  },
+  "pickering_1847/0125": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/13",
+    "page": "91"
+  },
+  "pickering_1847/0126": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/14",
+    "page": "92"
+  },
+  "pickering_1847/0127": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/14",
+    "page": "93"
+  },
+  "pickering_1847/0128": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/15",
+    "page": "94"
+  },
+  "pickering_1847/0129": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/15",
+    "page": "95"
+  },
+  "pickering_1847/0130": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/16",
+    "page": "96"
+  },
+  "pickering_1847/0131": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/16",
+    "page": "97"
+  },
+  "pickering_1847/0132": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/17",
+    "page": "98"
+  },
+  "pickering_1847/0133": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/17",
+    "page": "99"
+  },
+  "pickering_1847/0134": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/18",
+    "page": "100"
+  },
+  "pickering_1847/0135": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/19",
+    "page": "101"
+  },
+  "pickering_1847/0136": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/20",
+    "page": "102"
+  },
+  "pickering_1847/0137": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/20",
+    "page": "103"
+  },
+  "pickering_1847/0138": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/21",
+    "page": "104"
+  },
+  "pickering_1847/0139": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/22",
+    "page": "105"
+  },
+  "pickering_1847/0140": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/23",
+    "page": "106"
+  },
+  "pickering_1847/0141": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/24",
+    "page": "107"
+  },
+  "pickering_1847/0142": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/25",
+    "page": "108"
+  },
+  "pickering_1847/0143": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/26",
+    "page": "109"
+  },
+  "pickering_1847/0144": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/26",
+    "page": "110"
+  },
+  "pickering_1847/0145": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/27",
+    "page": "111"
+  },
+  "pickering_1847/0146": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/28",
+    "page": "112"
+  },
+  "pickering_1847/0147": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/29",
+    "page": "113"
+  },
+  "pickering_1847/0148": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/30",
+    "page": "114"
+  },
+  "pickering_1847/0149": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/31",
+    "page": "115"
+  },
+  "pickering_1847/0150": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/31",
+    "page": "116"
+  },
+  "pickering_1847/0151": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/32",
+    "page": "117"
+  },
+  "pickering_1847/0152": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/33",
+    "page": "118"
+  },
+  "pickering_1847/0153": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/34",
+    "page": "119"
+  },
+  "pickering_1847/0154": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/35",
+    "page": "120"
+  },
+  "pickering_1847/0155": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/36",
+    "page": "121"
+  },
+  "pickering_1847/0156": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iii/37",
+    "page": "122"
+  },
+  "pickering_1847/0157": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/definitions",
+    "page": "123"
+  },
+  "pickering_1847/0158": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/definitions",
+    "page": "124"
+  },
+  "pickering_1847/0159": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/01",
+    "page": "125"
+  },
+  "pickering_1847/0160": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/02",
+    "page": "126"
+  },
+  "pickering_1847/0161": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/03",
+    "page": "127"
+  },
+  "pickering_1847/0162": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/03",
+    "page": "128"
+  },
+  "pickering_1847/0163": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/04",
+    "page": "129"
+  },
+  "pickering_1847/0164": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/05",
+    "page": "130"
+  },
+  "pickering_1847/0165": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/06",
+    "page": "131"
+  },
+  "pickering_1847/0166": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/07",
+    "page": "132"
+  },
+  "pickering_1847/0167": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/08",
+    "page": "133"
+  },
+  "pickering_1847/0168": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/09",
+    "page": "134"
+  },
+  "pickering_1847/0169": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/10",
+    "page": "135"
+  },
+  "pickering_1847/0170": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/10",
+    "page": "136"
+  },
+  "pickering_1847/0171": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/11",
+    "page": "137"
+  },
+  "pickering_1847/0172": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/12",
+    "page": "138"
+  },
+  "pickering_1847/0173": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/12",
+    "page": "139"
+  },
+  "pickering_1847/0174": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/13",
+    "page": "140"
+  },
+  "pickering_1847/0175": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/13",
+    "page": "141"
+  },
+  "pickering_1847/0176": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/14",
+    "page": "142"
+  },
+  "pickering_1847/0177": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/15",
+    "page": "143"
+  },
+  "pickering_1847/0178": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-iv/16",
+    "page": "144"
+  },
+  "pickering_1847/0179": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/definitions",
+    "page": "145"
+  },
+  "pickering_1847/0180": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/axioms",
+    "page": "146"
+  },
+  "pickering_1847/0181": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/01",
+    "page": "147"
+  },
+  "pickering_1847/0182": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/02",
+    "page": "148"
+  },
+  "pickering_1847/0183": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/03",
+    "page": "149"
+  },
+  "pickering_1847/0184": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/03",
+    "page": "150"
+  },
+  "pickering_1847/0185": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-05",
+    "page": "151"
+  },
+  "pickering_1847/0186": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-05",
+    "page": "152"
+  },
+  "pickering_1847/0187": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-05",
+    "page": "153"
+  },
+  "pickering_1847/0188": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-05",
+    "page": "154"
+  },
+  "pickering_1847/0189": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/04",
+    "page": "155"
+  },
+  "pickering_1847/0190": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/05",
+    "page": "156"
+  },
+  "pickering_1847/0191": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/06",
+    "page": "157"
+  },
+  "pickering_1847/0192": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/a",
+    "page": "158"
+  },
+  "pickering_1847/0193": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/b",
+    "page": "159"
+  },
+  "pickering_1847/0194": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/c",
+    "page": "160"
+  },
+  "pickering_1847/0195": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/c",
+    "page": "161"
+  },
+  "pickering_1847/0196": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/c",
+    "page": "162"
+  },
+  "pickering_1847/0197": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/d",
+    "page": "163"
+  },
+  "pickering_1847/0198": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/d",
+    "page": "164"
+  },
+  "pickering_1847/0199": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/07",
+    "page": "165"
+  },
+  "pickering_1847/0200": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-07",
+    "page": "166"
+  },
+  "pickering_1847/0201": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-07",
+    "page": "167"
+  },
+  "pickering_1847/0202": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-07",
+    "page": "168"
+  },
+  "pickering_1847/0203": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/08",
+    "page": "169"
+  },
+  "pickering_1847/0204": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/08",
+    "page": "170"
+  },
+  "pickering_1847/0205": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/08",
+    "page": "171"
+  },
+  "pickering_1847/0206": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/08",
+    "page": "172"
+  },
+  "pickering_1847/0207": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/09",
+    "page": "173"
+  },
+  "pickering_1847/0208": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/10",
+    "page": "174"
+  },
+  "pickering_1847/0209": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/11",
+    "page": "175"
+  },
+  "pickering_1847/0210": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/12",
+    "page": "176"
+  },
+  "pickering_1847/0211": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/13",
+    "page": "177"
+  },
+  "pickering_1847/0212": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/14",
+    "page": "178"
+  },
+  "pickering_1847/0213": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/15",
+    "page": "179"
+  },
+  "pickering_1847/0214": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-13",
+    "page": "180"
+  },
+  "pickering_1847/0215": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/16",
+    "page": "181"
+  },
+  "pickering_1847/0216": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-16",
+    "page": "182"
+  },
+  "pickering_1847/0217": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/17",
+    "page": "183"
+  },
+  "pickering_1847/0218": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-15",
+    "page": "184"
+  },
+  "pickering_1847/0219": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/18",
+    "page": "185"
+  },
+  "pickering_1847/0220": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/19",
+    "page": "186"
+  },
+  "pickering_1847/0221": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/e",
+    "page": "187"
+  },
+  "pickering_1847/0222": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-19-20",
+    "page": "188"
+  },
+  "pickering_1847/0223": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-19-20",
+    "page": "189"
+  },
+  "pickering_1847/0224": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/20",
+    "page": "190"
+  },
+  "pickering_1847/0225": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/21",
+    "page": "191"
+  },
+  "pickering_1847/0226": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/21",
+    "page": "192"
+  },
+  "pickering_1847/0227": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/22",
+    "page": "193"
+  },
+  "pickering_1847/0228": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/22",
+    "page": "194"
+  },
+  "pickering_1847/0229": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/23",
+    "page": "195"
+  },
+  "pickering_1847/0230": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/23",
+    "page": "196"
+  },
+  "pickering_1847/0231": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/23",
+    "page": "197"
+  },
+  "pickering_1847/0232": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/24",
+    "page": "198"
+  },
+  "pickering_1847/0233": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/25",
+    "page": "199"
+  },
+  "pickering_1847/0234": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-10-11-a",
+    "page": "200"
+  },
+  "pickering_1847/0235": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-10-11-a",
+    "page": "201"
+  },
+  "pickering_1847/0236": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/def-10-11-a",
+    "page": "202"
+  },
+  "pickering_1847/0237": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/f",
+    "page": "203"
+  },
+  "pickering_1847/0238": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/f",
+    "page": "204"
+  },
+  "pickering_1847/0239": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/g",
+    "page": "205"
+  },
+  "pickering_1847/0240": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/h",
+    "page": "206"
+  },
+  "pickering_1847/0241": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/h",
+    "page": "207"
+  },
+  "pickering_1847/0242": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/k",
+    "page": "208"
+  },
+  "pickering_1847/0243": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/k",
+    "page": "209"
+  },
+  "pickering_1847/0244": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-v/k",
+    "page": "210"
+  },
+  "pickering_1847/0245": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/definitions",
+    "page": "211"
+  },
+  "pickering_1847/0246": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/01",
+    "page": "212"
+  },
+  "pickering_1847/0247": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/01",
+    "page": "213"
+  },
+  "pickering_1847/0248": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/02",
+    "page": "214"
+  },
+  "pickering_1847/0249": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/02",
+    "page": "215"
+  },
+  "pickering_1847/0250": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/03",
+    "page": "216"
+  },
+  "pickering_1847/0251": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/03",
+    "page": "217"
+  },
+  "pickering_1847/0252": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/04",
+    "page": "218"
+  },
+  "pickering_1847/0253": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/04",
+    "page": "219"
+  },
+  "pickering_1847/0254": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/05",
+    "page": "220"
+  },
+  "pickering_1847/0255": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/05",
+    "page": "221"
+  },
+  "pickering_1847/0256": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/06",
+    "page": "222"
+  },
+  "pickering_1847/0257": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/06",
+    "page": "223"
+  },
+  "pickering_1847/0258": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/07",
+    "page": "224"
+  },
+  "pickering_1847/0259": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/07",
+    "page": "225"
+  },
+  "pickering_1847/0260": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/08",
+    "page": "226"
+  },
+  "pickering_1847/0261": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/09",
+    "page": "227"
+  },
+  "pickering_1847/0262": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/10",
+    "page": "228"
+  },
+  "pickering_1847/0263": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/11",
+    "page": "229"
+  },
+  "pickering_1847/0264": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/12",
+    "page": "230"
+  },
+  "pickering_1847/0265": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/13",
+    "page": "231"
+  },
+  "pickering_1847/0266": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/14",
+    "page": "232"
+  },
+  "pickering_1847/0267": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/14",
+    "page": "233"
+  },
+  "pickering_1847/0268": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/15",
+    "page": "234"
+  },
+  "pickering_1847/0269": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/15",
+    "page": "235"
+  },
+  "pickering_1847/0270": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/16",
+    "page": "236"
+  },
+  "pickering_1847/0271": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/16",
+    "page": "237"
+  },
+  "pickering_1847/0272": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/17",
+    "page": "238"
+  },
+  "pickering_1847/0273": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/18",
+    "page": "239"
+  },
+  "pickering_1847/0274": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/18",
+    "page": "240"
+  },
+  "pickering_1847/0275": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/19",
+    "page": "241"
+  },
+  "pickering_1847/0276": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/19",
+    "page": "242"
+  },
+  "pickering_1847/0277": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/20",
+    "page": "243"
+  },
+  "pickering_1847/0278": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/20",
+    "page": "244"
+  },
+  "pickering_1847/0279": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/20",
+    "page": "245"
+  },
+  "pickering_1847/0280": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/21",
+    "page": "246"
+  },
+  "pickering_1847/0281": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/22",
+    "page": "247"
+  },
+  "pickering_1847/0282": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/22",
+    "page": "248"
+  },
+  "pickering_1847/0283": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/23",
+    "page": "249"
+  },
+  "pickering_1847/0284": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/24",
+    "page": "250"
+  },
+  "pickering_1847/0285": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/25",
+    "page": "251"
+  },
+  "pickering_1847/0286": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/25",
+    "page": "252"
+  },
+  "pickering_1847/0287": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/26",
+    "page": "253"
+  },
+  "pickering_1847/0288": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/27",
+    "page": "254"
+  },
+  "pickering_1847/0289": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/28",
+    "page": "255"
+  },
+  "pickering_1847/0290": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/28",
+    "page": "256"
+  },
+  "pickering_1847/0291": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/29",
+    "page": "257"
+  },
+  "pickering_1847/0292": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/30",
+    "page": "258"
+  },
+  "pickering_1847/0293": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/31",
+    "page": "259"
+  },
+  "pickering_1847/0294": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/32",
+    "page": "260"
+  },
+  "pickering_1847/0295": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/33",
+    "page": "261"
+  },
+  "pickering_1847/0296": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/33",
+    "page": "262"
+  },
+  "pickering_1847/0297": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/a",
+    "page": "263"
+  },
+  "pickering_1847/0298": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/b",
+    "page": "264"
+  },
+  "pickering_1847/0299": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/b",
+    "page": "265"
+  },
+  "pickering_1847/0300": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/c",
+    "page": "266"
+  },
+  "pickering_1847/0301": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/d",
+    "page": "267"
+  },
+  "pickering_1847/0302": {
+    "status": "verified",
+    "folio_status": "content",
+    "unit": "book-vi/d",
+    "page": "268"
+  },
+  "pickering_1847/0303": {
+    "status": "reviewed",
+    "folio_status": "blank",
+    "unit": "",
+    "page": ""
+  },
+  "pickering_1847/0304": {
+    "status": "reviewed",
+    "folio_status": "blank",
+    "unit": "",
+    "page": ""
+  },
+  "pickering_1847/0305": {
+    "status": "reviewed",
+    "folio_status": "blank",
+    "unit": "",
+    "page": ""
+  },
+  "pickering_1847/0306": {
+    "status": "reviewed",
+    "folio_status": "cover",
+    "unit": "",
+    "page": ""
+  }
+}

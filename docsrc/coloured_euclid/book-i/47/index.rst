@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition I.47 — The Pythagorean Theorem
 :folio: 0082
+:folios: 0082, 0083
 :page: 48
 :featured_image: /_static/figures/i47.svg
 
 .. _byrne-i-47:
-
-.. folio:: 0082
-   :page: 48
 
 Proposition I.47 — The Pythagorean Theorem
 ==========================================
@@ -34,9 +32,6 @@ Proposition I.47 — The Pythagorean Theorem
 
    **Construction.** Describe :byrne-sq:`black filled <i47:< A B F G >>` and :byrne-sq:`red filled <i47:< A C K H >>` on the legs and the hypotenuse square divided by altitude parallel :byrne-line:`black dotted <i47:/ A M />` (:just:`I.46`, :just:`I.31`) into :byrne-rect:`yellow filled <i47:< B L M D >>` and :byrne-rect:`blue filled <i47:< C L M E >>`; draw windmill chords :byrne-line:`black solid <i47:/ A D />` and :byrne-line:`black solid <i47:/ F C />` (:just:`I.post.1`).
 
-.. folio:: 0083
-   :page: 49
-
 .. container:: byrne-eq-block
 
    **Demonstration.**
@@ -58,4 +53,5 @@ See :ref:`Commentary on Proposition I.47 <byrne-i-47-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition III.29 — Equal Arcs Are Subtended by Equal Chords
 :folio: 0147
+:folios: 0147
 :page: 113
 
 .. _byrne-iii-29:
-
-.. folio:: 0147
-   :page: 113
 
 Proposition III.29 — Equal Arcs Are Subtended by Equal Chords
 =============================================================
@@ -18,6 +16,29 @@ Proposition III.29 — Equal Arcs Are Subtended by Equal Chords
 .. rubric:: Book III, Proposition XXIX. Theorem (*Pickering p. 113*)
 
 In equal circles :byrne-circle:`yellow` and :byrne-circle:`black` the chords :byrne-line:`red solid` and :byrne-line:`red dotted` which subtend equal arcs are equal.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *In equal circles* :byrne-circle:`yellow solid` *and* :byrne-circle:`black solid` *the chords* :byrne-line:`red solid` *and* :byrne-line:`red dotted` *which subtend equal arcs are equal.*
+
+   If the equal arcs be semicircles the proposition is evident. But if not,
+
+   let :byrne-line:`black solid` , :byrne-line:`blue solid` , and :byrne-line:`black dotted` , :byrne-line:`blue dotted` be drawn to the centres;
+
+   because :byrne-arc:`blue solid` = :byrne-arc:`red solid` (hyp.)
+
+   and :byrne-angle:`red` = :byrne-angle:`yellow` (B. 3. pr. 27.);
+
+   but :byrne-line:`black solid` and :byrne-line:`blue solid` = :byrne-line:`black dotted` and :byrne-line:`blue dotted`
+
+   :byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`red dotted` (B. 1. pr. 4.);
+
+   but these are the chords subtending the equal arcs.
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +54,5 @@ See :ref:`Commentary on Proposition III.29 <byrne-iii-29-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

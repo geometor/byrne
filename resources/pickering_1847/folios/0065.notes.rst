@@ -1,0 +1,14 @@
+Folio 0065 Notes (p. 31)
+========================
+
+- **Printed Page & Header**: Page ``31`` (recto); running header ``BOOK I. PROP. XXX. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **S** (``STRAIGHT``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-right modernist composition of three parallel horizontal lines—**red** (top), **yellow** (middle), and **blue** (bottom)—cut by a single steeply ascending **black** transversal. Three corresponding filled acute angle sectors sit in the upper-right quadrants of the three intersections: **yellow** (on the red line), **blue** (on the yellow line), and **red** (on the blue line).
+- **Inline Symbol Conventions**:
+  - In the enunciation, ``Straight lines`` is followed by two stacked parallel bars (**red** above **blue**) inside parentheses.
+  - On line 1 of the proof, paired vertical curly braces ``{ ... };`` enclose all three stacked horizontal lines (**red**, **yellow**, **blue**).
+  - Uses ``∥`` (``:byrne-op:`parallel```) for parallelism on the final line.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſame``, ``ſtraight``, and ``interſect`` (with ``ct`` ligature) (modernized to ``s``).
+  - **Citation quirk**: The closing deduction cites ``(pr. 27.)`` (alternate interior angles), even though the diagram and proof equate the *corresponding* (external and internal-opposite) **yellow** and **red** angles, which strictly invoke ``pr. 28.`` Transcribed verbatim as ``(pr. 27.)``.
+  - Crisp registration across all four passes, with clean acute angle junctions along the black transversal.

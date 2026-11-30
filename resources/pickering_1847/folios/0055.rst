@@ -1,0 +1,21 @@
+Folio 0055 (p. 21)
+==================
+
+.. rubric:: BOOK I. PROP. XXI. THEOR.
+
+If from any point ( :byrne-line:`black solid` :byrne-line:`yellow solid` ) within a triangle :byrne-tri:`blue/red/black` straight lines be drawn to the extremities of one side ( :byrne-line:`black dotted` ), these lines must be together less than the other two sides, but must contain a greater angle.
+
+| Produce :byrne-line:`black solid` ,
+| :byrne-line:`blue solid` + :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`black solid-dotted` (pr. 20.),
+| add :byrne-line:`red dotted` to each,
+| :byrne-line:`blue solid` + :byrne-line:`red solid-dotted` :byrne-op:`gt` :byrne-line:`black solid-dotted` + :byrne-line:`red dotted` (ax. 4.)
+| In the same manner it may be shown that
+| :byrne-line:`black solid-dotted` + :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`black solid` + :byrne-line:`yellow solid` , :byrne-op:`therefore`
+| :byrne-line:`blue solid` + :byrne-line:`red solid-dotted` :byrne-op:`gt` :byrne-line:`black solid` + :byrne-line:`yellow solid` ,
+| which was to be proved.
+
+| Again :byrne-angle:`blue` :byrne-op:`gt` :byrne-angle:`yellow` (pr. 16.),
+| and also :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`blue` (pr. 16.),
+| :byrne-op:`therefore` :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`yellow` .
+
+Q. E. D.

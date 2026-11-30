@@ -1,0 +1,38 @@
+Folio 0087 Notes (p. 53)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``53`` (top right, recto).
+- **Running Header**: ``BOOK II.   PROP. I.   PROB.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``ſum``, ``ſeveral``, ``ſay``; ``ct`` ligature in ``rectangle``, ``rectangles`` (modernized to ``s`` in ``0087.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``T``, opening the italic enunciation ``THE rectangle...``.
+- **Main Diagram** (upper right): Large rectangle composed of three side-by-side vertical colored rectangles:
+  - Left: solid yellow filled rectangle on a solid blue bottom segment.
+  - Middle: solid blue filled rectangle on a solid red bottom segment.
+  - Right: solid red filled rectangle on a solid yellow bottom segment.
+  - Left outer vertical edge: solid black line (representing the undivided line).
+  - Top horizontal edge, right outer vertical edge, and the two interior vertical dividers: dotted black lines.
+- **Inline Glyphs**:
+  - Tricolor segmented solid line (blue-red-yellow) and tricolor segmented dotted line (blue-red-yellow) in the ``Draw`` brace.
+  - Three stacked black dotted lines grouped before a tall parallel operator (``∥``) beside a solid black line.
+  - Composite yellow-blue-red three-band rectangle and individual vertical yellow, blue, and red filled rectangles.
+  - Operators: perpendicular (``⊥``), parallel (``∥``), therefore (``∴``), and centered dot (``·``) for rectangle contained by two sides.
+
+Registration & Print Notes
+--------------------------
+
+- Very slight vertical offset along the lower colored base segments under the yellow, blue, and red blocks; the black dotted dividers align closely along the boundaries between strips.
+- Faint show-through of the diagram from verso p. 54 is visible beneath the main diagram.
+
+Pickering 1847 Errata
+---------------------
+
+- **Running header misprint (``PROB.`` instead of ``THEOR.``)**: The running head prints ``BOOK II. PROP. I. PROB.``, whereas Proposition I of Book II is a theorem and properly concludes with ``Q. E. D.``.
+- **Color discrepancy in ``Draw`` brace**: The parallel construction brace prints a tricolor dotted line (blue-red-yellow dotted) parallel to the tricolor base, whereas the top edge of the main diagram is printed as a uniform black dotted line.
+- **Omitted perpendicular citation**: The first ``Draw`` step cites ``(prs. 2. 3. B. I.)`` for transferring the length of the undivided line, omitting ``pr. 11. B. I.`` for erecting the perpendicular.

@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition III.34 — Cutting Off a Segment Containing a Given Angle
 :folio: 0153
+:folios: 0153
 :page: 119
 
 .. _byrne-iii-34:
-
-.. folio:: 0153
-   :page: 119
 
 Proposition III.34 — Cutting Off a Segment Containing a Given Angle
 ===================================================================
@@ -18,6 +16,29 @@ Proposition III.34 — Cutting Off a Segment Containing a Given Angle
 .. rubric:: Book III, Proposition XXXIV. Problem (*Pickering p. 119*)
 
 To cut off from a given circle :byrne-circle:`blue` a segment which shall contain an angle equal to a given angle :byrne-angle:`red`.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *To cut off from a given circle* :byrne-circle:`blue solid` *a segment which shall contain an angle equal to a given angle* :byrne-angle:`red` .
+
+   Draw :byrne-line:`red solid` (B. 3. pr. 17.), a tangent to the circle at any point; at the point of contact make
+
+   :byrne-angle:`blue` = :byrne-angle:`red` the given angle;
+
+   and :byrne-arc:`yellow solid` contains an angle = the given angle.
+
+   Because :byrne-line:`red solid` is a tangent,
+
+   and :byrne-line:`black solid` cuts it, the
+
+   angle in :byrne-arc:`yellow solid` = :byrne-angle:`blue` (B. 3. pr. 32.),
+
+   but :byrne-angle:`blue` = :byrne-angle:`red` (const.)
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +54,5 @@ See :ref:`Commentary on Proposition III.34 <byrne-iii-34-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

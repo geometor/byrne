@@ -1,0 +1,35 @@
+Folio 0109 Notes (p. 75)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``75`` (top right, recto; italic numerals).
+- **Running Header**: ``BOOK III.   PROP. II.   THEOR.`` (italic capitals).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``A`` (same block as Book II p. 51) on the left, followed by small capitals ``STRAIGHT`` and italic enunciation text.
+- **Main Diagram** (upper right): Large solid red outlined circle containing:
+  - Solid red chord joining two lower points on the circumference.
+  - Solid yellow radius (left) and solid blue radius (right) drawn from the centre to the chord's endpoints.
+  - Line from the centre through an arbitrary point on the chord to the circumference: solid black inside the triangle + dotted black from the chord to the circumference.
+  - Three angle wedges: blue (left base angle), black (right base angle), and yellow (obtuse angle at the chord point between the left red segment and the solid black line).
+- **Inline Glyphs**:
+  - Red outlined circles, red/yellow/blue/black solid lines, and black solid-dotted radius.
+  - Oriented blue, black, and yellow angle wedges.
+  - Operators: greater than (``⊏``), less than (``⊐``), therefore (``∴``).
+
+Registration & Print Notes
+--------------------------
+
+- Clean four-color registration across the circle, radii, chord, and angle wedges.
+- Slight faint amber foxing at the lower-left edge and right edge of the red circle.
+
+Pickering 1847 Errata
+---------------------
+
+- **Garbled construction clause & misplaced semicolon**: Lines 2–4 of the construction read *"from the centre draw [black] to any point in [red], meeting the circumference from the centre ; draw [yellow] and [blue]."* The clause omits "and produce it (`[black dotted]`) to" before *"meeting the circumference"*, and places the semicolon after *"from the centre"* rather than before it (intended: *"...produce it to meet the circumference; from the centre draw [yellow] and [blue]."*).
+- **Tightly set citation**: ``(B.3.pr.1.);`` lacks spaces after the periods, unlike ``(B. 1. pr. 5.)`` below.
+- **Direct proof substitution**: Byrne replaces Euclid's classical *reductio ad absurdum* proof of III.2 with a direct distance proof (showing every interior point of the chord lies closer to the centre than the radius).

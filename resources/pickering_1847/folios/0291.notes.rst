@@ -1,0 +1,25 @@
+Folio 0291 Notes (p. 257)
+=========================
+
+- **Printed Page & Header**: ``257`` (Leaf 291, offset ``-34``); running header ``BOOK VI. PROP. XXIX. PROB.``; gathering signature ``L L`` at bottom center.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``T`` (followed by ``O``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-right semicircle-and-right-triangle diagram:
+
+    - ``red solid`` semicircular arc resting on a four-part horizontal diameter (left to right): ``yellow dotted`` (left symmetric extension), ``blue solid`` (left half of given line), ``blue dotted`` (right half of given line), and ``yellow solid`` (right produced segment).
+    - Below the given line (``blue solid`` + ``blue dotted``), a horizontal ``black solid`` reference line (side of the given square).
+    - Vertical ``red dotted`` perpendicular rises from the right end of ``blue dotted`` to the arc; slanted ``red solid`` radius joins the midpoint of the given line to the top of ``red dotted``.
+
+  - Inline glyphs: ``blue solid-dotted``, composite ``blue solid-dotted`` + ``yellow solid``, composite ``blue dotted`` + ``yellow solid``, ``blue solid``, ``blue dotted``, ``red solid``, ``red dotted``, ``yellow solid``, and ``black solid`` lines, with superscript ``2`` (``squared``) on several single and composite lines; operators ``⊥``, ``×``, ``∴``.
+
+- **Registration & Print Notes**:
+
+  - Self-contained single-page proposition with clean four-color registration.
+  - Long ``ſ`` appears in ``ſtraight``, ``ſo``, ``ſegments``, ``ſquare``, ``deſcribe``; ``ct`` ligature in ``rectangle`` (modernized in transcription).
+
+- **Pickering 1847 Errata**:
+
+  - Editorial simplification (parallel to Props. XXVII–XXVIII): presents Book VI Proposition XXIX in the simplified rectangular/external-section form via ``(B. 2. pr. 6.)`` and ``(B. 1. pr. 47.)`` rather than Euclid's general exceeding-parallelogram application problem.
+  - Closes a problem (``PROB.``) with ``Q. E. D.`` rather than ``Q. E. F.``.
+  - The final line concludes ``∴ [red dotted]^2 = the given area.`` (leaving the substitution into ``[blue solid-dotted][yellow solid] × [yellow solid] = [red dotted]^2`` from two lines above implicit).

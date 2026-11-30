@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition V.18 — Componendo (Joint Proportion)
 :folio: 0219
+:folios: 0219
 :page: 185
 
 .. _byrne-v-18:
-
-.. folio:: 0219
-   :page: 185
 
 Proposition V.18 — Componendo (Joint Proportion)
 ================================================
@@ -18,7 +16,6 @@ Proposition V.18 — Componendo (Joint Proportion)
 .. rubric:: Book V, Proposition XVIII. Theorem (*Pickering p. 185* · ``G.278``)
 
 *If magnitudes, taken separately, be proportionals, they shall also be proportionals when taken jointly: that is, if the first be to the second as the third is to the fourth, the first and second together shall be to the second as the third and fourth together is to the fourth.*
-
 
 .. picture:: /_static/figures/v18.svg
    :alt: Book V Proposition 18 — Chiswick Press colored magnitude tableau for Componendo.
@@ -55,4 +52,5 @@ See :ref:`Commentary on Proposition V.18 <byrne-v-18-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

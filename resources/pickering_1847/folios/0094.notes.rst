@@ -1,0 +1,34 @@
+Folio 0094 Notes (p. 60)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``60`` (top left, verso).
+- **Running Header**: ``BOOK II.   PROP. VI.   THEOR.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``biſected``, ``ſo``, ``increaſed``, ``ſquare``, ``Deſcribe``, ``conſt.``; ``ct`` ligature in ``biſected``, ``rectangle`` (modernized to ``s`` in ``0094.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` set to the right of the diagram, opening ``IF a straight line...``.
+- **Main Diagram** (upper left): L-shaped color-block figure on a three-part base (left red solid = produced part, middle blue solid = first half, right yellow solid = second half):
+  - Left 2×2 square (on ``red + blue``): upper-left vertical yellow complement, upper-right solid red square (on the blue half), lower-left solid blue square (on the red produced part), lower-right horizontal yellow complement; crossed by a solid black diagonal from bottom-left to top-right, with black dotted midline and vertical dividers.
+  - Right attached block (on ``yellow``): solid black filled horizontal rectangle bordered top and bottom in yellow, left in solid red, and right in dotted red.
+- **Inline Glyphs**:
+  - Bicolor (blue + yellow) and tricolor (red + blue + yellow) solid lines and squared forms (``²``).
+  - Three-row parallel brace: ``red solid + blue dotted ∥ red solid + black dotted``, ``black dotted + yellow solid ∥ red solid + blue solid + yellow solid``, ``red dotted ∥ red solid + black dotted``.
+  - Miniature 2×2 square, L-shaped gnomon (yellow + blue + yellow), horizontal three-block strip (blue + yellow + black), and inverted-T four-block figure in line 4 (bottom row blue + yellow + black, with the red square perched on top of the middle yellow block).
+
+Registration & Print Notes
+--------------------------
+
+- Slight upward vertical misregistration of the yellow ink form is visible on the yellow segment of the final conclusion line (``∴ [red][blue][yellow] ...``) and slightly along the top edge of the black rectangle in the main diagram.
+- Slight ink bridging on the blue dotted segment in row 1 of the ``and`` brace.
+
+Pickering 1847 Errata
+---------------------
+
+- **Omitted blue segment in demonstration line 2**: On the right side of ``∴ [gnomon] = [blue+yellow+black] = [red] · [red][yellow] ;``, the blue middle segment of the increased line (``red + blue + yellow``) is omitted, printing only ``red + yellow`` after the dot.
+- **Missing period in citation**: Line 1 prints ``(prs. 36, 43, B. I )`` without a period after ``I``.
+- **Abbreviated citation forms**: Line 3 prints ``(cor. 4, B. 2.)`` omitting ``pr.`` and using Arabic ``2.``; line 4 prints ``(const. ax. 2.)`` without a comma between ``const.`` and ``ax. 2.``.

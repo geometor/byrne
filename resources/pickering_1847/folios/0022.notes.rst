@@ -1,0 +1,9 @@
+Folio 0022 Notes (p. xviii)
+===========================
+
+- **Printed page / header**: Verso page numbered ``xviii`` (top left); no running header, headed instead by the centered three-line section title ``THE ELEMENTS OF EUCLID.`` / ``BOOK I.`` / ``DEFINITIONS.``.
+- **Layout & colour register**: Centered Roman numerals ``I.`` through ``IX.`` above each definition; Definitions I–VIII are monochrome black letterpress, while Definition IX introduces the first coloured definition diagram on the left beside its four-line text block.
+- **Diagram (Definition IX — plane rectilinear angle)**:
+  - Three-colour woodblock showing an acute angle opening rightward: upper sloped ray in solid **blue**, lower horizontal ray in solid **red**, and a filled **yellow** circular-sector angle wedge between them at the vertex.
+  - Registration: Clean overall with minor overlap at the vertex where blue and red meet and slight yellow touching the inner edge of the red base.
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``direction``, ``rectilinear``). Only ``point`` (Def. I) and ``line`` (Def. II) are italicized; subsequent defined terms on this page are set in roman type.

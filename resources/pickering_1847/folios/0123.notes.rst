@@ -1,0 +1,12 @@
+Folio 0123 Notes (p. 89)
+========================
+
+- **Printed Page & Running Header**: Page `89` (Leaf 123; `123 - 34 = 89`, recto). Running header: `BOOK III. PROP. XII. THEOR.` Gathering signature `N` centered at foot of page. Complete single-page proposition.
+- **Woodblock Initial**: Floriated black-on-white square woodcut initial **I** (same block as p. 87) opening *IF two circles...*.
+- **Diagram & Color Register**:
+  - Upper-right primary diagram: smaller **blue solid** circle on the left and larger **red solid** circle on the right, touching externally.
+  - Triangle formed by the point of external contact (apex) and the two centres: left radius in **yellow dotted** (centre of blue circle to contact point), right radius in **yellow solid** (contact point to centre of red circle), and horizontal line joining the centres partitioned into three contiguous segments: **red solid** (inside blue circle), **black solid** (inter-circle gap), and **blue solid** (inside red circle).
+  - Note color-role inversion: the radius of the **blue** circle along the line of centres is colored **red**, and the radius of the **red** circle along the line of centres is colored **blue**, preventing color collisions at the circumference intersections.
+  - Inline text encodes the dotted yellow radius using short **yellow dashed** rules; the compound centre-to-centre line is set as three contiguous colored segments (red + black + blue without intervening plus signs).
+- **Typography & Citations**: Long `ſ` modernized to `s` (*ſtraight*, *paſſes*, *poſſible*, *paſs*, *Becauſe*, *abſurd*, *ſo*). Citations: `(B. 1. pr. 20.),` and `(B. 1. def. 15.),` (twice).
+- **Registration & Print Quality**: Clean four-color registration; the yellow dotted/solid rays meet cleanly near the external tangency point, with minor ink wear on the final `t` of `that` in the concluding paragraph. No mathematical errata.

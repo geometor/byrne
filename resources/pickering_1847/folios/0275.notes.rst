@@ -1,0 +1,24 @@
+Folio 0275 Notes (p. 241)
+=========================
+
+- **Printed Page & Header**: ``241`` (Leaf 275, offset ``-34``); running header ``BOOK VI. PROP. XIX. THEOR.``; gathering signature ``I I`` at bottom center.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``S`` (followed by small-caps ``IMILAR``) opening the italic enunciation.
+- **Diagram & Color Register**:
+
+  - Two similar filled triangles across the upper half:
+
+    - Left-center smaller ``yellow`` filled triangle with a filled ``black`` apex angle wedge, ``blue solid`` left side, and ``red solid`` right side.
+    - Right larger composite triangle split by an internal ``yellow dotted`` cevian into an upper-right ``blue`` filled triangle and a lower-left ``red`` filled triangle, with a filled ``red`` apex angle wedge, ``yellow solid`` right side, and left side divided into upper ``black dotted`` and lower ``black solid`` segments (inline composite token ``black solid-dotted``, printed dotted on the left half and solid on the right half).
+
+  - Inline glyphs: ``yellow`` filled triangle; composite two-part ``red`` + ``blue`` filled triangle woodblock (encoded as ``:byrne-tri:`red filled` :byrne-tri:`blue filled```); ``black`` and ``red`` filled angle wedges; ``black solid-dotted``, ``black dotted``, ``blue solid``, ``yellow solid``, ``red solid``, and ``yellow dotted`` lines.
+
+- **Registration & Print Notes**:
+
+  - Faint show-through from verso (p. 242) visible around the upper diagrams.
+  - Very tight four-color registration across the diagonal ``yellow dotted`` seam between the ``blue`` and ``red`` sub-triangles.
+  - Long ``ſ`` appears in ``ſides``, ``ſimilar``, ``theſe``, ``ſo``, ``conſt.``, ``conſe-`` (modernized to ``s`` in transcription).
+  - Proposition XIX breaks mid-word (``conse-``) at the bottom of p. 241 and continues onto Folio 0276 (p. 242).
+
+- **Pickering 1847 Errata**:
+
+  - Minor punctuation omission: no comma before ``and on [black solid-dotted]`` after the second composite triangle glyph.

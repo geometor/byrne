@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition II.11 — The Golden Section by Colored Areas
 :folio: 0100
+:folios: 0100
 :page: 66
 :featured_image: /_static/figures/ii11.svg
 
 .. _byrne-ii-11:
-
-.. folio:: 0100
-   :page: 66
 
 Proposition II.11 — The Golden Section by Colored Areas
 =======================================================
@@ -49,4 +47,5 @@ See :ref:`Commentary on Proposition II.11 <byrne-ii-11-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

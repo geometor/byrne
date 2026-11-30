@@ -1,0 +1,9 @@
+Folio 0026 Notes (p. xxii)
+==========================
+
+- **Printed page / header**: Verso page numbered ``xxii`` (top left), centered italic running header ``BOOK I. POSTULATES.`` (covering the final three Definitions ``XXXIII.``–``XXXV.``, all three ``POSTULATES.``, and the first two ``AXIOMS.``).
+- **Layout & colour register**: Two left-aligned colour woodblock diagrams accompany Definitions ``XXXIII.`` and ``XXXV.``; the remainder of the page is monochrome black letterpress with centered Roman numerals and small-cap/capital section headings ``POSTULATES.`` and ``AXIOMS.``.
+- **Diagrams**:
+  - **Def. XXXIII (rhomboid)**: Two-colour outline parallelogram slanting rightward — opposite horizontal top and bottom sides in solid **blue**, opposite slanted left and right sides in solid **red**.
+  - **Def. XXXV (parallel straight lines)**: Two parallel horizontal bars — upper line in solid **yellow**, lower line in solid **red**.
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligature in ``directions``. Notice that Byrne prints ``trapeziums`` (Def. XXXIV) and omits the comma in Axiom II (``If equals be added to equals the sums will be equal.``).

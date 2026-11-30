@@ -1,0 +1,21 @@
+Folio 0102 (p. 68)
+==================
+
+.. rubric:: 68 — BOOK II. PROP. XIII. THEOR.
+
+*IN any triangle, the square of the side subtending an acute angle, is less than the sum of the squares of the sides containing that angle, by twice the rectangle contained by either of these sides, and the part of it intercepted between the foot of the perpendicular let fall on it from the opposite angle, and the angular point of the acute angle.*
+
+| FIRST.
+| :byrne-line:`blue solid squared` :byrne-op:`lt` :byrne-line:`black solid-dotted squared` + :byrne-line:`red solid squared` by 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid` .
+
+| SECOND.
+| :byrne-line:`blue solid squared` :byrne-op:`lt` :byrne-line:`red solid squared` + :byrne-line:`black solid squared` by 2 · :byrne-line:`black solid` · :byrne-line:`black solid-dotted` .
+
+| First, suppose the perpendicular to fall within the
+| triangle, then (pr. 7, B. 2.)
+| :byrne-line:`black solid-dotted squared` + :byrne-line:`black solid squared` = 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid` + :byrne-line:`black dotted squared` ,
+| add to each :byrne-line:`yellow solid squared` then,
+| :byrne-line:`black solid-dotted squared` + :byrne-line:`black solid squared` + :byrne-line:`yellow solid squared` = 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid`
+| + :byrne-line:`black dotted squared` + :byrne-line:`yellow solid squared`
+| :byrne-op:`therefore` (pr. 47, B. I.)
+| :byrne-line:`black solid-dotted squared` + :byrne-line:`red solid squared` = 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid` + :byrne-line:`blue solid squared` ,

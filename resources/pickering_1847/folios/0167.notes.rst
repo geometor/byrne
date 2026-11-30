@@ -1,0 +1,13 @@
+Folio 0167 Notes (p. 133)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK IV. PROP. VIII. PROB.* centered in italic capitals; page ``133`` at top right.
+- **Content**: Book IV, Proposition VIII (Problem) — inscribing a circle in a given square.
+- **Woodblock Initial**: Square black floral woodcut initial ``T`` spanning three lines at top left.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top right): Large square divided into four equal quadrant squares — white (top left), solid black (top right), solid red (bottom left), and solid blue (bottom right) — enclosing a yellow-outlined inscribed circle tangent to all four sides at their midpoints. Outer top edge is blue dotted (left) + blue solid (right); outer right edge is red dotted (top) + red solid (bottom); outer left edge is black solid. Interior dividing lines consist of a vertical black dotted (top) + black solid (bottom) midline and a horizontal yellow dotted (left) + yellow solid (right) midline.
+  - **Inline symbols**: Solid and dotted blue, red, black, and yellow line segments; composite solid-dotted whole sides/midlines (``yellow solid-dotted``, ``blue solid-dotted``, ``black solid-dotted``, ``red solid-dotted``); solid filled squares in black, blue, and red; and ``∥``, ``∴`` operators.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``inſcribe``, ``ſquare``, ``ſince``, ``ſhown``, ``deſcribed``, ``concourſe``, ``theſe``, ``inſcribed``). Bold, vivid woodblock fills in black, red, and blue; noticeable small vertical overprint/registration offset on the right red dotted edge and along the vertical black dotted seam between the white and black quadrants. Small stray ink spot in the white top-left quadrant and darker smudge inside the solid blue quadrant.
+- **Errata / Editorial Notes**:
+  1. Line 11 reads ``[blue filled square] = [red filled square] are equilateral parallelograms;`` — an elliptical phrasing (printing ``=`` rather than ``and``, simultaneously asserting equality and that both are equilateral parallelograms).
+  2. Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

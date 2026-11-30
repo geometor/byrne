@@ -1,0 +1,11 @@
+Folio 0042 Notes (p. 8)
+=======================
+
+- **Printed page / header**: Verso page numbered ``8`` (top left), centered italic running header ``BOOK I. PROP. VIII. THEOR.``.
+- **Drop-cap & enunciation**: Three-line square black-ground floral woodcut drop-cap ``I`` followed by roman ``F`` and italic enunciation to the right of the main diagram, embedding solid **blue**, **red**, and **black** line tokens and two filled **black** angle wedges.
+- **Main diagram (upper left — Book I, Prop. 8, SSS congruence)**:
+  - Three-colour woodblock (red, blue, black; no yellow ink on this page) showing two tall congruent triangles side by side in identical orientation: left leg solid **red**, right leg solid **blue**, sloped base solid **black**, and a filled **black** apex angle wedge between the red and blue sides.
+- **Inline coloured symbols**:
+  - Solid **blue**, **red**, and **black** horizontal line segments; filled **black** angle wedges.
+  - **Compositor orientation note**: In the enunciation, the two inline **black** angle wedges are set sideways (pointing left) to fit neatly between the lines of italic text, whereas in the closing equation ``∴ [black] = [black] .`` they are set upright matching the apex orientation of the two main triangles.
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``respectively``, ``contradict``). Note slight red/black ink overlap along the left apex edge of both triangles.

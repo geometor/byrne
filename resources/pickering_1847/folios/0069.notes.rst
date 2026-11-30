@@ -1,0 +1,15 @@
+Folio 0069 Notes (p. 35)
+========================
+
+- **Printed Page & Header**: Page ``35`` (recto); running header ``BOOK I. PROP. XXXIV. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **T** (``THE``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-right parallelogram divided by a **black solid** diagonal from top-left to bottom-right. Opposite sides are **red solid** (top) / **red dotted** (bottom) and **yellow solid** (left) / **blue solid** (right). All four corners carry filled angle sectors: composite **red+blue** (top-left), solid **black** (top-right and bottom-left), and composite **yellow+red** (bottom-right).
+- **Inline Symbol Conventions**:
+  - Uses paired multi-line curly braces ``{ ... }`` for both the 2-line Prop. 29 angle equalities and the 3-line Prop. 26 side/angle equalities.
+  - Uses composite **red+blue** and **yellow+red** angle wedges for the two split opposite corners of the parallelogram.
+  - The closing paragraph renders the two congruent half-triangles in their exact diagram orientations: upright **yellow / black / red dotted** triangle and inverted **red solid / black / blue** triangle (transcribed as ``:byrne-tri:`yellow/black/red``` and ``:byrne-tri:`black/blue/red```).
+- **Typography & Pickering 1847 Quirks**:
+  - **Missing axiom numeral**: Prints ``(ax.):`` after ``and [red+blue] = [yellow+red]``, omitting the axiom number ``2.`` (transcribed verbatim).
+  - **Punctuation misprint**: Prints ``(pr. 4,),`` with a comma instead of a period after ``4`` inside the parentheses (transcribed verbatim).
+  - Long ``ſ`` appears in ``oppoſite`` (twice), ``ſides`` (twice), and ``reſpect`` (with ``ct`` ligature) (modernized to ``s``); ``parallelogram`` is hyphenated ``parallelo- / gram``.
+  - Clean registration across all four inks, with tiny stray ink flecks near the bottom of the diagram and above ``(pr. 4,)``.

@@ -1,0 +1,22 @@
+Folio 0278 Notes (p. 244)
+=========================
+
+- **Printed Page & Header**: ``244`` (Leaf 278, offset ``-34``); running header ``BOOK VI. PROP. XX. THEOR.``.
+- **Layout & Color Register**:
+
+  - Middle page of Book VI Proposition XX (no main diagram on this page—refers back to the paired pentagons on Folio 0277 / p. 243).
+  - Inline glyphs pair larger/thick tokens (upper polygon) with smaller/thin tokens (lower polygon):
+
+    - ``blue dotted``, ``red dashed``, thick vs. thin ``yellow solid``, thick ``black dotted`` vs. thin ``black dashed``, and thick vs. thin ``black solid`` lines.
+    - Paired large/small ``red``, ``blue``, and ``yellow`` filled triangles.
+
+- **Registration & Print Notes**:
+
+  - Clear show-through of the two pentagons from Folio 0277 (p. 243) along the left margin.
+  - Clean four-color ink impression; note ``ex æquali`` printed with the ``æ`` ligature and here citing ``(B. 5. pr. 22)`` accurately (contrast with the ``B. 6. pr. 22`` misprint on p. 240).
+  - Long ``ſ`` appears in ``ſimilar``, ``theſe``, ``ſides``, ``ſhown`` (modernized to ``s`` in transcription).
+  - Proposition XX continues mid-sentence onto Folio 0279 (p. 245).
+
+- **Pickering 1847 Errata**:
+
+  - Minor block-order swap on the ``In like manner`` line: the smaller ``blue`` filled triangle is set before the larger ``blue`` filled triangle, reversing the large-before-small ordering used in every other pair on pp. 243–244 (mathematically symmetric for similarity, so harmless).

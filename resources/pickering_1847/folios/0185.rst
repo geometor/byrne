@@ -1,0 +1,56 @@
+Folio 0185 (p. 151)
+===================
+
+.. rubric:: BOOK V. DEFINITION V. — 151
+
+DEFINITION V.
+
+FOUR magnitudes, :byrne-mag:`red circle`, :byrne-mag:`yellow square`, :byrne-mag:`blue diamond`, :byrne-mag:`black shield`, are said to be proportionals when every equimultiple of the first and third be taken, and every equimultiple of the second and fourth, as,
+
+| of the first
+| :byrne-mag:`red circle` :byrne-mag:`red circle`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle`
+| &c.
+
+| of the third
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond`
+| &c.
+
+| of the second
+| :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| &c.
+
+| of the fourth
+| :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| &c.
+
+Then taking every pair of equimultiples of the first and third, and every pair of equimultiples of the second and fourth,
+
+| If {
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`
+
+| then will {
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`

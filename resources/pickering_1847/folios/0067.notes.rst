@@ -1,0 +1,15 @@
+Folio 0067 Notes (p. 33)
+========================
+
+- **Printed Page & Header**: Page ``33`` (recto); running header ``BOOK I. PROP. XXXII. THEOR.`` in italic capitals. Signature mark ``F`` appears centered in the bottom margin.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-right triangle with **black solid** left side (produced upward-right past the apex as **black dotted**), **yellow solid** right side, and **red solid** horizontal base, plus a horizontal **blue solid** ray drawn rightward from the apex parallel to the base. Five filled angle sectors mark the interior and exterior angles: **yellow** (bottom-left), **black** (bottom-right), **blue** (interior apex), and the split exterior angle (**red** above the blue parallel ray, **black** below it) combining with the interior **blue** sector into a complete three-color straight-angle semicircle along the produced black side.
+- **Inline Symbol Conventions**:
+  - The apex vertex in ``Through the point`` is printed as an upward chevron of **black** (left) meeting **yellow** (right), transcribed as ``:byrne-line:`black solid` :byrne-line:`yellow solid```.
+  - Paired two-line curly braces ``{ ... }`` group the two Prop. 29 equalities (corresponding ``red = yellow`` and alternate ``black = black``).
+  - The final line features Byrne's iconic **three-color composite semicircle** (**red** + **black** + **blue** along the straight oblique edge) equated to ``:byrne-op:`two-right-angles``` (encoded in RST as ``:byrne-angle:`red+black` :byrne-angle:`blue``` since ``:byrne-angle:`` renders up to two split colors).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſide``, ``ſum``, and ``oppoſite`` (modernized to ``s``); ``produced`` is hyphenated ``pro- / duced``.
+  - ``(pr. 13.).`` is printed centered on its own line below the final equation rather than inline at the right margin.
+  - Does not include the two Simson corollaries on exterior/interior angle sums of polygons.
+  - Registration is superlative, with crisp alignment of the three-color inline semicircle and slight ink void inside the lower black wedge of ``red+black`` on the ``ax. 2.`` line.

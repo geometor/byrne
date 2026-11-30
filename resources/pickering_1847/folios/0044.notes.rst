@@ -1,0 +1,15 @@
+Folio 0044 Notes (p. 10)
+========================
+
+- **Printed page / header**: Verso page numbered ``10`` (top left), centered italic running header ``BOOK I. PROP. X. PROB.``.
+- **Drop-cap & enunciation**: Three-line square black-ground floral woodcut drop-cap ``T`` (same block as pp. vii and 9) followed by roman ``O`` and italic enunciation to the right of the main diagram, representing the given finite straight line with a parenthetical **black solid-dotted** horizontal bar.
+- **Main diagram (upper left — Book I, Prop. 10, segment bisection)**:
+  - Four-colour equilateral triangle woodblock: horizontal base rendered as **black solid-dotted** (left half solid **black**, right half **black dotted**), left side solid **yellow**, right side solid **blue**, vertical angle-bisector from apex to midpoint in solid **red**, and apex angle bisected into a filled **blue** left wedge and a filled **yellow** right wedge.
+- **Inline coloured symbols**:
+  - **Black solid-dotted**, solid **black**, **black dotted**, solid **red**, solid **yellow**, and solid **blue** horizontal line segments.
+  - Miniature equilateral triangle with **yellow** left side, **blue** right side, and **black solid-dotted** base (encoded as ``:byrne-tri:`yellow/blue/black```).
+  - Filled **blue** (left-facing) and **yellow** (right-facing) half-angle wedges.
+- **Pickering 1847 quirks**:
+  - Prints ``Q. E. D.`` at the close of a Problem (``PROP. X. PROB.``).
+  - Places ``(const.)`` without trailing punctuation directly between ``yellow = blue`` and ``blue angle = yellow angle`` (justifying both equalities by construction).
+  - Archival long ``ſ`` in ``biſect``, ``ſtraight``, ``Conſtruct``, ``conſt.``, ``biſected`` (modernized to ``s``) and ``ct`` ligatures in ``biſect``, ``Conſtruct``, ``biſected``.

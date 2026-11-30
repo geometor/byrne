@@ -1,0 +1,11 @@
+Folio 0188 Notes (p. 154)
+=========================
+
+- **Printed Page / Header**: Page ``154`` top left; running header *BOOK V. DEFINITION V.* centered in italic capitals.
+- **Content**: Book V, Definition V (page 4 of 4, concluding the 4-page exposition of Eudoxian proportion from pp. 151–153) — introduces the three equivalent proportion notations (``: :: :``, ``: = :``, and fractional vinculum form), the converse implication from proportion to equimultiple trichotomy, Byrne's semantic disclaimer explaining that the colored marks are purely abstract representatives of geometrical magnitudes, and his pedagogical warning to master Definition V before proceeding.
+- **Visual Layout & Color Register (Book V Magnitude Emblems)**:
+  - Uses the canonical Eudoxian quartet (`red circle`, `yellow square`, `blue diamond`, `black shield`) together with ``:``, Byrne's ``∷`` proportion operator (``:byrne-op:`prop```), ``=``, ``⊏``, ``⊐``, Roman ``M``, and italic ``m``.
+  - The third proportion display (``or thus,``) sets the two ratios as vertically stacked fractions with horizontal black vincula (`red circle` over `yellow square` ``=`` `blue diamond` over `black shield`).
+  - Note the order of the three example emblems in the explanatory paragraph: ``red circle``, ``black shield``, ``yellow square``.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``firſt``, ``ſame``, ``ſecond``, ``expreſſed``, ``ſucceeding``, ``demonſtrations``, ``ſhall``, ``leſs``, ``conſidered``, ``ſuch``, ``repreſentatives``, ``ſtudent``, ``ſhould``, ``underſtand``; note Chiswick's short ``s`` in ``so``). Crisp registration across all four inks; faint show-through from p. 153's tables behind the text.
+- **Errata**: None noted on p. 154 (only minor missing comma after ``[black shield]`` before ``the fourth`` on line 2).

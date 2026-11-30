@@ -1,0 +1,26 @@
+Folio 0149 (p. 115)
+===================
+
+.. rubric:: BOOK III. PROP. XXXI. THEOR.
+
+*In a circle the angle in a semicircle is a right angle, the angle in a segment greater than a semicircle is acute, and the angle in a segment less than a semicircle is obtuse.*
+
+FIGURE I.
+
+The angle :byrne-angle:`yellow+black` in a semicircle is a right angle.
+
+Draw :byrne-line:`red solid` and :byrne-line:`blue solid` :byrne-line:`black solid`
+
+:byrne-angle:`red` = :byrne-angle:`yellow` and :byrne-angle:`blue` = :byrne-angle:`black` (B. 1. pr. 5.)
+
+:byrne-angle:`blue` + :byrne-angle:`red` = :byrne-angle:`yellow+black` = the half of two right angles = a right angle. (B. 1. pr. 32.)
+
+FIGURE II.
+
+The angle :byrne-angle:`blue` in a segment greater than a semicircle is acute.
+
+Draw :byrne-line:`red solid` the diameter, and :byrne-line:`blue solid`
+
+:byrne-op:`therefore` :byrne-angle:`blue+red` = a right angle
+
+:byrne-op:`therefore` :byrne-angle:`blue` is acute.

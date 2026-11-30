@@ -1,0 +1,18 @@
+Folio 0070 (p. 36)
+==================
+
+.. rubric:: BOOK I. PROP. XXXV. THEOR.
+
+Parallelograms on the same base, and between the same parallels, are (in area) equal.
+
+| On account of the parallels,
+| :byrne-angle:`red` = :byrne-angle:`blue` ; (pr. 29.)
+| :byrne-angle:`black` = :byrne-angle:`black outline` ; (pr. 29.)
+| and :byrne-line:`blue solid` = :byrne-line:`red solid` (pr. 34.)
+
+| But, :byrne-tri:`yellow filled` = :byrne-tri:`yellow filled` (pr. 8.)
+| :byrne-op:`therefore` :byrne-rect:`yellow filled` :byrne-tri:`blue filled` minus :byrne-tri:`yellow filled` = :byrne-rect:`yellow filled` ,
+| and :byrne-rect:`yellow filled` :byrne-tri:`blue filled` minus :byrne-tri:`yellow filled` = :byrne-rect:`yellow filled` ;
+| :byrne-op:`therefore` :byrne-rect:`yellow filled` = :byrne-rect:`yellow filled` .
+
+Q. E. D.

@@ -1,0 +1,27 @@
+Folio 0208 (p. 174)
+===================
+
+.. rubric:: BOOK V. PROP. X. THEOR.
+
+*That magnitude which has a greater ratio than another has unto the same magnitude, is the greater of the two: and that magnitude to which the same has a greater ratio than it has unto another magnitude, is the less of the two.*
+
+Let :byrne-mag:`blue shield` : :byrne-mag:`yellow square` :byrne-op:`gt` :byrne-mag:`red circle` : :byrne-mag:`yellow square`, then :byrne-mag:`blue shield` :byrne-op:`gt` :byrne-mag:`red circle`.
+
+| For if not, let :byrne-mag:`blue shield` = or :byrne-op:`lt` :byrne-mag:`red circle`;
+| then, :byrne-mag:`blue shield` : :byrne-mag:`yellow square` = :byrne-mag:`red circle` : :byrne-mag:`yellow square` (B. 5. pr. 7) or
+| :byrne-mag:`blue shield` : :byrne-mag:`yellow square` :byrne-op:`lt` :byrne-mag:`red circle` : :byrne-mag:`yellow square` (B. 5. pr. 8) and (invert.),
+| which is absurd according to the hypothesis.
+
+| :byrne-op:`therefore` :byrne-mag:`blue shield` is not = or :byrne-op:`lt` :byrne-mag:`red circle`; and
+| :byrne-op:`therefore` :byrne-mag:`blue shield` must be :byrne-op:`gt` :byrne-mag:`red circle`.
+
+| Again, let :byrne-mag:`yellow square` : :byrne-mag:`red circle` :byrne-op:`gt` :byrne-mag:`yellow square` : :byrne-mag:`blue shield`,
+| then, :byrne-mag:`red circle` :byrne-op:`lt` :byrne-mag:`blue shield`.
+
+| For if not, :byrne-mag:`red circle` must be :byrne-op:`gt` or = :byrne-mag:`blue shield`,
+| then :byrne-mag:`yellow square` : :byrne-mag:`red circle` :byrne-op:`lt` :byrne-mag:`yellow square` : :byrne-mag:`blue shield` (B. 5. pr. 8) and (invert.);
+| or :byrne-mag:`yellow square` : :byrne-mag:`red circle` = :byrne-mag:`yellow square` : :byrne-mag:`blue shield` (B. 5. pr. 7), which is absurd (hyp.);
+| :byrne-op:`therefore` :byrne-mag:`red circle` is not :byrne-op:`gt` or = :byrne-mag:`blue shield`,
+| and :byrne-op:`therefore` :byrne-mag:`red circle` must be :byrne-op:`lt` :byrne-mag:`blue shield`.
+
+:byrne-op:`therefore` That magnitude which has, &c.

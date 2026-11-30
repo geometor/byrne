@@ -1,0 +1,16 @@
+Folio 0059 Notes (p. 25)
+========================
+
+- **Printed Page & Header**: Page ``25`` (recto); running header ``BOOK I. PROP. XXV. THEOR.`` in italic capitals. Signature mark ``E`` appears centered in the bottom margin.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, placed upper left beside the italic enunciation.
+- **Diagrams & 4-Color Register**: Two tall scalene triangles side-by-side on the upper right, contrasting corresponding sides by stroke weight (thick vs. thin):
+  - *Left triangle (greater base)*: **thick red** left side, **thick blue** right side, **thick black** slanted base, and filled **yellow** apex angle wedge.
+  - *Right triangle (lesser base)*: **thin red** left side, **thin blue** right side, **yellow** slanted base, and narrower filled **black** apex angle wedge.
+- **Inline Symbol Conventions**:
+  - In the enunciation, the equal-side pairs repeat the thick-vs.-thin contrast (**thick red** and **thick blue** vs. **thin red** and **thin blue**).
+  - The proof contrasts the wider **yellow** apex wedge against the narrower **black** apex wedge using ``=``, ``⊏`` (``gt``), and ``⊐`` (``lt``).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſides`` (twice), ``reſpectively`` (with ``ct`` ligature), ``baſes``, ``ſubtended`` (twice), ``baſe`` (twice), ``muſt``, ``leſs`` (twice), ``hypotheſis`` (twice), and ``alſo`` (modernized to ``s``).
+  - On line 1 of the proof, the trichotomy statement ``[yellow] = , ⊏ or ⊐ [black]`` and the first elimination clause ``[yellow] is not equal to [black]`` are set on the same printed line separated only by horizontal whitespace with no intervening period or semicolon.
+  - As on p. 19, the two parallel reductio lines end with different punctuation: semicolon (``hypothesis;``) on line 3 and colon (``hypothesis:``) on line 7.
+  - Notice soft edges / slight ink haloing around the yellow inline angle blocks compared to the sharper black angle blocks.

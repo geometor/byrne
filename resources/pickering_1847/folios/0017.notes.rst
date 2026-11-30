@@ -1,0 +1,9 @@
+Folio 0017 Notes (p. xiii)
+==========================
+
+- **Printed page / header**: Recto page numbered ``xiii`` (top right), centered italic running header ``INTRODUCTION.``.
+- **Layout & colour register**: Five paragraphs of black letterpress followed by a sixth paragraph wrapped on the left beside a circular three-colour woodblock diagram illustrating the concept of a mathematical point; the final line extends full width and breaks mid-word (``this junc-``) onto p. xiv (``tion of three colours...``).
+- **Diagram description (three-sector colour disc)**:
+  - Unoutlined circle divided into three approximately equal 120° sectors meeting at the centre: **red** (upper right), **blue** (left), and **yellow** (lower right).
+  - **Registration observation**: Slight overprinting of the blue block onto its neighbours creates a narrow dark purplish-black band along the blue/red radius and a narrow greenish overprint band along the blue/yellow radius, whereas the red/yellow horizontal seam registers cleanly. (Ironically demonstrating the physical imperfection of ink boundaries alongside Byrne’s philosophical argument about dimensionless mathematical boundaries.)
+- **Typography & quirks**: Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``junction``, ``recollect``, ``abstracted``, ``reflection``).

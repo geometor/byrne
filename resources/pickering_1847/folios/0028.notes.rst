@@ -1,0 +1,12 @@
+Folio 0028 Notes (p. xxiv)
+==========================
+
+- **Printed page / header**: Verso page numbered ``xxiv`` (top left), centered italic running header ``BOOK I. ELUCIDATIONS.``.
+- **Layout & colour register**: Opening page of Byrne’s Elucidations on Book I, listing three equivalent forms of the Parallel Axiom (including Playfair’s axiom as item 3), defining figure and magnitude, and introducing angle notation with two left-aligned four-colour woodblock diagrams. Text continues onto p. xxv.
+- **Diagrams**:
+  - **Upper-left diagram (angle A)**: Inverted V-angle labeled ``A`` at its apex, with a solid **red** left leg, a solid **blue** right leg, and a filled **yellow** interior angle wedge.
+  - **Lower-left diagram (multiple angles around point C)**: Three straight lines intersecting at central vertex ``C`` — horizontal **blue** ``HCB``, upper-left to lower-right **black** ``FCE``, and lower-left to upper-right **red** ``GCD`` — displaying six angles around ``C``: filled **red** wedge (``HCF``), filled **blue** wedge (``FCD``), filled **black** wedge (``DCB``), filled **yellow** wedge (``BCE``), **blue** curved annular band (``ECG``), and **yellow** curved annular band (``GCH``).
+- **Typography & quirks**:
+  - Archival long ``ſ`` throughout (modernized to ``s`` in body text) and ``ct`` ligatures (``intersect``, ``objects``, ``affected``).
+  - **Pickering 1847 misprint**: Missing full stop after ``quantity`` (``species of quantity  The student``) in paragraph 3; also faint/broken impression on the final ``d`` of ``considered`` and ``f`` of ``of`` directly above it.
+  - Italics on ``figure``, ``linear``, ``superficial``, ``solid``, ``vertex``, ``sides``, and ``legs``.

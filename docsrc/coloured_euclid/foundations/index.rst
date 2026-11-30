@@ -3,15 +3,13 @@
 :order: 0
 :title: Preliminaries — Introduction, Definitions, Postulates, Axioms & Symbols
 :folio: 0007
+:folios: 0007
 :page: title
 
 .. _byrne-preliminaries:
 .. _byrne-foundations:
 .. _byrne-foundations-en:
 .. _byrne-unit-1-en:
-
-.. folio:: 0007
-   :page: title
 
 Preliminaries — Introduction, Definitions, Postulates, Axioms & Symbols
 =======================================================================

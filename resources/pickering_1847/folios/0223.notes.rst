@@ -1,0 +1,15 @@
+Folio 0223 Notes (p. 189)
+=========================
+
+- **Printed page / header**: Printed page ``189`` (recto, Leaf 223; ``223 - 34 = 189``). Running header: ``BOOK V. DEFINITION XX.`` (italic capitals), followed by centered roman capitals ``DEFINITION XX.``.
+- **Book V colour-coded letter legend** (mirrored cross-order colour pairing visualizing *proportio perturbata*):
+  - **Red** — ``A``, ``B`` (beginning of first rank) paired with ``P``, ``Q`` (end of second rank).
+  - **Blue** (slate-blue impression) — ``C``, ``D`` (middle of first rank) paired with ``N``, ``O`` (middle of second rank).
+  - **Yellow** (pale impression) — ``E``, ``F`` (end of first rank) paired with ``L``, ``M`` (beginning of second rank).
+- **Operators**: Consistent ``::`` (``byrne-op`` ``prop``) for all six proportions.
+- **Typography & registration**: Long ``ſ`` appears throughout (``ſeu``, ``diſorderly``, ``uſed``, ``firſt``, ``ſecond``, ``laſt``, ``ſo``, ``croſs``, ``demonſtrated``, ``ſuch``), modernized to ``s`` in ``0223.rst``; Latin ligature ``æ`` and ablative circumflexes ``perturbatâ``, ``inordinatâ`` preserved verbatim. Lower third of leaf is blank with light show-through from p. 190 and a small yellow/brown foxing spot near the bottom edge.
+- **Pickering 1847 quirks / errata**:
+  - Line 9 of paragraph 1 reads ``and the inference is in the 18th definition.`` (elliptical phrasing omitting ``as``, whereas p. 188 wrote ``is as mentioned in the preceding definition``).
+  - Pale yellow ink on ``E``, ``F``, ``L``, ``M`` (especially the left stroke of ``M`` in ``L : M;``).
+  - Thin internal space after opening quotation marks in ``“ Ex æquali ...”`` and ``“ ex æquali ...”``.
+  - Citation style in prose: ``B. 5. pr. 23.`` (abbreviated, versus ``Book 5. pr. 22.`` on p. 188).

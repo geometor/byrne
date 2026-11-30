@@ -1,0 +1,23 @@
+Folio 0200 (p. 166)
+===================
+
+.. rubric:: BOOK V. DEFINITION VII.
+
+DEFINITION VII.
+---------------
+
+WHEN of the equimultiples of four magnitudes (taken as in the fifth definition), the multiple of the first is greater than that of the second, but the multiple of the third is not greater than the multiple of the fourth; then the first is said to have to the second a greater ratio than the third magnitude has to the fourth: and, on the contrary, the third is said to have to the fourth a less ratio than the first has to the second.
+
+If, among the equimultiples of four magnitudes, compared as in the fifth definition, we should find
+
+| :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-mag:`red circle` :byrne-op:`gt` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square` :byrne-mag:`yellow square`, but
+| :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` :byrne-mag:`blue diamond` = or :byrne-op:`lt` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield` :byrne-mag:`black shield`, or if we should
+
+find any particular multiple :math:`M'` of the first and third, and a particular multiple :math:`m'` of the second and fourth, such, that :math:`M'` times the first is :byrne-op:`gt` :math:`m'` times the second, but :math:`M'` times the third is not :byrne-op:`gt` :math:`m'` times the fourth, *i.e.* = or :byrne-op:`lt` :math:`m'` times the fourth; then the first is said to have to the second a greater ratio than the third has to the fourth; or the third has to the fourth, under such circumstances, a less ratio than the first has to the second: although several other equimultiples may tend to show that the four magnitudes are proportionals.
+
+This definition will in future be expressed thus:—
+
+| If :math:`M'` :byrne-mag:`red shield` :byrne-op:`gt` :math:`m'` :byrne-mag:`black shield`, but :math:`M'` :byrne-mag:`blue square` = or :byrne-op:`lt` :math:`m'` :byrne-mag:`yellow diamond`,
+| then :byrne-mag:`red shield` : :byrne-mag:`black shield` :byrne-op:`gt` :byrne-mag:`blue square` : :byrne-mag:`yellow diamond`.
+
+In the above general expression, :math:`M'` and :math:`m'` are to be considered particular multiples, not like the multiples :math:`M`

@@ -1,0 +1,13 @@
+Folio 0196 Notes (p. 162)
+=========================
+
+- **Printed page / header**: Printed page ``162`` (verso, Leaf 196; ``196 - 34 = 162``). Running header: ``BOOK V. PROP. C. THEOR.`` (italic capitals). Final (third) page of Prop. C, completing the sentence begun at the bottom of p. 161.
+- **Book V magnitude symbol legend** (carried from pp. 160–161):
+  - :byrne-mag:`blue square` — multiple magnitude, printed as a 2×2 quad-cluster of four solid blue squares.
+  - :byrne-mag:`black circle` — part/unit magnitude, printed as a solid black circle.
+  - :byrne-mag:`yellow diamond` — multiple magnitude, printed as a 2×2 quad-cluster of four solid yellow vertical diamonds.
+  - :byrne-mag:`red pentagon` — part/unit magnitude, printed as a solid red house-shaped upward-pointing pentagon.
+- **Typography & registration**: Long ``ſ`` appears in ``ſame``, ``caſe``, ``propoſition``, ``firſt`` (modernized to ``s`` in ``0196.rst``). Crisp four-colour impression with wide blank lower half of the page and subtle show-through from p. 163.
+- **Pickering 1847 quirks / errata**:
+  - The closing line invokes ``by proposition B.`` in lowercase ``proposition`` with Roman capital ``B``, following Robert Simson's lettered Book V theorems.
+  - Notice the red pentagon on the ``and ∴`` line is slightly rotated/chipped along its left roof edge relative to the cleaner impression on line 2.

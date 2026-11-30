@@ -1,0 +1,16 @@
+{
+  "folio": "0169",
+  "unit": "book-iv/10",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "color_plate",
+      "publish_png": true,
+      "invert_png": false,
+      "crop_file": "0169.g1.png",
+      "svg_file": "0169.g1.svg",
+      "note": "1847 Pickering/Chiswick Press full-RGB polychrome plate — NEVER invert",
+      "file": "0169.g1.png"
+    }
+  ]
+}

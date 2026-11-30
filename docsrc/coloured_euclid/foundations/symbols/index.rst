@@ -2,12 +2,10 @@
 :order: 6
 :title: Symbols and Abbreviations
 :folio: 0031
+:folios: 0031, 0032
 :page: xxvii
 
 .. _byrne-foundations-symbols:
-
-.. folio:: 0031
-   :page: xxvii
 
 Symbols and Abbreviations
 =========================
@@ -48,9 +46,6 @@ On pages ``xxvii`` and ``xxviii``, :person:`Oliver Byrne <byrne>` publishes the 
      - ``:byrne-op:`prop```
      - Equality of ratios (``: ∷ :``) across Book V and Book VI proportions.
 
-.. folio:: 0032
-   :page: xxviii
-
 **Page xxviii Abbreviations:** ``pr.`` (proposition), ``ax.`` (axiom), ``def.`` (definition), ``post.`` (postulate), ``const.`` (construction), ``hyp.`` (hypothesis), ``cor.`` (corollary), ``Q.E.D.`` (*quod erat demonstrandum*), ``Q.E.F.`` (*quod erat faciendum*).
 
 ----
@@ -60,4 +55,5 @@ See :ref:`Commentary <byrne-foundations-symbols-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

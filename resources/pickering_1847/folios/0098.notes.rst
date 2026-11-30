@@ -1,0 +1,38 @@
+Folio 0098 Notes (p. 64)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``64`` (top left, verso).
+- **Running Header**: ``BOOK II.   PROP. X.   THEOR.`` (italic capitals).
+- **Continuation**: Proposition X spans two pages (pp. 64–65); the demonstration continues at the top of Folio 0099 (p. 65).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``biſected``, ``ſquares``, ``alſo``; ``ct`` ligature in ``biſected`` (modernized to ``s`` in ``0098.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` set to the right of the diagram, opening ``IF a straight line...``.
+- **Main Diagram** (upper left): Right-triangle and produced-segment diagram on a horizontal line composed of solid red (left half), solid yellow (right half), and solid blue (produced part):
+  - Vertical altitude at midpoint: double-ruled black solid (left) paired with red solid (right).
+  - Left sloping leg: blue solid (upper) + blue dotted (lower).
+  - Descending diagonal from apex through the yellow/blue junction to lower-right vertex: black solid (upper) + black dotted (lower).
+  - Upper horizontal parallel: yellow dotted (left) + yellow solid (right).
+  - Right vertical parallel: red solid (upper) + red dotted (lower).
+  - Lower long hypotenuse chord: solid black.
+  - Colored angle wedges: black at leftmost base vertex; paired left and right yellow 45° wedges at the apex forming a right angle; blue at upper-right of apex; vertically opposite red wedges above yellow and below blue at the yellow/blue junction; blue at bottom-right vertex.
+- **Inline Glyphs**:
+  - Dual-colored stacked horizontal line (black solid directly above red solid) in ``Make`` and the ``and`` parallel brace.
+  - Half-solid, half-dotted blue, black, red, and dotted-then-solid yellow lines.
+  - Oriented black, red, left-yellow, right-yellow, and composite double-yellow right-angle wedges.
+
+Registration & Print Notes
+--------------------------
+
+- Sharp, balanced four-color registration throughout the diagram and inline wedges; crisp hairline separation between the two yellow wedges in the bottom composite right-angle glyph.
+- Slight show-through from recto p. 63 in the center-right margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Omitted period**: The second ``half a right angle`` line omits the terminal period printed in the matching first line immediately above it.

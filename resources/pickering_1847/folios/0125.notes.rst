@@ -1,0 +1,12 @@
+Folio 0125 Notes (p. 91)
+========================
+
+- **Printed Page & Running Header**: Page `91` (Leaf 125; `125 - 34 = 91`, recto). Running header: `BOOK III. PROP. XIII. THEOR.` Completes Book III, Proposition XIII (Cases 2 and 3, referencing `FIGURE II.` and `FIGURE III.` on the facing verso, p. 90).
+- **Woodblock Initial**: None (continuation page).
+- **Diagram & Color Register**:
+  - No main diagrams printed on this recto; inline colored symbols in Case 3 (`Fig. 3.`) correspond directly to `FIGURE III.` on p. 90: larger **yellow solid** circle, smaller **blue solid** circle, **red solid-dotted** compound line joining centres through one point of contact (composed of **red solid** and **red dotted** radii), **blue solid** radius, and **black solid** radius.
+  - Note: in `and [red dotted] = [black solid]`, the compositor sets the dotted red segment with seven fine rectangular dots/short dashes, and in the last two lines sets the dotted half of **red solid-dotted** with short red dashes matching the dotted radius of `FIGURE III.`.
+- **Typography & Citations**: Long `ſ` modernized to `s` (*ſtraight*, *muſt*, *biſected*, *becauſe*, *abſurd*, *poſſible*, *paſſing*, *caſe*). Citations: `(B. 1. def. 15.);`, `(B. 1. def. 15.):` (colon), and `(B. 1. pr. 20.),`.
+- **Pickering 1847 Errata & Registration**:
+  - **Missing period in `Q E. D.`** at bottom right (printed `Q E. D.` without a period after `Q`).
+  - Notice minor ink/foxing spot in the right margin; otherwise clean presswork and crisp red/blue/yellow/black alignment.

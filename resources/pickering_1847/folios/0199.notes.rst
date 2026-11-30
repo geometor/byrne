@@ -1,0 +1,15 @@
+Folio 0199 Notes (p. 165)
+=========================
+
+- **Printed page / header**: Printed page ``165`` (recto, Leaf 199; ``199 - 34 = 165``). Running header: ``BOOK V. PROP. VII. THEOR`` (italic capitals; missing trailing period after ``THEOR``).
+- **Book V magnitude symbol legend**:
+  - :byrne-mag:`red circle` — first equal magnitude (solid red circle).
+  - :byrne-mag:`blue diamond` — second equal magnitude (solid blue vertical lozenge/diamond).
+  - :byrne-mag:`yellow square` — third ("any other") magnitude (solid yellow square).
+- **Equimultiple scalars & operators**: Upright roman ``M``, italic lowercase ``m``. Printed inequality sequence is ``⊏, = or ⊐`` (greater than, equal, or less than in Byrne's Oughtred/Barrow convention; encoded as ``gt``, ``=``, ``lt``). Notably, Byrne prints the equality sign ``=`` between ratios (``A : C = B : C``) throughout this page rather than the double-colon proportion operator ``::``.
+- **Initial & typography**: Opens with a floral woodcut historiated drop-cap ``E`` in a double-ruled black square frame, followed by italic enunciation with long ``ſ`` (``ſame``) and long ``ſ`` in body text (``Becauſe``, ``reaſoning``), modernized to ``s`` in ``0199.rst``. Clean three-colour plus black registration with balanced whitespace.
+- **Pickering 1847 quirks / errata**:
+  - Missing period after ``THEOR`` in the running header (``BOOK V. PROP. VII. THEOR``).
+  - Line 1 omits ``be`` in the clause ``and [yellow square] any other magnitude;``.
+  - No trailing punctuation after ``M [blue diamond]`` on the penultimate proof line before ``∴``.
+  - Parenthetical citations use lowercase ``def.``: ``(B. 5. def. 5).``.

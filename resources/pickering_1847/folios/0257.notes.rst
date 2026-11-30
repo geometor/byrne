@@ -1,0 +1,18 @@
+Folio 0257 Notes (p. 223)
+=========================
+
+- **Printed Page & Running Header**: Page ``223`` (``Leaf 0257 - 34 = 223``), header ``BOOK VI. PROP. VI. THEOR.`` (concluding recto page of Book VI, Proposition 6).
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: Concise visual conclusion occupying the upper half of the leaf (no repeated diagram; refers to p. 222):
+
+  - **Inline triangles**:
+
+    - :byrne-tri:`red/blue/black` (line 1 LHS & line 7 second): upright solid-sided triangle (red left, blue right, black base).
+    - :byrne-tri:`yellow/yellow/black` (line 1 RHS): inverted triangle with top **black solid**, left **yellow solid**, and right **yellow dashed** edges (the auxiliary triangle constructed on p. 222).
+    - :byrne-tri:`red/blue/black` (line 7 first): upright dotted/dashed triangle (red dashed left, blue dashed right, black dashed base).
+
+  - **Inline angles**: downward and upright :byrne-angle:`blue` (line 3), plus all three hollow colored arc-band angles of the solid triangle paired with the corresponding filled upright angles of the dashed triangle—:byrne-angle:`blue outline` = :byrne-angle:`blue`, :byrne-angle:`red outline` = :byrne-angle:`red`, and :byrne-angle:`yellow outline` = :byrne-angle:`yellow`.
+  - Concludes with right-aligned ``Q. E. D.``.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*respect*, *const.*, *since*, *also*, *opposite*, *sides*); ``ct`` ligature appears in *respect*. Four-color registration is crisp; soft ghosting from p. 224 shows through the blank lower half.
+- **Pickering 1847 Errata**: None observed on p. 223.

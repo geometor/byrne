@@ -1,0 +1,21 @@
+Folio 0181 Notes (p. 147)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK V. PROP. I. THEOR.* centered in italic capitals; page ``147`` at top right.
+- **Content**: Book V, Proposition I (Theorem) — equimultiples summed together are the same multiple of the sum of their parts (distributivity of natural-number multiplication over addition of magnitudes, illustrated with 5-fold multiples of three magnitudes).
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning four lines at the start of the enunciation.
+- **Visual Layout & Color Register (Book V Magnitude Emblems)**:
+  - **Debut of Byrne's Eudoxian abstract magnitude tokens**: Instead of geometric line segments (as in Euclid's Book V), Byrne uses repeated colored heraldic/geometric emblems to represent multiples directly by multiplicity (five emblems = fivefold multiple):
+
+    1. **Red**: Red-outlined dome / arched inverted-shield shape (flat base, vertical sides, semicircular arched top), encoded ``:byrne-mag:`red shield```.
+    2. **Yellow**: Solid filled yellow heraldic shield (flat top, pointed bottom), encoded ``:byrne-mag:`yellow shield```.
+    3. **Blue**: Blue-outlined hollow diamond / lozenge, encoded ``:byrne-mag:`blue diamond```.
+
+  - Tall typographical curly braces stack the three magnitude rows vertically to denote their sum (e.g., ``{ 5 red / 5 yellow / 5 blue }`` and ``{ 1 red / 1 yellow / 1 blue }``).
+  - Notice Byrne's elliptical use of ``=`` in lines 12–14 (``magnitudes in { ... } = { ... }``) to signify "each equal to" rather than total sum equality.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``firſt``, ``ſame``, ``ſhall``, ``becauſe``, ``demonſtration``). Noticeable brown foxing spot in the right margin; minor speck beside the comma after ``nitudes`` on line 16; crisp red, yellow, blue, and black letterpress registration. Closes with ``∴ If any number of magnitudes, &c.`` (no ``Q. E. D.``).
+- **Errata (Pickering 1847)**:
+  1. Enunciation line 4 prints ``shall of the first magnitudes`` — missing ``all`` (``shall all of the first magnitudes`` / ``shall all the first magnitudes``).
+  2. Line 8 prints ``Then is evident that`` — missing ``it`` (``Then it is evident that``).
+  3. Line 10 prints ``which that [5 red] is of [1 red];`` — spurious ``that`` after ``which``.
+  4. Line 7 omits the conjunction ``and`` before the second ``that`` clause (and ends line 6 with a period).

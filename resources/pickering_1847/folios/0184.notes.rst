@@ -1,0 +1,12 @@
+Folio 0184 Notes (p. 150)
+=========================
+
+- **Printed Page / Header**: Page ``150`` top left; running header *BOOK V. PROP. III. THEOR.* centered in italic capitals.
+- **Content**: Book V, Proposition III (Theorem), page 2 of 2 (continuation from p. 149) — completing the demonstration that equimultiples of equimultiples are equimultiples.
+- **Visual Layout & Color Register (Book V Magnitude Emblems)**:
+  - Continues the four solid Book V magnitude emblems from p. 149: 4×4 matrices of solid blue diamonds (16) and solid red squares (16), the 1–2–1 cluster of 4 solid yellow squares, the 2×2 cluster of 4 solid black diamonds, and single solid red square and solid blue diamond (captioned ``The Fourth.`` above on line 1).
+  - Compact nested-containment phrasing: ``{16 red} contains {4 yellow} contains [1 red] as many times as 16 blue } contains {4 black} contains [1 blue].``
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``becauſe``, ``ſame``, ``reaſoning``, ``caſes``, ``firſt``). Light foxing spot in the left margin (reverse of p. 149 spot). Crisp color registration across red, yellow, blue, and black passes. Closes with ``∴ If the first four, &c.`` (no ``Q. E. D.``).
+- **Errata (Pickering 1847)**:
+  1. Line 4 omits the opening left brace ``{`` before the 4×4 matrix of blue diamonds (printing only the closing right brace ``}``).
+  2. Closing line prints ``∴ If the first four, &c.`` — omitting ``of`` from the enunciation's opening words ``If the first of four magnitudes``.

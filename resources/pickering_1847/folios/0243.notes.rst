@@ -1,0 +1,20 @@
+Folio 0243 Notes (p. 209)
+=========================
+
+- **Printed Page & Running Header**: Page ``209`` (``Leaf 0243 - 34 = 209``), header ``BOOK V. PROP. K. THEOR.`` (middle recto page of Simson's Book V, Proposition K).
+- **Signature**: Gathering signature ``E E`` centered below the bottom fraction line.
+- **Woodblock Initial**: None.
+- **Layout & Color Register**: Uses all six typographic/color magnitude series introduced in the p. 208 boxed table:
+
+  - ``A..N`` in **red** Roman capitals (first series of ratios).
+  - *``a..g``* in **blue** italic lowercase (compounding chain for the first series).
+  - ``O..Y`` in **yellow** Roman capitals (other series of ratios; note the swash tail on yellow ``Q``).
+  - *``h..p``* in **black** italic lowercase (compounding chain for the other series).
+  - ``a, b, c, d`` and ``e, f, g`` in **black** upright Roman lowercase (sub-chains of the other series).
+  - ``h, k, m, n, s`` in **black** upright Roman lowercase (sub-chain for the remaining first ratios).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*same*, *Also*, *hypothesis*, *first*, *also*, *shall*). The blue italic forme sits roughly 1–2 pt below the black letterpress baseline in paragraph 1 (*a : g*) and in ``∴ by the hypothesis a : g = h : p.``. Yellow ink is richer and more legible here than on p. 208. Mild foxing spots appear in the right margin and lower left corner.
+- **Pickering 1847 Errata / Type Wear**:
+
+  - In paragraph 1 (``e : f, f : g``), the lower dot of the colon between ``f`` and ``g`` is missing/under-inked, printing like a single raised dot.
+  - Minor original grammatical number slips preserved verbatim: ``the ratio of A : B, C : D, ...`` (singular), ``or the ratios of a : c`` (plural), and ``And let the ratios of h : s, which is compounded`` (plural followed by singular verb).

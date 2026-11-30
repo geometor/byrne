@@ -1,0 +1,16 @@
+Folio 0050 Notes (p. 16)
+========================
+
+- **Printed Page & Header**: Page ``16`` (verso); running header ``BOOK I. PROP. XVI. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IF``) in a double-ruled frame, positioned upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-left diagram of a triangle with **yellow dotted** left side, bisected right side (**blue solid** upper half, **blue dotted** lower half, extended downward past the base as a thin **black** segment), and **black solid** horizontal base extended rightward as **black dotted**. A **red solid** median runs from the bottom-left vertex through the midpoint of the blue side and continues as an equal **red dotted** segment to an upper-right point joined to the bottom-right vertex by a **yellow solid** line. Filled angle wedges mark the top interior angle (**black**), bottom-left interior angle (**blue**), vertical opposite angles at the midpoint (**yellow** pair), lower vertical exterior angle (**red**), and right-hand exterior angle composed of a **black filled** wedge adjoining a **black outline** hollow arc over the dotted base.
+- **Inline Symbol Conventions**:
+  - Introduces Byrne's square-bracketed greater-than symbol ``⊏`` (``:byrne-op:`gt```).
+  - The composite exterior angle (partly filled **black**, partly hollow **black outline** with dotted base) is transcribed as ``:byrne-angle:`black` :byrne-angle:`black outline``` to distinguish the whole exterior angle from its filled **black** interior sub-wedge.
+  - The two congruent triangles in line 4 are printed as custom-oriented miniature 3-color triangles preserving dotted/solid side styles: upper-left triangle (yellow dotted / blue solid / red solid) and upper-right triangle (red dotted / yellow solid / blue dotted).
+  - The broken blue and red segments appear slightly more dash-like on lines 1 and 3 and finely dotted on lines 4 and 5 (all encoded consistently as ``dotted`` to match the diagram).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſide``, ``conſt.``, and ``ſhown`` (modernized to ``s``); ``triangle`` is hyphenated ``trian- / gle`` in the enunciation.
+  - On line 8, the side to be produced for the second half of the proof is printed as a **black** solid-to-dotted segment (``black solid-dotted``), even though the corresponding side in the diagram is blue solid/dotted (with a black downward extension).
+  - On line 9, the ``o`` in ``produced`` is lightly inked on its right side, making it superficially resemble ``prcduced``.
+  - Color registration is clean, with slight yellow haloing along the dotted yellow left side of the main triangle.

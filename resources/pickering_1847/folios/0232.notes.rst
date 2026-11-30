@@ -1,0 +1,16 @@
+Folio 0232 Notes (p. 198)
+=========================
+
+- **Printed Page & Running Header**: Page ``198`` (``Leaf 0232 - 34 = 198``), header ``BOOK V. PROP. XXIV. THEOR.`` (complete single-page proof of Book V, Proposition 24).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``I`` in black ink opening *IF the first has to the second...* (same Chiswick Press woodblock ``I`` as p. 195).
+- **Layout & Color Register**: Below the italicized enunciation sits a compact two-row legend labeling the six abstract magnitude tokens (Row 1: ``First.``, ``Second.``, ``Third.``, ``Fourth.``; Row 2 directly under First and Third: ``Fifth.``, ``Sixth.``), followed by centered symbolic proof lines:
+
+  - ``First.`` :byrne-mag:`red shield` — solid red downward-pointing shield.
+  - ``Second.`` :byrne-mag:`black shield` — hollow black-outlined downward-pointing shield (printed in outline).
+  - ``Third.`` :byrne-mag:`blue square` — solid blue square.
+  - ``Fourth.`` :byrne-mag:`yellow diamond` — solid yellow vertical lozenge/diamond.
+  - ``Fifth.`` :byrne-mag:`red pentagon` — hollow red-outlined upward-pointing/inverted shield (printed in outline; encoded as ``red pentagon`` to keep it distinct from ``red shield``).
+  - ``Sixth.`` :byrne-mag:`blue circle` — solid blue circle.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*first*, *second*, *same*, *sixth*, *shall*, *because*, *these*). Crisp four-color registration throughout; faint paper toning near the outer margin and clean impression with no significant spotting.
+- **Pickering 1847 Errata / Logical Notes**: No printing errors in tokens; note that between the ``B. 5. pr. 22`` line (:byrne-mag:`red pentagon` : :byrne-mag:`red shield` :: :byrne-mag:`blue circle` : :byrne-mag:`blue square`) and the ``B. 5. pr. 18`` (*componendo*) step (:byrne-mag:`red shield` + :byrne-mag:`red pentagon` : :byrne-mag:`red pentagon` :: :byrne-mag:`blue circle` + :byrne-mag:`blue square` : :byrne-mag:`blue circle`), Byrne applies *componendo* to the inverted ratio implicitly (and commutes the RHS sum to :byrne-mag:`blue circle` + :byrne-mag:`blue square` compared to :byrne-mag:`blue square` + :byrne-mag:`blue circle` in the initial statement).

@@ -1,0 +1,33 @@
+Folio 0104 Notes (p. 70)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``70`` (top left, verso; final page of Book II).
+- **Running Header**: ``BOOK II.   PROP. XIV.   PROB.`` (italic capitals).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſquare``, ``ſhall``, ``ſuch``, ``Deſcribe``, ``poſt.``; ``ct`` ligature in ``rectilinear`` (modernized to ``s`` in ``0104.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``T`` to the right of the yellow polygon, opening ``TO draw a right line...``.
+- **Main Diagrams** (upper left):
+  - **Given Rectilinear Figure** (top center-left): Large solid yellow filled downward-pointing pentagon/shield (transcribed as ``:byrne-mag:`` ``yellow pentagon``).
+  - **Semicircle & Rectangle Construction** (left): Solid red filled horizontal rectangle (yellow solid left vertical edge, black fine-dotted + black solid top edge) extended leftward by a coarse black-dotted segment equal to its yellow height; surmounted by a red solid semicircular arc with a solid blue vertical perpendicular rising from the left corner of the rectangle to the arc, a solid red radius from the center of the semicircle to the top of the blue perpendicular, and two thin unreferenced black chords joining the top of the blue perpendicular to both ends of the diameter.
+- **Inline Glyphs**:
+  - Miniature yellow filled pentagon/shield, solid red filled rectangle, and a custom inline red semicircular arc resting on a horizontal black solid diameter (``Describe [semicircle]``).
+  - Two distinct dot weights for black dotted lines: coarse square dots (for the outer produced segment equal to the yellow side) and finer closely spaced dots (for the inner segment between the rectangle's left edge and the semicircle's center).
+
+Registration & Print Notes
+--------------------------
+
+- Clean four-color registration across the red rectangle, yellow left vertical edge, blue perpendicular, and red semicircular arc; slight faint inner pentagon/triangle embossing or show-through visible inside the solid yellow pentagon.
+- Faint show-through of recto p. 69 across the lower right margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Wrong closing formula (``Q. E. D.`` instead of ``Q. E. F.``)**: Although Proposition XIV is headed ``PROB.`` (a geometric construction problem), it concludes with ``Q. E. D.`` instead of ``Q. E. F.`` (the same erratum as Prop. XI on p. 66).
+- **Omitted terminal punctuation**: The final equation ``∴ [blue]² = [red rect] = [yellow pentagon]`` lacks a closing period.
+- **Unreferenced auxiliary chords**: Two thin black chords connecting the top of the blue perpendicular to both ends of the semicircle diameter are drawn in the main diagram but never referenced in the construction or proof.

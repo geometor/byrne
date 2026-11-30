@@ -1,0 +1,11 @@
+Folio 0144 Notes (p. 110)
+=========================
+
+- **Printed Page & Running Header**: Page `110` (Leaf 144; `144 - 34 = 110`, verso). Running header: `BOOK III. PROP. XXVI. THEOR.` Concludes Book III, Proposition XXVI (referencing the two stacked circles on the recto p. 109).
+- **Woodblock Initial**: None (continuation page).
+- **Inline Glyphs & Color Register**:
+  - No diagram printed on this verso page; faint show-through of the two p. 109 circles appears in the left margin.
+  - Line 3 (`hence ... = ... (ax. 3.);`) prints two miniature **yellow filled** inverted minor circular segments (bowls) matching the lower yellow segments of p. 109 (encoded via ``:byrne-arc:`yellow solid```).
+  - Line 4 (`and ∴ ... = ....`) prints two concave-up **black solid** circular arcs (``:byrne-arc:`black solid```).
+- **Typography & Citations**: Long `ſ` modernized to `s` (*ſegments*, *thoſe*, *alſo*, *ſtand*). Citation: `(ax. 3.);`.
+- **Registration & Print Quality**: Clean, minimal verso composition occupying the upper half of the page; slight paper foxing specks near the middle right. No errata.

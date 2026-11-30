@@ -1,0 +1,27 @@
+Folio 0281 (p. 247)
+===================
+
+.. rubric:: BOOK VI. PROP. XXII. THEOR.
+
+PART I.
+
+IF *four straight lines be proportional* ( :byrne-line:`black solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` ), *the similar rectilinear figures similarly described on them are also proportional.*
+
+PART II.
+
+*And if four similar rectilinear figures, similarly described on four straight lines, be proportional, the straight lines are also proportional.*
+
+PART I.
+
+Take :byrne-line:`blue dotted` a third proportional to :byrne-line:`black solid` and :byrne-line:`blue solid` , and :byrne-line:`red dotted` a third proportional to :byrne-line:`red solid` and :byrne-line:`yellow solid` (B. 6. pr. 11);
+
+| since :byrne-line:`black solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` (hyp.),
+| :byrne-line:`blue solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red dotted` (const.)
+
+| :byrne-op:`therefore` ex æquali,
+| :byrne-line:`black solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`red dotted` ;
+
+| but :byrne-tri:`yellow filled` : :byrne-tri:`red filled` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`blue dotted`
+| (B. 6. pr. 20),
+
+and :byrne-sq:`blue filled` : :byrne-sq:`black outline` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`red dotted` ;

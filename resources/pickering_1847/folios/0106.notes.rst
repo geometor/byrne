@@ -1,0 +1,29 @@
+Folio 0106 Notes (p. 72)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``72`` (top left, verso).
+- **Running Header**: ``DEFINITIONS.`` (italic capitals; omits ``BOOK III.``).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``ſaid``, ``ſegment``, ``baſe``, ``ſtand``, ``ſector``; ``ct`` ligature in ``ſector`` (modernized to ``s`` in ``0106.rst``). Historical spelling ``arch`` (for ``arc``) is preserved in Definitions VIII and IX.
+
+Visual Layout & Color Register
+------------------------------
+
+- **No Woodblock Initial**: Continues Book III Definitions ``V.`` through ``IX.`` with four stacked circular diagrams in the left margin:
+  - **Def. VI** (upper left): Circle split horizontally by a white dividing band into a solid red filled minor segment (top) and a solid blue filled major segment (bottom).
+  - **Def. VII** (upper-middle left): Black-outlined major circular segment (arc + horizontal chord base) containing two pairs of black chords from the base endpoints to two points on the circumference, marked with a solid blue angle wedge (upper vertex) and a solid yellow angle wedge (right vertex).
+  - **Def. VIII** (lower-middle left): Dotted black circle with the intercepted lower-left arc rendered solid black, subtended by two solid black chords enclosing a solid blue angle wedge at the upper-right circumference.
+  - **Def. IX** (bottom left): Unstroked solid yellow filled circular sector pointing downward.
+
+Registration & Print Notes
+--------------------------
+
+- Sharp registration across the blue and yellow wedges inside Def. VII's black outline (a faint dotted line/impression curves along the bottom of the yellow wedge) and clean woodblock impressions on Def. VI and Def. IX.
+- Minor foxing spot in the upper-left margin beside Def. VI and at the lower-right corner.
+
+Pickering 1847 Errata
+---------------------
+
+- **Omitted Euclid Def. VII (angle of a segment)**: Following Simson's and Playfair's editions, Byrne omits Euclid's traditional Definition 7 ("the angle of a segment", i.e., the horn-like mixed angle between chord and arc), so his ``VII.`` corresponds to standard Euclid III Def. 8 ("angle in a segment").

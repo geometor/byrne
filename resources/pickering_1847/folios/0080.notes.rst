@@ -1,0 +1,17 @@
+Folio 0080 Notes (p. 46)
+========================
+
+- **Printed Page & Header**: Page ``46`` (verso); running header ``BOOK I. PROP. XLV. PROB.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **T** (``TO``) in a double-ruled frame, placed upper right beside the italic enunciation.
+- **Diagrams & 4-Color Register**: Two stacked graphic figures on the left:
+  - *Upper figure*: Concave five-sided rectilinear arrowhead triangulated by a **red solid** diagonal and a **blue solid** diagonal into three contiguous filled triangles: **red** (top), **yellow** (middle), and **blue** (bottom).
+  - *Lower figure*: Three slanted parallelograms abutted into a single composite **blue / yellow / red** parallelogram separated by **red solid** and **blue solid** interior edges, with lower-right filled interior angles in **yellow**, **black**, and **blue**, followed immediately on the right by the detached given **red** rectilinear angle wedge.
+- **Inline Symbol Conventions**:
+  - The triangulated rectilinear figure appears twice as a miniature three-color arrowhead silhouette (**red**, **yellow**, **blue** triangles; transcribed as ``:byrne-tri:`red filled` :byrne-tri:`yellow filled` :byrne-tri:`blue filled```).
+  - The final composite parallelogram appears twice as a three-stripe slanted silhouette (**blue / yellow / red**; transcribed as ``:byrne-rect:`blue filled` :byrne-rect:`yellow filled` :byrne-rect:`red filled```).
+  - Each step equates one colored parallelogram to its matching-colored triangle from the triangulation.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``conſtruct`` and ``Conſtruct`` (modernized to ``s``); ``ct`` ligatures appear in ``conſtruct``, ``Conſtruct``, and ``rectilinear`` (three times).
+  - Line 10 uses the plural citation ``(prs. 29, 14, 30.)``; lowercase ``having`` begins line 11 after the period following ``parallelogram.``
+  - Prints ``Q. E. D.`` despite the proposition heading ``PROB.``
+  - Several minor presswork artifacts / stray ink marks appear: two tiny black pin-dots below the lower diagram, a small blue smudge under the blue bar on line 7, a tiny blue speck above the tri-color parallelogram on line 10, and a stray dark ink mark immediately after ``having`` plus a tiny blue fleck below the blue angle on line 11.

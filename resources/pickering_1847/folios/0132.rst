@@ -1,0 +1,14 @@
+Folio 0132 (p. 98)
+==================
+
+.. rubric:: BOOK III. PROP. XVII. THEOR.
+
+*To draw a tangent to a given circle* :byrne-circle:`red solid` *from a given point, either in or outside of its circumference.*
+
+If the given point be in the circumference, as at :byrne-line:`black dotted` :byrne-line:`blue solid` , it is plain that the straight line :byrne-line:`blue solid` :byrne-op:`perp` :byrne-line:`black dotted` the radius, will be the required tangent (B. 3. pr. 16.) But if the given point :byrne-line:`red solid` :byrne-line:`blue solid` be outside of the circumference, draw :byrne-line:`red solid-dotted` from it to the centre, cutting :byrne-circle:`red solid` ; and
+
+draw :byrne-line:`blue dotted` :byrne-op:`perp` :byrne-line:`red dotted` , describe :byrne-circle:`yellow solid`
+
+concentric with :byrne-circle:`red solid` radius = :byrne-line:`red solid-dotted` ,
+
+then :byrne-line:`blue solid` will be the tangent required.

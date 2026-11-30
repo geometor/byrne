@@ -1,0 +1,11 @@
+Folio 0124 Notes (p. 90)
+========================
+
+- **Printed Page & Running Header**: Page `90` (Leaf 124; `124 - 34 = 90`, verso). Running header: `BOOK III. PROP. XIII. THEOR.` Begins Book III, Proposition XIII (proof of Cases 2 and 3 continues on Folio 0125, p. 91).
+- **Woodblock Initial**: Floriated black-on-stippled-ground square woodcut initial **O** (foliate scroll with blossom inside the counter), positioned to the right of `FIGURE II.`, opening *ONE circle cannot touch another...*.
+- **Diagrams & Color Register (Three Figures)**:
+  - **FIGURE I.** (upper left): Outer **yellow solid** circle and inner **blue solid** circle drawn touching internally at two impossible points. A **blue solid** segment joins the two centres and is produced upward-left as **blue dotted** to the upper point of contact; **black solid** (from blue centre) and **red solid** (from yellow centre) radii run to the left point of contact.
+  - **FIGURE II.** (upper center): Outer **blue solid** circle enclosing an inner **black solid** oval/circle tangent at both top and bottom, bisected vertically by a **red solid** common diameter marked with two short horizontal **black** cross-ticks indicating distinct centres (used in Case 2 on p. 91).
+  - **FIGURE III.** (middle left): Larger **yellow solid** circle (left) and smaller **blue solid** circle (right) drawn touching/overlapping externally at two points; radii connect the two centres to the upper point (**blue solid** from yellow centre, **black solid** from blue centre) and to the lower point (**red solid** from yellow centre, **red dotted** from blue centre; used in Case 3 on p. 91).
+- **Typography & Citations**: Long `ſ` modernized to `s` (*poſſible*, *paſs*, *abſurd*). Citations: `(B. 3. pr. 11.);`, `(B. 1. def. 15.),` (twice), and `(B. 1. pr. 20.),`. Note that the dotted blue extension from `FIGURE I.` is set inline as a short **blue dashed** rule after `But`, whereas the combined radius appears as **blue solid-dotted**. Minor type imperfection: the `i` in `internally` (line 3 of the proof) lacks its tittle (dotless `ı` or broken sort).
+- **Registration & Print Quality**: Crisp four-color presswork across all three diagrams; slight ink unevenness along the left arc of the yellow circle in `FIGURE I.`. No mathematical errata.

@@ -1,0 +1,17 @@
+Folio 0183 Notes (p. 149)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK V. PROP. III. THEOR.* centered in italic capitals; page ``149`` at top right.
+- **Content**: Book V, Proposition III (Theorem), page 1 of 2 (continues on p. 150) — equimultiples of equimultiples are equimultiples (associativity of natural-number multiples, illustrated with ``4 × 4 = 16``).
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning four lines at the start of the enunciation.
+- **Visual Layout & Color Register (Book V Magnitude Emblems)**:
+  - **Four solid geometric magnitude emblems** grouped into two shape families (squares for the First/Second pair; diamonds for the Third/Fourth pair):
+
+    1. **Yellow filled square** (``:byrne-mag:`yellow square```): 4 arranged in a 1–2–1 lozenge cluster, captioned ``The First.`` above the braces.
+    2. **Red filled square** (``:byrne-mag:`red square```): 1 captioned ``The Second.``; 16 arranged in a 4×4 matrix representing the 4-fold multiple of the First.
+    3. **Black filled diamond** (``:byrne-mag:`black diamond```): 4 arranged in a 2×2 cluster, captioned ``The Third.``
+    4. **Blue filled diamond** (``:byrne-mag:`blue diamond```): 1 captioned ``The Fourth.``; 16 arranged in a 4×4 matrix representing the 4-fold multiple of the Third.
+
+  - Small supralinear captions ``The First.``, ``The Second.``, ``The Third.``, ``The Fourth.`` appear directly above the respective braced clusters/single emblems.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``firſt``, ``ſame``, ``ſecond``, ``thoſe``, ``ſhall``). Notice that on lines 3 and 4, the right-hand braced clusters (4 yellow squares and 4 black diamonds) have only an opening left brace ``{`` with no matching closing right brace ``}`` before the trailing comma/period. Light foxing spots in the upper-right margin; crisp, vivid alignment across all 4×4 emblem grids.
+- **Errata**: Minor punctuation omission of closing right braces on the right-hand clusters in lines 3 and 4 (proposition concludes on p. 150).

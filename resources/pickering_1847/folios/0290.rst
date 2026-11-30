@@ -1,0 +1,15 @@
+Folio 0290 (p. 256)
+===================
+
+.. rubric:: BOOK VI. PROP. XXVIII. PROB.
+
+| :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`blue solid-dotted` + :byrne-line:`blue solid squared`
+|     = :byrne-line:`red solid squared` + :byrne-line:`blue solid squared` ,
+| from both, take :byrne-line:`blue solid squared` ,
+| and :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`blue solid-dotted` = :byrne-line:`red solid squared` .
+
+| But :byrne-line:`red solid` = :byrne-line:`yellow dotted` (const.),
+| and :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-line:`blue solid-dotted` is so divided
+| that :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`blue solid-dotted` = :byrne-line:`yellow dotted squared` .
+
+Q. E. D.

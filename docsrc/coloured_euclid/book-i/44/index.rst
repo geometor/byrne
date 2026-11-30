@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.44 — Applying a Parallelogram Equal to a Triangle
 :folio: 0079
+:folios: 0079
 :page: 45
 
 .. _byrne-i-44:
-
-.. folio:: 0079
-   :page: 45
 
 Proposition I.44 — Applying a Parallelogram Equal to a Triangle
 ===============================================================
@@ -18,6 +16,28 @@ Proposition I.44 — Applying a Parallelogram Equal to a Triangle
 .. rubric:: Book I, Proposition XLIV. Problem (*Pickering p. 45*)
 
 To a given straight line (:byrne-line:`black solid`) to apply a parallelogram equal to a given triangle (:byrne-tri:`red filled`), and having an angle equal to a given rectilinear angle (:byrne-angle:`yellow`).
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   To a given straight line ( :byrne-line:`black solid` ) to apply a parallelogram equal to a given triangle ( :byrne-tri:`red filled` ), and having an angle equal to a given rectilinear angle ( :byrne-angle:`yellow` ).
+
+   | Make :byrne-rect:`yellow filled` = :byrne-tri:`red filled` (pr. 42.) with :byrne-angle:`blue` = :byrne-angle:`yellow`
+   | and having one of its sides :byrne-line:`black dotted` conterminous
+   | with and in continuation of :byrne-line:`black solid` .
+   | Produce :byrne-line:`blue solid` till it meets :byrne-line:`yellow solid` :byrne-op:`parallel` :byrne-line:`blue dotted`
+   | draw :byrne-line:`red solid` produce it till it meets :byrne-line:`red dotted` continued;
+   | draw :byrne-line:`yellow dotted` :byrne-op:`parallel` :byrne-line:`black solid-dotted` meeting :byrne-line:`yellow solid`
+   | produced, and produce :byrne-line:`blue dotted` .
+
+   | :byrne-rect:`yellow filled` = :byrne-rect:`blue filled` (pr. 43.)
+   | but :byrne-rect:`yellow filled` = :byrne-tri:`red filled` (const.)
+   | :byrne-op:`therefore` :byrne-rect:`blue filled` = :byrne-tri:`red filled` ; and
+   | :byrne-angle:`blue` = :byrne-angle:`red` = :byrne-angle:`black` = :byrne-angle:`yellow` (pr. 19. and const.)
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +53,5 @@ See :ref:`Commentary on Proposition I.44 <byrne-i-44-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

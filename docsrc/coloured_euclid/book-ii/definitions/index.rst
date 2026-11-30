@@ -4,12 +4,10 @@
 :type: definitions
 :title: Book II Definitions (I–II)
 :folio: 0085
+:folios: 0085, 0086
 :page: 51
 
 .. _byrne-ii-defs:
-
-.. folio:: 0085
-   :page: 51
 
 Book II Definitions (I–II)
 ==========================
@@ -26,9 +24,6 @@ Book II Definitions (I–II)
 
 * **Definition I (p. 51):** Every right-angled parallelogram (:byrne-rect:`blue filled`) is said to be *contained* (:byrne-op:`rect-by`) by any two of the straight lines (:byrne-line:`black solid`, :byrne-line:`red solid`) which contain one of the right angles.
 
-.. folio:: 0086
-   :page: 52
-
 * **Definition II (p. 52):** In every parallelogram, any of the parallelograms about a diameter, together with the two complements, is called a :term:`gnomon <gnomon>`.
 
 ----
@@ -38,4 +33,5 @@ See :ref:`Commentary <byrne-ii-defs-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,13 @@
+Folio 0129 Notes (p. 95)
+========================
+
+- **Printed Page & Running Header**: Page `95` (Leaf 129; `129 - 34 = 95`, recto). Running header: `BOOK III. PROP. XV. THEOR.` Concludes Book III, Proposition XV (finishing `FIGURE I.` from p. 94 and presenting `FIGURE II.`).
+- **Woodblock Initial**: None (continuation page).
+- **Diagrams & Color Register**:
+  - **Top inline miniature triangles** (continuing `FIGURE I.`): two apex-down miniature triangles drawn directly in the first line—the first wide triangle with top **blue solid**, left **yellow solid**, right **yellow dotted**, enclosing the three-sector **red + yellow + red** central angle fan (represented inline via ``:byrne-tri:`yellow/yellow/blue``` and ``:byrne-angle:`red+yellow```); the second steeper triangle with top **red dotted**, left **black dotted**, right **blue dotted**, enclosing the **yellow filled** central angle wedge (represented via ``:byrne-tri:`black/blue/red```).
+  - **FIGURE II.** (middle right): **black solid** circle with horizontal **black solid** diameter and three parallel chords—**red solid** below the centre (nearer), **blue solid** above the centre (at equal distance), and **yellow solid** near the top (more remote). Along the vertical diameter perpendicular to the chords, distances from the centre are **blue dotted** (downward to red chord), **yellow dotted** (upward to blue chord), and **red dotted** (continuing from blue chord to yellow chord).
+  - The combined upward perpendicular is printed inline as contiguous **yellow dotted** + **red dotted** (slightly dashed on the red portion in `draw [blue solid] ⊥ ...`).
+- **Typography & Citations**: Long `ſ` modernized to `s` (*ſides*, *interſect*, *diſtant*). Citations: `(B. 1. pr. 24.)`, `(B. 3. pr. 14.);`, and `(Pt. 1. B. 3. pr. 15.),`. Small-caps `FIGURE II.` appears both over the left text block and over the right diagram.
+- **Registration & Print Notes**:
+  - Subtle registration/ink speck: a tiny stray red speck appears just right of the red dotted perpendicular inside `FIGURE II.`, and the red dotted segment in the first inline triangle slightly overprints its apex.
+  - Note Byrne's wording in `FIGURE II.`: `make [blue dotted] = [yellow dotted]` states the equality with the given segment first (constructing the yellow dotted distance equal to the given blue dotted distance). Note also that Byrne omits the converse of Book III Prop. 15 (which in Euclid/Simson is often included in Prop. 15).

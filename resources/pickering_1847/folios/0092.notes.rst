@@ -1,0 +1,36 @@
+Folio 0092 Notes (p. 58)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``58`` (top left, verso).
+- **Running Header**: ``BOOK II.   PROP. V.   PROB.`` (italic capitals).
+- **Continuation**: Proposition V spans two pages (pp. 58–59); the proof continues at the top of Folio 0093 (p. 59).
+- **Long-s & Ligatures**: Long ``ſ`` in ``ſtraight``, ``alſo``, ``ſquare``, ``ſection``, ``Deſcribe``; ``ct`` ligature in ``rectangle``, ``section`` (modernized to ``s`` in ``0092.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **Woodblock Initial**: Four-line square Chiswick Press floriated black-on-white woodcut initial ``I`` to the right of the diagram, opening ``IF a straight line...``.
+- **Main Diagram** (upper left): L-shaped color-block figure resting on a three-segment base (left red solid, middle blue solid, right yellow solid):
+  - Left half (on ``red + blue``): large square dissected into four blocks with a solid black diagonal from lower-left to upper-right — upper-left vertical yellow complement, upper-right solid red square, lower-left solid blue square, lower-right horizontal yellow complement; dotted black horizontal midline and vertical dividers (solid red vertical divider between blue and lower yellow, dotted black between upper yellow and red and along the right edge of the red square).
+  - Right half (on ``yellow``): solid black horizontal rectangle attached to the lower-right yellow complement, with a solid red left boundary, solid yellow top and bottom borders, and dotted red right edge.
+- **Inline Glyphs**:
+  - Subtle visual grouping in the two tricolor lines of the enunciation: the first pairs ``red+blue`` with a small gap before ``yellow`` (equal halves), while the second sets a gap after ``red`` before ``blue+yellow`` (unequal parts).
+  - Miniature 2×2 colored square (upper-left yellow, upper-right red, lower-left blue, lower-right yellow) in ``Describe``.
+  - Three-row parallel construction brace pairing ``red solid + black dotted ∥ red solid + blue dotted``, ``black dotted + yellow solid ∥ red solid + blue solid + yellow solid``, and ``red dotted ∥ red solid + blue dotted``.
+  - Black rectangle, composite blue-square + yellow-rectangle strip, vertical vs. horizontal yellow complements, L-shaped gnomon (yellow + blue + yellow), and horizontal composite yellow + black rectangle.
+
+Registration & Print Notes
+--------------------------
+
+- Very rich black block impression on the solid black rectangle, with slight red ink edge show along its dotted right edge and clean alignment of the black diagonal across the blue and red squares.
+- Faint show-through from recto p. 57 visible across the lower right margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Running header misprint (``PROB.`` instead of ``THEOR.``)**: The running head prints ``BOOK II. PROP. V. PROB.``, whereas Proposition V of Book II is a theorem (correctly concluding ``Q. E. D.`` on p. 59).
+- **Inconsistent proposition abbreviation**: Lines 1–2 of the demonstration cite ``(p. 36, B. I.)`` and ``(p. 43, B. I.)`` using ``p.`` instead of ``pr.`` (used immediately above in ``(pr. 46, B. I.)`` and ``(pr. 31, B. I.)``).
+- **Missing terminal punctuation on enunciation**: ``...half that line`` omits a colon or period before the displayed equation, which ends with a comma.

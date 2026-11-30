@@ -1,0 +1,15 @@
+Folio 0131 Notes (p. 97)
+========================
+
+- **Printed Page & Running Header**: Page `97` (Leaf 131; `131 - 34 = 97`, recto). Running header: `BOOK III. PROP. XVI. THEOR.` Gathering signature `O` centered at foot of page. Concludes Book III, Proposition XVI (`PART II.`, referencing the diagram on facing verso p. 96).
+- **Woodblock Initial**: None (continuation page).
+- **Special Inline Glyphs & Color Register**:
+  - **Intersection-point glyph** (line 2, `drawn from a point ...`): Byrne designates the exterior point without a letter by printing a miniature acute corner formed by a horizontal **black dotted** segment meeting a sloped **red dotted** segment (encoded via ``:byrne-line:`black dotted` :byrne-line:`red dotted```).
+  - **Two-color dotted perpendicular**: The perpendicular from the centre to the exterior point is printed inline as contiguous **blue dotted** (interior radius portion) + **black dotted** (exterior portion beyond the blue circumference), visually enabling the final contradiction `[blue dotted] ⊏ [blue dotted][black dotted]` ("a part greater than the whole").
+  - **Banded black right-angle glyph** (line 8): A distinctive black-outlined sector whose outer curved band is filled black while the vertex interior remains white, distinguishing it from the solid black angle used in Part I on p. 96 (encoded via ``:byrne-angle:`black```).
+  - **Composite right angle**: ``:byrne-angle:`blue+red``` equals Byrne's quadrant operator ``:byrne-op:`right-angle```.
+- **Typography & Editorial Notes**:
+  - Long `ſ` modernized to `s` (*poſſible*, *Becauſe*, *ſuppoſe*, *muſt*, *ſide*, *ſuppoſed*, *abſurd*, *outſide*, *ſtraight*).
+  - Centered subheading `PART II.` includes a trailing period (contrast `PART I` on p. 96).
+  - Note that Byrne omits the Corollary usually appended to Book III Prop. 16 ("Hence a straight line drawn at right angles to the diameter of a circle from the extremity of it touches the circle"), proceeding straight to `Q. E. D.`.
+- **Registration & Print Quality**: Crisp four-color presswork; the blue-to-black dot transition on the compound perpendicular is clearly legible on all three occurrences. No printing errata.

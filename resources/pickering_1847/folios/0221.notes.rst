@@ -1,0 +1,15 @@
+Folio 0221 Notes (p. 187)
+=========================
+
+- **Printed page / header**: Printed page ``187`` (recto, Leaf 221; ``221 - 34 = 187``). Running header: ``BOOK V. PROP. E. THEOR.`` (italic capitals). Contains Robert Simson's Prop. E (*convertendo*, the corollary to V.19) plus centered ``DEFINITION XVIII.`` (*Ex æquali*) at the foot of the page.
+- **Book V magnitude symbol legend** (notable juxtaposition notation for sums without ``+``):
+  - :byrne-mag:`blue circle` — excess of the first magnitude above the second (solid blue circle).
+  - :byrne-mag:`black diamond` — second magnitude (printed as a black-outlined pointed-top, rounded-bottom teardrop/diamond with unshaded interior). The first magnitude is written by direct juxtaposition ``[blue circle] [black diamond]`` without an intervening ``+`` sign.
+  - :byrne-mag:`red square` — excess of the third magnitude above the fourth (solid red square).
+  - :byrne-mag:`yellow diamond` — fourth magnitude (solid yellow vertical lozenge/diamond). The third magnitude is written by direct juxtaposition ``[red square] [yellow diamond]`` without an intervening ``+`` sign.
+- **Operators & citations**: Uses ``::`` (``byrne-op`` ``prop``) and parenthetical abbreviations ``(divid.),``, ``(inver.),``, ``(compo.).``.
+- **Initial & typography**: Prop. E opens with the floral woodcut historiated drop-cap ``I`` in a double-ruled black square frame, followed by ``F`` and italic enunciation with long ``ſ`` (``alſo``, ``converſion``, ``firſt``, ``exceſs``, ``ſecond``). Long ``ſ`` appears in body text (``ſhall``, ``Becauſe``) and ``DEFINITION XVIII.`` (``ſc.``, ``diſtantiâ``, ``diſtance``, ``ſuch``, ``firſt``, ``laſt``, ``ariſe``), modernized to ``s`` in ``0221.rst``; Latin ligature ``æ`` and circumflex ``â`` preserved verbatim.
+- **Pickering 1847 quirks / errata**:
+  - **Missing second colon on line 3 of the proof**: prints a single colon ``:`` instead of ``::`` in ``Because [blue circle] [black diamond] : [black diamond] : [red square] [yellow diamond] : [yellow diamond];`` (similar to p. 159 / Folio 0193).
+  - Line 2 ends with a comma (``,``) right before capitalized ``Because`` on line 3.
+  - Thin internal space after opening quotation mark in ``“ Ex æquali”``.

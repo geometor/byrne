@@ -1,0 +1,14 @@
+Folio 0205 Notes (p. 171)
+=========================
+
+- **Printed page / header**: Printed page ``171`` (recto, Leaf 205; ``205 - 34 = 171``). Running header: ``BOOK V. PROP. VIII. THEOR.`` (italic capitals). Second page of Byrne's numerical scholium to Prop. VIII (continues from p. 170 and finishes on p. 172 / Folio 0206).
+- **Book V colour-coded numeral legend** (no geometric magnitude emblems on this page; the upper half retains the four-colour numeral scheme from p. 170, while the lower half switches to monochrome black):
+  - **Red** — ``64`` (the multiple of the equal part ``8`` in ``9 = 8 + 1``).
+  - **Black** — ``8`` in ``64 + 8`` (the multiple of the excess ``1``), plus ``9``, ``72``, and all general prose/fraction numerals in the lower half.
+  - **Blue** (pale slate-blue impression) — ``7`` and ``70`` (second and fourth magnitudes and their multiples).
+  - **Yellow** — ``64`` and ``8`` (third magnitude and its multiple).
+- **Typography & registration**: Long ``ſ`` appears throughout (``firſt``, ``caſe``, ``ſecond``, ``ſhall``, ``theſe``, ``Conſequently``, ``ſeventh``, ``illuſtrative``, ``demonſtration``, ``ſhown``, ``becauſe``, ``conſequent``, ``laſt``), modernized to ``s`` in ``0205.rst``. Heavy black ``+`` and ``=`` signs are used in ``64 + 8`` and in the fraction equalities. Pale blue impression on ``70`` in the prose after ``greater than``.
+- **Pickering 1847 quirks / errata**:
+  - In paragraph 1, ``greater than 64`` prints ``64`` in black ink rather than red or yellow.
+  - Note the slightly loose syntax in paragraph 3 (``or when a fraction is formed ... and its consequent for the denominator be greater than another fraction...``).
+  - Page ends mid-sentence after ``∴ 17/19 is greater than``, completing on p. 172.

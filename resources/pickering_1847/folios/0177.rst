@@ -1,0 +1,20 @@
+Folio 0177 (p. 143)
+===================
+
+.. rubric:: BOOK IV. PROP. XV. PROB. — 143
+
+*TO inscribe an equilateral and equiangular hexagon in a given circle* :byrne-circle:`yellow` .
+
+From any point in the circumference of the given circle describe :byrne-circle:`red` passing through its centre, and draw the diameters :byrne-line:`black solid`, :byrne-line:`blue solid` and :byrne-line:`yellow solid`; draw :byrne-line:`black dashed`, :byrne-line:`red dashed`, :byrne-line:`blue dotted`, &c. and the required hexagon is inscribed in the given circle.
+
+Since :byrne-line:`black solid` passes through the centres of the circles, :byrne-tri:`blue/black/black` and :byrne-tri:`black/yellow/red` are equilateral triangles,
+
+hence :byrne-angle:`red` = :byrne-angle:`blue` = one-third of two right angles; (B. 1. pr. 32) but :byrne-angle:`red+blue` :byrne-angle:`black` = :byrne-op:`two-right-angles`
+
+(B. 1. pr. 13);
+
+:byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`blue` = :byrne-angle:`black` = one-third of :byrne-op:`two-right-angles`
+
+(B. 1. pr. 32), and the angles vertically opposite to these are all equal to one another (B. 1. pr. 15), and stand on equal arches (B. 3. pr. 26), which are subtended by equal chords (B. 3. pr. 29); and since each of the angles of the hexagon is double of the angle of an equilateral triangle, it is also equiangular.
+
+Q\. E\. D\.

@@ -1,0 +1,25 @@
+Folio 0200 Notes (p. 166)
+=========================
+
+- **Printed page / header**: Printed page ``166`` (verso, Leaf 200; ``200 - 34 = 166``). Running header: ``BOOK V. DEFINITION VII.`` (italic capitals), followed by centered roman capitals ``DEFINITION VII.``. Explanatory prose continues onto p. 167 (Folio 0201).
+- **Book V magnitude symbol legend**:
+
+  - Concrete illustrative equimultiples (5× and 4× rows):
+
+    - :byrne-mag:`red circle` (×5) — five solid red circles representing ``M' = 5`` times the first magnitude.
+    - :byrne-mag:`yellow square` (×4) — four solid yellow squares representing ``m' = 4`` times the second magnitude.
+    - :byrne-mag:`blue diamond` (×5) — five solid blue vertical diamonds representing ``M' = 5`` times the third magnitude.
+    - :byrne-mag:`black shield` (×4) — four solid black pointed heraldic shields representing ``m' = 4`` times the fourth magnitude.
+
+  - General symbolic expression at lower page:
+
+    - :byrne-mag:`red shield` — first magnitude (solid red pointed heraldic shield).
+    - :byrne-mag:`black shield` — second magnitude (black-outlined U-shaped shield with unshaded white interior).
+    - :byrne-mag:`blue square` — third magnitude (solid blue square).
+    - :byrne-mag:`yellow diamond` — fourth magnitude (solid yellow vertical diamond).
+- **Crucial notation confirmation (Oughtred/Barrow inequalities)**: This page explicitly defines Byrne's 1847 inequality glyphs in plain English: ``⊏`` is unambiguously *greater than* (``byrne-op`` ``gt``) and ``⊐`` is unambiguously *less than* (``byrne-op`` ``lt``), since the prose translates "is greater than ... is not greater than ... *i.e.* = or less than" directly into ``⊏ ... not ⊏ ... i.e. = or ⊐``.
+- **Equimultiple scalars**: Introduces primed particular multiples ``M'`` (upright roman ``M`` with prime) and ``m'`` (italic ``m`` with prime), explicitly contrasted with universal equimultiples ``M`` (and ``m``, continued on p. 167).
+- **Typography & registration**: No historiated woodcut initial; paragraph 1 opens with ``WHEN`` in cap + small caps. Long ``ſ`` appears throughout (``firſt``, ``ſecond``, ``ſaid``, ``leſs``, ``ſhould``, ``ſuch``, ``circumſtances``, ``ſeveral``, ``ſhow``, ``expreſſed``, ``expreſſion``, ``conſidered``), modernized to ``s`` in ``0200.rst``. Clean four-colour registration across both horizontal rows and the general symbolic display.
+- **Pickering 1847 quirks / errata**:
+  - Punctuation spacing follows 19th-century Chiswick Press style with thin spaces before colons (``fourth : and``, ``second : although``) and comma after ``such,`` before ``that``.
+  - Page breaks mid-sentence after ``not like the multiples M``, continuing onto p. 167.

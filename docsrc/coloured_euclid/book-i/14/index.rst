@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.14 — Converse of Straight-Angle Sum
 :folio: 0048
+:folios: 0048
 :page: 14
 
 .. _byrne-i-14:
-
-.. folio:: 0048
-   :page: 14
 
 Proposition I.14 — Converse of Straight-Angle Sum
 =================================================
@@ -18,6 +16,26 @@ Proposition I.14 — Converse of Straight-Angle Sum
 .. rubric:: Book I, Proposition XIV. Theorem (*Pickering p. 14*)
 
 If two straight lines (:byrne-line:`blue solid` and :byrne-line:`black solid`), meeting a third straight line (:byrne-line:`red solid`), at the same point, and at opposite sides of it, make with it adjacent angles (:byrne-angle:`yellow` and :byrne-angle:`blue`) equal to two right angles; these straight lines lie in one continuous straight line.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   If two straight lines ( :byrne-line:`blue solid` and :byrne-line:`black solid` ), meeting a third straight line ( :byrne-line:`red solid` ), at the same point, and at opposite sides of it, make with it adjacent angles ( :byrne-angle:`yellow` and :byrne-angle:`blue` ) equal to two right angles; these straight lines lie in one continuous straight line.
+
+   | For, if possible let :byrne-line:`yellow solid` , and not :byrne-line:`black solid` ,
+   | be the continuation of :byrne-line:`blue solid` ,
+   | then :byrne-angle:`yellow` + :byrne-angle:`blue+red` = :byrne-op:`two-right-angles`
+   | but by the hypothesis :byrne-angle:`yellow` + :byrne-angle:`blue` = :byrne-op:`two-right-angles`
+   | :byrne-op:`therefore` :byrne-angle:`blue+red` = :byrne-angle:`blue` , (ax. 3.); which is absurd (ax. 9.).
+
+   | :byrne-op:`therefore` :byrne-line:`yellow solid` , is not the continuation of :byrne-line:`blue solid` , and
+   | the like may be demonstrated of any other straight line
+   | except :byrne-line:`black solid` , :byrne-op:`therefore` :byrne-line:`black solid` is the continuation
+   | of :byrne-line:`blue solid` .
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +51,5 @@ See :ref:`Commentary on Proposition I.14 <byrne-i-14-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

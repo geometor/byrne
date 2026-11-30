@@ -1,0 +1,28 @@
+Folio 0129 (p. 95)
+==================
+
+.. rubric:: BOOK III. PROP. XV. THEOR.
+
+In :byrne-tri:`yellow/yellow/blue` and :byrne-tri:`black/blue/red` ,
+
+:byrne-line:`yellow solid` and :byrne-line:`yellow dotted` = :byrne-line:`black dotted` and :byrne-line:`blue dotted` ;
+
+but :byrne-angle:`red+yellow` :byrne-op:`gt` :byrne-angle:`yellow` ,
+
+:byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red dashed` (B. 1. pr. 24.)
+
+FIGURE II.
+
+Let the given lines be :byrne-line:`red solid` and :byrne-line:`yellow solid` which either are at different sides of the centre, or intersect; from the centre draw :byrne-line:`yellow dotted` :byrne-line:`red dotted` and :byrne-line:`blue dashed` :byrne-op:`perp` :byrne-line:`yellow solid` and :byrne-line:`red solid` ,
+
+make :byrne-line:`blue dotted` = :byrne-line:`yellow dotted` , and
+
+draw :byrne-line:`blue solid` :byrne-op:`perp` :byrne-line:`yellow dotted` :byrne-line:`red dotted` .
+
+Since :byrne-line:`red solid` and :byrne-line:`blue solid` are equally distant from the centre, :byrne-line:`red solid` = :byrne-line:`blue solid` (B. 3. pr. 14.);
+
+but :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`yellow solid` (Pt. 1. B. 3. pr. 15.),
+
+:byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`yellow solid` .
+
+Q. E. D.

@@ -1,0 +1,14 @@
+Folio 0052 Notes (p. 18)
+========================
+
+- **Printed Page & Header**: Page ``18`` (verso); running header ``BOOK I. PROP. XVIII. THEOR.`` in italic capitals.
+- **Ornamental Woodcut Initial**: Square black-and-white Chiswick Press foliate initial **I** (``IN``) in a double-ruled frame, positioned upper right beside the italic enunciation.
+- **Diagram & 4-Color Register**: Upper-left tilted scalene triangle with a **red** left side split into an upper **red solid** segment (cut equal to the blue side) and lower **red dotted** remainder, a **blue solid** right side, and a slanted **black solid** base. A **yellow solid** interior line joins the cut point on the red side to the lower-right vertex. Filled angle sectors mark the lower-left acute angle (**yellow**), the interior base angle of the upper isosceles sub-triangle (**blue**), and the split right-hand angle (**black** upper wedge + **red** narrow lower wedge).
+- **Inline Symbol Conventions**:
+  - The inline triangle glyph in the enunciation faithfully mirrors the diagram's tilted geometry, including the dotted lower-left section of the **red** side (``:byrne-tri:`red/blue/black```).
+  - The longer side in ``if one side`` is printed dotted-left / solid-right (transcribed via ``:byrne-line:`red solid-dotted```).
+  - The composite right-hand angle is rendered twice as a split **black+red** filled wedge (``:byrne-angle:`black+red```).
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``ſide`` (twice), ``oppoſite`` (twice, first hyphenated ``op- / poſite``), and ``leſs`` (modernized to ``s``).
+  - Note the brief visual restatement ``i. e. [black+red] ⊏ [yellow]`` set below the italic enunciation before the construction line.
+  - Registration is very crisp across all four colors, with tight junction between the black and red angle wedges.

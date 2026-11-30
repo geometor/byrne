@@ -1,0 +1,6 @@
+Folio 0033 Notes (p. xxix)
+==========================
+
+- **Printed page / header**: Recto page numbered ``xxix`` (top right), centered italic running header ``CORRIGENDA.``, and gathering signature ``f`` at the foot. Final page of the front matter (its verso, folio 0034, is blank).
+- **Layout & colour register**: Monochrome black letterpress. Centered italic subheading *Faults to be corrected before reading this Volume.* above eleven hanging-indent errata entries listing page and line numbers for printing faults across the first edition (pp. 13, 45, 54, 59, 60, 76, 81, 105, 129, 141, and 196).
+- **Typography & quirks**: Archival long ``ſ`` in ``laſt``, ``ſquared``, ``inſert`` (modernized to ``s`` in body text), italic ``ct`` ligature in ``corrected``, ``PAGE`` set with small caps (``P`` full cap, ``AGE`` small caps), and old-style figures. Notice that Byrne refers verbally to his coloured symbols (e.g., ``yellow black angle``, ``yellow magnitude``) rather than printing coloured blocks on the corrigenda leaf.

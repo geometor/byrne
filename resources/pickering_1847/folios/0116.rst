@@ -1,0 +1,28 @@
+Folio 0116 (p. 82)
+==================
+
+.. rubric:: 82 — BOOK III. PROP. VIII. THEOR.
+
+The original text of this proposition is here divided into three parts.
+
+I.
+--
+
+*IF from a point without a circle, straight lines*
+
+| { :byrne-line:`black solid-dotted` }
+| { :byrne-line:`red solid` }
+| { :byrne-line:`blue solid` *&c.* }
+
+*are drawn to the circumference ; of those falling upon the concave circumference the greatest is that* ( :byrne-line:`black solid-dotted` ) *which passes through the centre, and the line* ( :byrne-line:`red solid` ) *which is nearer the greatest is greater than that* ( :byrne-line:`blue solid` ) *which is more remote.*
+
+Draw :byrne-line:`blue dotted` and :byrne-line:`red dotted` to the centre.
+
+| Then, :byrne-line:`black solid-dotted` which passes through the centre, is
+| greatest ; for since :byrne-line:`black dotted` = :byrne-line:`red dotted` , if :byrne-line:`black solid`
+| be added to both, :byrne-line:`black solid-dotted` = :byrne-line:`black solid` + :byrne-line:`red dotted` ;
+| but :byrne-op:`gt` :byrne-line:`red solid` (B. 1. pr. 20.) :byrne-op:`therefore` :byrne-line:`black solid-dotted` is greater
+| than any other line drawn from the same point to the
+| concave circumference.
+
+Again in :byrne-tri:`blue/black/blue` and :byrne-tri:`red/black/red` , :byrne-line:`blue dotted` = :byrne-line:`red dotted` ,

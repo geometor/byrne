@@ -4,12 +4,10 @@
 :type: definitions
 :title: Book V Definition XVI — Dividendo
 :folio: 0216
+:folios: 0216
 :page: 182
 
 .. _byrne-v-def-16:
-
-.. folio:: 0216
-   :page: 182
 
 Book V Definition XVI — Dividendo
 =================================
@@ -25,4 +23,5 @@ See :ref:`Commentary <byrne-v-def-16-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,26 @@
+Folio 0289 (p. 255)
+===================
+
+.. rubric:: BOOK VI. PROP. XXVIII. PROB.
+
+TO *divide a given straight line* ( :byrne-line:`red dotted` :byrne-line:`blue solid-dotted` ) *so that the rectangle contained by its segments may be equal to a given area, not exceeding the square of half the line.*
+
+Let the given area be = :byrne-line:`yellow dotted squared` .
+
+| Bisect :byrne-line:`red dotted` :byrne-line:`blue solid-dotted` , or
+| make :byrne-line:`red dotted` :byrne-line:`blue solid` = :byrne-line:`blue dotted` ;
+| and if :byrne-line:`red dotted` :byrne-line:`blue solid squared` = :byrne-line:`yellow dotted squared` ,
+| the problem is solved.
+
+| But if :byrne-line:`red dotted` :byrne-line:`blue solid squared` ≠ :byrne-line:`yellow dotted squared` , then
+| must :byrne-line:`red dotted` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`yellow dotted` (hyp.).
+
+| Draw :byrne-line:`red solid` :byrne-op:`perp` :byrne-line:`red dotted` :byrne-line:`blue solid` = :byrne-line:`yellow dotted` ;
+| make :byrne-line:`red solid` :byrne-line:`black dotted` = :byrne-line:`red dotted` :byrne-line:`blue solid` or :byrne-line:`blue dotted` ;
+| with :byrne-line:`red solid` :byrne-line:`black dotted` as radius describe a circle cutting the given line ; draw :byrne-line:`yellow solid` .
+
+| Then :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`blue solid-dotted` + :byrne-line:`blue solid squared` = :byrne-line:`red dotted` :byrne-line:`blue solid squared`
+| (B. 2. pr. 5.) = :byrne-line:`yellow solid squared` .
+
+| But :byrne-line:`yellow solid squared` = :byrne-line:`red solid squared` + :byrne-line:`blue solid squared`
+| (B. 1. pr. 47);

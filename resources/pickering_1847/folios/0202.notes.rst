@@ -1,0 +1,15 @@
+Folio 0202 Notes (p. 168)
+=========================
+
+- **Printed page / header**: Printed page ``168`` (verso, Leaf 202; ``202 - 34 = 168``). Running header: ``BOOK V. DEFINITION VII.`` (italic capitals). Final (third) page of Definition VII, continuing the split word ``equimul- / tiples`` from p. 167.
+- **Book V magnitude symbol legend (colour-coded arithmetical numerals)**: No geometric magnitude emblems appear on this page; instead, the four arithmetical test numbers and their multiples retain the four-colour Book V scheme from p. 167:
+  - **Red** — First magnitude (``8,``, ``72``, ``64``, ``(8)``).
+  - **Black** — Second magnitude (``7,``, ``70,``, ``63,``, ``(7)``).
+  - **Blue** (pale slate-blue impression) — Third magnitude (``10,``, ``90``, ``80``, ``(10)``).
+  - **Yellow** — Fourth magnitude (``9,``, ``90,``, ``81.``, ``(9),``, ``(9)``).
+- **Operators**: Nine occurrences of Byrne's greater-than symbol ``⊏`` (``byrne-op`` ``gt``), including negated forms ``not ⊏`` ("not greater than").
+- **Typography & registration**: Long ``ſ`` appears in ``ſhow``, ``firſt``, ``ſecond``, ``ſame``, ``inſtance``, ``ſuch``, ``theſe``, ``ſaid``, ``leſs`` (modernized to ``s`` in ``0202.rst``), whereas ``selected`` on line 1 is set with an ordinary short round ``s``. Clean registration across the four coloured numeral passes; lower half of leaf is blank with faint show-through from p. 169.
+- **Pickering 1847 quirks / errata**:
+  - Line 1 sets ``selected`` with short ``s`` amid surrounding long ``ſ`` orthography.
+  - Line 8–9 reads ``but 90 not ⊏ 90`` (omitting ``is``), contrasting with ``but 80 is not ⊏ 81.`` three lines below.
+  - Slight vertical baseline dip on the red ``4`` of ``64`` (old-style descending figure) and pale blue ink saturation on ``10``, ``90``, ``80``.

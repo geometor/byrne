@@ -1,0 +1,31 @@
+Folio 0099 Notes (p. 65)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``65`` (top right, recto; italic numerals).
+- **Running Header**: ``BOOK II.   PROP. X.   THEOR.`` (italic capitals).
+- **Signature Mark**: Gathering signature ``K`` printed at bottom center.
+- **Continuation**: Completes Book II Proposition X begun on Folio 0098 (p. 64).
+
+Visual Layout & Color Register
+------------------------------
+
+- **No Main Diagram**: Inline angle wedges and colored line formulas referring directly to the main diagram on facing verso p. 64.
+- **Inline Glyphs**:
+  - Five large oriented angle wedges across line 1: red (upper-left at junction), red (lower-right at junction), yellow (right half of apex), blue (upper-right of apex), and blue (bottom-right vertex).
+  - Solid, dotted, and half-solid/half-dotted line bars in red, yellow, blue, and black, with squared superscripts (``²``).
+  - Nested curly brace grouping the two Pythagorean expressions for the square on the black hypotenuse chord.
+
+Registration & Print Notes
+--------------------------
+
+- Clean four-color registration across the oversized angle wedges and line rules; very slight vertical shift on the tiny superscript ``2`` beside the yellow dotted+solid line in row 2 of the inner brace.
+- Faint show-through from verso p. 66 visible along the right margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Redundant leading ``+`` in inner brace**: Inside the lower inner curly brace, both rows begin with ``+`` (``+ [blue solid-dotted]² = ...`` and ``+ [black solid-dotted]² = ...``) and omit an ``=`` sign between the outer brace and inner brace (contrast p. 63, which placed ``=`` before the inner brace).
+- **Double period on citation**: ``(prs. 6, 34, B. I.).`` has periods both inside and outside the closing parenthesis.

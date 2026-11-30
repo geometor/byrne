@@ -1,0 +1,18 @@
+Folio 0203 Notes (p. 169)
+=========================
+
+- **Printed page / header**: Printed page ``169`` (recto, Leaf 203; ``203 - 34 = 169``). Running header: ``BOOK V. PROP. VIII. THEOR.`` (italic capitals). Gathering signature ``Z`` (small cap) printed at the foot beneath ``shown``. First of two pages for Prop. VIII (continues onto p. 170 / Folio 0204).
+- **Book V magnitude symbol legend** (notable composite visual decomposition):
+  - :byrne-mag:`red square` :byrne-tri:`black filled` — the greater of the two unequal magnitudes, printed as a **composite stacked emblem** consisting of a solid red square with a small solid black upright triangle perched directly above its top edge.
+  - :byrne-mag:`red square` — the part of the greater magnitude equal to the lesser magnitude (printed alone as a solid red square).
+  - :byrne-tri:`black filled` — the excess of the greater magnitude over the lesser magnitude (printed alone as a small solid black upright triangle).
+  - :byrne-mag:`yellow square` — the lesser of the two unequal magnitudes (solid yellow square, equal in size to the red square).
+  - :byrne-mag:`blue circle` — the third ("any other") magnitude (solid blue circle).
+- **Equimultiple scalars & operators**: Primed particular multiples ``M'`` (upright roman) and ``m'`` (italic) as defined on p. 166; Oughtred/Barrow inequalities ``⊏`` (``gt``) and ``⊐`` (``lt``); heavy black ``+`` and ``=`` operators.
+- **Initial & typography**: Opens with a floral woodcut historiated drop-cap ``O`` in a double-ruled black square frame, followed by italic enunciation with long ``ſ`` (``ſame``, ``leſs``) and long ``ſ`` throughout body text (``ſhall``, ``firſt``, ``leſs``, ``ſuch``, ``alſo``, ``leaſt``, ``muſt``, ``ſhown``), modernized to ``s`` in ``0203.rst``. Clean four-colour registration, with tight vertical alignment of the small black triangle atop the red square.
+- **Pickering 1847 quirks / errata**:
+  - **Misprint on line 12 of the proof**: prints ``than (m' minus 1)`` instead of ``then (m' minus 1)`` (preserved verbatim in ``0203.rst``).
+  - Double ``first`` in the preceding line: ``is the first multiple which first becomes ⊏ M' [red square],``.
+  - Line 2 omits ``be``: ``and [blue circle] any other.``.
+  - Missing comma before ``which`` in ``We shall first prove that [red square + black tri] which is the greater...``.
+  - Sentence breaks across the page foot after ``but it has been shown above that``.

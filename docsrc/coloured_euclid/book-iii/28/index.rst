@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition III.28 — Equal Chords Cut Off Equal Arcs
 :folio: 0146
+:folios: 0146
 :page: 112
 
 .. _byrne-iii-28:
-
-.. folio:: 0146
-   :page: 112
 
 Proposition III.28 — Equal Chords Cut Off Equal Arcs
 ====================================================
@@ -18,6 +16,29 @@ Proposition III.28 — Equal Chords Cut Off Equal Arcs
 .. rubric:: Book III, Proposition XXVIII. Theorem (*Pickering p. 112*)
 
 In equal circles :byrne-circle:`yellow` and :byrne-circle:`black`, equal chords :byrne-line:`red solid`, :byrne-line:`red dotted` cut off equal arches.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *In equal circles* :byrne-circle:`yellow solid` *and* :byrne-circle:`black solid` , *equal chords* :byrne-line:`red solid` , :byrne-line:`red dotted` *cut off equal arches.*
+
+   From the centres of the equal circles, draw :byrne-line:`black solid` , :byrne-line:`blue solid` and :byrne-line:`black dotted` , :byrne-line:`blue dotted` ;
+
+   and because :byrne-circle:`yellow solid` = :byrne-circle:`black solid`
+
+   :byrne-line:`black solid` , :byrne-line:`blue solid` = :byrne-line:`black dashed` , :byrne-line:`blue dashed`
+
+   also :byrne-line:`red solid` = :byrne-line:`red dotted` (hyp.)
+
+   :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`yellow`
+
+   :byrne-op:`therefore` :byrne-arc:`blue solid` = :byrne-arc:`red solid` (B. 3. pr. 26.)
+
+   and :byrne-op:`therefore` :byrne-arc:`yellow solid` = :byrne-arc:`black solid` (ax. 3.)
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +54,5 @@ See :ref:`Commentary on Proposition III.28 <byrne-iii-28-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

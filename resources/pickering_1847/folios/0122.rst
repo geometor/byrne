@@ -1,0 +1,18 @@
+Folio 0122 (p. 88)
+==================
+
+.. rubric:: BOOK III. PROP. XI. THEOR.
+
+but :byrne-line:`black solid` + :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`yellow solid-dotted` :byrne-line:`black solid` ; take away :byrne-line:`black solid` which is common,
+
+and :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`yellow solid-dotted` ;
+
+but :byrne-line:`red solid` = :byrne-line:`yellow dashed` ,
+
+because they are radii of :byrne-circle:`blue solid` ,
+
+and :byrne-op:`therefore` :byrne-line:`yellow dashed` :byrne-op:`gt` :byrne-line:`yellow solid-dotted` a part greater than the whole, which is absurd.
+
+The centres are not therefore so placed, that a line joining them can pass through any point but a point of contact.
+
+Q. E. D.

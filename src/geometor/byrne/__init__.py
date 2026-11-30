@@ -44,7 +44,7 @@ from geometor.byrne.pseudocode import (
 from geometor.byrne.render import export_all_plates, export_plate_svg, render_plate_svg
 from geometor.byrne.tableaux import TABLEAU_IDS, export_all_tableaux, render_tableau_svg
 
-__version__ = "0.2.1"
+__version__ = "0.3.0"
 
 __all__ = [
     "BYRNE_COLORS",

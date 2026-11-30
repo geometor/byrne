@@ -1,0 +1,12 @@
+Folio 0173 Notes (p. 139)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK IV. PROP. XII. PROB.* centered in italic capitals; page ``139`` at top right.
+- **Content**: Book IV, Proposition XII (Problem), page 2 of 2 (continuation from p. 138) — completing the demonstration that the circumscribed pentagon is equilateral and equiangular.
+- **Visual Layout & Color Register**:
+  - Proof-only page (no main diagram; refers back to facing verso p. 138).
+  - **Inline symbols**: Acute solid yellow and solid blue central half-angles; paired hollow right-angle quadrants with blue circular arcs and black straight legs (``:byrne-angle:`blue outline```); black dotted radius; paired solid black pentagon half-angles (two mirror orientations); concatenated two-part pentagon sides printed as contiguous two-color line bars (``red solid`` + ``yellow solid`` for the bottom side, ``black solid`` + ``blue dotted`` for the left side); composite pentagon vertex angles (solid black + hollow black outline, encoded ``:byrne-angle:`black+black```, and hollow yellow-arc + solid black, encoded ``:byrne-angle:`yellow+black```); and ``∴``.
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``alſo``, ``ſame``, ``demonſtrated``, ``ſides``, ``deſcribed``). Stray tiny red ink fleck on the ``d`` of ``demonstrated`` (line 9). Faint show-through from p. 138/140 on the right side.
+- **Errata (Pickering 1847)**:
+  1. Line 13 writes ``and therefore [black] = [black],`` as though deduced from line 12, whereas the equality of those two half-angles was already established on line 3 and is here recalled as a premise (``and since/but``) for line 14.
+  2. Closing ``Q. E. D`` omits the final period after ``D`` (and uses ``Q. E. D`` rather than ``Q. E. F.`` for a ``PROB.``).

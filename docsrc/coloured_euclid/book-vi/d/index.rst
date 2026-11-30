@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition VI.D — Ptolemy's Theorem (Cyclic Quadrilateral Diagonals)
 :folio: 0301
+:folios: 0301, 0302
 :page: 267
 
 .. _byrne-vi-d:
-
-.. folio:: 0301
-   :page: 267
 
 Proposition VI.D — Ptolemy's Theorem (Cyclic Quadrilateral Diagonals)
 =====================================================================
@@ -19,15 +17,48 @@ Proposition VI.D — Ptolemy's Theorem (Cyclic Quadrilateral Diagonals)
 
 THE rectangle contained by the diagonals of a quadrilateral figure inscribed in a circle, is equal to both the rectangles contained by its opposite sides.
 
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   THE *rectangle contained by the diagonals of a quadrilateral figure inscribed in a circle, is equal to both the rectangles contained by its opposite sides.*
+
+   | Let :byrne-rect:`black outline` be any quadrilateral figure inscribed in :byrne-circle:`red solid` ; and draw
+   | :byrne-line:`red solid-dotted` and :byrne-line:`blue solid` ; then
+   | :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`black dotted` :byrne-op:`rect-by` :byrne-line:`black solid` + :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted` .
+
+   | Make :byrne-angle:`blue` = :byrne-angle:`red` (B. 1. pr. 23),
+   | :byrne-op:`therefore` :byrne-angle:`blue+black` = :byrne-angle:`black+red` ; and :byrne-angle:`yellow` = :byrne-angle:`blue outline`
+   | (B. 3. pr. 21);
+   | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`blue dotted`
+   | (B. 6. pr. 4);
+   | and :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted`
+   | (B. 6. pr. 16); again,
+   | because :byrne-angle:`blue` = :byrne-angle:`red` (const.),
+
+   | and :byrne-angle:`yellow outline` = :byrne-angle:`red outline` (B. 3. pr. 21);
+   | :byrne-op:`therefore` :byrne-line:`black dotted` : :byrne-line:`red dotted` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid`
+   | (B. 6. pr. 4);
+   | and :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`black dotted` :byrne-op:`rect-by` :byrne-line:`black solid`
+   | (B. 6. pr. 16);
+   | but, from above,
+   | :byrne-line:`red solid` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted` ;
+   | :byrne-op:`therefore` :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`black dotted` :byrne-op:`rect-by` :byrne-line:`black solid` + :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted`
+   | (B. 2. pr. 1.
+
+   Q. E. D.
+
+   THE END.
+
+   CHISWICK: PRINTED BY C. WHITTINGHAM.
+
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
 
 * **Archival Folio Witness:** Leaf 301 (pp. 267–268)
 * **Chiswick Press Visual Design:** A quadrilateral (dotted black, yellow, solid black, dotted blue sides) inscribed in a red circle, with a solid-and-dotted red diagonal, a solid blue diagonal, and a dotted yellow auxiliary line from the top-left vertex, marked with blue, black, red, and yellow angle sectors.
 * **Cited Deductive Dependencies:** :just:`I.23`, :just:`III.21`, :just:`VI.4`, :just:`VI.16`, :just:`II.1`
-
-.. folio:: 0302
-   :page: 268
 
 ----
 
@@ -36,4 +67,5 @@ See :ref:`Commentary on Proposition VI.D <byrne-vi-d-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,22 @@
+Folio 0251 (p. 217)
+===================
+
+.. rubric:: BOOK VI. PROP. III. THEOR.
+
+PART II.
+--------
+
+| Let the same construction remain,
+| and :byrne-line:`red solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`black dashed`
+| (B. 6. pr. 2);
+| but :byrne-line:`black solid` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` (hyp.)
+| :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid`
+| (B. 5. pr. 11).
+| and :byrne-op:`therefore` :byrne-line:`red dashed` = :byrne-line:`yellow solid` (B. 5. pr. 9),
+| and :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`red` (B. 1. pr. 5); but since
+| :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`blue dashed` ; :byrne-angle:`black` = :byrne-angle:`red` ,
+| and :byrne-angle:`yellow` = :byrne-angle:`blue` (B. 1. pr. 29);
+| :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`red` , and :byrne-angle:`yellow` = :byrne-angle:`black` ,
+| and :byrne-op:`therefore` :byrne-line:`blue solid` bisects :byrne-angle:`yellow+black` .
+
+Q. E. D.

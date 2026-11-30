@@ -1,0 +1,24 @@
+Folio 0268 Notes (p. 234)
+=========================
+
+- **Printed Page & Header**: ``234`` (Leaf 268, offset ``-34``); running header ``BOOK VI. PROP. XV. THEOR.``.
+- **Woodblock Initial**: 4-line ornate Chiswick Press floral initial ``E`` (followed by small-caps ``QUAL``) opening Part I of the enunciation.
+- **Diagram & Color Register**:
+
+  - Upper-left diagram of three contiguous filled triangles arranged around two crossing straight lines:
+
+    - Left ``red`` filled triangle with a ``blue`` filled angle wedge at the central vertex, lower-right base ``blue solid``, and upper-right shared edge ``yellow solid``.
+    - Right ``yellow`` filled triangle with a ``red`` filled angle wedge at the central vertex, upper-left shared edge ``black solid`` (collinear with ``blue solid``), and lower-left base ``red solid`` (collinear with ``yellow solid``).
+    - Top ``blue`` filled bridging triangle between the two upper sides (``yellow solid`` and ``black solid``), closed across the top by a horizontal ``black dashed`` joining line.
+
+  - Inline glyphs: ``blue`` and ``red`` filled angle wedges; ``blue``, ``black``, ``red``, and ``yellow`` solid lines; ``black dashed`` joining line; ``red``, ``yellow``, and ``blue`` filled triangles preserving the exact orientations of the three diagram triangles.
+
+- **Registration & Print Notes**:
+
+  - Very clean color registration; thin white uninked hairline slightly visible along the diagonal boundary between the ``yellow`` line and the ``blue`` triangle.
+  - Long ``ſ`` appears in ``ſides``, ``ſo``, ``oppoſite``, ``ſay``, ``ſame``, ``ſtraight``, ``alſo``, ``muſt`` (modernized to ``s`` in transcription).
+  - Proposition XV continues onto Folio 0269 (p. 235).
+
+- **Pickering 1847 Errata**:
+
+  - None observed on this page.

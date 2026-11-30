@@ -1,0 +1,21 @@
+Folio 0046 (p. 12)
+==================
+
+.. rubric:: BOOK I. PROP. XII. PROB.
+
+To draw a straight line perpendicular to a given indefinite straight line ( :byrne-line:`black solid` :byrne-line:`yellow solid` ) from a given (point :byrne-angle:`blue outline` :byrne-line:`red solid` ) without.
+
+| With the given point :byrne-angle:`blue outline` :byrne-line:`red solid` as centre, at one side of the line, and any distance :byrne-line:`black solid` capable of extending to the other side, describe :byrne-arc:`red solid` ,
+
+| Make :byrne-line:`black solid` = :byrne-line:`yellow solid` (pr. 10.)
+| draw :byrne-line:`blue solid` , :byrne-line:`blue solid` and :byrne-line:`red solid` .
+| then :byrne-line:`red solid` :byrne-op:`perp` :byrne-line:`black solid` :byrne-line:`yellow solid` .
+
+| For (pr. 8.) since :byrne-line:`black solid` = :byrne-line:`yellow solid` (const.)
+| :byrne-line:`red solid` common to both,
+| and :byrne-line:`blue solid` = :byrne-line:`blue solid` (def. 15.)
+
+| :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`blue` , and
+| :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`perp` :byrne-line:`black solid` :byrne-line:`yellow solid` (def. 10.).
+
+Q. E. D.

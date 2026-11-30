@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition VI.31 — Generalized Pythagorean Theorem (Similar Figures)
 :folio: 0293
+:folios: 0293
 :page: 259
 
 .. _byrne-vi-31:
-
-.. folio:: 0293
-   :page: 259
 
 Proposition VI.31 — Generalized Pythagorean Theorem (Similar Figures)
 =====================================================================
@@ -18,6 +16,30 @@ Proposition VI.31 — Generalized Pythagorean Theorem (Similar Figures)
 .. rubric:: Book VI, Proposition XXXI. Theorem (*Pickering p. 259*)
 
 IF any similar rectilinear figures be similarly described on the sides of a right angled triangle ((outline triangle with yellow, red, and dotted-and-solid blue sides)), the figure described on the side ((dotted-and-solid blue line)) subtending the right angle is equal to the sum of the figures on the other sides.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   IF *any similar rectilinear figures be similarly described on the sides of a right angled triangle* ( :byrne-tri:`yellow/red/blue` ), *the figure described on the side* ( :byrne-line:`blue solid-dotted` ) *subtending the right angle is equal to the sum of the figures on the other sides.*
+
+   | From the right angle draw :byrne-line:`black solid` perpendicular to :byrne-line:`blue solid-dotted` ;
+   | then :byrne-line:`blue solid-dotted` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`blue solid`
+   | (B. 6. pr. 8).
+
+   | :byrne-op:`therefore` :byrne-rect:`red filled` : :byrne-rect:`yellow filled` :byrne-op:`prop` :byrne-line:`blue solid-dotted` : :byrne-line:`blue solid`
+   | (B. 6. pr. 20).
+
+   | but :byrne-rect:`red filled` : :byrne-rect:`blue filled` :byrne-op:`prop` :byrne-line:`blue solid-dotted` : :byrne-line:`blue dotted`
+   | (B. 6. pr. 20).
+
+   | Hence :byrne-line:`blue dotted` + :byrne-line:`blue solid` : :byrne-line:`blue solid-dotted`
+   |     :byrne-op:`prop` :byrne-rect:`blue filled` + :byrne-rect:`yellow filled` : :byrne-rect:`red filled` ;
+   | but :byrne-line:`blue dotted` + :byrne-line:`blue solid` = :byrne-line:`blue solid-dotted` ;
+   | and :byrne-op:`therefore` :byrne-rect:`blue filled` + :byrne-rect:`yellow filled` = :byrne-rect:`red filled` .
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +55,5 @@ See :ref:`Commentary on Proposition VI.31 <byrne-vi-31-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

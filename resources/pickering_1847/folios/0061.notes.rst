@@ -1,0 +1,11 @@
+Folio 0061 Notes (p. 27)
+========================
+
+- **Printed Page & Header**: Page ``27`` (recto); running header ``BOOK I. PROP. XXVI. THEOR.`` in italic capitals. Continuation page completing Book I, Prop. XXVI across the facing spread from p. 26.
+- **Layout & Diagram Register**: Contains no full diagram or ornamental woodcut initial; readers consult the ``Case I.`` and ``Case II.`` diagrams printed on the facing verso (p. 26). Uses all four chromatic inks (**red**, **blue**, **yellow**, **black**) across inline line segments, filled angle wedges, composite **black+blue** angle wedges, hollow **black outline** apex angles, and two 3-color inline triangle glyphs (``red/black/blue`` and ``red/yellow/blue``).
+- **Inline Symbol Conventions**:
+  - In Case I line 5, the two remaining apex angles are depicted as hollow black outline sectors with thick curved base arcs (``:byrne-angle:`black outline```), matching the hollow apex arcs in Case I's diagrams on p. 26.
+  - In Case II, solid-to-dotted **blue** segments (``blue solid-dotted``) contrast the full assumed-greater base against the solid **blue** cut segment.
+- **Typography & Pickering 1847 Quirks**:
+  - Long ``ſ`` appears in ``abſurd`` (twice), ``ſides`` (twice), ``oppoſite``, ``poſſible``, ``Conſequently``, ``muſt``, and ``reſpects`` (with ``ct`` ligature) (modernized to ``s``).
+  - Clean registration across all four inks, with tight alignment of the ``black+blue`` composite wedges and slight brown foxing spots near the right margin.

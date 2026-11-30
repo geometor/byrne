@@ -1,0 +1,18 @@
+Folio 0263 Notes (p. 229)
+=========================
+
+- **Printed Page & Running Header**: Page ``229`` (``Leaf 0263 - 34 = 229``), header ``BOOK VI. PROP. XI. PROB.`` (complete single-page construction and proof of Book VI, Proposition 11).
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``T`` in black ink (upper left) followed by Roman ``O`` and italicized enunciation.
+- **Layout & Color Register**: Tall open four-color angle-and-parallels diagram occupies the right column, with the standalone second given line beside it and the construction/proof set to the left and beneath:
+
+  - **Given lines**: :byrne-line:`black solid` (1st given line, lower left ray) and :byrne-line:`blue solid` (2nd given line, standalone slanted bar at far right).
+  - **Constructed equal copies**: :byrne-line:`blue dashed` (continuing the left ray) and :byrne-line:`red dashed` (lower segment of the right ray).
+  - **Composite right ray** (encoded as :byrne-line:`red solid-dotted` on construction line 2): printed with the **dashed** red half on the left and the **solid** red half on the right, matching the lower-to-upper sequence along the right ray of the diagram.
+  - **Third proportional**: :byrne-line:`red solid` (upper segment of the right ray).
+  - **Parallel horizontals**: :byrne-line:`yellow solid` (inner join) and :byrne-line:`yellow dashed` (outer join).
+  - Concludes with right-aligned ``Q. E. D.`` (despite being a ``PROB.``).
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*straight*, *since*, *const.*). Four-color registration is sharp and clean; tight horizontal spacing appears between :byrne-line:`blue solid` and ``(const.);`` on the ``but`` line. A soft brown foxing spot sits above ``find a`` at upper left.
+- **Pickering 1847 Errata / Punctuation**:
+
+  - The citation ``(B. 6 pr. 2);`` omits the period after ``6`` (preserved verbatim).

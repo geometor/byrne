@@ -1,0 +1,17 @@
+Folio 0245 Notes (p. 211)
+=========================
+
+- **Printed Page & Running Header**: Unnumbered recto opening page for Book VI (``Leaf 0245 - 34 = 211``; no running header or folio numeral printed). Displays the ornamental Chiswick Press arabesque woodcut headpiece banner above centered titles ``BOOK VI.`` and ``DEFINITIONS.``.
+- **Woodblock Initial**: 4-line ornate botanical/floral woodcut initial ``R`` in black ink opening Definition I (``RECTILINEAR figures...``; same Chiswick Press ``R`` block used on p. 203). Definitions III and IV open with small caps (``A STRAIGHT``, ``THE``), while Definition II opens in standard mixed case (``Two``).
+- **Layout & Color Register**: Contains two major four-color geometric illustration groups (all four Chiswick Press inks—red, blue, yellow, black—are active on this page):
+
+  - **Definition I (right-hand plate)**: Two pairs of similar rectilinear figures without lettering—two solid **blue** triangles (smaller upper-left, larger lower-right) above two solid **red** parallelograms (smaller lower-left, larger lower-right).
+  - **Definition IV (bottom four-figure strip, left to right)**:
+
+    1. Solid **yellow** acute triangle with a vertical white (knockout/negative) dotted altitude from apex to base.
+    2. Solid **blue** parallelogram leaning right, showing both a vertical white dotted interior altitude from the upper-left vertex and a dark dotted/dashed exterior altitude from the upper-right vertex to the horizontal dashed base produced.
+    3. Solid **black** obtuse scalene triangle with a black dashed exterior altitude from its upper-right vertex to the horizontal black dashed base produced.
+    4. Solid **red** regular pentagon with a vertical white dotted altitude from its apex to its base.
+
+- **Typography & Registration Notes**: Long ``ſ`` modernized to ``s`` (*said*, *similar*, *several*, *sides*, *first*, *second*, *side*, *segment*, *less*, *base*). Note that Byrne omits Euclid's Book VI Definition 5 (compounded ratio, already covered in Book V Definition A on pp. 201–202). Solid color blocks in yellow, blue, red, and black are saturated and clean; slight edge softness appears on the lower-bottom woodcut edges of the Definition IV figures, and faint verso show-through of the large Book VI Prop. I triangle on p. 212 is visible in the upper right quadrant.
+- **Pickering 1847 Errata**: None observed on p. 211.

@@ -1,0 +1,15 @@
+Folio 0218 Notes (p. 184)
+=========================
+
+- **Printed page / header**: Printed page ``184`` (verso, Leaf 218; ``218 - 34 = 184``). Running header: ``BOOK V. DEFINITION XV.`` (italic capitals), followed by centered roman capitals ``DEFINITION XV.``. Deliberately placed after Definition XVI (p. 182) so that it directly precedes Prop. XVIII (*componendo*) on p. 185.
+- **Book V four-colour letter legend**: No geometric magnitude emblems appear on this page; Byrne uses upright Roman capital letters in four Chiswick Press inks (swapping ``C`` and ``D`` colours relative to p. 182):
+  - **Red** ``A`` — first magnitude.
+  - **Black** ``B`` — second magnitude.
+  - **Yellow** ``C`` — third magnitude (very lightly/faintly inked on this leaf).
+  - **Blue** (pale slate-blue impression) ``D`` — fourth magnitude.
+- **Operators**: Uses ``::`` (``byrne-op`` ``prop``) and heavy black ``+``.
+- **Typography & registration**: Opens with ``THE`` in cap + small caps. Long ``ſ`` appears throughout (``compoſition``, ``uſed``, ``firſt``, ``ſecond``), modernized to ``s`` in ``0218.rst``. Lower two-fifths of the leaf are blank with faint show-through from p. 185.
+- **Pickering 1847 quirks / errata**:
+  - Repeats the spelling ``“invertion”`` (with ``t`` instead of ``s``, as on p. 182).
+  - Very pale/under-inked yellow pass on ``C`` throughout, especially in ``A + B : B :: C + D : D.`` where the yellow ``C`` is almost invisible against the cream paper.
+  - Thin internal spaces appear inside the opening quotation marks (``“ componendo,”``, ``“ invertion”``).

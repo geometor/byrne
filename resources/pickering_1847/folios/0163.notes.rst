@@ -1,0 +1,20 @@
+Folio 0163 Notes (p. 129)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK IV. PROP. IV. PROB.* centered in italic capitals; page ``129`` at top right; gathering signature ``S`` (set as small-cap ``s``) centered at bottom margin.
+- **Content**: Book IV, Proposition IV (Problem) — inscribing a circle in a given triangle.
+- **Woodblock Initial**: Square black floral woodcut initial ``I`` spanning three lines at top left.
+- **Visual Layout & Color Register**:
+  - **Main diagram** (top right): Triangle with solid yellow left side, solid red right side, and solid black horizontal base, containing a black-outlined inscribed circle. Two angle bisectors meet at the incenter: a blue dotted bisector from the bottom-left vertex (dividing the angle into solid blue above and solid yellow below) and a solid blue bisector from the bottom-right vertex (dividing the angle into solid black above and black-outlined hollow below). Three dotted perpendicular radii run from the incenter to the three sides (black dotted downward to base, yellow dotted upper-left to yellow side, red dotted upper-right to red side), with solid red right-angle wedges marking the perpendiculars on the black and yellow sides and two thin black central arcs at the incenter.
+  - **Inline composite glyphs**:
+
+    - Enunciation triangle: three-color outline ``yellow/red/black`` matching the main diagram.
+    - Second bisected angle (``and [angle]``): printed as a split angle whose upper half is solid black and lower half is black-outlined hollow (transcribed as ``:byrne-angle:`black```).
+    - Miniature triangles in ``In [tri 1] and [tri 2]``: first triangle has blue dotted hypotenuse, black dotted vertical leg, black solid base, with interior yellow and red angle wedges; second triangle has yellow solid left leg, yellow dotted top leg, blue dotted hypotenuse, with interior blue and red angle wedges.
+    - Inline dotted radii show minor compositorial dash-length variations across lines (short dashes in line 5 for black/yellow and line 12 for black; finer dots in lines 10–11).
+
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``inſcribe``, ``Biſect``, ``theſe``, ``reſpectively``, ``ſhown``, ``alſo``, ``deſcribe``, ``paſs``, ``ſides``, ``inſcribed``). Clean four-color registration; minor ink lightness on the ``D.`` of ``Q. E. D.``.
+- **Errata (Pickering 1847)**:
+  1. Line 1 of the enunciation prints ``triangte`` (foul-case italic ``t`` for ``l`` in ``triangle``).
+  2. Final clause reads ``which is therefore inscribed in the given circle.`` — an authentic 1847 Pickering/Byrne error for ``the given triangle.``
+  3. Closes with ``Q. E. D.`` despite the ``PROB.`` heading.

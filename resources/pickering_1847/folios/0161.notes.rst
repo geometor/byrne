@@ -1,0 +1,12 @@
+Folio 0161 Notes (p. 127)
+=========================
+
+- **Printed Page / Header**: Running header *BOOK IV. PROP. III. PROB.* centered in italic capitals; page ``127`` at top right.
+- **Content**: Book IV, Proposition III (Problem), page 1 of 2 (continues on p. 128) — circumscribing about a given circle a triangle equiangular to a given triangle.
+- **Woodblock Initial**: Square black criblé/floral woodcut initial ``A`` (same block as p. 123) spanning three lines at the start of the enunciation.
+- **Visual Layout & Color Register**:
+  - **Upper diagram** (given triangle): Black-outlined triangle with its horizontal base extended both ways; angles marked with solid yellow (left exterior), solid red (left interior), black-outlined hollow arc (right interior), solid blue (right exterior), and a split red+blue apex angle.
+  - **Lower main diagram**: Red-outlined circle with three radii (vertical solid red downward, two solid black radii to upper left and right) and central obtuse angle wedges in solid yellow (left) and solid blue (lower right). Three tangents form the circumscribed triangle: solid blue bottom horizontal tangent, solid yellow left slanted tangent, and red finely dashed right tangent. Right angles at the two left/bottom tangency points are marked with solid black wedges; exterior vertices of the circumscribed triangle carry a solid red angle (bottom left), black-outlined hollow angle (bottom right), and composite red+blue angle (top apex).
+  - **Inline miniature quadrilateral** (bottom): The glyph rendered as ``:byrne-rect:`black outline``` in the transcription is printed in 1847 as an inline miniature replica of the lower-left cyclic quadrilateral (black outline with its four colored corner wedges: red, black, yellow, black).
+- **Typography & Print Notes**: Long ``ſ`` modernized to ``s`` (``circumſcribe``, ``ſide``). Small black ink smudge on the left margin edge opposite ``At the extremities``. Clean registration across red, yellow, blue, and black passes; tiny yellow-over-red overlap at the apex of the circumscribed triangle.
+- **Errata**: None noted on p. 127 (proposition concludes on p. 128).

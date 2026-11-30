@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.3 — Cutting Off a Part Equal to a Less Line
 :folio: 0037
+:folios: 0037
 :page: 3
 
 .. _byrne-i-3:
-
-.. folio:: 0037
-   :page: 3
 
 Proposition I.3 — Cutting Off a Part Equal to a Less Line
 =========================================================
@@ -18,6 +16,20 @@ Proposition I.3 — Cutting Off a Part Equal to a Less Line
 .. rubric:: Book I, Proposition III. Problem (*Pickering p. 3*)
 
 From the greater (:byrne-line:`black solid-dotted`) of two given straight lines, to cut off a part equal to the less (:byrne-line:`blue solid`).
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   FROM *the greater* ( :byrne-line:`black solid-dotted` ) *of two given straight lines, to cut off a part equal to the less* ( :byrne-line:`blue solid` ).
+
+   Draw :byrne-line:`red solid` = :byrne-line:`blue solid` (pr. 2.); describe :byrne-circle:`blue solid` (post. 3.), then :byrne-line:`blue solid` = :byrne-line:`black solid` .
+
+   | For :byrne-line:`red solid` = :byrne-line:`black solid` (def. 15.),
+   | and :byrne-line:`blue solid` = :byrne-line:`red solid` (const.);
+   | :byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`black solid` (ax. 1.).
+   | Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +45,5 @@ See :ref:`Commentary on Proposition I.3 <byrne-i-3-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

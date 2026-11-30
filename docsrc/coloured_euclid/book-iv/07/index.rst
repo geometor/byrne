@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition IV.7 — Circumscribing a Square About a Circle
 :folio: 0166
+:folios: 0166
 :page: 132
 
 .. _byrne-iv-7:
-
-.. folio:: 0166
-   :page: 132
 
 Proposition IV.7 — Circumscribing a Square About a Circle
 =========================================================
@@ -18,6 +16,35 @@ Proposition IV.7 — Circumscribing a Square About a Circle
 .. rubric:: Book IV, Proposition VII. Problem (*Pickering p. 132*)
 
 About a given circle :byrne-circle:`blue` to circumscribe a square.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *ABOUT a given circle* :byrne-circle:`blue` *to circumscribe a square.*
+
+   Draw two diameters of the given circle perpendicular to each other, and through their extremities draw :byrne-line:`blue solid`, :byrne-line:`red solid`, :byrne-line:`black solid`, and :byrne-line:`yellow solid` tangents to the circle;
+
+   and :byrne-sq:`black outline` is a square.
+
+   :byrne-angle:`yellow` = :byrne-op:`right-angle` a right angle, (B. 3. pr. 18.)
+
+   also :byrne-angle:`black` = :byrne-op:`right-angle` (const.),
+
+   :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`blue dotted`; in the same manner it can be demonstrated that :byrne-line:`black solid` :byrne-op:`parallel` :byrne-line:`blue dotted`, and also that :byrne-line:`red solid` and :byrne-line:`yellow solid` :byrne-op:`parallel` :byrne-line:`red dotted`;
+
+   :byrne-op:`therefore` :byrne-sq:`black outline` is a parallelogram, and
+
+   because :byrne-angle:`yellow` = :byrne-angle:`red` = :byrne-angle:`red` = :byrne-angle:`red` = :byrne-angle:`red`
+
+   they are all right angles (B. 1. pr. 34):
+
+   it is also evident that :byrne-line:`blue solid`, :byrne-line:`red solid`, :byrne-line:`black solid` and :byrne-line:`yellow solid` are equal.
+
+   :byrne-op:`therefore` :byrne-sq:`black outline` is a square.
+
+   Q\. E\. D\.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +60,5 @@ See :ref:`Commentary on Proposition IV.7 <byrne-iv-7-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

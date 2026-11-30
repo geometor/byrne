@@ -1,0 +1,34 @@
+Folio 0115 Notes (p. 81)
+========================
+
+Printed Page & Header
+---------------------
+
+- **Printed Page**: ``81`` (top right, recto).
+- **Running Header**: ``BOOK III.   PROP. VII.   THEOR.`` (italic capitals).
+- **Signature Mark**: Gathering signature ``M`` printed at bottom center.
+- **Continuation**: Completes Book III Proposition VII (finishing ``FIGURE I.`` and proving ``FIGURE II.``) begun on Folio 0114 (p. 80).
+- **Long-s Typography**: Long ``ſ`` in ``ſame``, ``abſurd``, ``paſſing``, ``leſs`` (modernized to ``s`` in ``0115.rst``).
+
+Visual Layout & Color Register
+------------------------------
+
+- **No Main Diagram**: Uses four miniature three-color outline triangles, composite/single angle wedges, and colored line bars referring to ``FIGURE I.`` and ``FIGURE II.`` on facing verso p. 80.
+- **Inline Glyphs**:
+  - ``FIGURE I.`` triangles: tall narrow triangle (black solid vertical left, red dotted upper-left, red solid lower-right) and wide right-sloping triangle (black solid vertical left, blue dotted top horizontal, blue solid lower hypotenuse).
+  - ``FIGURE I.`` angles: composite ``black+yellow`` angle wedge vs. single ``yellow`` angle wedge.
+  - ``FIGURE II.`` triangles: left triangle (yellow solid top, black solid right vertical, blue solid lower hypotenuse) and right triangle (black solid left vertical, red dotted upper side, red solid lower side).
+  - ``FIGURE II.`` angles: left ``red`` wedge and right ``yellow`` wedge.
+  - Line bars: black solid, black solid-dotted, red solid, red dotted, blue solid, blue dotted, blue solid-dotted, yellow solid, and yellow solid-dotted.
+
+Registration & Print Notes
+--------------------------
+
+- Clean four-color registration across the miniature three-side triangles; slight dark/blurred over-inking where the black cap meets the yellow lower wedge in ``black+yellow``.
+- Faint show-through from verso p. 82 visible along the right margin.
+
+Pickering 1847 Errata
+---------------------
+
+- **Color-form erratum in ``FIGURE II.`` line 2**: Prints ``take [black solid] = [red solid]`` (thick black bar) instead of ``take [blue solid] = [red solid]`` — clearly an ink-form swap, as line 4 immediately below correctly prints ``and [red solid] = [blue solid]`` in Prussian blue.
+- **Omitted punctuation**: ``take [black solid] = [red solid] draw [yellow solid-dotted]`` omits a comma or ``and`` before ``draw``; ``(B. 1. pr. 4.)`` and the following ``∴`` line omit trailing punctuation before ``a part equal to the whole``.
