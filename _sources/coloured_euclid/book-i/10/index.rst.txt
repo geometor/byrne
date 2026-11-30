@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.10 — Bisecting a Finite Straight Line
 :folio: 0044
+:folios: 0044
 :page: 10
 
 .. _byrne-i-10:
-
-.. folio:: 0044
-   :page: 10
 
 Proposition I.10 — Bisecting a Finite Straight Line
 ===================================================
@@ -18,6 +16,24 @@ Proposition I.10 — Bisecting a Finite Straight Line
 .. rubric:: Book I, Proposition X. Problem (*Pickering p. 10*)
 
 To bisect a given finite straight line (:byrne-line:`black solid-dotted`).
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   TO *bisect a given finite straight line* ( :byrne-line:`black solid-dotted` ).
+
+   | Construct :byrne-tri:`yellow/blue/black` (pr. 1.),
+   | draw :byrne-line:`red solid` , making :byrne-angle:`blue` = :byrne-angle:`yellow` (pr. 9.).
+
+   | Then :byrne-line:`black solid` = :byrne-line:`black dotted` by (pr. 4.),
+   | for :byrne-line:`yellow solid` = :byrne-line:`blue solid` (const.) :byrne-angle:`blue` = :byrne-angle:`yellow`
+   | and :byrne-line:`red solid` common to the two triangles.
+
+   Therefore the given line is bisected.
+
+   | Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +49,5 @@ See :ref:`Commentary on Proposition I.10 <byrne-i-10-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -4,12 +4,10 @@
 :type: commentary
 :title: Commentary — Book V Definition XV — Componendo
 :folio: 0218
+:folios: 0218
 :page: 184
 
 .. _byrne-v-def-15-commentary:
-
-.. folio:: 0218
-   :page: 184
 
 Commentary on Book V Definition XV — Componendo
 ===============================================
@@ -17,3 +15,23 @@ Commentary on Book V Definition XV — Componendo
 .. rubric:: Pickering Leaf 218 (p. 184)
 
 Byrne interleaves Book V's technical definitions directly adjacent to the theorems that invoke them, turning Euclid's prose nomenclature (*Alternando*, *Dividendo*, *Componendo*, *Ex æquali*, *Duplicate/Compound Ratio*) into an inline visual-symbolic toolkit.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0218``
+     - 184
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0218.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0218.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0218.notes.rst>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-v/def-15 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-v/def-15>`_.

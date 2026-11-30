@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition III.35 — Intersecting Chords Power Theorem
 :folio: 0154
+:folios: 0154
 :page: 120
 
 .. _byrne-iii-35:
-
-.. folio:: 0154
-   :page: 120
 
 Proposition III.35 — Intersecting Chords Power Theorem
 ======================================================
@@ -18,6 +16,39 @@ Proposition III.35 — Intersecting Chords Power Theorem
 .. rubric:: Book III, Proposition XXXV. Theorem (*Pickering p. 120*)
 
 If two chords {(solid blue + dotted blue line), (solid black + dotted black line)} in a circle intersect each other, the rectangle contained by the segments of the one is equal to the rectangle contained by the segments of the other.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *If two chords* { :byrne-line:`blue solid-dotted` , :byrne-line:`black solid-dotted` } *in a circle intersect each other, the rectangle contained by the segments of the one is equal to the rectangle contained by the segments of the other.*
+
+   FIGURE I.
+
+   If the given right lines pass through the centre, they are bisected in the point of intersection, hence the rectangles under their segments are the squares of their halves, and are therefore equal.
+
+   FIGURE II.
+
+   Let :byrne-line:`black dotted` :byrne-line:`red dotted` :byrne-line:`black solid` pass through the centre, and :byrne-line:`blue solid-dotted` not; draw :byrne-line:`yellow solid` and :byrne-line:`red solid` .
+
+   Then :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue dashed` = :byrne-line:`yellow solid squared` - :byrne-line:`red dotted squared` (B. 2. pr. 6.),
+
+   or :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue dotted` = :byrne-line:`black dotted` :byrne-line:`red dotted squared` - :byrne-line:`red dotted squared` ,
+
+   :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue dashed` = :byrne-line:`red dotted` :byrne-line:`black solid` :byrne-op:`rect-by` :byrne-line:`black dashed` (B. 2. pr. 5.).
+
+   FIGURE III.
+
+   Let neither of the given lines pass through the centre, draw through their intersection a diameter :byrne-line:`red dotted` :byrne-line:`red solid` ,
+
+   and :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`red solid` = :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue dotted` (Part. 2.),
+
+   also :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`red solid` = :byrne-line:`black solid` :byrne-op:`rect-by` :byrne-line:`black dotted` (Part. 2.);
+
+   :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue dotted` = :byrne-line:`black solid` :byrne-op:`rect-by` :byrne-line:`black dashed` .
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +64,5 @@ See :ref:`Commentary on Proposition III.35 <byrne-iii-35-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

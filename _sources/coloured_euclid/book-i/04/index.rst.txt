@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition I.4 — Side-Angle-Side Congruence
 :folio: 0038
+:folios: 0038
 :page: 4
 :featured_image: /_static/figures/i4.svg
 
 .. _byrne-i-4:
-
-.. folio:: 0038
-   :page: 4
 
 Proposition I.4 — Side-Angle-Side Congruence
 ============================================
@@ -43,4 +41,5 @@ See :ref:`Commentary on Proposition I.4 <byrne-i-4-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

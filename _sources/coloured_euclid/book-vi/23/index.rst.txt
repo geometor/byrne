@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition VI.23 — Equiangular Parallelograms Have Ratio Compounded of Sides
 :folio: 0283
+:folios: 0283
 :page: 249
 
 .. _byrne-vi-23:
-
-.. folio:: 0283
-   :page: 249
 
 Proposition VI.23 — Equiangular Parallelograms Have Ratio Compounded of Sides
 =============================================================================
@@ -18,6 +16,30 @@ Proposition VI.23 — Equiangular Parallelograms Have Ratio Compounded of Sides
 .. rubric:: Book VI, Proposition XXIII. Theorem (*Pickering p. 249*)
 
 EQUIANGULAR parallelograms (:byrne-rect:`yellow filled` and :byrne-rect:`blue filled`) are to one another in a ratio compounded of the ratios of their sides.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   EQUIANGULAR *parallelograms* ( :byrne-rect:`yellow filled` *and* :byrne-rect:`blue filled` ) *are to one another in a ratio compounded of the ratios of their sides.*
+
+   Let two of the sides :byrne-line:`blue solid` and :byrne-line:`yellow dotted` about the equal angles be placed so that they may form one straight line.
+
+   | Since :byrne-angle:`red` + :byrne-angle:`yellow` = :byrne-op:`two-right-angles` ,
+   | and :byrne-angle:`black` = :byrne-angle:`red` (hyp.),
+   | :byrne-angle:`black` + :byrne-angle:`yellow` = :byrne-op:`two-right-angles` ,
+   | and :byrne-op:`therefore` :byrne-line:`red solid` and :byrne-line:`black solid` form one straight line
+   | (B. 1. pr. 14);
+
+   complete :byrne-rect:`red filled` .
+
+   | Since :byrne-rect:`yellow filled` : :byrne-rect:`red filled` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`yellow dotted`
+   | (B. 6. pr. 1),
+   | and :byrne-rect:`red filled` : :byrne-rect:`blue filled` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`red solid` (B. 6. pr. 1),
+   | :byrne-rect:`yellow filled` has to :byrne-rect:`blue filled` a ratio compounded of the ratios of :byrne-line:`blue solid` to :byrne-line:`yellow dotted` , and of :byrne-line:`black solid` to :byrne-line:`red solid` .
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +55,5 @@ See :ref:`Commentary on Proposition VI.23 <byrne-vi-23-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

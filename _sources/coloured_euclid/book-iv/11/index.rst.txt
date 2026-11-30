@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition IV.11 — Regular Pentagon Inscribed in a Circle
 :folio: 0171
+:folios: 0171
 :page: 137
 :featured_image: /_static/figures/iv11.svg
 
 .. _byrne-iv-11:
-
-.. folio:: 0171
-   :page: 137
 
 Proposition IV.11 — Regular Pentagon Inscribed in a Circle
 ==========================================================
@@ -47,4 +45,5 @@ See :ref:`Commentary on Proposition IV.11 <byrne-iv-11-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -4,12 +4,10 @@
 :type: definitions
 :title: Book VI Definitions (I–IV)
 :folio: 0245
+:folios: 0245
 :page: 211
 
 .. _byrne-vi-defs:
-
-.. folio:: 0245
-   :page: 211
 
 Book VI Definitions (I–IV)
 ==========================
@@ -36,4 +34,5 @@ See :ref:`Commentary <byrne-vi-defs-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

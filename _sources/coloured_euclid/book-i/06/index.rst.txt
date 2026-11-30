@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.6 — Converse of Isosceles Base Angles
 :folio: 0040
+:folios: 0040
 :page: 6
 
 .. _byrne-i-6:
-
-.. folio:: 0040
-   :page: 6
 
 Proposition I.6 — Converse of Isosceles Base Angles
 ===================================================
@@ -18,6 +16,23 @@ Proposition I.6 — Converse of Isosceles Base Angles
 .. rubric:: Book I, Proposition VI. Theorem (*Pickering p. 6*)
 
 In any triangle ((triangle with solid-and-dotted black, blue, and red sides)) if two angles (:byrne-angle:`yellow` and :byrne-angle:`black`) are equal, the sides (:byrne-line:`black solid-dotted` and :byrne-line:`blue solid`) opposite to them are also equal.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   IN *any triangle* ( :byrne-tri:`black/blue/red` ) *if two angles* ( :byrne-angle:`yellow` *and* :byrne-angle:`black` ) *are equal, the sides* ( :byrne-line:`black solid-dotted` *and* :byrne-line:`blue solid` ) *opposite to them are also equal.*
+
+   For if the sides be not equal, let one of them :byrne-line:`black solid-dotted` be greater than the other :byrne-line:`blue solid` , and from it cut off :byrne-line:`black solid` = :byrne-line:`blue solid` (pr. 3.), draw :byrne-line:`yellow solid` .
+
+   | Then in :byrne-tri:`black/yellow/red` and :byrne-tri:`black/blue/red` , :byrne-line:`black solid` = :byrne-line:`blue solid` ,
+   | (const.) :byrne-angle:`yellow` = :byrne-angle:`black` (hyp.) and :byrne-line:`red solid` common,
+   | :byrne-op:`therefore` the triangles are equal (pr. 4.) a part equal to the whole,
+   | which is absurd; :byrne-op:`therefore` neither of the sides :byrne-line:`black solid-dotted` or
+   | :byrne-line:`blue solid` is greater than the other, :byrne-op:`therefore` hence they are
+   | equal
+   | Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +48,5 @@ See :ref:`Commentary on Proposition I.6 <byrne-i-6-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

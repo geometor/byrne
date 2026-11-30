@@ -4,6 +4,7 @@
 :order: 5
 :title: Book V — Color-Coded Symbolic Algebra of Eudoxian Proportions
 :folio: 0179
+:folios: 0179
 :page: 145
 
 .. _byrne-book-v:
@@ -13,9 +14,6 @@ Book V — Color-Coded Symbolic Algebra of Eudoxian Proportions
 =============================================================
 
 .. rubric:: Abstract Magnitude Tokens & Equimultiple Calculus (*Pickering pp. 145–210, Leaves 179–244*)
-
-.. folio:: 0179
-   :page: 154
 
 In Book V, :person:`Eudoxus <eudoxus>` and :person:`Euclid <euclid>` generalize ratio and proportion from spatial lines to *arbitrary continuous magnitudes of the same kind*—lengths, planar areas, polyhedral volumes, or angles. Recognizing that line diagrams obscure this universality, :person:`Oliver Byrne <byrne>` abandons spatial figures across pages ``153–212`` and introduces **typed colored magnitude symbols** (:byrne-mag:`red circle`, :byrne-mag:`yellow square`, :byrne-mag:`blue diamond`, :byrne-mag:`black shield`).
 

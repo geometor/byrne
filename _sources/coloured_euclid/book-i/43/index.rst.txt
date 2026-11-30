@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.43 — Equality of Complements in a Parallelogram
 :folio: 0078
+:folios: 0078
 :page: 44
 
 .. _byrne-i-43:
-
-.. folio:: 0078
-   :page: 44
 
 Proposition I.43 — Equality of Complements in a Parallelogram
 =============================================================
@@ -18,6 +16,19 @@ Proposition I.43 — Equality of Complements in a Parallelogram
 .. rubric:: Book I, Proposition XLIII. Theorem (*Pickering p. 44*)
 
 The complements :byrne-rect:`blue filled` and :byrne-rect:`black filled` of the parallelograms which are about the diagonal of a parallelogram are equal.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   The complements :byrne-rect:`blue filled` and :byrne-rect:`black filled` of the parallelograms which are about the diagonal of a parallelogram are equal.
+
+   | :byrne-tri:`yellow filled` :byrne-rect:`black filled` :byrne-tri:`red filled` = :byrne-tri:`yellow filled` :byrne-rect:`blue filled` :byrne-tri:`red filled` (pr. 34.)
+   | and :byrne-tri:`yellow filled` :byrne-tri:`red filled` = :byrne-tri:`yellow filled` :byrne-tri:`red filled` (pr. 34.)
+   | :byrne-op:`therefore` :byrne-rect:`black filled` = :byrne-rect:`blue filled` (ax. 3.)
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +44,5 @@ See :ref:`Commentary on Proposition I.43 <byrne-i-43-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

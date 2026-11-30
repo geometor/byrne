@@ -4,12 +4,10 @@
 :type: definitions
 :title: Book V Axioms (I–III, Simson Numbering)
 :folio: 0180
+:folios: 0180
 :page: 146
 
 .. _byrne-v-axioms:
-
-.. folio:: 0180
-   :page: 146
 
 Book V Axioms (I–III, Simson Numbering)
 =======================================
@@ -27,4 +25,5 @@ See :ref:`Commentary <byrne-v-axioms-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

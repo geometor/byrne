@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition III.31 — Angle in a Semicircle (Thales's Theorem)
 :folio: 0149
+:folios: 0149, 0150
 :page: 115
 :featured_image: /_static/figures/iii31.svg
 
 .. _byrne-iii-31:
-
-.. folio:: 0149
-   :page: 115
 
 Proposition III.31 — Angle in a Semicircle (Thales's Theorem)
 =============================================================
@@ -40,9 +38,6 @@ Proposition III.31 — Angle in a Semicircle (Thales's Theorem)
 
    :byrne-op:`therefore` :byrne-angle:`blue <iii31:< A C O )>` + :byrne-angle:`red <iii31:< O B A )>` = (:byrne-angle:`yellow <iii31:< B A O )>` + :byrne-angle:`black <iii31:< O A C )>`) = the half of :byrne-op:`two-right-angles` = :byrne-op:`right-angle` (:just:`I.32`). **Q.E.D.**
 
-.. folio:: 0150
-   :page: 116
-
 ----
 
 See :ref:`Commentary on Proposition III.31 <byrne-iii-31-commentary>`.
@@ -50,4 +45,5 @@ See :ref:`Commentary on Proposition III.31 <byrne-iii-31-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

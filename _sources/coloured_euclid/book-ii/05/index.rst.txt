@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition II.5 — Equal & Unequal Division of a Line
 :folio: 0092
+:folios: 0092, 0093
 :page: 58
 :featured_image: /_static/figures/ii5.svg
 
 .. _byrne-ii-5:
-
-.. folio:: 0092
-   :page: 58
 
 Proposition II.5 — Equal & Unequal Division of a Line
 =====================================================
@@ -38,9 +36,6 @@ Proposition II.5 — Equal & Unequal Division of a Line
 
    Adding inner square :byrne-sq:`red filled <ii5:< H L G E >>` (the square between the points of section) to both completes the square on the half-line! **Q.E.D.**
 
-.. folio:: 0093
-   :page: 59
-
 ----
 
 See :ref:`Commentary on Proposition II.5 <byrne-ii-5-commentary>`.
@@ -48,4 +43,5 @@ See :ref:`Commentary on Proposition II.5 <byrne-ii-5-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

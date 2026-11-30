@@ -1,0 +1,87 @@
+geometor.byrne.assemble
+=======================
+
+.. py:module:: geometor.byrne.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic folio-to-codex assembler for Oliver Byrne's *Coloured Euclid* (1847).
+
+   Verifies and compiles the 306-folio archival layer under ``resources/pickering_1847/``
+   into the Digital Scriptorium Book Codex under ``docsrc/coloured_euclid/``:
+
+   - Audits ``resources/pickering_1847/structure_map.json`` against all 306 Pickering 1847 scans
+     (294 transcribed content folios + 12 cover, blank, and Internet Archive boilerplate leaves).
+   - Syncs all 34 curated 1847 Chiswick Press full-RGB polychrome plates (``*.g1.png``,
+     ``invert_png: false`` — **never inverted**) and 34 calibrated ``.euclid-graphic`` vector SVGs
+     (``*.g1.svg``) from ``resources/pickering_1847/folios/`` into their owning codex directories.
+   - Assembles the visually transcribed ``:byrne-*:`` visual demonstrations from
+     ``resources/pickering_1847/folios/<NNNN>.rst`` into all non-showcase proposition pages while
+     preserving the 21 hand-wired interactive showcase plates intact.
+   - Migrates all inline ``.. folio::`` directives into frontmatter ``:folios:`` for footer-only
+     source folio pills (``nav.book-footer-folios``), keeping prose unbroken.
+   - Injects auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every
+     proposition/section ``commentary.rst`` and book container ``notes.rst``.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.byrne.assemble.EDITION_SLUG
+   geometor.byrne.assemble.BOOK_SLUG
+   geometor.byrne.assemble.GH_ORG
+   geometor.byrne.assemble.GH_REPO
+   geometor.byrne.assemble.GH_BRANCH
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.byrne.assemble.assemble_edition
+   geometor.byrne.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'pickering_1847'
+
+
+.. py:data:: BOOK_SLUG
+   :value: 'coloured_euclid'
+
+
+.. py:data:: GH_ORG
+   :value: 'geometor'
+
+
+.. py:data:: GH_REPO
+   :value: 'byrne'
+
+
+.. py:data:: GH_BRANCH
+   :value: 'main'
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, check: bool = False, notes_only: bool = False) -> dict[str, Any]
+
+   Assemble and verify the GEOMETOR Byrne Book Codex deterministically.
+
+   :param repo_root: Repository root directory (defaults to package ancestor).
+   :param check: If ``True``, report drift without writing any files.
+   :param notes_only: If ``True``, update/verify only provenance tables in notes/commentary.
+
+   :returns: Structured summary dictionary consumed by ``publish assemble``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entry point for ``python -m geometor.byrne.assemble``.
+
+

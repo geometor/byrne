@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition III.23 — Similar Unequal Segments Cannot Stand on Same Chord
 :folio: 0140
+:folios: 0140
 :page: 106
 
 .. _byrne-iii-23:
-
-.. folio:: 0140
-   :page: 106
 
 Proposition III.23 — Similar Unequal Segments Cannot Stand on Same Chord
 ========================================================================
@@ -18,6 +16,25 @@ Proposition III.23 — Similar Unequal Segments Cannot Stand on Same Chord
 .. rubric:: Book III, Proposition XXIII. Theorem (*Pickering p. 106*)
 
 Upon the same straight line, and upon the same side of it, two similar segments of circles cannot be constructed which do not coincide.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *Upon the same straight line, and upon the same side of it, two similar segments of circles cannot be constructed which do not coincide.*
+
+   For if it be possible, let two similar segments :byrne-arc:`blue solid` and :byrne-arc:`red solid` be constructed; draw any right line :byrne-line:`red solid` cutting both the segments, draw :byrne-line:`blue solid` and :byrne-line:`yellow solid` .
+
+   Because the segments are similar,
+
+   :byrne-angle:`yellow` = :byrne-angle:`blue` (B. 3. def. 10.),
+
+   but :byrne-angle:`yellow` :byrne-op:`gt` :byrne-angle:`blue` (B. 1. pr. 16.)
+
+   which is absurd: therefore no point in either of the segments falls without the other, and therefore the segments coincide.
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +50,5 @@ See :ref:`Commentary on Proposition III.23 <byrne-iii-23-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

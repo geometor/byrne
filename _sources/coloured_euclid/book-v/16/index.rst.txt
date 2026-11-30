@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition V.16 — Alternando (Alternate Proportion)
 :folio: 0215
+:folios: 0215
 :page: 181
 
 .. _byrne-v-16:
-
-.. folio:: 0215
-   :page: 181
 
 Proposition V.16 — Alternando (Alternate Proportion)
 ====================================================
@@ -18,7 +16,6 @@ Proposition V.16 — Alternando (Alternate Proportion)
 .. rubric:: Book V, Proposition XVI. Theorem (*Pickering p. 181* · ``G.276``)
 
 *If four magnitudes of the same kind be proportionals, they are also proportionals when taken alternately.*
-
 
 .. picture:: /_static/figures/v16.svg
    :alt: Book V Proposition 16 — Chiswick Press colored magnitude tableau for Alternando.
@@ -57,4 +54,5 @@ See :ref:`Commentary on Proposition V.16 <byrne-v-16-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

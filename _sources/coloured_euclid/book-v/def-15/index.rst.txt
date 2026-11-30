@@ -4,12 +4,10 @@
 :type: definitions
 :title: Book V Definition XV — Componendo
 :folio: 0218
+:folios: 0218
 :page: 184
 
 .. _byrne-v-def-15:
-
-.. folio:: 0218
-   :page: 184
 
 Book V Definition XV — Componendo
 =================================
@@ -25,4 +23,5 @@ See :ref:`Commentary <byrne-v-def-15-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

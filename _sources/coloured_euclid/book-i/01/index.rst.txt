@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition I.1 — Equilateral Triangle
 :folio: 0035
+:folios: 0035
 :page: 1
 :featured_image: /_static/figures/i1.svg
 
 .. _byrne-i-1:
-
-.. folio:: 0035
-   :page: 1
 
 Proposition I.1 — Equilateral Triangle
 ======================================
@@ -49,4 +47,5 @@ See :ref:`Commentary on Proposition I.1 <byrne-i-1-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

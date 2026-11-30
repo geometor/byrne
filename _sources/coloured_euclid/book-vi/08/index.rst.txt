@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition VI.8 — Altitude in Right Triangle Yields Similar Subtriangles
 :folio: 0260
+:folios: 0260
 :page: 226
 
 .. _byrne-vi-8:
-
-.. folio:: 0260
-   :page: 226
 
 Proposition VI.8 — Altitude in Right Triangle Yields Similar Subtriangles
 =========================================================================
@@ -18,6 +16,30 @@ Proposition VI.8 — Altitude in Right Triangle Yields Similar Subtriangles
 .. rubric:: Book VI, Proposition VIII. Theorem (*Pickering p. 226*)
 
 IN a right angled triangle ((yellow-and-red triangle)), if a perpendicular ((solid black vertical line)) be drawn from the right angle to the opposite side, the triangles (:byrne-tri:`yellow filled`, :byrne-tri:`red filled`) on each side of it are similar to the whole triangle and to each other.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   .. note::
+
+      Main diagram (upper left): Large right-angled triangle split by a vertical altitude :byrne-line:`black solid` into a left :byrne-tri:`yellow filled` right triangle and a right :byrne-tri:`red filled` right triangle. Angles marked: split right angle :byrne-angle:`red+yellow` at the top apex (red in left sub-triangle, yellow in right sub-triangle), :byrne-angle:`black` at bottom left, right angle :byrne-angle:`blue` at the foot of the perpendicular inside the yellow triangle, and hollow arc-band :byrne-angle:`blue outline` at bottom right.
+
+   IN *a right angled triangle* ( :byrne-tri:`yellow/red/yellow` ), *if a perpendicular* ( :byrne-line:`black solid` ) *be drawn from the right angle to the opposite side, the triangles* ( :byrne-tri:`yellow filled` , :byrne-tri:`red filled` ) *on each side of it are similar to the whole triangle and to each other.*
+
+   | Because :byrne-angle:`red+yellow` = :byrne-angle:`blue` (B. 1. ax. 11), and
+   | :byrne-angle:`black` common to :byrne-tri:`yellow/red/yellow` and :byrne-tri:`yellow filled` ;
+   | :byrne-angle:`blue outline` = :byrne-angle:`red` (B. 1. pr. 32);
+   | :byrne-op:`therefore` :byrne-tri:`yellow/red/yellow` and :byrne-tri:`yellow filled` are equiangular; and
+   | consequently have their sides about the equal angles proportional (B. 6. pr. 4), and are therefore similar (B. 6. def. 1).
+
+   | In like manner it may be proved that :byrne-tri:`red filled` is similar to
+   | :byrne-tri:`yellow/red/yellow` ; but :byrne-tri:`yellow filled` has been shewn to be similar
+   | to :byrne-tri:`yellow/red/yellow` ; :byrne-op:`therefore` :byrne-tri:`yellow filled` and :byrne-tri:`red filled` are
+   | similar to the whole and to each other.
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +55,5 @@ See :ref:`Commentary on Proposition VI.8 <byrne-vi-8-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

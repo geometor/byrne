@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.22 — Constructing a Triangle from Three Given Lines
 :folio: 0056
+:folios: 0056
 :page: 22
 
 .. _byrne-i-22:
-
-.. folio:: 0056
-   :page: 22
 
 Proposition I.22 — Constructing a Triangle from Three Given Lines
 =================================================================
@@ -18,6 +16,28 @@ Proposition I.22 — Constructing a Triangle from Three Given Lines
 .. rubric:: Book I, Proposition XXII. Problem (*Pickering p. 22*)
 
 Given three right lines {:byrne-line:`black dotted`, :byrne-line:`red dotted`, :byrne-line:`blue dotted`} the sum of any two greater than the third, to construct a triangle whose sides shall be respectively equal to the given lines.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   Given three right lines { :byrne-line:`black dotted` , :byrne-line:`red dotted` , :byrne-line:`blue dotted` } the sum of any two greater than the third, to construct a triangle whose sides shall be respectively equal to the given lines.
+
+   | Assume :byrne-line:`black solid` = :byrne-line:`black dotted` (pr. 3.).
+   | Draw :byrne-line:`blue solid` = :byrne-line:`blue dotted`
+   | and :byrne-line:`red solid` = :byrne-line:`red dotted` (pr. 2.).
+
+   | With :byrne-line:`blue solid` and :byrne-line:`red solid` as radii,
+   | describe :byrne-circle:`blue solid` and :byrne-circle:`red solid` (post. 3.);
+   | draw :byrne-line:`yellow dotted` and :byrne-line:`yellow solid` ,
+   | then will :byrne-tri:`yellow/yellow/black` be the triangle required.
+
+   | For :byrne-line:`black solid` = :byrne-line:`black dotted` ,
+   | :byrne-line:`yellow solid` = :byrne-line:`red solid` = :byrne-line:`red dotted` ,
+   | and :byrne-line:`yellow dotted` = :byrne-line:`blue solid` = :byrne-line:`blue dotted` . (const.)
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +53,5 @@ See :ref:`Commentary on Proposition I.22 <byrne-i-22-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

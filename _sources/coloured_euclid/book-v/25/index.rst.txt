@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition V.25 — Greatest and Least of Four Proportionals Exceed Middle Pair
 :folio: 0233
+:folios: 0233
 :page: 199
 
 .. _byrne-v-25:
-
-.. folio:: 0233
-   :page: 199
 
 Proposition V.25 — Greatest and Least of Four Proportionals Exceed Middle Pair
 ==============================================================================
@@ -18,6 +16,28 @@ Proposition V.25 — Greatest and Least of Four Proportionals Exceed Middle Pair
 .. rubric:: Book V, Proposition XXV. Theorem (*Pickering p. 199*)
 
 If four magnitudes of the same kind are proportionals, the greatest and least of them together are greater than the other two together.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *IF four magnitudes of the same kind are proportionals, the greatest and least of them together are greater than the other two together.*
+
+   | Let four magnitudes, :byrne-mag:`red shield` + :byrne-mag:`black shield` , :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` , :byrne-mag:`black shield` , and :byrne-mag:`yellow diamond` ,
+   | of the same kind, be proportionals, that is to say,
+   | :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`black shield` : :byrne-mag:`yellow diamond` ,
+   | and let :byrne-mag:`red shield` + :byrne-mag:`black shield` be the greatest of the four, and consequently
+   | by pr. A and 14 of Book 5, :byrne-mag:`yellow diamond` is the least;
+   | then will :byrne-mag:`red shield` + :byrne-mag:`black shield` + :byrne-mag:`yellow diamond` be :byrne-op:`gt` :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` + :byrne-mag:`black shield` ;
+   | because :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`black shield` : :byrne-mag:`yellow diamond` ,
+   | :byrne-op:`therefore` :byrne-mag:`red shield` : :byrne-mag:`blue square` :byrne-op:`prop` :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` (B. 5. pr. 19),
+   | but :byrne-mag:`red shield` + :byrne-mag:`black shield` :byrne-op:`gt` :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` (hyp.),
+   | :byrne-op:`therefore` :byrne-mag:`red shield` :byrne-op:`gt` :byrne-mag:`blue square` (B. 5. pr. A);
+   | to each of these add :byrne-mag:`black shield` + :byrne-mag:`yellow diamond` ,
+   | :byrne-op:`therefore` :byrne-mag:`red shield` + :byrne-mag:`black shield` + :byrne-mag:`yellow diamond` :byrne-op:`gt` :byrne-mag:`blue square` + :byrne-mag:`black shield` + :byrne-mag:`yellow diamond` .
+
+   :byrne-op:`therefore` If four magnitudes, &c.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +53,5 @@ See :ref:`Commentary on Proposition V.25 <byrne-v-25-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

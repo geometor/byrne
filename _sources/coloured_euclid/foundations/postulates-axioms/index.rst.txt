@@ -2,12 +2,10 @@
 :order: 4
 :title: Postulates (I–III) & Axioms (I–XII)
 :folio: 0026
+:folios: 0026, 0027
 :page: xxii
 
 .. _byrne-foundations-postulates:
-
-.. folio:: 0026
-   :page: xxii
 
 Postulates (I–III) & Axioms (I–XII)
 ====================================
@@ -24,9 +22,6 @@ Postulates (I–III) & Axioms (I–XII)
 
 * **Axiom I** (:just:`C.N.1`): Things which are equal to the same thing are equal to one another.
 * **Axiom II** (:just:`C.N.2`): If equals be added to equals, the wholes are equal.
-
-.. folio:: 0027
-   :page: xxiii
 
 * **Axiom III** (:just:`C.N.3`): If equals be taken from equals, the remainders are equal.
 * **Axioms IV–V**: If equals be added to or taken from unequals, the wholes or remainders are unequal (:byrne-op:`gt` / :byrne-op:`lt`).
@@ -52,4 +47,5 @@ See :ref:`Commentary <byrne-foundations-postulates-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

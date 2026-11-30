@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.38 — Triangles on Equal Bases and Parallels
 :folio: 0073
+:folios: 0073
 :page: 39
 
 .. _byrne-i-38:
-
-.. folio:: 0073
-   :page: 39
 
 Proposition I.38 — Triangles on Equal Bases and Parallels
 =========================================================
@@ -18,6 +16,23 @@ Proposition I.38 — Triangles on Equal Bases and Parallels
 .. rubric:: Book I, Proposition XXXVIII. Theorem (*Pickering p. 39*)
 
 Triangles (:byrne-tri:`red filled` and :byrne-tri:`blue filled`) on equal bases and between :byrne-line:`black dotted` the same parallels are equal.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   Triangles ( :byrne-tri:`red filled` and :byrne-tri:`blue filled` ) on equal bases and between the same parallels are equal.
+
+   | Draw :byrne-line:`blue dotted` :byrne-op:`parallel` :byrne-line:`blue solid`
+   | and :byrne-line:`red dotted` :byrne-op:`parallel` :byrne-line:`red solid` (pr. 31.).
+
+   | :byrne-rect:`red filled` = :byrne-rect:`blue filled` (pr. 36.);
+   | but :byrne-rect:`red filled` = twice :byrne-tri:`red filled` (pr. 34.),
+   | and :byrne-rect:`blue filled` = twice :byrne-tri:`blue filled` (pr. 34.),
+   | :byrne-op:`therefore` :byrne-tri:`red filled` = :byrne-tri:`blue filled` (ax. 7.).
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +48,5 @@ See :ref:`Commentary on Proposition I.38 <byrne-i-38-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

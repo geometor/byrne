@@ -4,6 +4,7 @@
 :order: 6
 :title: Book VI — Similar Figures & Extreme and Mean Ratio
 :folio: 0245
+:folios: 0245
 :page: 211
 
 .. _byrne-book-vi:
@@ -13,9 +14,6 @@ Book VI — Similar Figures & Extreme and Mean Ratio
 ==================================================
 
 .. rubric:: Proportional Geometry & Application of Areas (*Pickering pp. 211–268, Leaves 245–302*)
-
-.. folio:: 0245
-   :page: 211
 
 Book VI reunites the abstract Eudoxian proportion calculus of :ref:`Book V <byrne-book-v>` with planar figures—developing similarity, parallel proportion, mean proportionals, and the proportional division of a line into extreme and mean ratio (:ref:`VI.30 <byrne-vi-30>`).
 

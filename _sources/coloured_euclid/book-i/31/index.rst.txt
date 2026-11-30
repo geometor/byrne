@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.31 — Drawing a Parallel Through a Given Point
 :folio: 0066
+:folios: 0066
 :page: 32
 
 .. _byrne-i-31:
-
-.. folio:: 0066
-   :page: 32
 
 Proposition I.31 — Drawing a Parallel Through a Given Point
 ===========================================================
@@ -18,6 +16,20 @@ Proposition I.31 — Drawing a Parallel Through a Given Point
 .. rubric:: Book I, Proposition XXXI. Problem (*Pickering p. 32*)
 
 From a given point (red-and-black vertex) to draw a straight line parallel to a given straight line (:byrne-line:`blue solid`).
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   From a given point :byrne-line:`red solid` :byrne-line:`black solid` to draw a straight line parallel to a given straight line ( :byrne-line:`blue solid` ).
+
+   | Draw :byrne-line:`black solid` from the point :byrne-line:`red solid` :byrne-line:`black solid` to any point :byrne-line:`black solid` :byrne-line:`blue solid`
+   | in :byrne-line:`blue solid` ,
+   | make :byrne-angle:`yellow` = :byrne-angle:`red` (pr. 23.),
+   | then :byrne-line:`red solid-dotted` :byrne-op:`parallel` :byrne-line:`blue solid` (pr. 27.).
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +45,5 @@ See :ref:`Commentary on Proposition I.31 <byrne-i-31-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

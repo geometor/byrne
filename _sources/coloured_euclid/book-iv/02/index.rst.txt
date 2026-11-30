@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition IV.2 — Inscribing a Triangle Equiangular to a Given Triangle
 :folio: 0160
+:folios: 0160
 :page: 126
 
 .. _byrne-iv-2:
-
-.. folio:: 0160
-   :page: 126
 
 Proposition IV.2 — Inscribing a Triangle Equiangular to a Given Triangle
 ========================================================================
@@ -18,6 +16,35 @@ Proposition IV.2 — Inscribing a Triangle Equiangular to a Given Triangle
 .. rubric:: Book IV, Proposition II. Problem (*Pickering p. 126*)
 
 In a given circle :byrne-circle:`black` to inscribe a triangle equiangular to a given triangle.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *IN a given circle* :byrne-circle:`black` *to inscribe a triangle equiangular to a given triangle.*
+
+   To any point of the given circle draw :byrne-line:`red solid`, a tangent (B. 3. pr. 17.); and at the point of contact
+
+   make :byrne-angle:`blue` = :byrne-angle:`blue` (B. 1. pr. 23.)
+
+   and in like manner :byrne-angle:`yellow` = :byrne-angle:`yellow`, and
+
+   draw :byrne-line:`yellow solid`.
+
+   Because :byrne-angle:`blue` = :byrne-angle:`blue` (const.)
+
+   and :byrne-angle:`blue` = :byrne-angle:`black` (B. 3. pr. 32.)
+
+   :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`blue`; also
+
+   :byrne-angle:`black outline` = :byrne-angle:`yellow` for the same reason.
+
+   :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`red` (B. 1. pr. 32.),
+
+   and therefore the triangle inscribed in the circle is equiangular to the given one.
+
+   Q\. E\. D\.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +60,5 @@ See :ref:`Commentary on Proposition IV.2 <byrne-iv-2-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

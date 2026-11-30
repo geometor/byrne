@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition I.46 — Construction of the Square
 :folio: 0081
+:folios: 0081
 :page: 47
 :featured_image: /_static/figures/i46.svg
 
 .. _byrne-i-46:
-
-.. folio:: 0081
-   :page: 47
 
 Proposition I.46 — Construction of the Square
 =============================================
@@ -49,4 +47,5 @@ See :ref:`Commentary on Proposition I.46 <byrne-i-46-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

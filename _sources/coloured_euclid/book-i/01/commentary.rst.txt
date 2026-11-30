@@ -5,13 +5,10 @@
 :type: commentary
 :title: Commentary — Proposition I.1
 :folio: 0035
+:folios: 0035
 :page: 1
 
 .. _byrne-i-1-commentary:
-
-
-.. folio:: 0035
-   :page: 1
 
 Commentary on Proposition I.1: Pointer-Free Genesis & Exact Q(sqrt(3)) Construction
 ===================================================================================
@@ -37,3 +34,23 @@ In :func:`geometor.byrne.constructions.build_i1`, setting :math:`A = (0, 0)` and
 
    Q(A, B) = Q(A, C) = Q(B, C) = 4, \qquad
    s(AB, AC) = s(BA, BC) = s(CA, CB) = \frac{3}{4}.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0035``
+     - 1
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0035.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0035.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0035.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0035.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-i/01 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-i/01>`_.

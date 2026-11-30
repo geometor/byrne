@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.9 — Bisecting a Rectilineal Angle
 :folio: 0043
+:folios: 0043
 :page: 9
 
 .. _byrne-i-9:
-
-.. folio:: 0043
-   :page: 9
 
 Proposition I.9 — Bisecting a Rectilineal Angle
 ===============================================
@@ -18,6 +16,24 @@ Proposition I.9 — Bisecting a Rectilineal Angle
 .. rubric:: Book I, Proposition IX. Problem (*Pickering p. 9*)
 
 To bisect a given rectilinear angle ((blue-and-yellow angle)).
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   TO *bisect a given rectilinear angle* ( :byrne-angle:`blue+yellow` ).
+
+   | Take :byrne-line:`red solid` = :byrne-line:`red solid` (pr. 3.)
+   | draw :byrne-line:`yellow solid` , upon which
+   | describe :byrne-tri:`blue/blue/yellow` (pr. 1.),
+   | draw :byrne-line:`black solid` .
+
+   | Because :byrne-line:`red solid` = :byrne-line:`red solid` (const.)
+   | and :byrne-line:`black solid` common to the two triangles
+   | and :byrne-line:`blue solid` = :byrne-line:`blue solid` (const.),
+   | :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`yellow` (pr. 8.)
+   | Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +49,5 @@ See :ref:`Commentary on Proposition I.9 <byrne-i-9-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

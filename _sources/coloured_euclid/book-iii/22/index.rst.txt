@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition III.22 — Opposite Angles of a Cyclic Quadrilateral
 :folio: 0139
+:folios: 0139
 :page: 105
 
 .. _byrne-iii-22:
-
-.. folio:: 0139
-   :page: 105
 
 Proposition III.22 — Opposite Angles of a Cyclic Quadrilateral
 ==============================================================
@@ -18,6 +16,25 @@ Proposition III.22 — Opposite Angles of a Cyclic Quadrilateral
 .. rubric:: Book III, Proposition XXII. Theorem (*Pickering p. 105*)
 
 The opposite angles (red/blue split angle) and (yellow/black split angle), (black/blue split angle) and (yellow/red split angle) of any quadrilateral figure inscribed in a circle, are together equal to two right angles.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   *The opposite angles* :byrne-angle:`red+blue` *and* :byrne-angle:`yellow+black` , :byrne-angle:`black+blue` *and* :byrne-angle:`yellow+red` *of any quadrilateral figure inscribed in a circle, are together equal to two right angles.*
+
+   Draw :byrne-line:`red solid` and :byrne-line:`black solid` the diagonals; and because angles in the same segment are equal :byrne-angle:`blue` = :byrne-angle:`blue` ,
+
+   and :byrne-angle:`red` = :byrne-angle:`red` ;
+
+   add :byrne-angle:`yellow+black` to both.
+
+   :byrne-op:`therefore` :byrne-angle:`red+blue` + :byrne-angle:`yellow+black` = :byrne-angle:`yellow+black` + :byrne-angle:`blue` = :byrne-angle:`red` = two right angles (B. 1. pr. 32.). In like manner it may be shown that,
+
+   :byrne-angle:`black+blue` + :byrne-angle:`yellow+red` = :byrne-op:`two-right-angles` .
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +50,5 @@ See :ref:`Commentary on Proposition III.22 <byrne-iii-22-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

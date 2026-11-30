@@ -5,12 +5,10 @@
 :type: proposition
 :title: Proposition I.40 — Equal Triangles on Equal Bases Share Parallels
 :folio: 0075
+:folios: 0075
 :page: 41
 
 .. _byrne-i-40:
-
-.. folio:: 0075
-   :page: 41
 
 Proposition I.40 — Equal Triangles on Equal Bases Share Parallels
 =================================================================
@@ -18,6 +16,31 @@ Proposition I.40 — Equal Triangles on Equal Bases Share Parallels
 .. rubric:: Book I, Proposition XL. Theorem (*Pickering p. 41*)
 
 Equal triangles (:byrne-tri:`yellow filled` and :byrne-tri:`red filled`) on equal bases, and on the same side, are between the same parallels.
+
+Pickering 1847 Visual Demonstration
+-----------------------------------
+
+.. container:: byrne-eq-block
+
+   Equal triangles ( :byrne-tri:`yellow filled` and :byrne-tri:`red filled` ) on equal bases, and on the same side, are between the same parallels.
+
+   | If :byrne-line:`blue solid` which joins the vertices of triangles
+   | be not :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` ,
+   | draw :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` (pr. 31.),
+   | meeting :byrne-line:`black dotted` .
+
+   Draw :byrne-line:`yellow solid` .
+
+   | Because :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` (const.)
+   | :byrne-tri:`yellow filled` = :byrne-tri:`blue filled` but :byrne-tri:`yellow filled` = :byrne-tri:`red filled`
+   | :byrne-op:`therefore` :byrne-tri:`red filled` = :byrne-tri:`blue filled` , a part equal to the whole,
+   | which is absurd.
+
+   | :byrne-op:`therefore` :byrne-line:`red solid` ∦ :byrne-line:`black solid` : and in the same manner it
+   | can be demonstrated, that no other line except
+   | :byrne-line:`blue solid` is :byrne-op:`parallel` :byrne-line:`black solid` : :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`black solid` .
+
+   Q. E. D.
 
 Pickering 1847 Visual & Deductive Record
 ----------------------------------------
@@ -33,4 +56,5 @@ See :ref:`Commentary on Proposition I.40 <byrne-i-40-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

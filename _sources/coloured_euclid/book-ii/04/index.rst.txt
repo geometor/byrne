@@ -5,13 +5,11 @@
 :type: proposition
 :title: Proposition II.4 — Binomial Square
 :folio: 0090
+:folios: 0090, 0091
 :page: 56
 :featured_image: /_static/figures/ii4.svg
 
 .. _byrne-ii-4:
-
-.. folio:: 0090
-   :page: 56
 
 Proposition II.4 — Binomial Square
 ==================================
@@ -27,9 +25,6 @@ Proposition II.4 — Binomial Square
 .. picture:: 0090.g1.png
    :alt: Oliver Byrne 1847 Pickering archival full-RGB plate for Proposition II.4 (Leaf 90).
    :caption: **1847 Chiswick Press Archival Plate (Leaf 90, p. 56).** Full-RGB reproduction of Byrne's four-color woodblock print.
-
-.. folio:: 0091
-   :page: 57
 
 .. container:: byrne-eq-block
 
@@ -52,4 +47,5 @@ See :ref:`Commentary on Proposition II.4 <byrne-ii-4-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary
