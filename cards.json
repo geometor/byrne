@@ -27,31 +27,251 @@
         "about-index"
       ]
     },
-    "coloured_euclid/bibliography": {
-      "id": "coloured_euclid/bibliography",
-      "docname": "coloured_euclid/bibliography",
+    "bibliography/byrne-1847": {
+      "id": "bibliography/byrne-1847",
+      "docname": "bibliography/byrne-1847",
+      "type": "reference",
+      "title": "The First Six Books of the Elements of Euclid in Which Coloured Diagrams and Symbols Are Used Instead of Letters for the",
+      "url": "https://geometor.github.io/byrne/bibliography/byrne-1847.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Oliver Byrne — The First Six Books of the Elements of Euclid in Which Coloured Diagrams and Symbols Are Used Instead of Letters for the Greater Ease of Learners London: William Pickering (printed by Charles…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "The First Six Books of the Elements of Euclid in Which Coloured Diagrams and Symbols Are Used Instead of Letters for the",
+      "facets": {
+        "author": "Oliver Byrne",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1847"
+      },
+      "bib": {
+        "citation_key": "byrne_1847"
+      },
+      "labels": [
+        "cite-byrne-1847"
+      ]
+    },
+    "bibliography/demorgan-1872": {
+      "id": "bibliography/demorgan-1872",
+      "docname": "bibliography/demorgan-1872",
+      "type": "reference",
+      "title": "A Budget of Paradoxes",
+      "url": "https://geometor.github.io/byrne/bibliography/demorgan-1872.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Augustus De Morgan — A Budget of Paradoxes London: Longmans, Green, and Co., 1872. Documents Victorian academic resistance to Byrne’s chromatic reform of Euclidean pedagogy.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "A Budget of Paradoxes",
+      "facets": {
+        "author": "Augustus De Morgan",
+        "year": "1872",
+        "year_sort": 1872,
+        "year_display": "1872"
+      },
+      "bib": {
+        "citation_key": "demorgan_1872"
+      },
+      "labels": [
+        "cite-demorgan-1872"
+      ]
+    },
+    "bibliography/hawcock-2010": {
+      "id": "bibliography/hawcock-2010",
+      "docname": "bibliography/hawcock-2010",
+      "type": "reference",
+      "title": "Oliver Byrne: Six Books of Euclid (Facsimile Edition)",
+      "url": "https://geometor.github.io/byrne/bibliography/hawcock-2010.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Werner Oechslin (Introduction) — Oliver Byrne: Six Books of Euclid (Facsimile Edition) Cologne: Taschen, 2010. Full-scale photographic facsimile of the 1847 Pickering print that reintroduced Byrne’s work to…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "Oliver Byrne: Six Books of Euclid (Facsimile Edition)",
+      "facets": {
+        "author": "Werner Oechslin (Introduction)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1847"
+      },
+      "bib": {
+        "citation_key": "hawcock_2010"
+      },
+      "labels": [
+        "cite-hawcock-2010"
+      ]
+    },
+    "bibliography/heath-1908": {
+      "id": "bibliography/heath-1908",
+      "docname": "bibliography/heath-1908",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements, Translated from the Text of Heiberg with Introduction and Commentary",
+      "url": "https://geometor.github.io/byrne/bibliography/heath-1908.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Sir Thomas Little Heath — The Thirteen Books of Euclid’s Elements, Translated from the Text of Heiberg with Introduction and Commentary 3 vols., Cambridge University Press, 1908 (2nd ed. 1926). Canonical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements, Translated from the Text of Heiberg with Introduction and Commentary",
+      "facets": {
+        "author": "Sir Thomas Little Heath",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1847"
+      },
+      "bib": {
+        "citation_key": "heath_1908"
+      },
+      "labels": [
+        "cite-heath-1908"
+      ]
+    },
+    "bibliography/horace-ars": {
+      "id": "bibliography/horace-ars",
+      "docname": "bibliography/horace-ars",
+      "type": "reference",
+      "title": "Ars Poetica (Epistula ad Pisones)",
+      "url": "https://geometor.github.io/byrne/bibliography/horace-ars.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Horace (Quintus Horatius Flaccus) — Ars Poetica (Epistula ad Pisones) Lines 180–182, Classical Latin Corpus, c. 19 BCE. Quoted by Oliver Byrne in the 1847 Introduction (p. viii) to defend ocular demonstration…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "Ars Poetica (Epistula ad Pisones)",
+      "facets": {
+        "author": "Horace (Quintus Horatius Flaccus)",
+        "year": "-19",
+        "year_sort": -19,
+        "year_label": "ca. 19 BCE",
+        "year_display": "ca. 19 BCE",
+        "edition_year": "1847"
+      },
+      "bib": {
+        "citation_key": "horace_ars"
+      },
+      "labels": [
+        "cite-horace-ars"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/byrne/coloured_euclid/bibliography.html",
+      "url": "https://geometor.github.io/byrne/bibliography/",
       "kicker": "GEOMETOR • byrne",
-      "description": "London: William Pickering (printed by Charles Whittingham at the Chiswick Press), 1847. Public-domain witness digitized by the Thomas Fisher Rare Book Library, University of Toronto (Internet Archive firstsixbooksofe00eucl).",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1880).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-byrne-1847",
-        "cite-simson-1756",
-        "cite-horace-ars",
-        "cite-heath-1908",
-        "cite-proclus-friedlein",
-        "cite-hoenen-1954",
-        "cite-demorgan-1872",
-        "cite-mclean-1963",
-        "cite-tufte-1990",
-        "cite-hawcock-2010",
-        "cite-rougeux-2018",
+        "bibliography"
+      ]
+    },
+    "bibliography/proclus-friedlein": {
+      "id": "bibliography/proclus-friedlein",
+      "docname": "bibliography/proclus-friedlein",
+      "type": "reference",
+      "title": "In Primum Euclidis Elementorum Librum Commentarii",
+      "url": "https://geometor.github.io/byrne/bibliography/proclus-friedlein.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Proclus Diadochus — In Primum Euclidis Elementorum Librum Commentarii Ed. G. Friedlein (Leipzig: B. G. Teubner, 1873); English trans. G. R. Morrow, A Commentary on the First Book of Euclid’s Elements (Princeton…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "In Primum Euclidis Elementorum Librum Commentarii",
+      "facets": {
+        "author": "Proclus Diadochus",
+        "year": "450",
+        "year_sort": 450,
+        "year_label": "ca. 450 CE",
+        "year_display": "ca. 450 CE",
+        "edition_year": "1970"
+      },
+      "bib": {
+        "citation_key": "proclus_friedlein"
+      },
+      "labels": [
+        "cite-proclus-friedlein"
+      ]
+    },
+    "bibliography/rougeux-2018": {
+      "id": "bibliography/rougeux-2018",
+      "docname": "bibliography/rougeux-2018",
+      "type": "reference",
+      "title": "Byrne’s Euclid: The First Six Books of the Elements of Euclid with Coloured Diagrams and Symbols",
+      "url": "https://geometor.github.io/byrne/bibliography/rougeux-2018.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Nicholas Rougeux — Byrne’s Euclid: The First Six Books of the Elements of Euclid with Coloured Diagrams and Symbols Interactive web edition, https://www.c82.net/euclid/, December 2018 (licensed CC BY-NC-SA 4.0).…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "Byrne’s Euclid: The First Six Books of the Elements of Euclid with Coloured Diagrams and Symbols",
+      "facets": {
+        "author": "Nicholas Rougeux",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "rougeux_2018"
+      },
+      "labels": [
+        "cite-rougeux-2018"
+      ]
+    },
+    "bibliography/rougeux-2018-making": {
+      "id": "bibliography/rougeux-2018-making",
+      "docname": "bibliography/rougeux-2018-making",
+      "type": "reference",
+      "title": "Making of Byrne’s Euclid",
+      "url": "https://geometor.github.io/byrne/bibliography/rougeux-2018-making.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Nicholas Rougeux — Making of Byrne’s Euclid Design and engineering essay, https://www.c82.net/work/?id=367, December 2018. Valuable contemporary account of re-typesetting all 269 pages of Byrne’s 1847 treatise…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "Making of Byrne’s Euclid",
+      "facets": {
+        "author": "Nicholas Rougeux",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1847"
+      },
+      "bib": {
+        "citation_key": "rougeux_2018_making"
+      },
+      "labels": [
         "cite-rougeux-2018-making"
+      ]
+    },
+    "bibliography/simson-1756": {
+      "id": "bibliography/simson-1756",
+      "docname": "bibliography/simson-1756",
+      "type": "reference",
+      "title": "The Elements of Euclid, viz. the First Six Books, together with the Eleventh and Twelfth",
+      "url": "https://geometor.github.io/byrne/bibliography/simson-1756.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Robert Simson — The Elements of Euclid, viz. the First Six Books, together with the Eleventh and Twelfth Glasgow: Printed by Robert and Andrew Foulis, 1756. Standard 18th- and 19th-century British Euclidean text…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "The Elements of Euclid, viz. the First Six Books, together with the Eleventh and Twelfth",
+      "facets": {
+        "author": "Robert Simson",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1847"
+      },
+      "bib": {
+        "citation_key": "simson_1756"
+      },
+      "labels": [
+        "cite-simson-1756"
       ]
     },
     "coloured_euclid/book-i/01/commentary": {
@@ -7099,6 +7319,22 @@
         "byrne-unit-7-summary"
       ]
     },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/byrne/concordance.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following byrne.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "byrne-concordance",
+        "cite-hoenen-1954"
+      ]
+    },
     "index": {
       "id": "index",
       "docname": "index",
@@ -7288,6 +7524,55 @@
         "sources"
       ]
     },
+    "sources/mclean-1963": {
+      "id": "sources/mclean-1963",
+      "docname": "sources/mclean-1963",
+      "type": "source_record",
+      "title": "Victorian Book Design and Colour Printing",
+      "url": "https://geometor.github.io/byrne/sources/mclean-1963.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Ruari McLean — Victorian Book Design and Colour Printing London: Faber & Faber, 1963 (2nd enlarged ed., 1972). Landmark bibliographic history rehabilitating Oliver Byrne and Charles Whittingham’s four-run relief…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "Victorian Book Design and Colour Printing",
+      "facets": {
+        "author": "Ruari McLean",
+        "year": "1963",
+        "year_sort": 1963,
+        "year_display": "1963",
+        "edition_year": "1972"
+      },
+      "bib": {
+        "citation_key": "mclean_1963"
+      },
+      "labels": [
+        "cite-mclean-1963"
+      ]
+    },
+    "sources/tufte-1990": {
+      "id": "sources/tufte-1990",
+      "docname": "sources/tufte-1990",
+      "type": "source_record",
+      "title": "Envisioning Information",
+      "url": "https://geometor.github.io/byrne/sources/tufte-1990.html",
+      "kicker": "GEOMETOR • byrne",
+      "description": "Edward R. Tufte — Envisioning Information Cheshire, Connecticut: Graphics Press, 1990, pp. 84–87. Celebrated information-design analysis showing how Byrne’s primary colors eliminate indirect alphabetic label…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
+      "image_alt": "Envisioning Information",
+      "facets": {
+        "author": "Edward R. Tufte",
+        "year": "1990",
+        "year_sort": 1990,
+        "year_display": "1990"
+      },
+      "bib": {
+        "citation_key": "tufte_1990"
+      },
+      "labels": [
+        "cite-tufte-1990"
+      ]
+    },
     "usage/index": {
       "id": "usage/index",
       "docname": "usage/index",
@@ -7307,19 +7592,16 @@
   "labels": {
     "about": "about/index",
     "about-index": "about/index",
-    "bibliography": "coloured_euclid/bibliography",
-    "cite-byrne-1847": "coloured_euclid/bibliography",
-    "cite-simson-1756": "coloured_euclid/bibliography",
-    "cite-horace-ars": "coloured_euclid/bibliography",
-    "cite-heath-1908": "coloured_euclid/bibliography",
-    "cite-proclus-friedlein": "coloured_euclid/bibliography",
-    "cite-hoenen-1954": "coloured_euclid/bibliography",
-    "cite-demorgan-1872": "coloured_euclid/bibliography",
-    "cite-mclean-1963": "coloured_euclid/bibliography",
-    "cite-tufte-1990": "coloured_euclid/bibliography",
-    "cite-hawcock-2010": "coloured_euclid/bibliography",
-    "cite-rougeux-2018": "coloured_euclid/bibliography",
-    "cite-rougeux-2018-making": "coloured_euclid/bibliography",
+    "cite-byrne-1847": "bibliography/byrne-1847",
+    "cite-demorgan-1872": "bibliography/demorgan-1872",
+    "cite-hawcock-2010": "bibliography/hawcock-2010",
+    "cite-heath-1908": "bibliography/heath-1908",
+    "cite-horace-ars": "bibliography/horace-ars",
+    "bibliography": "bibliography/index",
+    "cite-proclus-friedlein": "bibliography/proclus-friedlein",
+    "cite-rougeux-2018": "bibliography/rougeux-2018",
+    "cite-rougeux-2018-making": "bibliography/rougeux-2018-making",
+    "cite-simson-1756": "bibliography/simson-1756",
     "byrne-i-1-commentary": "coloured_euclid/book-i/01/commentary",
     "byrne-i-1": "coloured_euclid/book-i/01/index",
     "byrne-i-2-commentary": "coloured_euclid/book-i/02/commentary",
@@ -7808,8 +8090,12 @@
     "byrne-unit-7-notes": "coloured_euclid/visual_encoding/notes",
     "byrne-visual-encoding-summary": "coloured_euclid/visual_encoding/summary",
     "byrne-unit-7-summary": "coloured_euclid/visual_encoding/summary",
+    "byrne-concordance": "concordance",
+    "cite-hoenen-1954": "concordance",
     "source-byrne-1847-pickering": "sources/byrne-1847-pickering",
     "sources": "sources/index",
+    "cite-mclean-1963": "sources/mclean-1963",
+    "cite-tufte-1990": "sources/tufte-1990",
     "usage": "usage/index"
   }
 }

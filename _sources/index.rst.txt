@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <coloured_euclid/people/index>` — Profiles of Oliver Byrne, William Pickering, Charles Whittingham, Robert Simson, Edward Tufte, and Nicholas Rougeux
-      * :doc:`Bibliography <coloured_euclid/bibliography>` — Primary 1847 Chiswick Press witness and historical scholarship
+      * :doc:`Bibliography </bibliography/index>` — Primary 1847 Chiswick Press witness and historical scholarship
       * :doc:`Concordance <coloured_euclid/concordance>` & :doc:`Glossary <coloured_euclid/glossary>` — Byrne–Simson–Heath–G-Index cross-walk and visual terminology
 
    .. container:: home-col
@@ -71,9 +71,10 @@ Reference & Project
 
    coloured_euclid/index
    coloured_euclid/people/index
-   coloured_euclid/bibliography
+   bibliography/index
    about/index
    usage/index
    pseudocode/index
    log/index
    modules/index
+   concordance
