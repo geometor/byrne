@@ -20,7 +20,7 @@ Pointer-Free Proof Structure
 
 In :ref:`Proposition II.6 <byrne-ii-6>`, :person:`Oliver Byrne <byrne>` renders :person:`Euclid's <euclid>` theorem from :person:`Robert Simson's <simson>` text into self-naming colour and symbol registers without alphabetic vertex labels. Square on the left divided by a solid black diagonal and black-dotted lines into a lower-left blue square, an upper-right red square, and two yellow complement rectangles, with a solid black horizontal rectangle extending to the lower-right.
 
-**Logical Citations in Print:** ``pr. 46, B. 1``, ``pr. 31, B. 1``, ``prs. 36, 43, B. 1``, ``cor. 4, B. 2``, ``const. ax. 2``.
+**Logical Citations in Print:** :just:`[I.46] <euclid:I.46>`, :just:`[I.31] <euclid:I.31>`, :just:`[I.36] <euclid:I.36>`, :just:`[I.43] <euclid:I.43>`, :just:`[II.4 cor.] <euclid:II.4>`, *const.*, :just:`[C.N.2] <euclid:I.cn.2>`.
 
 Folio Audit Trail & Scholarly Provenance
 ----------------------------------------

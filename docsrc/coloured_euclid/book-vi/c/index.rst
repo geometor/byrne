@@ -7,6 +7,7 @@
 :folio: 0300
 :folios: 0300
 :page: 266
+:excerpt: If a perpendicular is dropped from a vertex of a triangle to the base, the rectangle contained by the two sides equals the rectangle of the altitude and the circumdiameter.
 
 .. _byrne-vi-c:
 
@@ -29,15 +30,15 @@ Pickering 1847 Visual Demonstration
    | shall :byrne-line:`blue dotted` :byrne-op:`rect-by` :byrne-line:`yellow solid` = :byrne-line:`yellow dotted` :byrne-op:`rect-by` the
    | diameter of the described circle.
 
-   | Describe :byrne-circle:`red solid` (B. 4. pr. 5), draw its diameter
+   | Describe :byrne-circle:`red solid` :just:`(B. 4. pr. 5) <euclid:IV.5>`, draw its diameter
    | :byrne-line:`blue solid` , and draw :byrne-line:`black solid` ; then because
-   | :byrne-angle:`blue` = :byrne-angle:`blue+yellow` (const. and B. 3. pr. 31);
-   | and :byrne-angle:`yellow outline` = :byrne-angle:`red outline` (B. 3. pr. 21);
+   | :byrne-angle:`blue` = :byrne-angle:`blue+yellow` (const. and :just:`B. 3. pr. 31 <euclid:III.31>`);
+   | and :byrne-angle:`yellow outline` = :byrne-angle:`red outline` :just:`(B. 3. pr. 21) <euclid:III.21>`;
 
-   | :byrne-op:`therefore` :byrne-tri:`blue/yellow/red` is equiangular to :byrne-tri:`blue/yellow/black` (B. 6. pr. 4);
+   | :byrne-op:`therefore` :byrne-tri:`blue/yellow/red` is equiangular to :byrne-tri:`blue/yellow/black` :just:`(B. 6. pr. 4) <euclid:VI.4>`;
    | :byrne-op:`therefore` :byrne-line:`blue dotted` : :byrne-line:`yellow dotted` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`yellow solid` ;
    | and :byrne-op:`therefore` :byrne-line:`blue dotted` :byrne-op:`rect-by` :byrne-line:`yellow solid` = :byrne-line:`yellow dotted` :byrne-op:`rect-by` :byrne-line:`blue solid`
-   | (B. 6. pr. 16).
+   | :just:`(B. 6. pr. 16) <euclid:VI.16>`.
 
    Q. E. D.
 

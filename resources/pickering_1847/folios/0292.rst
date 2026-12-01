@@ -6,12 +6,12 @@ Folio 0292 (p. 258)
 TO *cut a given finite straight line* ( :byrne-line:`red solid-dotted` ) *in extreme and mean ratio.*
 
 | On :byrne-line:`red solid-dotted` describe the square :byrne-rect:`yellow filled` :byrne-rect:`blue filled`
-| (B. 1. pr. 46); and produce :byrne-line:`blue solid` , so that
+| :just:`(B. 1. pr. 46) <euclid:I.46>`; and produce :byrne-line:`blue solid` , so that
 | :byrne-line:`blue solid-dotted` :byrne-op:`rect-by` :byrne-line:`blue dotted` = :byrne-line:`red solid-dotted squared`
-| (B. 6. pr. 29);
+| :just:`(B. 6. pr. 29) <euclid:VI.29>`;
 | take :byrne-line:`red solid` = :byrne-line:`blue dotted` ,
 | and draw :byrne-line:`black solid` :byrne-op:`parallel` :byrne-line:`blue solid-dotted` ,
-| meeting :byrne-line:`yellow solid` :byrne-op:`parallel` :byrne-line:`red solid-dotted` (B. 1. pr. 31).
+| meeting :byrne-line:`yellow solid` :byrne-op:`parallel` :byrne-line:`red solid-dotted` :just:`(B. 1. pr. 31) <euclid:I.31>`.
 
 | Then :byrne-rect:`yellow filled` :byrne-sq:`black outline` = :byrne-line:`blue solid-dotted` :byrne-op:`rect-by` :byrne-line:`blue dotted` ,
 | and is :byrne-op:`therefore` = :byrne-rect:`yellow filled` :byrne-rect:`blue filled` ; and if from both these equals
@@ -21,6 +21,6 @@ TO *cut a given finite straight line* ( :byrne-line:`red solid-dotted` ) *in ext
 | that is :byrne-line:`red solid squared` = :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red dotted` ;
 | :byrne-op:`therefore` :byrne-line:`red solid-dotted` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`red dotted` ,
 | and :byrne-line:`red solid-dotted` is divided in extreme and mean ratio.
-| (B. 6. def. 3).
+| :just:`(B. 6. def. 3) <euclid:VI.def.3>`.
 
 Q. E. D.

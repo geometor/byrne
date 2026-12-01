@@ -8,6 +8,7 @@
 :folios: 0039
 :page: 5
 :featured_image: /_static/figures/i5.svg
+:excerpt: In isosceles triangles the angles at the base are equal to one another, and, if the equal straight lines be produced further, the angles under the base will be equal to one another.
 
 .. _byrne-i-5:
 
@@ -32,13 +33,13 @@ Proposition I.5 — Pons Asinorum
 
    **Demonstration.**
 
-   :byrne-line:`red solid <i5:/ A B />` + :byrne-line:`yellow solid <i5:/ B F />` = :byrne-line:`red solid <i5:/ A C />` + :byrne-line:`yellow solid <i5:/ C G />` (:just:`C.N.2`), with common apex :byrne-angle:`black <i5:< B A C )>`.
+   :byrne-line:`red solid <i5:/ A B />` + :byrne-line:`yellow solid <i5:/ B F />` = :byrne-line:`red solid <i5:/ A C />` + :byrne-line:`yellow solid <i5:/ C G />` (:just:`[C.N.2] <euclid:I.cn.2>`), with common apex :byrne-angle:`black <i5:< B A C )>`.
 
    :byrne-op:`therefore` :byrne-line:`blue solid <i5:/ F C />` = :byrne-line:`blue solid <i5:/ G B />` and lower angles :byrne-angle:`red <i5:< C F A ); < A G B )>` are equal (:just:`I.4`).
 
    In the lower triangles on common base :byrne-line:`black solid <i5:/ B C />`, :byrne-angle:`yellow <i5:< F B C )>` = :byrne-angle:`yellow <i5:< B C G )>` (:just:`I.4`).
 
-   Subtracting equal parts from equal whole angles (:just:`C.N.3`),
+   Subtracting equal parts from equal whole angles (:just:`[C.N.3] <euclid:I.cn.3>`),
 
    :byrne-op:`therefore` interior base angles :byrne-angle:`blue <i5:< C B A )>` = :byrne-angle:`blue <i5:< A C B )>`. **Q.E.D.**
 

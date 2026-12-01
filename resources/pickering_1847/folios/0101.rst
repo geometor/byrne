@@ -8,13 +8,13 @@ Folio 0101 (p. 67)
 | :byrne-line:`blue solid squared` :byrne-op:`gt` :byrne-line:`black solid squared` + :byrne-line:`red solid squared` by
 | 2 :byrne-line:`black solid` · :byrne-line:`black dotted` .
 
-| By pr. 4, B. 2.
+| By :just:`pr. 4, B. 2. <euclid:II.4>`
 | :byrne-line:`black solid-dotted squared` = :byrne-line:`black solid squared` + :byrne-line:`black dotted squared` + 2 :byrne-line:`black solid` · :byrne-line:`black dotted` :
 | add :byrne-line:`yellow solid squared` to both
-| :byrne-line:`black solid-dotted squared` + :byrne-line:`yellow solid squared` = :byrne-line:`blue solid squared` (pr. 47, B. I.)
+| :byrne-line:`black solid-dotted squared` + :byrne-line:`yellow solid squared` = :byrne-line:`blue solid squared` :just:`(pr. 47, B. I.) <euclid:I.47>`
 | = 2 · :byrne-line:`black solid` · :byrne-line:`black dotted` + :byrne-line:`black solid squared` + { :byrne-line:`black dotted squared` } or
 |                                                                                                   { :byrne-line:`yellow solid squared` }
-| + :byrne-line:`red solid squared` (pr. 47, B. I.). Therefore,
+| + :byrne-line:`red solid squared` :just:`(pr. 47, B. I.) <euclid:I.47>`. Therefore,
 | :byrne-line:`blue solid squared` = 2 · :byrne-line:`black solid` · :byrne-line:`black dotted` + :byrne-line:`black solid squared` +
 | :byrne-line:`red solid squared` : hence :byrne-line:`blue solid squared` :byrne-op:`gt` :byrne-line:`red solid squared` + :byrne-line:`black solid squared`
 | by 2 · :byrne-line:`black solid` · :byrne-line:`black dotted` .

@@ -7,6 +7,7 @@
 :folio: 0270
 :folios: 0270, 0271
 :page: 236
+:excerpt: If four straight lines be proportional, the rectangle contained by the extremes is equal to the rectangle contained by the means; and, if the rectangle contained by the extremes be equal to the rectangle contained by the means, the four straight lines will be proportional.
 
 .. _byrne-vi-16:
 
@@ -38,7 +39,7 @@ Pickering 1847 Visual Demonstration
 
    | :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red dotted` : :byrne-line:`black dotted` (hyp.)
    | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`black solid` (const.)
-   | :byrne-op:`therefore` :byrne-rect:`red filled` = :byrne-rect:`yellow filled` (B. 6. pr. 14),
+   | :byrne-op:`therefore` :byrne-rect:`red filled` = :byrne-rect:`yellow filled` :just:`(B. 6. pr. 14) <euclid:VI.14>`,
 
    that is, the rectangle contained by the extremes, equal to the rectangle contained by the means.
 
@@ -49,12 +50,12 @@ Pickering 1847 Visual Demonstration
    | :byrne-line:`black dotted` = :byrne-line:`black solid` , :byrne-rect:`red filled` = :byrne-rect:`yellow filled`
    | and :byrne-line:`red solid` = :byrne-line:`red dotted` .
    | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`black solid`
-   | (B. 6. pr. 14).
+   | :just:`(B. 6. pr. 14) <euclid:VI.14>`.
 
    | But :byrne-line:`red solid` = :byrne-line:`red dotted` ,
    | and :byrne-line:`black solid` = :byrne-line:`black dotted` (const.)
    | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red dotted` : :byrne-line:`black dotted`
-   | (B. 5. pr. 7).
+   | :just:`(B. 5. pr. 7) <euclid:V.7>`.
 
    Q. E. D.
 

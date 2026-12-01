@@ -6,6 +6,7 @@
 :folio: 0234
 :folios: 0234, 0235, 0236
 :page: 200
+:excerpt: Book V Definitions X, XI, and Simson's Definition A introducing duplicate ratio, triplicate ratio, and ratios compounded of any chain of component ratios.
 
 .. _byrne-v-def-10-11-a:
 

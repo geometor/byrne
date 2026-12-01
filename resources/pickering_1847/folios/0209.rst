@@ -11,8 +11,8 @@ Folio 0209 (p. 175)
 | For if :math:`M` :byrne-mag:`blue diamond` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m` :byrne-mag:`blue square`,
 | then :math:`M` :byrne-mag:`red circle` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m` :byrne-mag:`yellow shield`,
 | and if :math:`M` :byrne-mag:`red circle` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m` :byrne-mag:`yellow shield`,
-| then :math:`M` :byrne-tri:`black filled` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m` :byrne-mag:`black circle`, (B. 5. def. 5);
+| then :math:`M` :byrne-tri:`black filled` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m` :byrne-mag:`black circle`, :just:`(B. 5. def. 5) <euclid:V.def.5>`;
 | :byrne-op:`therefore` if :math:`M` :byrne-mag:`blue diamond` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m` :byrne-mag:`blue square`, :math:`M` :byrne-tri:`black filled` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m` :byrne-mag:`black circle`,
-| and :byrne-op:`therefore` (B. 5. def. 5) :byrne-mag:`blue diamond` : :byrne-mag:`blue square` = :byrne-tri:`black filled` : :byrne-mag:`black circle`.
+| and :byrne-op:`therefore` :just:`(B. 5. def. 5) <euclid:V.def.5>` :byrne-mag:`blue diamond` : :byrne-mag:`blue square` = :byrne-tri:`black filled` : :byrne-mag:`black circle`.
 
 :byrne-op:`therefore` Ratios that are the same, &c.

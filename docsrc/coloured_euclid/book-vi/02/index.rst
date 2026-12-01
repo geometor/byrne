@@ -7,6 +7,7 @@
 :folio: 0248
 :folios: 0248, 0249
 :page: 214
+:excerpt: If a straight line be drawn parallel to one of the sides of a triangle, it will cut the sides of the triangle proportionally; and, if the sides of the triangle be cut proportionally, the line joining the points of section will be parallel to the remaining side of the triangle.
 
 .. _byrne-vi-2:
 
@@ -36,11 +37,11 @@ Pickering 1847 Visual Demonstration
    | :byrne-line:`yellow solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`yellow dashed` : :byrne-line:`blue dashed` .
 
    | Draw :byrne-line:`red solid` and :byrne-line:`blue solid` ,
-   | and :byrne-tri:`yellow/red/black` = :byrne-tri:`blue/yellow/black` (B. 1. pr. 37);
-   | :byrne-op:`therefore` :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` (B. 5. pr. 7); but
-   | :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red dashed` (B. 6. pr. 1),
+   | and :byrne-tri:`yellow/red/black` = :byrne-tri:`blue/yellow/black` :just:`(B. 1. pr. 37) <euclid:I.37>`;
+   | :byrne-op:`therefore` :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` :just:`(B. 5. pr. 7) <euclid:V.7>`; but
+   | :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red dashed` :just:`(B. 6. pr. 1) <euclid:VI.1>`,
    | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`yellow dashed` : :byrne-line:`blue dashed` .
-   | (B. 5. pr. 11).
+   | :just:`(B. 5. pr. 11) <euclid:V.11>`.
 
    **PART II.**
 
@@ -49,12 +50,12 @@ Pickering 1847 Visual Demonstration
 
    | Let the same construction remain,
    | because :byrne-line:`yellow solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` }
-   | and :byrne-line:`yellow dashed` : :byrne-line:`blue dashed` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` } (B. 6. pr. 1);
+   | and :byrne-line:`yellow dashed` : :byrne-line:`blue dashed` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` } :just:`(B. 6. pr. 1) <euclid:VI.1>`;
    | but :byrne-line:`yellow solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`yellow dashed` : :byrne-line:`blue dashed` (hyp.),
-   | :byrne-op:`therefore` :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` (B. 5. pr. 11.)
-   | :byrne-op:`therefore` :byrne-tri:`yellow/red/black` = :byrne-tri:`blue/yellow/black` (B. 5. pr. 9);
+   | :byrne-op:`therefore` :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` :just:`(B. 5. pr. 11.) <euclid:V.11>`
+   | :byrne-op:`therefore` :byrne-tri:`yellow/red/black` = :byrne-tri:`blue/yellow/black` :just:`(B. 5. pr. 9) <euclid:V.9>`;
    | but they are on the same base :byrne-line:`black dashed` , and at the same side of it, and
-   | :byrne-op:`therefore` :byrne-line:`black solid` :byrne-op:`parallel` :byrne-line:`black dashed` (B. 1. pr. 39).
+   | :byrne-op:`therefore` :byrne-line:`black solid` :byrne-op:`parallel` :byrne-line:`black dashed` :just:`(B. 1. pr. 39) <euclid:I.39>`.
 
    Q. E. D.
 

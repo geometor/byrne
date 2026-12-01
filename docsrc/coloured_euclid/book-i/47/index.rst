@@ -8,6 +8,7 @@
 :folios: 0082, 0083
 :page: 48
 :featured_image: /_static/figures/i47.svg
+:excerpt: In right-angled triangles the square on the side subtending the right angle is equal to the squares on the sides containing the right angle.
 
 .. _byrne-i-47:
 
@@ -44,7 +45,7 @@ Proposition I.47 — The Pythagorean Theorem
 
    :byrne-sq:`red filled <i47:< A C K H >>` = :byrne-rect:`blue filled <i47:< C L M E >>`.
 
-   :byrne-op:`therefore` :byrne-rect:`yellow filled <i47:< B L M D >>` + :byrne-rect:`blue filled <i47:< C L M E >>` = :byrne-sq:`black filled <i47:< A B F G >>` + :byrne-sq:`red filled <i47:< A C K H >>` (:just:`C.N.2`). **Q.E.D.**
+   :byrne-op:`therefore` :byrne-rect:`yellow filled <i47:< B L M D >>` + :byrne-rect:`blue filled <i47:< C L M E >>` = :byrne-sq:`black filled <i47:< A B F G >>` + :byrne-sq:`red filled <i47:< A C K H >>` (:just:`[C.N.2] <euclid:I.cn.2>`). **Q.E.D.**
 
 ----
 

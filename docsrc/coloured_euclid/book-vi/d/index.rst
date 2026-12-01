@@ -7,6 +7,7 @@
 :folio: 0301
 :folios: 0301, 0302
 :page: 267
+:excerpt: Ptolemy's Theorem: the rectangle contained by the diagonals of any quadrilateral inscribed in a circle equals the sum of the rectangles contained by its two pairs of opposite sides.
 
 .. _byrne-vi-d:
 
@@ -28,24 +29,24 @@ Pickering 1847 Visual Demonstration
    | :byrne-line:`red solid-dotted` and :byrne-line:`blue solid` ; then
    | :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`black dotted` :byrne-op:`rect-by` :byrne-line:`black solid` + :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted` .
 
-   | Make :byrne-angle:`blue` = :byrne-angle:`red` (B. 1. pr. 23),
+   | Make :byrne-angle:`blue` = :byrne-angle:`red` :just:`(B. 1. pr. 23) <euclid:I.23>`,
    | :byrne-op:`therefore` :byrne-angle:`blue+black` = :byrne-angle:`black+red` ; and :byrne-angle:`yellow` = :byrne-angle:`blue outline`
-   | (B. 3. pr. 21);
+   | :just:`(B. 3. pr. 21) <euclid:III.21>`;
    | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`blue dotted`
-   | (B. 6. pr. 4);
+   | :just:`(B. 6. pr. 4) <euclid:VI.4>`;
    | and :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted`
-   | (B. 6. pr. 16); again,
+   | :just:`(B. 6. pr. 16) <euclid:VI.16>`; again,
    | because :byrne-angle:`blue` = :byrne-angle:`red` (const.),
 
-   | and :byrne-angle:`yellow outline` = :byrne-angle:`red outline` (B. 3. pr. 21);
+   | and :byrne-angle:`yellow outline` = :byrne-angle:`red outline` :just:`(B. 3. pr. 21) <euclid:III.21>`;
    | :byrne-op:`therefore` :byrne-line:`black dotted` : :byrne-line:`red dotted` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid`
-   | (B. 6. pr. 4);
+   | :just:`(B. 6. pr. 4) <euclid:VI.4>`;
    | and :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`black dotted` :byrne-op:`rect-by` :byrne-line:`black solid`
-   | (B. 6. pr. 16);
+   | :just:`(B. 6. pr. 16) <euclid:VI.16>`;
    | but, from above,
    | :byrne-line:`red solid` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted` ;
    | :byrne-op:`therefore` :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`black dotted` :byrne-op:`rect-by` :byrne-line:`black solid` + :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted`
-   | (B. 2. pr. 1.
+   | :just:`(B. 2. pr. 1. <euclid:II.1>`
 
    Q. E. D.
 

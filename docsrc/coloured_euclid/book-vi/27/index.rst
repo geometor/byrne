@@ -7,6 +7,7 @@
 :folio: 0288
 :folios: 0288
 :page: 254
+:excerpt: Of all the parallelograms applied to the same straight line and deficient by parallelogrammic figures similar and similarly situated to that described on the half of the straight line, that parallelogram is greatest which is applied to the half of the straight line and is similar to the defect.
 
 .. _byrne-vi-27:
 
@@ -29,7 +30,7 @@ Pickering 1847 Visual Demonstration
 
    then :byrne-sq:`red filled` :byrne-rect:`blue filled` :byrne-op:`gt` :byrne-rect:`blue filled` :byrne-rect:`yellow filled` .
 
-   For it has been demonstrated already (B. 2. pr. 5), that the square of half the line is equal to the rectangle contained by any unequal segments together with the square of the part intermediate between the middle point and the point of unequal section. The square described on half the line exceeds therefore the rectangle contained by any unequal segments of the line.
+   For it has been demonstrated already :just:`(B. 2. pr. 5) <euclid:II.5>`, that the square of half the line is equal to the rectangle contained by any unequal segments together with the square of the part intermediate between the middle point and the point of unequal section. The square described on half the line exceeds therefore the rectangle contained by any unequal segments of the line.
 
    Q. E. D.
 

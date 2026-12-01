@@ -20,7 +20,7 @@ Pointer-Free Proof Structure
 
 In :ref:`Proposition II.13 <byrne-ii-13>`, :person:`Oliver Byrne <byrne>` renders :person:`Euclid's <euclid>` theorem from :person:`Robert Simson's <simson>` text into self-naming colour and symbol registers without alphabetic vertex labels. Two triangles side-by-side labeled FIRST. and SECOND. FIRST has a red left side, blue right side, solid yellow interior vertical altitude, and a base split into solid black (left) and black-dotted (right). SECOND has a red left side, blue right side, solid black base extended rightward as a black-dotted segment to meet a vertical yellow-dotted altitude.
 
-**Logical Citations in Print:** ``pr. 7, B. 2``, ``pr. 47, B. 1``.
+**Logical Citations in Print:** :just:`[II.7] <euclid:II.7>`, :just:`[I.47] <euclid:I.47>`.
 
 Folio Audit Trail & Scholarly Provenance
 ----------------------------------------

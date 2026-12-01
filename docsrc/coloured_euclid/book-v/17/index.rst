@@ -7,6 +7,7 @@
 :folio: 0217
 :folios: 0217
 :page: 183
+:excerpt: If magnitudes be proportional componendo, they will also be proportional separando.
 
 .. _byrne-v-17:
 
@@ -32,14 +33,14 @@ Pickering 1847 Visual Demonstration
    | or :math:`M` (:byrne-mag:`red shield` + :byrne-mag:`black shield`) :byrne-op:`gt` :math:`(m + M)` :byrne-mag:`black shield`:
    | but because :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`yellow square` + :byrne-mag:`blue diamond` : :byrne-mag:`blue diamond` (hyp.),
    | and :math:`M` (:byrne-mag:`red shield` + :byrne-mag:`black shield`) :byrne-op:`gt` :math:`(m + M)` :byrne-mag:`black shield`;
-   | :byrne-op:`therefore` :math:`M` (:byrne-mag:`yellow square` + :byrne-mag:`blue diamond`) :byrne-op:`gt` :math:`(m + M)` :byrne-mag:`blue diamond` (B. 5. def. 5);
+   | :byrne-op:`therefore` :math:`M` (:byrne-mag:`yellow square` + :byrne-mag:`blue diamond`) :byrne-op:`gt` :math:`(m + M)` :byrne-mag:`blue diamond` :just:`(B. 5. def. 5) <euclid:V.def.5>`;
    | :byrne-op:`therefore` :math:`M` :byrne-mag:`yellow square` + :math:`M` :byrne-mag:`blue diamond` :byrne-op:`gt` :math:`m` :byrne-mag:`blue diamond` + :math:`M` :byrne-mag:`blue diamond`;
    | :byrne-op:`therefore` :math:`M` :byrne-mag:`yellow square` :byrne-op:`gt` :math:`m` :byrne-mag:`blue diamond`, by taking :math:`M` :byrne-mag:`blue diamond` from both sides:
    | that is, when :math:`M` :byrne-mag:`red shield` :byrne-op:`gt` :math:`m` :byrne-mag:`black shield`, then :math:`M` :byrne-mag:`yellow square` :byrne-op:`gt` :math:`m` :byrne-mag:`blue diamond`.
 
    | In the same manner it may be proved, that if
    | :math:`M` :byrne-mag:`red shield` = or :byrne-op:`lt` :math:`m` :byrne-mag:`black shield`, then will :math:`M` :byrne-mag:`yellow square` = or :byrne-op:`lt` :math:`m` :byrne-mag:`blue diamond`;
-   | and :byrne-op:`therefore` :byrne-mag:`red shield` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`blue diamond` (B. 5. def. 5).
+   | and :byrne-op:`therefore` :byrne-mag:`red shield` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`blue diamond` :just:`(B. 5. def. 5) <euclid:V.def.5>`.
 
    :byrne-op:`therefore` If magnitudes taken jointly, &c.
 

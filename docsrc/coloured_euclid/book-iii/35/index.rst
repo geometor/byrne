@@ -7,6 +7,7 @@
 :folio: 0154
 :folios: 0154
 :page: 120
+:excerpt: If in a circle two straight lines cut one another, the rectangle contained by the segments of the one is equal to the rectangle contained by the segments of the other.
 
 .. _byrne-iii-35:
 
@@ -32,11 +33,11 @@ Pickering 1847 Visual Demonstration
 
    Let :byrne-line:`black dotted` :byrne-line:`red dotted` :byrne-line:`black solid` pass through the centre, and :byrne-line:`blue solid-dotted` not; draw :byrne-line:`yellow solid` and :byrne-line:`red solid` .
 
-   Then :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue dashed` = :byrne-line:`yellow solid squared` - :byrne-line:`red dotted squared` (B. 2. pr. 6.),
+   Then :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue dashed` = :byrne-line:`yellow solid squared` - :byrne-line:`red dotted squared` :just:`(B. 2. pr. 6.) <euclid:II.6>`,
 
    or :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue dotted` = :byrne-line:`black dotted` :byrne-line:`red dotted squared` - :byrne-line:`red dotted squared` ,
 
-   :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue dashed` = :byrne-line:`red dotted` :byrne-line:`black solid` :byrne-op:`rect-by` :byrne-line:`black dashed` (B. 2. pr. 5.).
+   :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue dashed` = :byrne-line:`red dotted` :byrne-line:`black solid` :byrne-op:`rect-by` :byrne-line:`black dashed` :just:`(B. 2. pr. 5.) <euclid:II.5>`.
 
    FIGURE III.
 

@@ -7,6 +7,7 @@
 :folio: 0207
 :folios: 0207
 :page: 173
+:excerpt: Magnitudes which have the same ratio to the same are equal to one another; and magnitudes to which the same has the same ratio are equal.
 
 .. _byrne-v-9:
 
@@ -27,7 +28,7 @@ Pickering 1847 Visual Demonstration
    Let :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`red circle` : :byrne-mag:`yellow square`, then :byrne-mag:`blue diamond` = :byrne-mag:`red circle`.
 
    | For, if not, let :byrne-mag:`blue diamond` :byrne-op:`gt` :byrne-mag:`red circle`, then will
-   | :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` :byrne-op:`gt` :byrne-mag:`red circle` : :byrne-mag:`yellow square` (B. 5. pr. 8),
+   | :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` :byrne-op:`gt` :byrne-mag:`red circle` : :byrne-mag:`yellow square` :just:`(B. 5. pr. 8) <euclid:V.8>`,
    | which is absurd according to the hypothesis.
    | :byrne-op:`therefore` :byrne-mag:`blue diamond` is not :byrne-op:`gt` :byrne-mag:`red circle`.
 
@@ -53,7 +54,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 207 (p. 173)
 * **Chiswick Press Visual Design:** Inline colored symbols: :byrne-mag:`blue diamond`, :byrne-sq:`yellow filled`, :byrne-circle:`red`, followed by an alternative fractional proof with colored letters A, B, C.
-* **Cited Deductive Dependencies:** :just:`V.8`, *hyp*, ``invert``
+* **Cited Deductive Dependencies:** :just:`V.8`, *hyp*, :just:`[V.def.13] <euclid:V.def.13>`
 
 ----
 

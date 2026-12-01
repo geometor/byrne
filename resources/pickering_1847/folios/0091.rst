@@ -3,9 +3,9 @@ Folio 0091 (p. 57)
 
 .. rubric:: BOOK II. PROP. IV. THEOR. — 57
 
-| :byrne-op:`therefore` by (prs. 6, 29, 34. B. I.) :byrne-sq:`blue half` is a square = :byrne-line:`blue solid squared` .
+| :byrne-op:`therefore` by :just:`(prs. 6, 29, 34. B. I.) <euclid:I.6, euclid:I.29, euclid:I.34>` :byrne-sq:`blue half` is a square = :byrne-line:`blue solid squared` .
 | For the same reasons :byrne-sq:`red half` is a square = :byrne-line:`red solid squared` ,
-| :byrne-rect:`yellow filled` = :byrne-rect:`yellow filled` = :byrne-line:`blue solid` · :byrne-line:`red solid` (pr. 43, b. I.)
+| :byrne-rect:`yellow filled` = :byrne-rect:`yellow filled` = :byrne-line:`blue solid` · :byrne-line:`red solid` :just:`(pr. 43, b. I.) <euclid:I.43>`
 | but :byrne-sq:`blue half` :byrne-rect:`yellow filled` :byrne-rect:`yellow filled` :byrne-sq:`red half` = :byrne-sq:`blue half` + :byrne-rect:`yellow filled` + :byrne-rect:`yellow filled` + :byrne-sq:`red half` ,
 | :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-line:`red solid squared` = :byrne-line:`blue solid squared` + :byrne-line:`red solid squared` +
 | twice :byrne-line:`blue solid` · :byrne-line:`red solid` .

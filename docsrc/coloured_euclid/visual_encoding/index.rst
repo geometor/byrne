@@ -5,6 +5,8 @@
 :folio: 0014
 :folios: 0014
 :page: x
+:excerpt: Three-way Rosetta comparison aligning Heath's alphabetic Euclid, Byrne's 1847 pass-by-value colored visual pseudocode, and exact symbolic geometor.model constructions.
+:card_image: _static/figures/rosetta.svg
 
 .. _byrne-rosetta:
 .. _byrne-visual-encoding:
@@ -44,7 +46,7 @@ In :mod:`geometor.byrne.pseudocode`, every proposition in :person:`Oliver Byrne'
 * **Heath / Classical Alphabetic Prose (179 words, 31 vertex-pointer lookups):**
   *"With centre A and distance AB let the circle BCD be described; again, with centre B and distance BA let the circle ACE be described; and from the point C, in which the circles cut one another, to the points A, B let the straight lines CA, CB be joined..."*
 * **Byrne 1847 Visual Pseudocode (22 words, 0 pointers, 6 registers):**
-  Describe :byrne-circle:`blue <i1:( A B )>` and :byrne-circle:`red <i1:( B A )>`; draw :byrne-line:`yellow solid <i1:/ A C />` and :byrne-line:`red solid <i1:/ B C />` (:just:`I.post.3`, :just:`I.post.1`). Then :byrne-line:`yellow solid <i1:/ A C />` = :byrne-line:`black solid <i1:/ A B />` (:just:`I.def.15`) and :byrne-line:`red solid <i1:/ B C />` = :byrne-line:`black solid <i1:/ A B />` (:just:`I.def.15`), :byrne-op:`therefore` :byrne-line:`yellow solid <i1:/ A C />` = :byrne-line:`red solid <i1:/ B C />` = :byrne-line:`black solid <i1:/ A B />` (:just:`C.N.1`).
+  Describe :byrne-circle:`blue <i1:( A B )>` and :byrne-circle:`red <i1:( B A )>`; draw :byrne-line:`yellow solid <i1:/ A C />` and :byrne-line:`red solid <i1:/ B C />` (:just:`I.post.3`, :just:`I.post.1`). Then :byrne-line:`yellow solid <i1:/ A C />` = :byrne-line:`black solid <i1:/ A B />` (:just:`I.def.15`) and :byrne-line:`red solid <i1:/ B C />` = :byrne-line:`black solid <i1:/ A B />` (:just:`I.def.15`), :byrne-op:`therefore` :byrne-line:`yellow solid <i1:/ A C />` = :byrne-line:`red solid <i1:/ B C />` = :byrne-line:`black solid <i1:/ A B />` (:just:`[C.N.1] <euclid:I.cn.1>`).
 * **GEOMETOR Formal Pseudocode (``elements`` / ``model``):**
 
   .. code-block:: python
@@ -59,7 +61,7 @@ In :mod:`geometor.byrne.pseudocode`, every proposition in :person:`Oliver Byrne'
 
 * **Heath (329 words, 62 vertex-pointer lookups):** Requires tracking overlapping triangles ``AFC``, ``AGB``, ``BFC``, ``CGB`` and three-letter angles ``ABG``, ``ACF``, ``CBG``, ``BCF``, ``ABC``, ``ACB``.
 * **Byrne 1847 (32 words, 0 pointers, 4 :term:`congruence-twin <congruence-twin>` pairs):**
-  :byrne-line:`red solid` + :byrne-line:`yellow solid` = :byrne-line:`red solid` + :byrne-line:`yellow solid` around common :byrne-angle:`black` (:just:`C.N.2`) :math:`\implies` :byrne-line:`blue solid` = :byrne-line:`blue solid` and :byrne-angle:`yellow` = :byrne-angle:`yellow` (:just:`I.4`) :math:`\implies` remaining base angles :byrne-angle:`blue` = :byrne-angle:`blue` (:just:`C.N.3`).
+  :byrne-line:`red solid` + :byrne-line:`yellow solid` = :byrne-line:`red solid` + :byrne-line:`yellow solid` around common :byrne-angle:`black` (:just:`[C.N.2] <euclid:I.cn.2>`) :math:`\implies` :byrne-line:`blue solid` = :byrne-line:`blue solid` and :byrne-angle:`yellow` = :byrne-angle:`yellow` (:just:`I.4`) :math:`\implies` remaining base angles :byrne-angle:`blue` = :byrne-angle:`blue` (:just:`[C.N.3] <euclid:I.cn.3>`).
 * **GEOMETOR Formal Pseudocode:**
 
   .. code-block:: python
@@ -72,7 +74,7 @@ In :mod:`geometor.byrne.pseudocode`, every proposition in :person:`Oliver Byrne'
 
 * **Heath (314 words, 64 vertex-pointer lookups):** Refers repeatedly to four-letter squares ``BDEC``, ``ABFG``, ``ACKH`` and parallelograms ``BLMD``, ``CLME``.
 * **Byrne 1847 (25 words, 0 pointers, 8.0% verbal load):**
-  :byrne-sq:`black filled` = 2 × windmill triangle = :byrne-rect:`yellow filled` (:just:`I.4`, :just:`I.41`), and :byrne-sq:`red filled` = 2 × symmetric windmill triangle = :byrne-rect:`blue filled`, :byrne-op:`therefore` :byrne-rect:`yellow filled` + :byrne-rect:`blue filled` = :byrne-sq:`black filled` + :byrne-sq:`red filled` (:just:`C.N.2`).
+  :byrne-sq:`black filled` = 2 × windmill triangle = :byrne-rect:`yellow filled` (:just:`I.4`, :just:`I.41`), and :byrne-sq:`red filled` = 2 × symmetric windmill triangle = :byrne-rect:`blue filled`, :byrne-op:`therefore` :byrne-rect:`yellow filled` + :byrne-rect:`blue filled` = :byrne-sq:`black filled` + :byrne-sq:`red filled` (:just:`[C.N.2] <euclid:I.cn.2>`).
 * **GEOMETOR Formal Pseudocode:**
 
   .. code-block:: python

@@ -9,12 +9,12 @@ Folio 0233 (p. 199)
 | of the same kind, be proportionals, that is to say,
 | :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`black shield` : :byrne-mag:`yellow diamond` ,
 | and let :byrne-mag:`red shield` + :byrne-mag:`black shield` be the greatest of the four, and consequently
-| by pr. A and 14 of Book 5, :byrne-mag:`yellow diamond` is the least;
+| by :just:`pr. A <byrne-v-a>` and :just:`14 of Book 5 <euclid:V.14>`, :byrne-mag:`yellow diamond` is the least;
 | then will :byrne-mag:`red shield` + :byrne-mag:`black shield` + :byrne-mag:`yellow diamond` be :byrne-op:`gt` :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` + :byrne-mag:`black shield` ;
 | because :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`black shield` : :byrne-mag:`yellow diamond` ,
-| :byrne-op:`therefore` :byrne-mag:`red shield` : :byrne-mag:`blue square` :byrne-op:`prop` :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` (B. 5. pr. 19),
+| :byrne-op:`therefore` :byrne-mag:`red shield` : :byrne-mag:`blue square` :byrne-op:`prop` :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` :just:`(B. 5. pr. 19) <euclid:V.19>`,
 | but :byrne-mag:`red shield` + :byrne-mag:`black shield` :byrne-op:`gt` :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` (hyp.),
-| :byrne-op:`therefore` :byrne-mag:`red shield` :byrne-op:`gt` :byrne-mag:`blue square` (B. 5. pr. A);
+| :byrne-op:`therefore` :byrne-mag:`red shield` :byrne-op:`gt` :byrne-mag:`blue square` :just:`(B. 5. pr. A) <byrne-v-a>`;
 | to each of these add :byrne-mag:`black shield` + :byrne-mag:`yellow diamond` ,
 | :byrne-op:`therefore` :byrne-mag:`red shield` + :byrne-mag:`black shield` + :byrne-mag:`yellow diamond` :byrne-op:`gt` :byrne-mag:`blue square` + :byrne-mag:`black shield` + :byrne-mag:`yellow diamond` .
 

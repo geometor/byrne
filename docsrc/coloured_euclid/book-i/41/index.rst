@@ -7,6 +7,7 @@
 :folio: 0076
 :folios: 0076
 :page: 42
+:excerpt: If a parallelogram have the same base with a triangle and be in the same parallels, the parallelogram is double of the triangle.
 
 .. _byrne-i-41:
 
@@ -25,8 +26,8 @@ Pickering 1847 Visual Demonstration
    If a parallelogram :byrne-rect:`yellow filled` and a triangle :byrne-tri:`red filled` are upon the same base :byrne-line:`black solid` and between the same parallels :byrne-line:`black dotted` and :byrne-line:`black solid` , the parallelogram is double the triangle.
 
    | Draw :byrne-line:`red solid` the diagonal;
-   | Then :byrne-tri:`blue filled` = :byrne-tri:`red filled` (pr. 37.)
-   | :byrne-rect:`yellow filled` = twice :byrne-tri:`blue filled` (pr. 34.)
+   | Then :byrne-tri:`blue filled` = :byrne-tri:`red filled` :just:`(pr. 37.) <euclid:I.37>`
+   | :byrne-rect:`yellow filled` = twice :byrne-tri:`blue filled` :just:`(pr. 34.) <euclid:I.34>`
    | :byrne-op:`therefore` :byrne-rect:`yellow filled` = twice :byrne-tri:`red filled` .
 
    Q. E. D.

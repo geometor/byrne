@@ -5,9 +5,9 @@ Folio 0164 (p. 130)
 
 *TO describe a circle about a given triangle.*
 
-Make :byrne-line:`blue solid` = :byrne-line:`blue dotted` and :byrne-line:`red solid` = :byrne-line:`red dotted` (B. 1. pr. 10.)
+Make :byrne-line:`blue solid` = :byrne-line:`blue dotted` and :byrne-line:`red solid` = :byrne-line:`red dotted` :just:`(B. 1. pr. 10.) <euclid:I.10>`
 
-From the points of bisection draw :byrne-line:`yellow solid` and :byrne-line:`yellow dotted` :byrne-op:`perp` :byrne-line:`blue solid` and :byrne-line:`red solid` respectively (B. 1. pr. 11.), and from their point of concourse draw :byrne-line:`black solid`, :byrne-line:`black dotted` and :byrne-line:`black solid` and describe a circle with any one of them, and it will be the circle required.
+From the points of bisection draw :byrne-line:`yellow solid` and :byrne-line:`yellow dotted` :byrne-op:`perp` :byrne-line:`blue solid` and :byrne-line:`red solid` respectively :just:`(B. 1. pr. 11.) <euclid:I.11>`, and from their point of concourse draw :byrne-line:`black solid`, :byrne-line:`black dotted` and :byrne-line:`black solid` and describe a circle with any one of them, and it will be the circle required.
 
 In :byrne-tri:`blue/yellow/black` and :byrne-tri:`blue/black/yellow`
 
@@ -17,7 +17,7 @@ In :byrne-tri:`blue/yellow/black` and :byrne-tri:`blue/black/yellow`
 
 :byrne-angle:`black` = :byrne-angle:`red` (const.),
 
-:byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black dotted` (B. 1. pr. 4.).
+:byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black dotted` :just:`(B. 1. pr. 4.) <euclid:I.4>`.
 
 In like manner it may be shown that
 

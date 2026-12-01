@@ -6,6 +6,8 @@
 :folio: 0085
 :folios: 0085
 :page: 51
+:excerpt: Fourteen propositions of geometric algebra rendered through colored squares, contained rectangles, and gnomons, culminating in the binomial square (II.4) and the Golden Section (II.11).
+:card_image: _static/figures/ii11.svg
 
 .. _byrne-book-ii:
 .. _byrne-unit-3-en:

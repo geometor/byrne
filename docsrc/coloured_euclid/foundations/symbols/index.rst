@@ -4,6 +4,7 @@
 :folio: 0031
 :folios: 0031, 0032
 :page: xxvii
+:excerpt: Complete table of Byrne's 1847 Chiswick Press typographic operators, equality and inequality marks, perpendicular and parallel glyphs, and proof abbreviations.
 
 .. _byrne-foundations-symbols:
 

@@ -20,7 +20,7 @@ Pointer-Free Proof Structure
 
 In :ref:`Proposition I.48 <byrne-i-48>`, :person:`Oliver Byrne <byrne>` renders :person:`Euclid's <euclid>` theorem from :person:`Robert Simson's <simson>` text into self-naming colour and symbol registers without alphabetic vertex labels. Upper left; two right triangles back-to-back along a shared vertical blue side—dotted red hypotenuse and dotted black base on the left with a yellow right-angle sector, and solid red hypotenuse and solid black base on the right with a red right-angle sector.
 
-**Logical Citations in Print:** ``prs. 11. 3``, *const*, :just:`I.47`, *hyp*, :just:`I.8`.
+**Logical Citations in Print:** :just:`[I.11] <euclid:I.11>`, :just:`[I.3] <euclid:I.3>`, *const*, :just:`I.47`, *hyp*, :just:`I.8`.
 
 Folio Audit Trail & Scholarly Provenance
 ----------------------------------------

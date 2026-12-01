@@ -7,6 +7,7 @@
 :folio: 0182
 :folios: 0182
 :page: 148
+:excerpt: If a first magnitude be the same multiple of a second that a third is of a fourth, and a fifth also be the same multiple of the second that a sixth is of the fourth, the sum of the first and fifth will also be the same multiple of the second that the sum of the third and sixth is of the fourth.
 
 .. _byrne-v-2:
 

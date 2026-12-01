@@ -7,6 +7,7 @@
 :folio: 0168
 :folios: 0168
 :page: 134
+:excerpt: About a given square to circumscribe a circle.
 
 .. _byrne-iv-9:
 
@@ -28,7 +29,7 @@ Pickering 1847 Visual Demonstration
 
    because :byrne-tri:`red filled` and :byrne-tri:`yellow filled` have their sides equal, and the base :byrne-line:`blue solid-dotted` common to both,
 
-   :byrne-angle:`yellow` = :byrne-angle:`black` (B. 1. pr. 8),
+   :byrne-angle:`yellow` = :byrne-angle:`black` :just:`(B. 1. pr. 8) <euclid:I.8>`,
 
    or :byrne-angle:`yellow+black` is bisected : in like manner it can be shown
 
@@ -38,7 +39,7 @@ Pickering 1847 Visual Demonstration
 
    hence :byrne-angle:`black` = :byrne-angle:`red` their halves,
 
-   :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`blue solid`; (B. 1. pr. 6.)
+   :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`blue solid`; :just:`(B. 1. pr. 6.) <euclid:I.6>`
 
    and in like manner it can be proved that
 

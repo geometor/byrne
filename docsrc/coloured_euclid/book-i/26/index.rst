@@ -7,6 +7,7 @@
 :folio: 0060
 :folios: 0060, 0061
 :page: 26
+:excerpt: If two triangles have the two angles equal to two angles respectively, and one side equal to one side, namely, either the side adjoining the equal angles, or that subtending one of the equal angles, they will also have the remaining sides equal to the remaining sides and the remaining angle to the remaining angle.
 
 .. _byrne-i-26:
 
@@ -36,13 +37,13 @@ Pickering 1847 Visual Demonstration
 
    | In :byrne-tri:`red/black/blue` and :byrne-tri:`red/yellow/blue` we have
    | :byrne-line:`red solid` = :byrne-line:`red solid` , :byrne-angle:`yellow` = :byrne-angle:`yellow` , :byrne-line:`blue solid` = :byrne-line:`blue solid` ;
-   | :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`black` (pr. 4.)
+   | :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`black` :just:`(pr. 4.) <euclid:I.4>`
 
    | but :byrne-angle:`red` = :byrne-angle:`black+blue` (hyp.)
    | and therefore :byrne-angle:`black` = :byrne-angle:`black+blue` , which is absurd;
    | hence neither of the sides :byrne-line:`red solid` and :byrne-line:`red solid-dotted` is
    | greater than the other; and :byrne-op:`therefore` they are equal;
-   | :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black solid` , and :byrne-angle:`black outline` = :byrne-angle:`black outline` , (pr. 4.).
+   | :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black solid` , and :byrne-angle:`black outline` = :byrne-angle:`black outline` , :just:`(pr. 4.) <euclid:I.4>`.
 
    CASE II.
 
@@ -53,11 +54,11 @@ Pickering 1847 Visual Demonstration
 
    | Then in :byrne-tri:`red/black/blue` and :byrne-tri:`red/yellow/blue` we have :byrne-line:`red solid` = :byrne-line:`red solid` ,
    | :byrne-line:`blue solid` = :byrne-line:`blue solid` and :byrne-angle:`yellow` = :byrne-angle:`yellow` ,
-   | :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`black` (pr. 4.)
+   | :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`black` :just:`(pr. 4.) <euclid:I.4>`
    | but :byrne-angle:`red` = :byrne-angle:`red` (hyp.)
-   | :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`red` which is absurd (pr. 16.).
+   | :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`red` which is absurd :just:`(pr. 16.) <euclid:I.16>`.
 
-   Consequently, neither of the sides :byrne-line:`blue solid` or :byrne-line:`blue solid-dotted` is greater than the other, hence they must be equal. It follows (by pr. 4.) that the triangles are equal in all respects.
+   Consequently, neither of the sides :byrne-line:`blue solid` or :byrne-line:`blue solid-dotted` is greater than the other, hence they must be equal. It follows :just:`(by pr. 4.) <euclid:I.4>` that the triangles are equal in all respects.
 
    Q. E. D.
 

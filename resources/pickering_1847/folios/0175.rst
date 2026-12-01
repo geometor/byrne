@@ -11,10 +11,10 @@ we have :byrne-angle:`blue` = :byrne-angle:`blue`, (const.), :byrne-line:`black 
 
 and :byrne-angle:`black` = :byrne-angle:`black` = a right angle;
 
-:byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`blue dotted`. (B. 1. pr. 26.)
+:byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`blue dotted`. :just:`(B. 1. pr. 26.) <euclid:I.26>`
 
 In the same way it may be shown that the five perpendiculars on the sides of the pentagon are equal to one another.
 
-Describe :byrne-circle:`yellow` with any one of the perpendiculars as radius, and it will be the inscribed circle required. For if it does not touch the sides of the pentagon, but cut them, then a line drawn from the extremity at right angles to the diameter of a circle will fall within the circle, which has been shown to be absurd. (B. 3. pr. 16.)
+Describe :byrne-circle:`yellow` with any one of the perpendiculars as radius, and it will be the inscribed circle required. For if it does not touch the sides of the pentagon, but cut them, then a line drawn from the extremity at right angles to the diameter of a circle will fall within the circle, which has been shown to be absurd. :just:`(B. 3. pr. 16.) <euclid:III.16>`
 
 Q\. E\. D\.

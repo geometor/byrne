@@ -9,7 +9,7 @@ The angle :byrne-angle:`red` in a segment less than semicircle is obtuse.
 
 Take in the opposite circumference any point, to which draw :byrne-line:`blue solid` and :byrne-line:`red solid` .
 
-Because :byrne-angle:`yellow` + :byrne-angle:`red` = :byrne-op:`two-right-angles` (B. 3. pr. 22.)
+Because :byrne-angle:`yellow` + :byrne-angle:`red` = :byrne-op:`two-right-angles` :just:`(B. 3. pr. 22.) <euclid:III.22>`
 
 but :byrne-angle:`yellow` :byrne-op:`lt` :byrne-op:`right-angle` (part 2.),
 

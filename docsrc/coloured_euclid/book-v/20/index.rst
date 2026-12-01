@@ -7,6 +7,7 @@
 :folio: 0224
 :folios: 0224
 :page: 190
+:excerpt: If there be three magnitudes, and others equal to them in multitude, which taken two and two are in the same ratio, and if ex aequali the first be greater than the third, the fourth will also be greater than the sixth; if equal, equal; and, if less, less.
 
 .. _byrne-v-20:
 
@@ -34,9 +35,9 @@ Pickering 1847 Visual Demonstration
    | From the hypothesis, by alternando, we have
    | :byrne-mag:`blue shield` : :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`red shield` : :byrne-mag:`red diamond`,
    | and :byrne-mag:`red shield` : :byrne-mag:`red diamond` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`yellow circle`;
-   | :byrne-op:`therefore` :byrne-mag:`blue shield` : :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`yellow circle` (B. 5. pr. 11);
+   | :byrne-op:`therefore` :byrne-mag:`blue shield` : :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`yellow circle` :just:`(B. 5. pr. 11) <euclid:V.11>`;
    | :byrne-op:`therefore` if :byrne-mag:`blue shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :byrne-mag:`yellow square`, then will :byrne-mag:`blue diamond` :byrne-op:`gt`, =,
-   | or :byrne-op:`lt` :byrne-mag:`yellow circle` (B. 5. pr. 14).
+   | or :byrne-op:`lt` :byrne-mag:`yellow circle` :just:`(B. 5. pr. 14) <euclid:V.14>`.
 
    :byrne-op:`therefore` If there be three magnitudes, &c.
 
@@ -45,7 +46,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 224 (p. 190)
 * **Chiswick Press Visual Design:** Inline colored symbols: :byrne-mag:`blue shield`, (red outline arch), :byrne-sq:`yellow filled`, :byrne-mag:`blue diamond`, (red outline diamond), :byrne-circle:`yellow`.
-* **Cited Deductive Dependencies:** ``alternando``, :just:`V.11`, :just:`V.14`
+* **Cited Deductive Dependencies:** :just:`[V.def.12] <euclid:V.def.12>`, :just:`V.11`, :just:`V.14`
 
 ----
 

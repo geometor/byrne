@@ -7,6 +7,7 @@
 :folio: 0062
 :folios: 0062
 :page: 28
+:excerpt: If a straight line falling on two straight lines make the alternate angles equal to one another, the straight lines will be parallel to one another.
 
 .. _byrne-i-27:
 
@@ -26,7 +27,7 @@ Pickering 1847 Visual Demonstration
 
    If :byrne-line:`blue solid` be not parallel to :byrne-line:`red solid` they shall meet when produced.
 
-   If it be possible, let those lines be not parallel, but meet when produced; then the external angle :byrne-angle:`red` is greater than :byrne-angle:`blue` (pr. 16), but they are also equal (hyp.), which is absurd: in the same manner it may be shown that they cannot meet on the other side; :byrne-op:`therefore` they are parallel.
+   If it be possible, let those lines be not parallel, but meet when produced; then the external angle :byrne-angle:`red` is greater than :byrne-angle:`blue` :just:`(pr. 16) <euclid:I.16>`, but they are also equal (hyp.), which is absurd: in the same manner it may be shown that they cannot meet on the other side; :byrne-op:`therefore` they are parallel.
 
    Q. E. D.
 

@@ -7,6 +7,7 @@
 :folio: 0089
 :folios: 0089
 :page: 55
+:excerpt: If a straight line be cut at random, the rectangle contained by the whole and one of the segments is equal to the rectangle contained by the segments and the square on the aforesaid segment.
 
 .. _byrne-ii-3:
 
@@ -27,8 +28,8 @@ Pickering 1847 Visual Demonstration
    | :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`blue solid` = :byrne-line:`blue solid squared` + :byrne-line:`blue solid` · :byrne-line:`red solid` , or,
    | :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` = :byrne-line:`red solid squared` + :byrne-line:`blue solid` · :byrne-line:`red solid` .
 
-   | Describe :byrne-sq:`red filled` (pr. 46, B. I.)
-   | Complete :byrne-rect:`yellow filled` (pr. 31, B. I.)
+   | Describe :byrne-sq:`red filled` :just:`(pr. 46, B. I.) <euclid:I.46>`
+   | Complete :byrne-rect:`yellow filled` :just:`(pr. 31, B. I.) <euclid:I.31>`
 
    | Then :byrne-sq:`red filled` :byrne-rect:`yellow filled` = :byrne-sq:`red filled` + :byrne-rect:`yellow filled` , but
    | :byrne-sq:`red filled` :byrne-rect:`yellow filled` = :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`blue solid` and
@@ -45,7 +46,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 89 (p. 55)
 * **Chiswick Press Visual Design:** Large horizontal rectangle divided vertically into a solid red square on the left (outlined in blue) and a solid yellow rectangle on the right (with red bottom edge).
-* **Cited Deductive Dependencies:** ``pr. 46, B. 1``, ``pr. 31, B. 1``
+* **Cited Deductive Dependencies:** :just:`[I.46] <euclid:I.46>`, :just:`[I.31] <euclid:I.31>`
 
 ----
 

@@ -11,9 +11,9 @@ II.
 
 *And parallelograms which have one angle in each equal, and the sides about them reciprocally proportional, are equal.*
 
-Let :byrne-line:`red solid` and :byrne-line:`black solid` ; and :byrne-line:`yellow solid` and :byrne-line:`blue solid` , be so placed that :byrne-line:`red solid` :byrne-line:`black solid` and :byrne-line:`yellow solid` :byrne-line:`blue solid` may be continued right lines. It is evident that they may assume this position. (B. 1. prs. 13, 14, 15.)
+Let :byrne-line:`red solid` and :byrne-line:`black solid` ; and :byrne-line:`yellow solid` and :byrne-line:`blue solid` , be so placed that :byrne-line:`red solid` :byrne-line:`black solid` and :byrne-line:`yellow solid` :byrne-line:`blue solid` may be continued right lines. It is evident that they may assume this position. :just:`(B. 1. prs. 13, 14, 15.) <euclid:I.13, euclid:I.14, euclid:I.15>`
 
 Complete :byrne-rect:`red filled` .
 
 | Since :byrne-rect:`yellow filled` = :byrne-rect:`blue filled` ;
-| :byrne-op:`therefore` :byrne-rect:`yellow filled` : :byrne-rect:`red filled` :byrne-op:`prop` :byrne-rect:`blue filled` : :byrne-rect:`red filled` (B. 5. pr. 7.)
+| :byrne-op:`therefore` :byrne-rect:`yellow filled` : :byrne-rect:`red filled` :byrne-op:`prop` :byrne-rect:`blue filled` : :byrne-rect:`red filled` :just:`(B. 5. pr. 7.) <euclid:V.7>`

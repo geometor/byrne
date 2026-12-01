@@ -5,14 +5,14 @@ Folio 0039 (p. 5)
 
 IN *any isosceles triangle* :byrne-tri:`red/red/black` *if the equal sides be produced, the external angles at the base are equal, and the internal angles at the base are also equal.*
 
-Produce :byrne-line:`red solid` , and :byrne-line:`red solid` , (post. 2.), take :byrne-line:`yellow solid` = :byrne-line:`yellow solid` , (pr. 3.); draw :byrne-line:`blue solid` and :byrne-line:`blue solid` .
+Produce :byrne-line:`red solid` , and :byrne-line:`red solid` , :just:`(post. 2.) <euclid:I.post.2>`, take :byrne-line:`yellow solid` = :byrne-line:`yellow solid` , :just:`(pr. 3.) <euclid:I.3>`; draw :byrne-line:`blue solid` and :byrne-line:`blue solid` .
 
 | Then in :byrne-tri:`yellow/red/blue` and :byrne-tri:`red/yellow/blue` we have,
 | :byrne-line:`red solid` :byrne-line:`yellow solid` = :byrne-line:`red solid` :byrne-line:`yellow solid` (const.), :byrne-angle:`black` common to
 | both, and :byrne-line:`red solid` = :byrne-line:`red solid` (hyp.) :byrne-op:`therefore` :byrne-angle:`blue+yellow` = :byrne-angle:`blue+yellow` ,
-| :byrne-line:`blue solid` = :byrne-line:`blue solid` and :byrne-angle:`red` = :byrne-angle:`red` (pr. 4.).
+| :byrne-line:`blue solid` = :byrne-line:`blue solid` and :byrne-angle:`red` = :byrne-angle:`red` :just:`(pr. 4.) <euclid:I.4>`.
 | Again in :byrne-tri:`yellow/blue/black` and :byrne-tri:`blue/yellow/black` we have :byrne-line:`yellow solid` = :byrne-line:`yellow solid` ,
 | :byrne-angle:`red` = :byrne-angle:`red` and :byrne-line:`blue solid` = :byrne-line:`blue solid` , :byrne-op:`therefore`
-| :byrne-angle:`yellow+black` = :byrne-angle:`yellow+black` and :byrne-angle:`yellow` = :byrne-angle:`yellow` (pr. 4.) but
-| :byrne-angle:`blue+yellow` = :byrne-angle:`blue+yellow` , :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`blue` (ax. 3.)
+| :byrne-angle:`yellow+black` = :byrne-angle:`yellow+black` and :byrne-angle:`yellow` = :byrne-angle:`yellow` :just:`(pr. 4.) <euclid:I.4>` but
+| :byrne-angle:`blue+yellow` = :byrne-angle:`blue+yellow` , :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`blue` :just:`(ax. 3.) <euclid:I.cn.3>`
 | Q. E. D.

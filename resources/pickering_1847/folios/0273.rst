@@ -15,7 +15,7 @@ Resolve the given figure into triangles by drawing the lines :byrne-line:`red da
 
 Then :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled` is similar to :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled` .
 
-It is evident from the construction and (B. 1. pr. 32) that the figures are equiangular ; and since the triangles :byrne-tri:`yellow filled` and :byrne-tri:`yellow filled` are equiangular ; then by (B. 6. pr. 4),
+It is evident from the construction and :just:`(B. 1. pr. 32) <euclid:I.32>` that the figures are equiangular ; and since the triangles :byrne-tri:`yellow filled` and :byrne-tri:`yellow filled` are equiangular ; then by :just:`(B. 6. pr. 4) <euclid:VI.4>`,
 
 | :byrne-line:`black solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`black dotted` : :byrne-line:`black solid`
 | and :byrne-line:`blue solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`red dashed` .

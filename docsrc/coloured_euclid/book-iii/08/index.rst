@@ -7,6 +7,7 @@
 :folio: 0116
 :folios: 0116, 0117, 0118
 :page: 82
+:excerpt: From an external point to a circle, the secant through the centre is greatest to the concave arc, closer secants exceed farther ones, and to the convex arc the radial segment is least.
 
 .. _byrne-iii-8:
 
@@ -39,14 +40,14 @@ Pickering 1847 Visual Demonstration
    | Then, :byrne-line:`black solid-dotted` which passes through the centre, is
    | greatest ; for since :byrne-line:`black dotted` = :byrne-line:`red dotted` , if :byrne-line:`black solid`
    | be added to both, :byrne-line:`black solid-dotted` = :byrne-line:`black solid` + :byrne-line:`red dotted` ;
-   | but :byrne-op:`gt` :byrne-line:`red solid` (B. 1. pr. 20.) :byrne-op:`therefore` :byrne-line:`black solid-dotted` is greater
+   | but :byrne-op:`gt` :byrne-line:`red solid` :just:`(B. 1. pr. 20.) <euclid:I.20>` :byrne-op:`therefore` :byrne-line:`black solid-dotted` is greater
    | than any other line drawn from the same point to the
    | concave circumference.
 
    Again in :byrne-tri:`blue/black/blue` and :byrne-tri:`red/black/red` , :byrne-line:`blue dotted` = :byrne-line:`red dotted` ,
 
    | and :byrne-line:`black solid` common, but :byrne-angle:`yellow+black` :byrne-op:`gt` :byrne-angle:`yellow` ,
-   | :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`blue solid` (B. 1. pr. 24.);
+   | :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`blue solid` :just:`(B. 1. pr. 24.) <euclid:I.24>`;
    | and in like manner :byrne-line:`red solid` may be shewn :byrne-op:`gt` than any
    | other line more remote from :byrne-line:`black solid-dotted` .
 
@@ -54,11 +55,11 @@ Pickering 1847 Visual Demonstration
 
    *Of those lines falling on the convex circumference the least is that* ( :byrne-line:`black dotted` ) *which being produced would pass through the centre, and the line which is nearer to the least is less than that which is more remote.*
 
-   | For, since :byrne-line:`red solid` + :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`black solid-dotted` (B. 1. pr. 20.)
+   | For, since :byrne-line:`red solid` + :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`black solid-dotted` :just:`(B. 1. pr. 20.) <euclid:I.20>`
    | and :byrne-line:`red solid` = :byrne-line:`black solid` ,
-   | :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`black dotted` (ax. 5.)
+   | :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`black dotted` :just:`(ax. 5.) <euclid:i.cn.commentary.other_axioms>`
    | And again, since :byrne-line:`blue solid` + :byrne-line:`blue dotted` :byrne-op:`gt`
-   | :byrne-line:`red solid` + :byrne-line:`red dotted` (B. 1. pr. 21.),
+   | :byrne-line:`red solid` + :byrne-line:`red dotted` :just:`(B. 1. pr. 21.) <euclid:I.21>`,
    | and :byrne-line:`blue solid` = :byrne-line:`red solid` ,
    | :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-op:`lt` :byrne-line:`blue dotted` . And so of others.
 
@@ -71,7 +72,7 @@ Pickering 1847 Visual Demonstration
 
    | Then in :byrne-tri:`black/red/black` and :byrne-tri:`blue/black/blue` we have :byrne-line:`red dotted` = :byrne-line:`blue dotted` ,
    | and :byrne-line:`black solid` common, and also :byrne-angle:`blue` = :byrne-angle:`yellow` ,
-   | :byrne-op:`therefore` :byrne-line:`black dotted` :byrne-line:`red solid` = :byrne-line:`blue solid` (B. 1. pr. 4.);
+   | :byrne-op:`therefore` :byrne-line:`black dotted` :byrne-line:`red solid` = :byrne-line:`blue solid` :just:`(B. 1. pr. 4.) <euclid:I.4>`;
    | but :byrne-line:`blue solid` = :byrne-line:`black dotted` ;
    | :byrne-op:`therefore` :byrne-line:`black dotted` = :byrne-line:`black dotted` :byrne-line:`red solid` , which is absurd.
    | :byrne-op:`therefore` :byrne-line:`blue dotted` is not = :byrne-line:`red dotted` , nor to any part

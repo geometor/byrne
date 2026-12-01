@@ -11,9 +11,9 @@ If one of the lines pass through the centre, it is evident that it cannot be bis
 | pass through the centre, draw :byrne-line:`black dotted`
 | from the centre to their intersection.
 
-| If :byrne-line:`black solid` be bisected, :byrne-line:`black dotted` :byrne-op:`perp` to it (B. 3. pr. 3.)
+| If :byrne-line:`black solid` be bisected, :byrne-line:`black dotted` :byrne-op:`perp` to it :just:`(B. 3. pr. 3.) <euclid:III.3>`
 | :byrne-op:`therefore` :byrne-angle:`blue+yellow` = :byrne-op:`right-angle` and if :byrne-line:`red solid` be
-| bisected, :byrne-line:`black dotted` :byrne-op:`perp` :byrne-line:`red solid` (B. 3. pr. 3.)
+| bisected, :byrne-line:`black dotted` :byrne-op:`perp` :byrne-line:`red solid` :just:`(B. 3. pr. 3.) <euclid:III.3>`
 | :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-op:`right-angle`
 | and :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`blue+yellow` ; a part
 | equal to the whole, which is absurd :

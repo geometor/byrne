@@ -7,6 +7,7 @@
 :folio: 0165
 :folios: 0165
 :page: 131
+:excerpt: In a given circle to inscribe a square.
 
 .. _byrne-iv-6:
 
@@ -28,19 +29,19 @@ Pickering 1847 Visual Demonstration
 
    :byrne-sq:`black outline` is a square.
 
-   For, since :byrne-angle:`yellow` and :byrne-angle:`black` are, each of them, in a semicircle, they are right angles (B. 3. pr. 31),
+   For, since :byrne-angle:`yellow` and :byrne-angle:`black` are, each of them, in a semicircle, they are right angles :just:`(B. 3. pr. 31) <euclid:III.31>`,
 
-   :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`black solid` (B. 1. pr. 28):
+   :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`black solid` :just:`(B. 1. pr. 28) <euclid:I.28>`:
 
    and in like manner :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`yellow solid`.
 
    And because :byrne-angle:`blue` = :byrne-angle:`red` (const.), and
 
-   :byrne-line:`red dotted` = :byrne-line:`black dotted` = :byrne-line:`blue dotted` (B. 1. def. 15).
+   :byrne-line:`red dotted` = :byrne-line:`black dotted` = :byrne-line:`blue dotted` :just:`(B. 1. def. 15) <euclid:I.def.15>`.
 
-   :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`red solid` (B. 1. pr. 4);
+   :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`red solid` :just:`(B. 1. pr. 4) <euclid:I.4>`;
 
-   and since the adjacent sides and angles of the parallelogram :byrne-sq:`black outline` are equal, they are all equal (B. 1. pr. 34);
+   and since the adjacent sides and angles of the parallelogram :byrne-sq:`black outline` are equal, they are all equal :just:`(B. 1. pr. 34) <euclid:I.34>`;
 
    and :byrne-op:`therefore` :byrne-sq:`black outline`, inscribed in the given circle, is a square.
 

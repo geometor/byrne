@@ -7,6 +7,7 @@
 :folio: 0289
 :folios: 0289, 0290
 :page: 255
+:excerpt: To a given straight line to apply a parallelogram equal to a given rectilineal figure and deficient by a parallelogrammic figure similar to a given one: thus the given rectilineal figure must not be greater than the parallelogram described on the half of the straight line and similar to the defect.
 
 .. _byrne-vi-28:
 
@@ -39,10 +40,10 @@ Pickering 1847 Visual Demonstration
    | with :byrne-line:`red solid` :byrne-line:`black dotted` as radius describe a circle cutting the given line ; draw :byrne-line:`yellow solid` .
 
    | Then :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`blue solid-dotted` + :byrne-line:`blue solid squared` = :byrne-line:`red dotted` :byrne-line:`blue solid squared`
-   | (B. 2. pr. 5.) = :byrne-line:`yellow solid squared` .
+   | :just:`(B. 2. pr. 5.) <euclid:II.5>` = :byrne-line:`yellow solid squared` .
 
    | But :byrne-line:`yellow solid squared` = :byrne-line:`red solid squared` + :byrne-line:`blue solid squared`
-   | (B. 1. pr. 47);
+   | :just:`(B. 1. pr. 47) <euclid:I.47>`;
 
    | :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`blue solid-dotted` + :byrne-line:`blue solid squared`
    |     = :byrne-line:`red solid squared` + :byrne-line:`blue solid squared` ,

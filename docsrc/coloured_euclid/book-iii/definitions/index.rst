@@ -6,6 +6,7 @@
 :folio: 0105
 :folios: 0105, 0106, 0107
 :page: 71
+:excerpt: Book III Definitions I–X defining equal circles, tangency, chords equidistant from the centre, circular segments, angles in segments, sectors, and similar segments.
 
 .. _byrne-iii-defs:
 

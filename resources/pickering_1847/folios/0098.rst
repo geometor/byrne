@@ -9,12 +9,12 @@ Folio 0098 (p. 64)
 
 | Make :byrne-line:`black solid` / :byrne-line:`red solid` :byrne-op:`perp` and = to :byrne-line:`red solid` or :byrne-line:`yellow solid` ,
 | draw :byrne-line:`blue solid-dotted` and :byrne-line:`black solid-dotted` ,
-| and { :byrne-line:`red solid-dotted` :byrne-op:`parallel` :byrne-line:`black solid` / :byrne-line:`red solid` } (pr. 31, B. I.);
+| and { :byrne-line:`red solid-dotted` :byrne-op:`parallel` :byrne-line:`black solid` / :byrne-line:`red solid` } :just:`(pr. 31, B. I.) <euclid:I.31>`;
 |     { :byrne-line:`yellow dotted` :byrne-line:`yellow solid` :byrne-op:`parallel` :byrne-line:`yellow solid` :byrne-line:`blue solid` }
 | draw :byrne-line:`black solid` also.
 
-| :byrne-angle:`black` = :byrne-angle:`yellow` (pr. 5, B. I.) = half a right angle.
-| (cor. pr. 32, B. I.)
-| :byrne-angle:`red` = :byrne-angle:`yellow` (pr. 5, B. I.) = half a right angle
-| (cor. pr. 32, B. I.)
+| :byrne-angle:`black` = :byrne-angle:`yellow` :just:`(pr. 5, B. I.) <euclid:I.5>` = half a right angle.
+| :just:`(cor. pr. 32, B. I.) <euclid:I.32>`
+| :byrne-angle:`red` = :byrne-angle:`yellow` :just:`(pr. 5, B. I.) <euclid:I.5>` = half a right angle
+| :just:`(cor. pr. 32, B. I.) <euclid:I.32>`
 | :byrne-op:`therefore` :byrne-angle:`yellow+yellow` = a right angle.

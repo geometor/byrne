@@ -7,6 +7,7 @@
 :folio: 0285
 :folios: 0285, 0286
 :page: 251
+:excerpt: To construct one and the same figure similar to a given rectilineal figure and equal to another given rectilineal figure.
 
 .. _byrne-vi-25:
 
@@ -26,23 +27,23 @@ Pickering 1847 Visual Demonstration
 
    | Upon :byrne-line:`yellow solid` describe :byrne-rect:`blue filled` = :byrne-tri:`red filled` ,
    | and upon :byrne-line:`red solid` describe :byrne-sq:`black outline` = :byrne-mag:`blue pentagon` ,
-   | and having :byrne-angle:`yellow` = :byrne-angle:`red` (B. 1. pr. 45), and then
+   | and having :byrne-angle:`yellow` = :byrne-angle:`red` :just:`(B. 1. pr. 45) <euclid:I.45>`, and then
    | :byrne-line:`yellow solid` and :byrne-line:`black dotted` will lie in the same straight line
-   | (B. 1. prs. 29, 14),
+   | :just:`(B. 1. prs. 29, 14) <euclid:I.29, euclid:I.14>`,
 
-   Between :byrne-line:`yellow solid` and :byrne-line:`black dotted` find a mean proportional :byrne-line:`blue solid` (B. 6. pr. 13), and upon :byrne-line:`blue solid` describe :byrne-tri:`yellow filled` , similar to :byrne-tri:`red filled` , and similarly situated.
+   Between :byrne-line:`yellow solid` and :byrne-line:`black dotted` find a mean proportional :byrne-line:`blue solid` :just:`(B. 6. pr. 13) <euclid:VI.13>`, and upon :byrne-line:`blue solid` describe :byrne-tri:`yellow filled` , similar to :byrne-tri:`red filled` , and similarly situated.
 
    Then :byrne-tri:`yellow filled` = :byrne-mag:`blue pentagon` .
 
    | For since :byrne-tri:`red filled` and :byrne-tri:`yellow filled` are similar, and
    | :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black dotted` (const.),
    | :byrne-tri:`red filled` : :byrne-tri:`yellow filled` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black dotted`
-   | (B. 6. pr. 20);
+   | :just:`(B. 6. pr. 20) <euclid:VI.20>`;
 
-   | but :byrne-rect:`blue filled` : :byrne-sq:`black outline` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black dotted` (B. 6. pr. 1);
-   | :byrne-op:`therefore` :byrne-tri:`red filled` : :byrne-tri:`yellow filled` :byrne-op:`prop` :byrne-rect:`blue filled` : :byrne-sq:`black outline` (B. 5. pr. 11);
+   | but :byrne-rect:`blue filled` : :byrne-sq:`black outline` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black dotted` :just:`(B. 6. pr. 1) <euclid:VI.1>`;
+   | :byrne-op:`therefore` :byrne-tri:`red filled` : :byrne-tri:`yellow filled` :byrne-op:`prop` :byrne-rect:`blue filled` : :byrne-sq:`black outline` :just:`(B. 5. pr. 11) <euclid:V.11>`;
    | but :byrne-tri:`red filled` = :byrne-rect:`blue filled` (const.),
-   | and :byrne-op:`therefore` :byrne-tri:`yellow filled` = :byrne-sq:`black outline` (B. 5. pr. 14);
+   | and :byrne-op:`therefore` :byrne-tri:`yellow filled` = :byrne-sq:`black outline` :just:`(B. 5. pr. 14) <euclid:V.14>`;
    | and :byrne-sq:`black outline` = :byrne-mag:`blue pentagon` (const.); consequently,
    | :byrne-tri:`yellow filled` which is similar to :byrne-tri:`red filled` is also = :byrne-mag:`blue pentagon` .
 

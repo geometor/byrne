@@ -7,6 +7,7 @@
 :folio: 0072
 :folios: 0072
 :page: 38
+:excerpt: Triangles which are on the same base and in the same parallels are equal to one another.
 
 .. _byrne-i-37:
 
@@ -25,15 +26,15 @@ Pickering 1847 Visual Demonstration
    Triangles :byrne-tri:`yellow filled` and :byrne-tri:`black filled` on the same base ( :byrne-line:`black solid` ) and between the same parallels are equal.
 
    | Draw :byrne-line:`red dotted` :byrne-op:`parallel` :byrne-line:`red solid`
-   | :byrne-line:`blue dotted` :byrne-op:`parallel` :byrne-line:`blue solid` (pr. 31.)
+   | :byrne-line:`blue dotted` :byrne-op:`parallel` :byrne-line:`blue solid` :just:`(pr. 31.) <euclid:I.31>`
    | Produce :byrne-line:`black dotted` .
 
    | :byrne-rect:`blue filled` and :byrne-rect:`red filled` are parallelograms
    | on the same base, and between the same parallels,
-   | and therefore equal. (pr. 35.)
+   | and therefore equal. :just:`(pr. 35.) <euclid:I.35>`
 
    | :byrne-op:`therefore` { :byrne-rect:`blue filled` = twice :byrne-tri:`yellow filled`
-   | :byrne-rect:`red filled` = twice :byrne-tri:`black filled` } (pr. 34.)
+   | :byrne-rect:`red filled` = twice :byrne-tri:`black filled` } :just:`(pr. 34.) <euclid:I.34>`
    | :byrne-op:`therefore` :byrne-tri:`yellow filled` = :byrne-tri:`black filled` .
 
    Q. E D.

@@ -7,6 +7,7 @@
 :folio: 0152
 :folios: 0152
 :page: 118
+:excerpt: On a given straight line to describe a segment of a circle admitting an angle equal to a given rectilineal angle.
 
 .. _byrne-iii-33:
 
@@ -24,7 +25,7 @@ Pickering 1847 Visual Demonstration
 
    *On a given straight line* :byrne-line:`black solid` *to describe a segment of a circle that shall contain an angle equal to a given angle* :byrne-op:`right-angle` , :byrne-angle:`black outline` , :byrne-angle:`black` .
 
-   If the given angle be a right angle, bisect the given line, and describe a semicircle on it, this will evidently contain a right angle. (B. 3. pr. 31.)
+   If the given angle be a right angle, bisect the given line, and describe a semicircle on it, this will evidently contain a right angle. :just:`(B. 3. pr. 31.) <euclid:III.31>`
 
    If the given angle be acute or obtuse, make with the given line, at its extremity,
 
@@ -36,13 +37,13 @@ Pickering 1847 Visual Demonstration
 
    for they are equal.
 
-   :byrne-line:`red solid` is a tangent to :byrne-circle:`blue solid` (B. 3. pr. 16.)
+   :byrne-line:`red solid` is a tangent to :byrne-circle:`blue solid` :just:`(B. 3. pr. 16.) <euclid:III.16>`
 
    :byrne-op:`therefore` :byrne-line:`black solid` divides the circle into two segments capable of containing angles equal to
 
    :byrne-op:`right-angle` :byrne-angle:`red` and :byrne-angle:`yellow` which were made respectively equal
 
-   to :byrne-angle:`black outline` and :byrne-angle:`black` (B. 3. pr. 32.)
+   to :byrne-angle:`black outline` and :byrne-angle:`black` :just:`(B. 3. pr. 32.) <euclid:III.32>`
 
    Q. E. D.
 

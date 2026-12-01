@@ -26,7 +26,7 @@ Proposition I.4 (Pickering **p. 4, Leaf 38**) introduces Byrne's signature devic
 Symbolic Verification over :math:`\mathbb{Q}`
 ---------------------------------------------
 
-In :func:`geometor.byrne.constructions.build_i4`, both triangles are modeled over :math:`\mathbb{Q}` via exact rational translation, confirming identical side quadrances :math:`Q(A,B)=Q(D,E)`, :math:`Q(A,C)=Q(D,F)`, :math:`Q(B,C)=Q(E,F)` and identical vertex spreads. Compare ``geometor/hilbert`` (*Axiom III.5*), where Hilbert elevates ``I.4`` from a superposition argument (*epharmozein*, :just:`C.N.4`) to an explicit congruence axiom.
+In :func:`geometor.byrne.constructions.build_i4`, both triangles are modeled over :math:`\mathbb{Q}` via exact rational translation, confirming identical side quadrances :math:`Q(A,B)=Q(D,E)`, :math:`Q(A,C)=Q(D,F)`, :math:`Q(B,C)=Q(E,F)` and identical vertex spreads. Compare ``geometor/hilbert`` (*Axiom III.5*), where Hilbert elevates ``I.4`` from a superposition argument (*epharmozein*, :just:`[C.N.4] <euclid:I.cn.4>`) to an explicit congruence axiom.
 
 Folio Audit Trail & Scholarly Provenance
 ----------------------------------------

@@ -21,7 +21,7 @@ Draw :byrne-line:`blue dotted` and :byrne-line:`red dotted` to the centre.
 | Then, :byrne-line:`black solid-dotted` which passes through the centre, is
 | greatest ; for since :byrne-line:`black dotted` = :byrne-line:`red dotted` , if :byrne-line:`black solid`
 | be added to both, :byrne-line:`black solid-dotted` = :byrne-line:`black solid` + :byrne-line:`red dotted` ;
-| but :byrne-op:`gt` :byrne-line:`red solid` (B. 1. pr. 20.) :byrne-op:`therefore` :byrne-line:`black solid-dotted` is greater
+| but :byrne-op:`gt` :byrne-line:`red solid` :just:`(B. 1. pr. 20.) <euclid:I.20>` :byrne-op:`therefore` :byrne-line:`black solid-dotted` is greater
 | than any other line drawn from the same point to the
 | concave circumference.
 

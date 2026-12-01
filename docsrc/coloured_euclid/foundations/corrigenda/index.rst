@@ -4,6 +4,7 @@
 :folio: 0033
 :folios: 0033
 :page: xxix
+:excerpt: William Pickering's original leaf of printed corrigenda listing faults in citation numerals, color registers, and proof lines to be corrected before reading the volume.
 
 .. _byrne-foundations-corrigenda:
 

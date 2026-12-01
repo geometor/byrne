@@ -11,11 +11,11 @@ Let the centre of the circle be on :byrne-line:`red solid-dotted` a side of :byr
 
 Because :byrne-line:`black solid` = :byrne-line:`red solid` ,
 
-:byrne-angle:`yellow` = :byrne-angle:`red` (B. 1. pr. 5.).
+:byrne-angle:`yellow` = :byrne-angle:`red` :just:`(B. 1. pr. 5.) <euclid:I.5>`.
 
 But :byrne-angle:`blue` = :byrne-angle:`yellow` + :byrne-angle:`red` ,
 
-or :byrne-angle:`blue` = twice :byrne-angle:`yellow` (B. 1. pr. 32).
+or :byrne-angle:`blue` = twice :byrne-angle:`yellow` :just:`(B. 1. pr. 32) <euclid:I.32>`.
 
 FIGURE II.
 
@@ -23,4 +23,4 @@ Let the centre be within :byrne-angle:`red+yellow` , the angle at the circumfere
 
 then :byrne-angle:`red` = :byrne-angle:`red` , and :byrne-angle:`yellow` = :byrne-angle:`yellow` ,
 
-because of the equality of the sides (B. 1. pr. 5).
+because of the equality of the sides :just:`(B. 1. pr. 5) <euclid:I.5>`.

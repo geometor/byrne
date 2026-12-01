@@ -7,6 +7,7 @@
 :folio: 0191
 :folios: 0191
 :page: 157
+:excerpt: If two magnitudes be equimultiples of two magnitudes, and any magnitudes subtracted from them be equimultiples of the same, the remainders also are either equal to the same or equimultiples of them.
 
 .. _byrne-v-6:
 

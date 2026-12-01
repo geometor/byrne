@@ -17,7 +17,7 @@ PART I.
 | since :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid` ,
 | then :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black solid` ,
 | :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`rect-by` :byrne-line:`black solid` = :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`yellow solid`
-| (B. 6. pr. 16).
+| :just:`(B. 6. pr. 16) <euclid:VI.16>`.
 
 | But :byrne-line:`yellow solid` = :byrne-line:`blue solid` ,
 | :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`yellow solid` = :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue solid` ,
@@ -28,7 +28,7 @@ PART II.
 | Assume :byrne-line:`yellow solid` = :byrne-line:`blue solid` , then
 | :byrne-line:`red solid` :byrne-op:`rect-by` :byrne-line:`black solid` = :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue solid` ,
 | :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black solid`
-| (B. 6. pr. 16), and
+| :just:`(B. 6. pr. 16) <euclid:VI.16>`, and
 | :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid` .
 
 Q. E. D.

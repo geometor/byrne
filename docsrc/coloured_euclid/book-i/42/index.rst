@@ -7,6 +7,7 @@
 :folio: 0077
 :folios: 0077
 :page: 43
+:excerpt: To construct, in a given rectilineal angle, a parallelogram equal to a given triangle.
 
 .. _byrne-i-42:
 
@@ -24,15 +25,15 @@ Pickering 1847 Visual Demonstration
 
    To construct a parallelogram equal to a given triangle :byrne-tri:`yellow filled` and having an angle equal to a given rectilinear angle :byrne-angle:`yellow` .
 
-   | Make :byrne-line:`black solid` = :byrne-line:`black dotted` (pr. 10.)
+   | Make :byrne-line:`black solid` = :byrne-line:`black dotted` :just:`(pr. 10.) <euclid:I.10>`
    | Draw :byrne-line:`yellow solid` .
-   | Make :byrne-angle:`blue` = :byrne-angle:`yellow` (pr. 23.)
+   | Make :byrne-angle:`blue` = :byrne-angle:`yellow` :just:`(pr. 23.) <euclid:I.23>`
 
    | Draw { :byrne-line:`red dotted` :byrne-op:`parallel` :byrne-line:`red solid`
-   | :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`black solid` } (pr. 31.)
+   | :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`black solid` } :just:`(pr. 31.) <euclid:I.31>`
 
-   | :byrne-rect:`yellow filled` = twice :byrne-tri:`blue filled` (pr. 41.)
-   | but :byrne-tri:`blue filled` = :byrne-tri:`black filled` (pr. 38.)
+   | :byrne-rect:`yellow filled` = twice :byrne-tri:`blue filled` :just:`(pr. 41.) <euclid:I.41>`
+   | but :byrne-tri:`blue filled` = :byrne-tri:`black filled` :just:`(pr. 38.) <euclid:I.38>`
    | :byrne-op:`therefore` :byrne-rect:`yellow filled` = :byrne-tri:`yellow filled` .
 
    Q. E. D.

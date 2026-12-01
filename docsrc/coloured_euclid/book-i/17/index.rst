@@ -7,6 +7,7 @@
 :folio: 0051
 :folios: 0051
 :page: 17
+:excerpt: In any triangle two angles taken together in any manner are less than two right angles.
 
 .. _byrne-i-17:
 
@@ -27,7 +28,7 @@ Pickering 1847 Visual Demonstration
    | Produce :byrne-line:`black solid` , then will
    | :byrne-angle:`red` + :byrne-angle:`yellow` = :byrne-op:`two-right-angles`
 
-   | But :byrne-angle:`yellow` :byrne-op:`gt` :byrne-angle:`blue` (pr. 16.)
+   | But :byrne-angle:`yellow` :byrne-op:`gt` :byrne-angle:`blue` :just:`(pr. 16.) <euclid:I.16>`
    | :byrne-op:`therefore` :byrne-angle:`red` + :byrne-angle:`blue` :byrne-op:`lt` :byrne-op:`two-right-angles` ,
 
    and in the same manner it may be shown that any other two angles of the triangle taken together are less than two right angles.

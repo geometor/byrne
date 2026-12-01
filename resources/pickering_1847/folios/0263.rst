@@ -16,15 +16,15 @@ TO *find a third proportional to two given straight lines* ( :byrne-line:`black 
 | draw :byrne-line:`yellow solid` ;
 | make :byrne-line:`blue dashed` = :byrne-line:`blue solid` ,
 | and draw :byrne-line:`yellow dashed` :byrne-op:`parallel` :byrne-line:`yellow solid` ;
-| (B. 1. pr. 31.)
+| :just:`(B. 1. pr. 31.) <euclid:I.31>`
 | :byrne-line:`red solid` is the third proportional
 | to :byrne-line:`black solid` and :byrne-line:`blue solid` .
 
 | For since :byrne-line:`yellow solid` :byrne-op:`parallel` :byrne-line:`yellow dashed` ,
 | :byrne-op:`therefore` :byrne-line:`black solid` : :byrne-line:`blue dashed` :byrne-op:`prop` :byrne-line:`red dashed` : :byrne-line:`red solid`
-| (B. 6 pr. 2);
+| :just:`(B. 6 pr. 2) <euclid:VI.2>`;
 | but :byrne-line:`blue dashed` = :byrne-line:`red dashed` = :byrne-line:`blue solid` (const.);
 | :byrne-op:`therefore` :byrne-line:`black solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`red solid` .
-| (B. 5. pr. 7).
+| :just:`(B. 5. pr. 7) <euclid:V.7>`.
 
 Q. E. D.

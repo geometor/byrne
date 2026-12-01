@@ -7,6 +7,7 @@
 :folio: 0261
 :folios: 0261
 :page: 227
+:excerpt: From a given straight line to cut off a prescribed part.
 
 .. _byrne-vi-9:
 
@@ -36,7 +37,7 @@ Pickering 1847 Visual Demonstration
 
    | For since :byrne-line:`red dashed` :byrne-op:`parallel` :byrne-line:`red solid`
    | :byrne-line:`yellow solid` : :byrne-line:`yellow dashed` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`blue dashed`
-   | (B. 6. pr. 2), and by composition (B. 5. pr. 18);
+   | :just:`(B. 6. pr. 2) <euclid:VI.2>`, and by composition :just:`(B. 5. pr. 18) <euclid:V.18>`;
    | :byrne-line:`yellow solid-dotted` : :byrne-line:`yellow solid` :byrne-op:`prop` :byrne-line:`blue solid-dotted` : :byrne-line:`blue solid` ;
    | but :byrne-line:`blue solid-dotted` contains :byrne-line:`blue solid` as often
    | as :byrne-line:`yellow solid-dotted` contains the required part (const.);

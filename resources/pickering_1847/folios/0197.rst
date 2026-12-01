@@ -31,4 +31,4 @@ Take :byrne-mag:`red shield` = :byrne-mag:`yellow circle`.
 | take :byrne-mag:`black diamond` the same multiple of :byrne-mag:`blue shield`,
 | then, because :byrne-mag:`yellow circle` : :byrne-mag:`black square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue shield`
 | and of the second and fourth, we have taken equimultiples,
-| :byrne-mag:`yellow circle` and :byrne-mag:`black diamond`, therefore (B. 5. pr. 4),
+| :byrne-mag:`yellow circle` and :byrne-mag:`black diamond`, therefore :just:`(B. 5. pr. 4) <euclid:V.4>`,

@@ -10,7 +10,7 @@ Draw :byrne-line:`black solid` and :byrne-line:`black dotted` , and :byrne-line:
 | Then because the polygons are similar, :byrne-angle:`black` = :byrne-angle:`black` ,
 | and :byrne-line:`blue solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`red dashed`
 | :byrne-op:`therefore` :byrne-tri:`yellow filled` and :byrne-tri:`yellow filled` are similar, and :byrne-angle:`red` = :byrne-angle:`red`
-| (B. 6. pr. 6);
+| :just:`(B. 6. pr. 6) <euclid:VI.6>`;
 
 | but :byrne-angle:`blue+red` = :byrne-angle:`blue+red` because they are angles of similar polygons ; therefore the remainders :byrne-angle:`blue` and :byrne-angle:`blue` are equal ;
 | hence :byrne-line:`black dotted` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`black dashed` : :byrne-line:`red dashed` ,

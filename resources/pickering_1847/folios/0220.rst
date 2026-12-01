@@ -13,7 +13,7 @@ Folio 0220 (p. 186)
 | again :byrne-mag:`black shield` : :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`red shield` : :byrne-mag:`blue square` (alter.),
 | but :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`red shield` : :byrne-mag:`blue square` hyp.);
 | therefore :byrne-mag:`black shield` : :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond`
-| (B. 5. pr. 11).
+| :just:`(B. 5. pr. 11) <euclid:V.11>`.
 
 :byrne-op:`therefore` If a whole magnitude be to a whole, &c.
 

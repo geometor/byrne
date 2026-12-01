@@ -5,7 +5,7 @@ Folio 0153 (p. 119)
 
 *To cut off from a given circle* :byrne-circle:`blue solid` *a segment which shall contain an angle equal to a given angle* :byrne-angle:`red` .
 
-Draw :byrne-line:`red solid` (B. 3. pr. 17.), a tangent to the circle at any point; at the point of contact make
+Draw :byrne-line:`red solid` :just:`(B. 3. pr. 17.) <euclid:III.17>`, a tangent to the circle at any point; at the point of contact make
 
 :byrne-angle:`blue` = :byrne-angle:`red` the given angle;
 
@@ -15,7 +15,7 @@ Because :byrne-line:`red solid` is a tangent,
 
 and :byrne-line:`black solid` cuts it, the
 
-angle in :byrne-arc:`yellow solid` = :byrne-angle:`blue` (B. 3. pr. 32.),
+angle in :byrne-arc:`yellow solid` = :byrne-angle:`blue` :just:`(B. 3. pr. 32.) <euclid:III.32>`,
 
 but :byrne-angle:`blue` = :byrne-angle:`red` (const.)
 

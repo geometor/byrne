@@ -19,4 +19,4 @@ And since,
 
 | :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red dotted` : :byrne-line:`black dotted` (hyp.)
 | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`black solid` (const.)
-| :byrne-op:`therefore` :byrne-rect:`red filled` = :byrne-rect:`yellow filled` (B. 6. pr. 14),
+| :byrne-op:`therefore` :byrne-rect:`red filled` = :byrne-rect:`yellow filled` :just:`(B. 6. pr. 14) <euclid:VI.14>`,

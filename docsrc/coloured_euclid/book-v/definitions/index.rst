@@ -6,6 +6,7 @@
 :folio: 0179
 :folios: 0179
 :page: 145
+:excerpt: Book V Definitions I–IV introducing part, multiple, ratio between magnitudes of the same kind, and the Archimedean condition for having a ratio.
 
 .. _byrne-v-defs:
 

@@ -9,7 +9,7 @@ In :byrne-tri:`yellow/yellow/blue` and :byrne-tri:`black/blue/red` ,
 
 but :byrne-angle:`red+yellow` :byrne-op:`gt` :byrne-angle:`yellow` ,
 
-:byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red dashed` (B. 1. pr. 24.)
+:byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red dashed` :just:`(B. 1. pr. 24.) <euclid:I.24>`
 
 FIGURE II.
 
@@ -19,9 +19,9 @@ make :byrne-line:`blue dotted` = :byrne-line:`yellow dotted` , and
 
 draw :byrne-line:`blue solid` :byrne-op:`perp` :byrne-line:`yellow dotted` :byrne-line:`red dotted` .
 
-Since :byrne-line:`red solid` and :byrne-line:`blue solid` are equally distant from the centre, :byrne-line:`red solid` = :byrne-line:`blue solid` (B. 3. pr. 14.);
+Since :byrne-line:`red solid` and :byrne-line:`blue solid` are equally distant from the centre, :byrne-line:`red solid` = :byrne-line:`blue solid` :just:`(B. 3. pr. 14.) <euclid:III.14>`;
 
-but :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`yellow solid` (Pt. 1. B. 3. pr. 15.),
+but :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`yellow solid` :just:`(Pt. 1. B. 3. pr. 15.) <euclid:III.15>`,
 
 :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`yellow solid` .
 

@@ -7,6 +7,7 @@
 :folio: 0145
 :folios: 0145
 :page: 111
+:excerpt: In equal circles angles standing on equal circumferences are equal to one another, whether they stand at the centres or at the circumferences.
 
 .. _byrne-iii-27:
 
@@ -28,7 +29,7 @@ Pickering 1847 Visual Demonstration
 
    :byrne-angle:`yellow+blue` = :byrne-angle:`red`
 
-   :byrne-op:`therefore` :byrne-arc:`black solid` :byrne-arc:`red dotted` = :byrne-arc:`black dotted` (B. 3. pr. 26.)
+   :byrne-op:`therefore` :byrne-arc:`black solid` :byrne-arc:`red dotted` = :byrne-arc:`black dotted` :just:`(B. 3. pr. 26.) <euclid:III.26>`
 
    but :byrne-arc:`black solid` = :byrne-arc:`black dotted` (hyp.)
 

@@ -20,7 +20,7 @@ Let these magnitudes, as well as any equimultiples whatever of the antecedents a
 | and
 | :math:`M` :byrne-mag:`red shield`, :math:`m` :byrne-mag:`blue diamond`, :math:`N` :byrne-mag:`yellow square`, :math:`M` :byrne-mag:`red diamond`, :math:`m` :byrne-mag:`blue pentagon`, :math:`N` :byrne-mag:`yellow circle`,
 | because :byrne-mag:`red shield` : :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue pentagon`;
-| :byrne-op:`therefore` :math:`M` :byrne-mag:`red shield` : :math:`m` :byrne-mag:`blue diamond` :byrne-op:`prop` :math:`M` :byrne-mag:`red diamond` : :math:`m` :byrne-mag:`blue pentagon` (B. 5. p. 4).
+| :byrne-op:`therefore` :math:`M` :byrne-mag:`red shield` : :math:`m` :byrne-mag:`blue diamond` :byrne-op:`prop` :math:`M` :byrne-mag:`red diamond` : :math:`m` :byrne-mag:`blue pentagon` :just:`(B. 5. p. 4) <euclid:V.4>`.
 
 | For the same reason
 | :math:`m` :byrne-mag:`blue diamond` : :math:`N` :byrne-mag:`yellow square` :byrne-op:`prop` :math:`m` :byrne-mag:`blue pentagon` : :math:`N` :byrne-mag:`yellow circle`;

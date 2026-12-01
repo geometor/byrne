@@ -14,4 +14,4 @@ First let it be assumed that the angles :byrne-angle:`red` and :byrne-angle:`red
 | :byrne-angle:`black outline` = :byrne-angle:`blue outline` .
 
 | Because :byrne-angle:`blue` = :byrne-angle:`yellow outline` (hyp.), and :byrne-angle:`black outline` = :byrne-angle:`blue outline` (const.)
-| :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`red outline` (B. 1. pr. 32);
+| :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`red outline` :just:`(B. 1. pr. 32) <euclid:I.32>`;

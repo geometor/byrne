@@ -20,7 +20,7 @@ Pointer-Free Proof Structure
 
 In :ref:`Proposition III.15 <byrne-iii-15>`, :person:`Oliver Byrne <byrne>` renders :person:`Euclid's <euclid>` theorem from :person:`Robert Simson's <simson>` text into self-naming colour and symbol registers without alphabetic vertex labels. Fig. I (0128): Black circle with red-and-black diameter, horizontal blue and dotted red chords, yellow and dotted radii, and yellow/red/blue central angle sectors; Fig. II (0129): Black circle with horizontal black diameter, yellow, blue, and red chords, and vertical dotted perpendiculars.
 
-**Logical Citations in Print:** :just:`I.20`, :just:`I.24`, :just:`III.14`, ``Pt. 1. B. 3. pr. 15``.
+**Logical Citations in Print:** :just:`I.20`, :just:`I.24`, :just:`III.14`, :just:`[III.15] <euclid:III.15>`.
 
 Folio Audit Trail & Scholarly Provenance
 ----------------------------------------

@@ -7,6 +7,7 @@
 :folio: 0075
 :folios: 0075
 :page: 41
+:excerpt: Equal triangles which are on equal bases and on the same side are also in the same parallels.
 
 .. _byrne-i-40:
 
@@ -26,7 +27,7 @@ Pickering 1847 Visual Demonstration
 
    | If :byrne-line:`blue solid` which joins the vertices of triangles
    | be not :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` ,
-   | draw :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` (pr. 31.),
+   | draw :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` :just:`(pr. 31.) <euclid:I.31>`,
    | meeting :byrne-line:`black dotted` .
 
    Draw :byrne-line:`yellow solid` .

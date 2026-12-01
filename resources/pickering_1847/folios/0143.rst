@@ -17,10 +17,10 @@ Then since :byrne-circle:`blue solid` = :byrne-circle:`red solid` ,
 
 and :byrne-angle:`yellow` = :byrne-angle:`black` ,
 
-:byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black dashed` (B. 1. pr. 4.).
+:byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black dashed` :just:`(B. 1. pr. 4.) <euclid:I.4>`.
 
-But :byrne-angle:`red` = :byrne-angle:`blue` (B. 3. pr. 20.);
+But :byrne-angle:`red` = :byrne-angle:`blue` :just:`(B. 3. pr. 20.) <euclid:III.20>`;
 
-:byrne-op:`therefore` :byrne-arc:`blue solid` and :byrne-arc:`red solid` are similar (B. 3. def. 10.);
+:byrne-op:`therefore` :byrne-arc:`blue solid` and :byrne-arc:`red solid` are similar :just:`(B. 3. def. 10.) <euclid:III.def.11>`;
 
-they are also equal (B. 3. pr. 24.)
+they are also equal :just:`(B. 3. pr. 24.) <euclid:III.24>`

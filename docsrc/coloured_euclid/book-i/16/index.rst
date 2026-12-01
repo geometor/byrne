@@ -7,6 +7,7 @@
 :folio: 0050
 :folios: 0050
 :page: 16
+:excerpt: In any triangle, if one of the sides be produced, the exterior angle is greater than either of the interior and opposite angles.
 
 .. _byrne-i-16:
 
@@ -24,12 +25,12 @@ Pickering 1847 Visual Demonstration
 
    If a side of a triangle ( :byrne-tri:`yellow/blue/black` ) is produced, the external angle ( :byrne-angle:`black` :byrne-angle:`black outline` ) is greater than either of the internal remote angles ( :byrne-angle:`black` or :byrne-angle:`blue` ).
 
-   | Make :byrne-line:`blue solid` = :byrne-line:`blue dotted` (pr. 10.).
+   | Make :byrne-line:`blue solid` = :byrne-line:`blue dotted` :just:`(pr. 10.) <euclid:I.10>`.
    | Draw :byrne-line:`red solid` and produce it until
    | :byrne-line:`red dotted` = :byrne-line:`red solid` ; draw :byrne-line:`yellow solid` .
    | In :byrne-tri:`yellow/blue/red` and :byrne-tri:`red/yellow/blue` ; :byrne-line:`blue solid` = :byrne-line:`blue dotted`
    | :byrne-angle:`yellow` = :byrne-angle:`yellow` and :byrne-line:`red solid` = :byrne-line:`red dotted`
-   | (const. pr. 15.), :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`black` (pr. 4.),
+   | (const. :just:`pr. 15. <euclid:I.15>`), :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`black` :just:`(pr. 4.) <euclid:I.4>`,
    | :byrne-op:`therefore` :byrne-angle:`black` :byrne-angle:`black outline` :byrne-op:`gt` :byrne-angle:`black` .
 
    | In like manner it can be shown, that if :byrne-line:`black solid-dotted`

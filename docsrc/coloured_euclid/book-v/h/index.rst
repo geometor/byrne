@@ -7,6 +7,7 @@
 :folio: 0240
 :folios: 0240, 0241
 :page: 206
+:excerpt: If two compounded ratios are equal and a component ratio or sub-compound from one equals a component from the other, the remaining ratios or compounds are equal.
 
 .. _byrne-v-h:
 

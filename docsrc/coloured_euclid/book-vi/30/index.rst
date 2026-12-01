@@ -8,6 +8,7 @@
 :folios: 0292
 :page: 258
 :featured_image: /_static/figures/vi30.svg
+:excerpt: To cut a given finite straight line in extreme and mean ratio.
 
 .. _byrne-vi-30:
 
@@ -30,9 +31,9 @@ Proposition VI.30 — Extreme & Mean Ratio by Application of Areas
 
    **Construction (:just:`I.46`, :just:`VI.29`, :just:`I.31`).** On the given straight line (:byrne-line:`red solid <vi30:/ A E />` + :byrne-line:`red dotted <vi30:/ E B />`) describe the unit square (:byrne-rect:`blue filled <vi30:< A E F D >>` + :byrne-rect:`yellow filled <vi30:< E B C F >>`), and to the vertical side apply a rectangle equal to the whole unit square and exceeding by a figure :byrne-sq:`red outline <vi30:< A E M H >>` similar to the square (:just:`VI.29`).
 
-   **Demonstration (:just:`C.N.3`, :just:`VI.14`, :just:`VI.def.3`).**
+   **Demonstration (:just:`[C.N.3] <euclid:I.cn.3>`, :just:`VI.14`, :just:`VI.def.3`).**
 
-   Since the applied rectangle (:byrne-rect:`blue filled <vi30:< A E F D >>` + :byrne-sq:`red outline <vi30:< A E M H >>`) equals the unit square (:byrne-rect:`blue filled <vi30:< A E F D >>` + :byrne-rect:`yellow filled <vi30:< E B C F >>`), taking away the common part :byrne-rect:`blue filled <vi30:< A E F D >>` (:just:`C.N.3`) leaves:
+   Since the applied rectangle (:byrne-rect:`blue filled <vi30:< A E F D >>` + :byrne-sq:`red outline <vi30:< A E M H >>`) equals the unit square (:byrne-rect:`blue filled <vi30:< A E F D >>` + :byrne-rect:`yellow filled <vi30:< E B C F >>`), taking away the common part :byrne-rect:`blue filled <vi30:< A E F D >>` (:just:`[C.N.3] <euclid:I.cn.3>`) leaves:
 
    :byrne-sq:`red outline <vi30:< A E M H >>` = :byrne-rect:`yellow filled <vi30:< E B C F >>`.
 

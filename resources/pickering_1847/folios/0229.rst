@@ -19,7 +19,7 @@ Let these magnitudes and their respective equimultiples be arranged as follows:â
 
 | :byrne-mag:`yellow shield` , :byrne-mag:`blue shield` , :byrne-mag:`red square` , :byrne-mag:`yellow diamond` , :byrne-mag:`blue pentagon` , :byrne-mag:`red circle` ,
 | M :byrne-mag:`yellow shield` , M :byrne-mag:`blue shield` , *m* :byrne-mag:`red square` , M :byrne-mag:`yellow diamond` , *m* :byrne-mag:`blue pentagon` , *m* :byrne-mag:`red circle` ,
-| then :byrne-mag:`yellow shield` : :byrne-mag:`blue shield` :byrne-op:`prop` M :byrne-mag:`yellow shield` : M :byrne-mag:`blue shield` (B. 5. pr. 15);
+| then :byrne-mag:`yellow shield` : :byrne-mag:`blue shield` :byrne-op:`prop` M :byrne-mag:`yellow shield` : M :byrne-mag:`blue shield` :just:`(B. 5. pr. 15) <euclid:V.15>`;
 | and for the same reason
 | :byrne-mag:`blue pentagon` : :byrne-mag:`red circle` :byrne-op:`prop` *m* :byrne-mag:`blue pentagon` : *m* :byrne-mag:`red circle` ;
 | but :byrne-mag:`yellow shield` : :byrne-mag:`blue shield` :byrne-op:`prop` :byrne-mag:`blue pentagon` : :byrne-mag:`red circle` (hyp.),

@@ -7,6 +7,7 @@
 :folio: 0272
 :folios: 0272
 :page: 238
+:excerpt: If three straight lines be proportional, the rectangle contained by the extremes is equal to the square on the mean; and, if the rectangle contained by the extremes be equal to the square on the mean, the three straight lines will be proportional.
 
 .. _byrne-vi-17:
 
@@ -36,7 +37,7 @@ Pickering 1847 Visual Demonstration
    | since :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid` ,
    | then :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black solid` ,
    | :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`rect-by` :byrne-line:`black solid` = :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`yellow solid`
-   | (B. 6. pr. 16).
+   | :just:`(B. 6. pr. 16) <euclid:VI.16>`.
 
    | But :byrne-line:`yellow solid` = :byrne-line:`blue solid` ,
    | :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`yellow solid` = :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`blue solid` ,
@@ -47,7 +48,7 @@ Pickering 1847 Visual Demonstration
    | Assume :byrne-line:`yellow solid` = :byrne-line:`blue solid` , then
    | :byrne-line:`red solid` :byrne-op:`rect-by` :byrne-line:`black solid` = :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue solid` ,
    | :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black solid`
-   | (B. 6. pr. 16), and
+   | :just:`(B. 6. pr. 16) <euclid:VI.16>`, and
    | :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid` .
 
    Q. E. D.

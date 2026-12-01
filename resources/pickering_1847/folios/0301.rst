@@ -9,11 +9,11 @@ THE *rectangle contained by the diagonals of a quadrilateral figure inscribed in
 | :byrne-line:`red solid-dotted` and :byrne-line:`blue solid` ; then
 | :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`black dotted` :byrne-op:`rect-by` :byrne-line:`black solid` + :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted` .
 
-| Make :byrne-angle:`blue` = :byrne-angle:`red` (B. 1. pr. 23),
+| Make :byrne-angle:`blue` = :byrne-angle:`red` :just:`(B. 1. pr. 23) <euclid:I.23>`,
 | :byrne-op:`therefore` :byrne-angle:`blue+black` = :byrne-angle:`black+red` ; and :byrne-angle:`yellow` = :byrne-angle:`blue outline`
-| (B. 3. pr. 21);
+| :just:`(B. 3. pr. 21) <euclid:III.21>`;
 | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`blue dotted`
-| (B. 6. pr. 4);
+| :just:`(B. 6. pr. 4) <euclid:VI.4>`;
 | and :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`rect-by` :byrne-line:`blue solid` = :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`blue dotted`
-| (B. 6. pr. 16); again,
+| :just:`(B. 6. pr. 16) <euclid:VI.16>`; again,
 | because :byrne-angle:`blue` = :byrne-angle:`red` (const.),

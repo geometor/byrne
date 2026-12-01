@@ -4,9 +4,9 @@ Folio 0099 (p. 65)
 .. rubric:: BOOK II. PROP. X. THEOR. — 65
 
 | :byrne-angle:`red` = :byrne-angle:`red` = :byrne-angle:`yellow` = :byrne-angle:`blue` = :byrne-angle:`blue` =
-| half a right angle (prs. 5, 32, 29, 34, B. I.),
+| half a right angle :just:`(prs. 5, 32, 29, 34, B. I.) <euclid:I.5, euclid:I.32, euclid:I.29, euclid:I.34>`,
 | and :byrne-line:`blue solid` = :byrne-line:`red dotted` , :byrne-line:`yellow solid` :byrne-line:`blue solid` = :byrne-line:`yellow dotted` :byrne-line:`yellow solid` =
-| :byrne-line:`red solid-dotted` , (prs. 6, 34, B. I.). Hence by (pr. 47, B. I.)
+| :byrne-line:`red solid-dotted` , :just:`(prs. 6, 34, B. I.) <euclid:I.6, euclid:I.34>`. Hence by :just:`(pr. 47, B. I.) <euclid:I.47>`
 | :byrne-line:`black solid squared` = { :byrne-line:`red solid` :byrne-line:`yellow solid` :byrne-line:`blue solid squared` + :byrne-line:`red dotted squared` or :byrne-line:`blue solid squared`
 |                                     { { + :byrne-line:`blue solid-dotted squared` = 2 :byrne-line:`red solid squared`
 |                                     { { + :byrne-line:`black solid-dotted squared` = 2 :byrne-line:`yellow dotted` :byrne-line:`yellow solid squared`

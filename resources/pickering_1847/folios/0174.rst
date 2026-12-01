@@ -7,7 +7,7 @@ Folio 0174 (p. 140)
 
 Let :byrne-mag:`black pentagon` be a given equiangular and equilateral pentagon; it is required to inscribe a circle in it.
 
-Make :byrne-angle:`blue` = :byrne-angle:`blue`, and :byrne-angle:`red` = :byrne-angle:`red` (B. 1. pr. 9.)
+Make :byrne-angle:`blue` = :byrne-angle:`blue`, and :byrne-angle:`red` = :byrne-angle:`red` :just:`(B. 1. pr. 9.) <euclid:I.9>`
 
 Draw :byrne-line:`yellow dotted`, :byrne-line:`black solid`, :byrne-line:`red solid`, :byrne-line:`red dashed`, &c.
 
@@ -15,7 +15,7 @@ Because :byrne-line:`black dotted` :byrne-line:`yellow solid` = :byrne-line:`yel
 
 :byrne-tri:`yellow/red/black` and :byrne-tri:`black/yellow/yellow`;
 
-:byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`yellow dotted` and :byrne-angle:`yellow` = :byrne-angle:`red` (B. 1. pr. 4.)
+:byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`yellow dotted` and :byrne-angle:`yellow` = :byrne-angle:`red` :just:`(B. 1. pr. 4.) <euclid:I.4>`
 
 And because :byrne-angle:`yellow` = :byrne-angle:`red` = twice :byrne-angle:`red`
 

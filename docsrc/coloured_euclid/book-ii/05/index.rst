@@ -8,6 +8,7 @@
 :folios: 0092, 0093
 :page: 58
 :featured_image: /_static/figures/ii5.svg
+:excerpt: If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.
 
 .. _byrne-ii-5:
 
@@ -28,11 +29,11 @@ Proposition II.5 — Equal & Unequal Division of a Line
 
 .. container:: byrne-eq-block
 
-   **Demonstration (:just:`I.46`, :just:`I.43`, :just:`I.36`, :just:`C.N.2`).**
+   **Demonstration (:just:`I.46`, :just:`I.43`, :just:`I.36`, :just:`[C.N.2] <euclid:I.cn.2>`).**
 
    Complement :byrne-rect:`yellow filled <ii5:< L M F G >>` equals the other diagonal complement, and since the whole line was bisected at :math:`C`, left wing :byrne-rect:`black filled <ii5:< A C H K >>` equals :byrne-rect:`yellow filled <ii5:< L M F G >>` (:just:`I.36`, :just:`I.43`).
 
-   Adding middle strip :byrne-rect:`yellow filled <ii5:< C D L H >>` to each (:just:`C.N.2`) transforms the rectangle of unequal parts (:byrne-rect:`black filled <ii5:< A C H K >>` + :byrne-rect:`yellow filled <ii5:< C D L H >>`) into the L-shaped :term:`gnomon <gnomon>` (:byrne-rect:`yellow filled <ii5:< C D L H >>` + :byrne-rect:`yellow filled <ii5:< L M F G >>` + lower-right square).
+   Adding middle strip :byrne-rect:`yellow filled <ii5:< C D L H >>` to each (:just:`[C.N.2] <euclid:I.cn.2>`) transforms the rectangle of unequal parts (:byrne-rect:`black filled <ii5:< A C H K >>` + :byrne-rect:`yellow filled <ii5:< C D L H >>`) into the L-shaped :term:`gnomon <gnomon>` (:byrne-rect:`yellow filled <ii5:< C D L H >>` + :byrne-rect:`yellow filled <ii5:< L M F G >>` + lower-right square).
 
    Adding inner square :byrne-sq:`red filled <ii5:< H L G E >>` (the square between the points of section) to both completes the square on the half-line! **Q.E.D.**
 

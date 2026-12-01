@@ -7,6 +7,7 @@
 :folio: 0147
 :folios: 0147
 :page: 113
+:excerpt: In equal circles equal circumferences are subtended by equal straight lines.
 
 .. _byrne-iii-29:
 
@@ -30,11 +31,11 @@ Pickering 1847 Visual Demonstration
 
    because :byrne-arc:`blue solid` = :byrne-arc:`red solid` (hyp.)
 
-   and :byrne-angle:`red` = :byrne-angle:`yellow` (B. 3. pr. 27.);
+   and :byrne-angle:`red` = :byrne-angle:`yellow` :just:`(B. 3. pr. 27.) <euclid:III.27>`;
 
    but :byrne-line:`black solid` and :byrne-line:`blue solid` = :byrne-line:`black dotted` and :byrne-line:`blue dotted`
 
-   :byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`red dotted` (B. 1. pr. 4.);
+   :byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`red dotted` :just:`(B. 1. pr. 4.) <euclid:I.4>`;
 
    but these are the chords subtending the equal arcs.
 

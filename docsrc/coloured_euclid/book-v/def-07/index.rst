@@ -6,6 +6,7 @@
 :folio: 0200
 :folios: 0200, 0201, 0202
 :page: 166
+:excerpt: Eudoxus's criterion of a greater ratio: a first magnitude has a greater ratio to a second than a third to a fourth when some equimultiple exceeds the second without the third exceeding the fourth.
 
 .. _byrne-v-def-7:
 

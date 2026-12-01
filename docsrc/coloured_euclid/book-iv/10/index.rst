@@ -8,6 +8,7 @@
 :folios: 0169, 0170
 :page: 135
 :featured_image: /_static/figures/iv10.svg
+:excerpt: To construct an isosceles triangle having each of the angles at the base double of the remaining one.
 
 .. _byrne-iv-10:
 

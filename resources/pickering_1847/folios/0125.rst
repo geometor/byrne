@@ -7,13 +7,13 @@ Folio 0125 (p. 91)
 
 *Fig.* 3. Next, if it be possible, let :byrne-circle:`yellow solid` and :byrne-circle:`blue solid` touch externally in two points; draw :byrne-line:`red solid-dotted` joining the centres of the circles, and passing through one of the points of contact, and draw :byrne-line:`blue solid` and :byrne-line:`black solid` .
 
-:byrne-line:`blue solid` = :byrne-line:`red solid` (B. 1. def. 15.);
+:byrne-line:`blue solid` = :byrne-line:`red solid` :just:`(B. 1. def. 15.) <euclid:I.def.15>`;
 
-and :byrne-line:`red dotted` = :byrne-line:`black solid` (B. 1. def. 15.):
+and :byrne-line:`red dotted` = :byrne-line:`black solid` :just:`(B. 1. def. 15.) <euclid:I.def.15>`:
 
 :byrne-op:`therefore` :byrne-line:`black solid` + :byrne-line:`blue solid` = :byrne-line:`red solid-dotted` ; but
 
-:byrne-line:`black solid` + :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red solid-dotted` (B. 1. pr. 20.),
+:byrne-line:`black solid` + :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red solid-dotted` :just:`(B. 1. pr. 20.) <euclid:I.20>`,
 
 which is absurd.
 

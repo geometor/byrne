@@ -7,6 +7,7 @@
 :folio: 0266
 :folios: 0266, 0267
 :page: 232
+:excerpt: In equal and equiangular parallelograms the sides about the equal angles are reciprocally proportional; and equiangular parallelograms in which the sides about the equal angles are reciprocally proportional are equal.
 
 .. _byrne-vi-14:
 
@@ -30,26 +31,26 @@ Pickering 1847 Visual Demonstration
 
    *And parallelograms which have one angle in each equal, and the sides about them reciprocally proportional, are equal.*
 
-   Let :byrne-line:`red solid` and :byrne-line:`black solid` ; and :byrne-line:`yellow solid` and :byrne-line:`blue solid` , be so placed that :byrne-line:`red solid` :byrne-line:`black solid` and :byrne-line:`yellow solid` :byrne-line:`blue solid` may be continued right lines. It is evident that they may assume this position. (B. 1. prs. 13, 14, 15.)
+   Let :byrne-line:`red solid` and :byrne-line:`black solid` ; and :byrne-line:`yellow solid` and :byrne-line:`blue solid` , be so placed that :byrne-line:`red solid` :byrne-line:`black solid` and :byrne-line:`yellow solid` :byrne-line:`blue solid` may be continued right lines. It is evident that they may assume this position. :just:`(B. 1. prs. 13, 14, 15.) <euclid:I.13, euclid:I.14, euclid:I.15>`
 
    Complete :byrne-rect:`red filled` .
 
    | Since :byrne-rect:`yellow filled` = :byrne-rect:`blue filled` ;
-   | :byrne-op:`therefore` :byrne-rect:`yellow filled` : :byrne-rect:`red filled` :byrne-op:`prop` :byrne-rect:`blue filled` : :byrne-rect:`red filled` (B. 5. pr. 7.)
+   | :byrne-op:`therefore` :byrne-rect:`yellow filled` : :byrne-rect:`red filled` :byrne-op:`prop` :byrne-rect:`blue filled` : :byrne-rect:`red filled` :just:`(B. 5. pr. 7.) <euclid:V.7>`
 
    | :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`blue solid`
-   | (B. 6. pr. 1.)
+   | :just:`(B. 6. pr. 1.) <euclid:VI.1>`
 
    The same construction remaining :
 
    | :byrne-line:`red solid` : :byrne-line:`black solid` :byrne-op:`prop` {
-   |     :byrne-rect:`yellow filled` : :byrne-rect:`red filled` (B. 6. pr. 1.)
+   |     :byrne-rect:`yellow filled` : :byrne-rect:`red filled` :just:`(B. 6. pr. 1.) <euclid:VI.1>`
    |     :byrne-line:`yellow solid` : :byrne-line:`blue solid` (hyp.)
-   |     :byrne-rect:`blue filled` : :byrne-rect:`red filled` (B. 6. pr. 1.)
+   |     :byrne-rect:`blue filled` : :byrne-rect:`red filled` :just:`(B. 6. pr. 1.) <euclid:VI.1>`
    | }
 
-   | :byrne-op:`therefore` :byrne-rect:`yellow filled` : :byrne-rect:`red filled` :byrne-op:`prop` :byrne-rect:`blue filled` : :byrne-rect:`red filled` (B. 5. pr. 11.)
-   | and :byrne-op:`therefore` :byrne-rect:`yellow filled` = :byrne-rect:`blue filled` (B. 5. pr. 9).
+   | :byrne-op:`therefore` :byrne-rect:`yellow filled` : :byrne-rect:`red filled` :byrne-op:`prop` :byrne-rect:`blue filled` : :byrne-rect:`red filled` :just:`(B. 5. pr. 11.) <euclid:V.11>`
+   | and :byrne-op:`therefore` :byrne-rect:`yellow filled` = :byrne-rect:`blue filled` :just:`(B. 5. pr. 9) <euclid:V.9>`.
 
    Q. E. D.
 

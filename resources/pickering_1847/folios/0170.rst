@@ -7,17 +7,17 @@ add :byrne-angle:`black` to each,
 
 :byrne-op:`therefore` :byrne-angle:`yellow` + :byrne-angle:`black` = :byrne-angle:`black outline` + :byrne-angle:`black`;
 
-but :byrne-angle:`black` + :byrne-angle:`yellow` or :byrne-angle:`black+yellow` = :byrne-angle:`red` (B. 1. pr. 5) :
+but :byrne-angle:`black` + :byrne-angle:`yellow` or :byrne-angle:`black+yellow` = :byrne-angle:`red` :just:`(B. 1. pr. 5) <euclid:I.5>` :
 
-since :byrne-line:`yellow solid` = :byrne-line:`black solid-dotted` (B. 1. pr. 5.)
+since :byrne-line:`yellow solid` = :byrne-line:`black solid-dotted` :just:`(B. 1. pr. 5.) <euclid:I.5>`
 
-consequently :byrne-angle:`red` = :byrne-angle:`black outline` + :byrne-angle:`black` = :byrne-angle:`blue` (B. 1. pr. 32.)
+consequently :byrne-angle:`red` = :byrne-angle:`black outline` + :byrne-angle:`black` = :byrne-angle:`blue` :just:`(B. 1. pr. 32.) <euclid:I.32>`
 
-:byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`blue solid` (B. 1. pr. 6.)
+:byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`blue solid` :just:`(B. 1. pr. 6.) <euclid:I.6>`
 
 :byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`black solid` = :byrne-line:`red solid` (const.)
 
-:byrne-op:`therefore` :byrne-angle:`black outline` = :byrne-angle:`black` (B. 1. pr. 5.)
+:byrne-op:`therefore` :byrne-angle:`black outline` = :byrne-angle:`black` :just:`(B. 1. pr. 5.) <euclid:I.5>`
 
 :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`black+yellow` = :byrne-angle:`blue` = :byrne-angle:`black outline` + :byrne-angle:`black` = twice :byrne-angle:`black outline`; and consequently each angle at the base is double of the vertical angle.
 

@@ -9,7 +9,7 @@ If two straight lines ( :byrne-line:`blue solid` and :byrne-line:`black solid` )
 | be the continuation of :byrne-line:`blue solid` ,
 | then :byrne-angle:`yellow` + :byrne-angle:`blue+red` = :byrne-op:`two-right-angles`
 | but by the hypothesis :byrne-angle:`yellow` + :byrne-angle:`blue` = :byrne-op:`two-right-angles`
-| :byrne-op:`therefore` :byrne-angle:`blue+red` = :byrne-angle:`blue` , (ax. 3.); which is absurd (ax. 9.).
+| :byrne-op:`therefore` :byrne-angle:`blue+red` = :byrne-angle:`blue` , :just:`(ax. 3.) <euclid:I.cn.3>`; which is absurd :just:`(ax. 9.) <euclid:I.cn.5>`.
 
 | :byrne-op:`therefore` :byrne-line:`yellow solid` , is not the continuation of :byrne-line:`blue solid` , and
 | the like may be demonstrated of any other straight line

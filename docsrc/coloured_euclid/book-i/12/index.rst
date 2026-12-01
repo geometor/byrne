@@ -7,6 +7,7 @@
 :folio: 0046
 :folios: 0046
 :page: 12
+:excerpt: To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.
 
 .. _byrne-i-12:
 
@@ -26,16 +27,16 @@ Pickering 1847 Visual Demonstration
 
    | With the given point :byrne-angle:`blue outline` :byrne-line:`red solid` as centre, at one side of the line, and any distance :byrne-line:`black solid` capable of extending to the other side, describe :byrne-arc:`red solid` ,
 
-   | Make :byrne-line:`black solid` = :byrne-line:`yellow solid` (pr. 10.)
+   | Make :byrne-line:`black solid` = :byrne-line:`yellow solid` :just:`(pr. 10.) <euclid:I.10>`
    | draw :byrne-line:`blue solid` , :byrne-line:`blue solid` and :byrne-line:`red solid` .
    | then :byrne-line:`red solid` :byrne-op:`perp` :byrne-line:`black solid` :byrne-line:`yellow solid` .
 
-   | For (pr. 8.) since :byrne-line:`black solid` = :byrne-line:`yellow solid` (const.)
+   | For :just:`(pr. 8.) <euclid:I.8>` since :byrne-line:`black solid` = :byrne-line:`yellow solid` (const.)
    | :byrne-line:`red solid` common to both,
-   | and :byrne-line:`blue solid` = :byrne-line:`blue solid` (def. 15.)
+   | and :byrne-line:`blue solid` = :byrne-line:`blue solid` :just:`(def. 15.) <euclid:I.def.15>`
 
    | :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`blue` , and
-   | :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`perp` :byrne-line:`black solid` :byrne-line:`yellow solid` (def. 10.).
+   | :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`perp` :byrne-line:`black solid` :byrne-line:`yellow solid` :just:`(def. 10.) <euclid:I.def.10>`.
 
    Q. E. D.
 

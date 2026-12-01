@@ -9,14 +9,14 @@ To construct a parallelogram equal to a given rectilinear figure ( :byrne-tri:`r
 | the rectilinear figure into triangles.
 
 | Construct :byrne-rect:`blue filled` = :byrne-tri:`blue filled`
-| having :byrne-angle:`yellow` = :byrne-angle:`red` (pr. 42.)
+| having :byrne-angle:`yellow` = :byrne-angle:`red` :just:`(pr. 42.) <euclid:I.42>`
 | to :byrne-line:`red solid` apply :byrne-rect:`yellow filled` = :byrne-tri:`yellow filled`
-| having :byrne-angle:`black` = :byrne-angle:`red` (pr. 44.)
+| having :byrne-angle:`black` = :byrne-angle:`red` :just:`(pr. 44.) <euclid:I.44>`
 | to :byrne-line:`blue solid` apply :byrne-rect:`red filled` = :byrne-tri:`red filled`
-| having :byrne-angle:`blue` = :byrne-angle:`red` (pr. 44.)
+| having :byrne-angle:`blue` = :byrne-angle:`red` :just:`(pr. 44.) <euclid:I.44>`
 
 | :byrne-op:`therefore` :byrne-rect:`blue filled` :byrne-rect:`yellow filled` :byrne-rect:`red filled` = :byrne-tri:`red filled` :byrne-tri:`yellow filled` :byrne-tri:`blue filled`
-| and :byrne-rect:`blue filled` :byrne-rect:`yellow filled` :byrne-rect:`red filled` is a parallelogram. (prs. 29, 14, 30.)
+| and :byrne-rect:`blue filled` :byrne-rect:`yellow filled` :byrne-rect:`red filled` is a parallelogram. :just:`(prs. 29, 14, 30.) <euclid:I.29, euclid:I.14, euclid:I.30>`
 | having :byrne-angle:`blue` = :byrne-angle:`red` .
 
 Q. E. D.

@@ -12,11 +12,11 @@ In an isosceles triangle ABC, the internal angles at the base ABC, ACB are equal
 | Produce :byrne-line:`red solid` and :byrne-line:`red solid`
 | make :byrne-line:`yellow solid` = :byrne-line:`yellow solid`
 | Draw :byrne-line:`blue solid` and :byrne-line:`blue solid`
-| (B. 1. pr. 3.)
+| :just:`(B. 1. pr. 3.) <euclid:I.3>`
 | in :byrne-tri:`yellow/red/blue` and :byrne-tri:`red/yellow/blue`
 | we have :byrne-line:`red solid` :byrne-line:`yellow solid` = :byrne-line:`red solid` :byrne-line:`yellow solid`
 | :byrne-line:`red solid` = :byrne-line:`red solid` and :byrne-angle:`black` common:
 | :byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`blue solid` , :byrne-angle:`blue+yellow` = :byrne-angle:`blue+yellow`
-| and :byrne-angle:`red` = :byrne-angle:`red` (B. 1. pr. 4.)
+| and :byrne-angle:`red` = :byrne-angle:`red` :just:`(B. 1. pr. 4.) <euclid:I.4>`
 | Again in :byrne-tri:`yellow/blue/black` and :byrne-tri:`blue/yellow/black` ,
 | :byrne-line:`yellow solid` = :byrne-line:`yellow solid` ,

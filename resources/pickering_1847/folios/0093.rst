@@ -3,9 +3,9 @@ Folio 0093 (p. 59)
 
 .. rubric:: BOOK II. PROP. V. THEOR. — 59
 
-| but :byrne-sq:`red filled` = :byrne-line:`blue solid squared` (cor. pr. 4. B. 2.)
+| but :byrne-sq:`red filled` = :byrne-line:`blue solid squared` :just:`(cor. pr. 4. B. 2.) <euclid:II.4>`
 | and :byrne-rect:`yellow filled` :byrne-sq:`red filled` :byrne-sq:`blue filled` :byrne-rect:`yellow filled` = :byrne-line:`red solid` :byrne-line:`blue solid squared` (const.)
-| :byrne-op:`therefore` (ax. 2.) :byrne-rect:`yellow filled` :byrne-sq:`red filled` :byrne-sq:`blue filled` :byrne-rect:`yellow filled` = :byrne-sq:`red filled` :byrne-rect:`yellow filled` :byrne-rect:`black filled`
+| :byrne-op:`therefore` :just:`(ax. 2.) <euclid:I.cn.2>` :byrne-rect:`yellow filled` :byrne-sq:`red filled` :byrne-sq:`blue filled` :byrne-rect:`yellow filled` = :byrne-sq:`red filled` :byrne-rect:`yellow filled` :byrne-rect:`black filled`
 | :byrne-op:`therefore` :byrne-line:`red solid` · :byrne-line:`blue solid` :byrne-line:`yellow solid` + :byrne-line:`black solid squared` =
 | :byrne-line:`yellow solid squared` = :byrne-line:`red solid` :byrne-line:`blue solid squared` .
 

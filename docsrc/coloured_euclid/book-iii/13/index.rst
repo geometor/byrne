@@ -7,6 +7,7 @@
 :folio: 0124
 :folios: 0124, 0125
 :page: 90
+:excerpt: A circle does not touch a circle at more points than one, whether it touch it internally or externally.
 
 .. _byrne-iii-13:
 
@@ -24,21 +25,21 @@ Pickering 1847 Visual Demonstration
 
    *One circle cannot touch another, either externally or internally, in more points than one.*
 
-   *Fig.* 1. For, if it be possible, let :byrne-circle:`yellow solid` and :byrne-circle:`blue solid` touch one another internally in two points; draw :byrne-line:`blue solid` joining their centres, and produce it until it pass through one of the points of contact (B. 3. pr. 11.);
+   *Fig.* 1. For, if it be possible, let :byrne-circle:`yellow solid` and :byrne-circle:`blue solid` touch one another internally in two points; draw :byrne-line:`blue solid` joining their centres, and produce it until it pass through one of the points of contact :just:`(B. 3. pr. 11.) <euclid:III.11>`;
 
    draw :byrne-line:`red solid` and :byrne-line:`black solid` ,
 
-   But :byrne-line:`blue dashed` = :byrne-line:`black solid` (B. 1. def. 15.),
+   But :byrne-line:`blue dashed` = :byrne-line:`black solid` :just:`(B. 1. def. 15.) <euclid:I.def.15>`,
 
    :byrne-op:`therefore` if :byrne-line:`blue solid` be added to both,
 
    :byrne-line:`blue solid-dotted` = :byrne-line:`blue solid` + :byrne-line:`black solid` ;
 
-   but :byrne-line:`blue solid-dotted` = :byrne-line:`red solid` (B. 1. def. 15.),
+   but :byrne-line:`blue solid-dotted` = :byrne-line:`red solid` :just:`(B. 1. def. 15.) <euclid:I.def.15>`,
 
    and :byrne-op:`therefore` :byrne-line:`blue solid` + :byrne-line:`black solid` = :byrne-line:`red solid` ; but
 
-   :byrne-line:`blue solid` + :byrne-line:`black solid` :byrne-op:`gt` :byrne-line:`red solid` (B. 1. pr. 20.),
+   :byrne-line:`blue solid` + :byrne-line:`black solid` :byrne-op:`gt` :byrne-line:`red solid` :just:`(B. 1. pr. 20.) <euclid:I.20>`,
 
    which is absurd.
 
@@ -46,13 +47,13 @@ Pickering 1847 Visual Demonstration
 
    *Fig.* 3. Next, if it be possible, let :byrne-circle:`yellow solid` and :byrne-circle:`blue solid` touch externally in two points; draw :byrne-line:`red solid-dotted` joining the centres of the circles, and passing through one of the points of contact, and draw :byrne-line:`blue solid` and :byrne-line:`black solid` .
 
-   :byrne-line:`blue solid` = :byrne-line:`red solid` (B. 1. def. 15.);
+   :byrne-line:`blue solid` = :byrne-line:`red solid` :just:`(B. 1. def. 15.) <euclid:I.def.15>`;
 
-   and :byrne-line:`red dotted` = :byrne-line:`black solid` (B. 1. def. 15.):
+   and :byrne-line:`red dotted` = :byrne-line:`black solid` :just:`(B. 1. def. 15.) <euclid:I.def.15>`:
 
    :byrne-op:`therefore` :byrne-line:`black solid` + :byrne-line:`blue solid` = :byrne-line:`red solid-dotted` ; but
 
-   :byrne-line:`black solid` + :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red solid-dotted` (B. 1. pr. 20.),
+   :byrne-line:`black solid` + :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red solid-dotted` :just:`(B. 1. pr. 20.) <euclid:I.20>`,
 
    which is absurd.
 

@@ -5,9 +5,9 @@ Folio 0171 (p. 137)
 
 *IN a given circle* :byrne-circle:`blue` *to inscribe an equilateral and equiangular pentagon.*
 
-Construct an isosceles triangle, in which each of the angles at the base shall be double of the angle at the vertex, and inscribe in the given circle a triangle :byrne-tri:`yellow filled` equiangular to it; (B. 4. pr. 2.)
+Construct an isosceles triangle, in which each of the angles at the base shall be double of the angle at the vertex, and inscribe in the given circle a triangle :byrne-tri:`yellow filled` equiangular to it; :just:`(B. 4. pr. 2.) <euclid:IV.2>`
 
-Bisect :byrne-angle:`yellow+blue` and :byrne-angle:`black+red` (B. 1. pr. 9.)
+Bisect :byrne-angle:`yellow+blue` and :byrne-angle:`black+red` :just:`(B. 1. pr. 9.) <euclid:I.9>`
 
 draw :byrne-line:`red solid`, :byrne-line:`blue solid`, :byrne-line:`yellow solid` and :byrne-line:`red dashed`.
 
@@ -15,10 +15,10 @@ Because each of the angles
 
 :byrne-angle:`yellow`, :byrne-angle:`blue`, :byrne-angle:`black`, :byrne-angle:`red` and :byrne-angle:`black outline` are equal,
 
-the arcs upon which they stand are equal, (B. 3. pr. 26.)
+the arcs upon which they stand are equal, :just:`(B. 3. pr. 26.) <euclid:III.26>`
 
-and :byrne-op:`therefore` :byrne-line:`black solid`, :byrne-line:`red solid`, :byrne-line:`blue solid`, :byrne-line:`yellow solid` and :byrne-line:`red dashed` which subtend these arcs are equal (B. 3. pr. 29.)
+and :byrne-op:`therefore` :byrne-line:`black solid`, :byrne-line:`red solid`, :byrne-line:`blue solid`, :byrne-line:`yellow solid` and :byrne-line:`red dashed` which subtend these arcs are equal :just:`(B. 3. pr. 29.) <euclid:III.29>`
 
-and :byrne-op:`therefore` the pentagon is equilateral, it is also equiangular, as each of its angles stand upon equal arcs. (B. 3. pr. 27).
+and :byrne-op:`therefore` the pentagon is equilateral, it is also equiangular, as each of its angles stand upon equal arcs. :just:`(B. 3. pr. 27) <euclid:III.27>`.
 
 Q\. E\. D\.

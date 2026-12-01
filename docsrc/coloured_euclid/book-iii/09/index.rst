@@ -7,6 +7,7 @@
 :folio: 0119
 :folios: 0119
 :page: 85
+:excerpt: If a point be taken within a circle, and more than two equal straight lines fall from the point on the circle, the point taken is the centre of the circle.
 
 .. _byrne-iii-9:
 
@@ -37,7 +38,7 @@ Pickering 1847 Visual Demonstration
    | not the centre, straight lines are drawn to the circumference ;
    | the greatest is :byrne-line:`black solid` :byrne-line:`red dotted` , which passes through the centre :
    | and :byrne-line:`blue solid` which is nearer to :byrne-line:`black solid` :byrne-line:`red dotted` , :byrne-op:`gt` :byrne-line:`yellow solid`
-   | which is more remote (B. 3. pr. 8.);
+   | which is more remote :just:`(B. 3. pr. 8.) <euclid:III.8>`;
    | but :byrne-line:`blue solid` = :byrne-line:`yellow solid` (hyp.) which is absurd.
 
    The same may be demonstrated of any other point, different from :byrne-line:`red solid` :byrne-line:`yellow solid` :byrne-line:`blue solid` , which must be the centre of the circle.

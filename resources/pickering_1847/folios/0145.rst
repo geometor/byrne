@@ -9,7 +9,7 @@ For if it be possible, let one of them :byrne-angle:`red` be greater than the ot
 
 :byrne-angle:`yellow+blue` = :byrne-angle:`red`
 
-:byrne-op:`therefore` :byrne-arc:`black solid` :byrne-arc:`red dotted` = :byrne-arc:`black dotted` (B. 3. pr. 26.)
+:byrne-op:`therefore` :byrne-arc:`black solid` :byrne-arc:`red dotted` = :byrne-arc:`black dotted` :just:`(B. 3. pr. 26.) <euclid:III.26>`
 
 but :byrne-arc:`black solid` = :byrne-arc:`black dotted` (hyp.)
 

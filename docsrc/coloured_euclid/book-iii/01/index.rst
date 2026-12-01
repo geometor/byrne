@@ -7,6 +7,7 @@
 :folio: 0108
 :folios: 0108
 :page: 74
+:excerpt: To find the centre of a given circle.
 
 .. _byrne-iii-1:
 
@@ -35,10 +36,10 @@ Pickering 1847 Visual Demonstration
    | and :byrne-line:`black dotted` be the centre.
 
    | Because in :byrne-tri:`red/blue/blue` and :byrne-tri:`red/black/blue`
-   | :byrne-line:`blue solid` = :byrne-line:`black dotted` (hyp. and B. I, def. 15.)
+   | :byrne-line:`blue solid` = :byrne-line:`black dotted` (hyp. and :just:`B. I, def. 15. <euclid:I.def.15>`)
    | :byrne-line:`red solid` = :byrne-line:`red dotted` (const.) and :byrne-line:`blue dotted` common,
-   | :byrne-angle:`blue+yellow` = :byrne-angle:`black` (B. I, pr. 8.), and are therefore right
-   | angles ; but :byrne-angle:`yellow+black` = :byrne-op:`right-angle` (const.) :byrne-angle:`black` = :byrne-angle:`yellow+black` (ax. 11.)
+   | :byrne-angle:`blue+yellow` = :byrne-angle:`black` :just:`(B. I, pr. 8.) <euclid:I.8>`, and are therefore right
+   | angles ; but :byrne-angle:`yellow+black` = :byrne-op:`right-angle` (const.) :byrne-angle:`black` = :byrne-angle:`yellow+black` :just:`(ax. 11.) <euclid:I.post.4>`
    | which is absurd ; therefore the assumed point is not the
    | centre of the circle ; and in the same manner it can be
    | proved that no other point which is not on :byrne-line:`black solid` is
@@ -53,7 +54,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 108 (p. 74)
 * **Chiswick Press Visual Design:** Blue circle with bisected black diameter, solid red and dotted red chord perpendicular to it, blue and yellow right-angle sectors, and solid blue and dotted black construction lines.
-* **Cited Deductive Dependencies:** ``B. 1, def. 15``, ``B. 1, pr. 8``, :just:`I.post.4`
+* **Cited Deductive Dependencies:** :just:`[I.def.15] <euclid:I.def.15>`, :just:`[I.8] <euclid:I.8>`, :just:`I.post.4`
 
 ----
 

@@ -7,6 +7,7 @@
 :folio: 0128
 :folios: 0128, 0129
 :page: 94
+:excerpt: Of straight lines in a circle the diameter is greatest, and of the rest the nearer to the centre is always greater than the more remote.
 
 .. _byrne-iii-15:
 
@@ -36,7 +37,7 @@ Pickering 1847 Visual Demonstration
 
    :byrne-op:`therefore` :byrne-line:`yellow solid` + :byrne-line:`yellow dashed` = :byrne-line:`red solid` :byrne-line:`black solid`
 
-   but :byrne-line:`yellow solid` + :byrne-line:`yellow dotted` :byrne-op:`gt` :byrne-line:`blue solid` (B. 1. pr. 20.)
+   but :byrne-line:`yellow solid` + :byrne-line:`yellow dotted` :byrne-op:`gt` :byrne-line:`blue solid` :just:`(B. 1. pr. 20.) <euclid:I.20>`
 
    :byrne-op:`therefore` :byrne-line:`red solid` :byrne-line:`black solid` :byrne-op:`gt` :byrne-line:`blue solid` .
 
@@ -52,7 +53,7 @@ Pickering 1847 Visual Demonstration
 
    but :byrne-angle:`red+yellow` :byrne-op:`gt` :byrne-angle:`yellow` ,
 
-   :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red dashed` (B. 1. pr. 24.)
+   :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red dashed` :just:`(B. 1. pr. 24.) <euclid:I.24>`
 
    FIGURE II.
 
@@ -62,9 +63,9 @@ Pickering 1847 Visual Demonstration
 
    draw :byrne-line:`blue solid` :byrne-op:`perp` :byrne-line:`yellow dotted` :byrne-line:`red dotted` .
 
-   Since :byrne-line:`red solid` and :byrne-line:`blue solid` are equally distant from the centre, :byrne-line:`red solid` = :byrne-line:`blue solid` (B. 3. pr. 14.);
+   Since :byrne-line:`red solid` and :byrne-line:`blue solid` are equally distant from the centre, :byrne-line:`red solid` = :byrne-line:`blue solid` :just:`(B. 3. pr. 14.) <euclid:III.14>`;
 
-   but :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`yellow solid` (Pt. 1. B. 3. pr. 15.),
+   but :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`yellow solid` :just:`(Pt. 1. B. 3. pr. 15.) <euclid:III.15>`,
 
    :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`yellow solid` .
 
@@ -75,7 +76,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 128 (pp. 94–95)
 * **Chiswick Press Visual Design:** Fig. I (0128): Black circle with red-and-black diameter, horizontal blue and dotted red chords, yellow and dotted radii, and yellow/red/blue central angle sectors; Fig. II (0129): Black circle with horizontal black diameter, yellow, blue, and red chords, and vertical dotted perpendiculars.
-* **Cited Deductive Dependencies:** :just:`I.20`, :just:`I.24`, :just:`III.14`, ``Pt. 1. B. 3. pr. 15``
+* **Cited Deductive Dependencies:** :just:`I.20`, :just:`I.24`, :just:`III.14`, :just:`[III.15] <euclid:III.15>`
 
 ----
 

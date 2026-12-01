@@ -7,6 +7,7 @@
 :folio: 0112
 :folios: 0112
 :page: 78
+:excerpt: If two circles cut one another, they will not have the same centre.
 
 .. _byrne-iii-5:
 
@@ -29,8 +30,8 @@ Pickering 1847 Visual Demonstration
    | to the intersecting point, and :byrne-line:`black solid-dotted` meeting
    | the circumferences of the circles.
 
-   | Then :byrne-line:`yellow solid` = :byrne-line:`black solid` (B. 1. def. 15.)
-   | and :byrne-line:`yellow solid` = :byrne-line:`black solid-dotted` (B. 1. def. 15.)
+   | Then :byrne-line:`yellow solid` = :byrne-line:`black solid` :just:`(B. 1. def. 15.) <euclid:I.def.15>`
+   | and :byrne-line:`yellow solid` = :byrne-line:`black solid-dotted` :just:`(B. 1. def. 15.) <euclid:I.def.15>`
    | :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black solid-dotted` ; a part
    | equal to the whole, which is absurd :
    | :byrne-op:`therefore` circles supposed to intersect in any point cannot

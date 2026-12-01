@@ -8,6 +8,7 @@
 :folios: 0155
 :page: 121
 :featured_image: /_static/figures/iii36.svg
+:excerpt: Tangent-secant power of a point: if a tangent and a secant are drawn from an external point to a circle, the rectangle contained by the whole secant and its external part equals the square on the tangent.
 
 .. _byrne-iii-36:
 

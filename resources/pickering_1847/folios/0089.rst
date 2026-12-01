@@ -8,8 +8,8 @@ Folio 0089 (p. 55)
 | :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`blue solid` = :byrne-line:`blue solid squared` + :byrne-line:`blue solid` · :byrne-line:`red solid` , or,
 | :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` = :byrne-line:`red solid squared` + :byrne-line:`blue solid` · :byrne-line:`red solid` .
 
-| Describe :byrne-sq:`red filled` (pr. 46, B. I.)
-| Complete :byrne-rect:`yellow filled` (pr. 31, B. I.)
+| Describe :byrne-sq:`red filled` :just:`(pr. 46, B. I.) <euclid:I.46>`
+| Complete :byrne-rect:`yellow filled` :just:`(pr. 31, B. I.) <euclid:I.31>`
 
 | Then :byrne-sq:`red filled` :byrne-rect:`yellow filled` = :byrne-sq:`red filled` + :byrne-rect:`yellow filled` , but
 | :byrne-sq:`red filled` :byrne-rect:`yellow filled` = :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`blue solid` and

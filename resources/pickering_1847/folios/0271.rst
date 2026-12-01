@@ -12,11 +12,11 @@ Let the same construction remain ; because
 | :byrne-line:`black dotted` = :byrne-line:`black solid` , :byrne-rect:`red filled` = :byrne-rect:`yellow filled`
 | and :byrne-line:`red solid` = :byrne-line:`red dotted` .
 | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`black solid`
-| (B. 6. pr. 14).
+| :just:`(B. 6. pr. 14) <euclid:VI.14>`.
 
 | But :byrne-line:`red solid` = :byrne-line:`red dotted` ,
 | and :byrne-line:`black solid` = :byrne-line:`black dotted` (const.)
 | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red dotted` : :byrne-line:`black dotted`
-| (B. 5. pr. 7).
+| :just:`(B. 5. pr. 7) <euclid:V.7>`.
 
 Q. E. D.

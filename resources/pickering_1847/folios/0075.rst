@@ -7,7 +7,7 @@ Equal triangles ( :byrne-tri:`yellow filled` and :byrne-tri:`red filled` ) on eq
 
 | If :byrne-line:`blue solid` which joins the vertices of triangles
 | be not :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` ,
-| draw :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` (pr. 31.),
+| draw :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`black solid` :byrne-line:`blue dotted` :byrne-line:`black solid` :just:`(pr. 31.) <euclid:I.31>`,
 | meeting :byrne-line:`black dotted` .
 
 Draw :byrne-line:`yellow solid` .
