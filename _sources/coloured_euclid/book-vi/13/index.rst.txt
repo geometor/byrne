@@ -7,6 +7,7 @@
 :folio: 0265
 :folios: 0265
 :page: 231
+:excerpt: To two given straight lines to find a mean proportional.
 
 .. _byrne-vi-13:
 
@@ -33,9 +34,9 @@ Pickering 1847 Visual Demonstration
 
    Draw :byrne-line:`yellow solid` and :byrne-line:`yellow dotted` .
 
-   | Since :byrne-angle:`blue` is a right angle (B. 3. pr. 31),
+   | Since :byrne-angle:`blue` is a right angle :just:`(B. 3. pr. 31) <euclid:III.31>`,
    | and :byrne-line:`black solid` is :byrne-op:`perp` from it upon the opposite side,
-   | :byrne-op:`therefore` :byrne-line:`black solid` is a mean proportional between :byrne-line:`blue solid` and :byrne-line:`red solid` (B. 6. pr. 8),
+   | :byrne-op:`therefore` :byrne-line:`black solid` is a mean proportional between :byrne-line:`blue solid` and :byrne-line:`red solid` :just:`(B. 6. pr. 8) <euclid:VI.8>`,
    | and :byrne-op:`therefore` between :byrne-line:`blue dashed` and :byrne-line:`red dotted` (const.).
 
    Q. E. D

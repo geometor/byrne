@@ -7,6 +7,7 @@
 :folio: 0192
 :folios: 0192
 :page: 158
+:excerpt: If the first of four proportional magnitudes is greater than, equal to, or less than the second, the third is correspondingly greater than, equal to, or less than the fourth.
 
 .. _byrne-v-a:
 

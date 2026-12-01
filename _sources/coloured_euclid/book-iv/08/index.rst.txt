@@ -7,6 +7,7 @@
 :folio: 0167
 :folios: 0167
 :page: 133
+:excerpt: In a given square to inscribe a circle.
 
 .. _byrne-iv-8:
 
@@ -32,7 +33,7 @@ Pickering 1847 Visual Demonstration
 
    and :byrne-line:`black solid-dotted` :byrne-op:`parallel` :byrne-line:`red solid-dotted`
 
-   (B. 1. pr. 31.)
+   :just:`(B. 1. pr. 31.) <euclid:I.31>`
 
    :byrne-op:`therefore` :byrne-sq:`black filled` is a parallelogram;
 
@@ -40,7 +41,7 @@ Pickering 1847 Visual Demonstration
 
    :byrne-line:`blue solid` = :byrne-line:`red dotted`
 
-   :byrne-op:`therefore` :byrne-sq:`black filled` is equilateral (B. 1. pr. 34.)
+   :byrne-op:`therefore` :byrne-sq:`black filled` is equilateral :just:`(B. 1. pr. 34.) <euclid:I.34>`
 
    In like manner, it can be shown that
 
@@ -48,7 +49,7 @@ Pickering 1847 Visual Demonstration
 
    :byrne-op:`therefore` :byrne-line:`black dotted` = :byrne-line:`yellow dotted` = :byrne-line:`black solid` = :byrne-line:`yellow solid`,
 
-   and therefore if a circle be described from the concourse of these lines with any one of them as radius, it will be inscribed in the given square. (B. 3. pr. 16.)
+   and therefore if a circle be described from the concourse of these lines with any one of them as radius, it will be inscribed in the given square. :just:`(B. 3. pr. 16.) <euclid:III.16>`
 
    Q\. E\. D\.
 

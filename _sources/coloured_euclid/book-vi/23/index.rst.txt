@@ -7,6 +7,7 @@
 :folio: 0283
 :folios: 0283
 :page: 249
+:excerpt: Equiangular parallelograms have to one another the ratio compounded of the ratios of their sides.
 
 .. _byrne-vi-23:
 
@@ -30,13 +31,13 @@ Pickering 1847 Visual Demonstration
    | and :byrne-angle:`black` = :byrne-angle:`red` (hyp.),
    | :byrne-angle:`black` + :byrne-angle:`yellow` = :byrne-op:`two-right-angles` ,
    | and :byrne-op:`therefore` :byrne-line:`red solid` and :byrne-line:`black solid` form one straight line
-   | (B. 1. pr. 14);
+   | :just:`(B. 1. pr. 14) <euclid:I.14>`;
 
    complete :byrne-rect:`red filled` .
 
    | Since :byrne-rect:`yellow filled` : :byrne-rect:`red filled` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`yellow dotted`
-   | (B. 6. pr. 1),
-   | and :byrne-rect:`red filled` : :byrne-rect:`blue filled` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`red solid` (B. 6. pr. 1),
+   | :just:`(B. 6. pr. 1) <euclid:VI.1>`,
+   | and :byrne-rect:`red filled` : :byrne-rect:`blue filled` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`red solid` :just:`(B. 6. pr. 1) <euclid:VI.1>`,
    | :byrne-rect:`yellow filled` has to :byrne-rect:`blue filled` a ratio compounded of the ratios of :byrne-line:`blue solid` to :byrne-line:`yellow dotted` , and of :byrne-line:`black solid` to :byrne-line:`red solid` .
 
    Q. E. D.

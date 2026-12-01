@@ -7,6 +7,7 @@
 :folio: 0097
 :folios: 0097
 :page: 63
+:excerpt: If a straight line be cut into equal and unequal segments, the squares on the unequal segments of the whole are double of the square on the half and of the square on the straight line between the points of section.
 
 .. _byrne-ii-9:
 
@@ -30,18 +31,18 @@ Pickering 1847 Visual Demonstration
    | Draw :byrne-line:`black dotted` and :byrne-line:`black dotted` :byrne-line:`black dashed` ,
    | :byrne-line:`red solid-dotted` :byrne-op:`parallel` :byrne-line:`blue solid-dotted` , :byrne-line:`black solid` / :byrne-line:`yellow solid` :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`yellow solid` , and draw :byrne-line:`black solid` .
 
-   | :byrne-angle:`yellow` = :byrne-angle:`yellow` (pr. 5, B. I.) = half a right angle.
-   | (cor. pr. 32, B. I.)
-   | :byrne-angle:`blue` = :byrne-angle:`black` (pr. 5, B. I.) = half a right angle.
-   | (cor. pr. 32, B. I.)
+   | :byrne-angle:`yellow` = :byrne-angle:`yellow` :just:`(pr. 5, B. I.) <euclid:I.5>` = half a right angle.
+   | :just:`(cor. pr. 32, B. I.) <euclid:I.32>`
+   | :byrne-angle:`blue` = :byrne-angle:`black` :just:`(pr. 5, B. I.) <euclid:I.5>` = half a right angle.
+   | :just:`(cor. pr. 32, B. I.) <euclid:I.32>`
    | :byrne-op:`therefore` :byrne-angle:`yellow+red` = a right angle.
    | :byrne-angle:`blue` = :byrne-angle:`red` = :byrne-angle:`red` = :byrne-angle:`black`
-   | (prs. 5, 29, B. I.).
+   | :just:`(prs. 5, 29, B. I.) <euclid:I.5, euclid:I.29>`.
    | hence :byrne-line:`red solid-dotted` = :byrne-line:`red solid` , :byrne-line:`blue dotted` = :byrne-line:`black solid` / :byrne-line:`yellow solid` = :byrne-line:`yellow solid`
-   | (prs. 6, 34, B. I.)
+   | :just:`(prs. 6, 34, B. I.) <euclid:I.6, euclid:I.34>`
    | :byrne-line:`black solid squared` = { :byrne-line:`blue solid` :byrne-line:`yellow solid squared` + :byrne-line:`red solid-dotted squared` , or + :byrne-line:`red solid squared`
    |                                     { = { :byrne-line:`black dotted squared` = 2 :byrne-line:`blue solid squared`
-   |                                     {   { (pr. 47, B. I.)
+   |                                     {   { :just:`(pr. 47, B. I.) <euclid:I.47>`
    |                                     {   { :byrne-line:`black dotted` :byrne-line:`black solid squared` = 2 :byrne-line:`yellow solid squared`
    | :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-line:`yellow solid squared` + :byrne-line:`red solid squared` = 2 :byrne-line:`blue solid squared` + 2 :byrne-line:`yellow solid squared` .
 
@@ -52,7 +53,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 97 (p. 63)
 * **Chiswick Press Visual Design:** Right isosceles triangle with a horizontal base divided into blue, yellow, and red segments, black-dotted left leg, black-and-yellow-dotted right leg, vertical blue midline (dotted upper, solid lower), vertical red-dotted perpendicular, horizontal and slant solid black lines, and six colored angle sectors (yellow, red, black, blue).
-* **Cited Deductive Dependencies:** ``pr. 5, B. 1``, ``cor. pr. 32, B. 1``, ``prs. 5, 29, B. 1``, ``prs. 6, 34, B. 1``, ``pr. 47, B. 1``
+* **Cited Deductive Dependencies:** :just:`[I.5] <euclid:I.5>`, :just:`[I.32 cor.] <euclid:I.32>`, :just:`[I.5] <euclid:I.5>`, :just:`[I.29] <euclid:I.29>`, :just:`[I.6] <euclid:I.6>`, :just:`[I.34] <euclid:I.34>`, :just:`[I.47] <euclid:I.47>`
 
 ----
 

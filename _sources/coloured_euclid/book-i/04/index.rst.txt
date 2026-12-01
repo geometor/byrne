@@ -8,6 +8,7 @@
 :folios: 0038
 :page: 4
 :featured_image: /_static/figures/i4.svg
+:excerpt: If two triangles have the two sides equal to two sides respectively, and have the angles contained by the equal straight lines equal, they will also have the base equal to the base, the triangle will be equal to the triangle, and the remaining angles will be equal to the remaining angles respectively, namely those which the equal sides subtend.
 
 .. _byrne-i-4:
 
@@ -30,7 +31,7 @@ Proposition I.4 — Side-Angle-Side Congruence
 
    **Given.** Two triangles having :byrne-line:`red solid <i4:/ A B /; / D E />` equal, :byrne-line:`blue solid <i4:/ A C /; / D F />` equal, and contained apex angles :byrne-angle:`yellow <i4:< B A C ); < E D F )>` equal.
 
-   **Demonstration.** Superposing the first triangle upon the second so that equal :byrne-line:`red solid <i4:/ A B /; / D E />` and :byrne-angle:`yellow <i4:< B A C ); < E D F )>` coincide (:just:`C.N.4`), :byrne-line:`blue solid <i4:/ A C /; / D F />` coincides, whence bases :byrne-line:`black solid <i4:/ B C /; / E F />` coincide (Simson Axiom X),
+   **Demonstration.** Superposing the first triangle upon the second so that equal :byrne-line:`red solid <i4:/ A B /; / D E />` and :byrne-angle:`yellow <i4:< B A C ); < E D F )>` coincide (:just:`[C.N.4] <euclid:I.cn.4>`), :byrne-line:`blue solid <i4:/ A C /; / D F />` coincides, whence bases :byrne-line:`black solid <i4:/ B C /; / E F />` coincide (Simson Axiom X),
 
    :byrne-op:`therefore` :byrne-tri:`red/blue/black <i4:< A B C >>` equals its twin, :byrne-angle:`blue <i4:< C B A ); < F E D )>` are equal, and :byrne-angle:`red <i4:< A C B ); < D F E )>` are equal. **Q.E.D.**
 

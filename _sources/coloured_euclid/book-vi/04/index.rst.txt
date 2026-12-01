@@ -7,6 +7,7 @@
 :folio: 0252
 :folios: 0252, 0253
 :page: 218
+:excerpt: In equiangular triangles the sides about the equal angles are proportional, and those are corresponding sides which subtend the equal angles.
 
 .. _byrne-vi-4:
 
@@ -33,16 +34,16 @@ Pickering 1847 Visual Demonstration
    | i. e. :byrne-angle:`red` opposite to :byrne-angle:`yellow` , and :byrne-angle:`blue` to :byrne-angle:`black` .
 
    | Draw :byrne-line:`yellow dashed` and :byrne-line:`yellow solid` . Then, because
-   | :byrne-angle:`blue` = :byrne-angle:`black` , :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`yellow solid` :byrne-line:`red dashed` (B. 1. pr. 28);
+   | :byrne-angle:`blue` = :byrne-angle:`black` , :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`yellow solid` :byrne-line:`red dashed` :just:`(B. 1. pr. 28) <euclid:I.28>`;
    | and for a like reason, :byrne-line:`blue dashed` :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`yellow dashed` ,
    | :byrne-op:`therefore` :byrne-rect:`yellow outline` is a parallelogram.
    | But :byrne-line:`black solid` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red dashed`
-   | (B. 6. pr. 2);
+   | :just:`(B. 6. pr. 2) <euclid:VI.2>`;
 
-   | and since :byrne-line:`yellow solid` = :byrne-line:`red solid` (B. 1. pr. 34),
+   | and since :byrne-line:`yellow solid` = :byrne-line:`red solid` :just:`(B. 1. pr. 34) <euclid:I.34>`,
    | :byrne-line:`black solid` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`red dashed` ; and by
    | alternation, :byrne-line:`black solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`black dashed` : :byrne-line:`red dashed`
-   | (B. 5. pr. 16).
+   | :just:`(B. 5. pr. 16) <euclid:V.16>`.
 
    | In like manner it may be shown, that
    | :byrne-line:`blue solid` : :byrne-line:`blue dashed` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`black dashed` ;
@@ -52,7 +53,7 @@ Pickering 1847 Visual Demonstration
    | :byrne-line:`black solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`black dashed` : :byrne-line:`red dashed` ,
    | and therefore, ex æquali,
    | :byrne-line:`blue solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`blue dashed` : :byrne-line:`red dashed`
-   | (B. 5. pr. 22),
+   | :just:`(B. 5. pr. 22) <euclid:V.22>`,
    | therefore the sides about the equal angles are proportional,
    | and those which are opposite to the equal angles
    | are homologous.

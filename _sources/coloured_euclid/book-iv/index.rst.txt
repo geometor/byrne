@@ -6,6 +6,8 @@
 :folio: 0157
 :folios: 0157
 :page: 123
+:excerpt: Sixteen constructive propositions inscribing and circumscribing rectilinear figures and circles, crowned by the 36-72-72 Golden Triangle (IV.10) and the regular pentagon (IV.11).
+:card_image: _static/figures/iv11.svg
 
 .. _byrne-book-iv:
 

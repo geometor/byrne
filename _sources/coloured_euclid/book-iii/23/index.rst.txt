@@ -7,6 +7,7 @@
 :folio: 0140
 :folios: 0140
 :page: 106
+:excerpt: On the same straight line there cannot be constructed two similar and unequal segments of circles on the same side.
 
 .. _byrne-iii-23:
 
@@ -28,9 +29,9 @@ Pickering 1847 Visual Demonstration
 
    Because the segments are similar,
 
-   :byrne-angle:`yellow` = :byrne-angle:`blue` (B. 3. def. 10.),
+   :byrne-angle:`yellow` = :byrne-angle:`blue` :just:`(B. 3. def. 10.) <euclid:III.def.11>`,
 
-   but :byrne-angle:`yellow` :byrne-op:`gt` :byrne-angle:`blue` (B. 1. pr. 16.)
+   but :byrne-angle:`yellow` :byrne-op:`gt` :byrne-angle:`blue` :just:`(B. 1. pr. 16.) <euclid:I.16>`
 
    which is absurd: therefore no point in either of the segments falls without the other, and therefore the segments coincide.
 

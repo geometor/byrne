@@ -7,6 +7,7 @@
 :folio: 0197
 :folios: 0197, 0198
 :page: 163
+:excerpt: If the first magnitude is to the second as the third to the fourth, and the first is a multiple or part of the second, then the third is the same multiple or part of the fourth.
 
 .. _byrne-v-d:
 
@@ -50,10 +51,10 @@ Pickering 1847 Visual Demonstration
    | take :byrne-mag:`black diamond` the same multiple of :byrne-mag:`blue shield`,
    | then, because :byrne-mag:`yellow circle` : :byrne-mag:`black square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue shield`
    | and of the second and fourth, we have taken equimultiples,
-   | :byrne-mag:`yellow circle` and :byrne-mag:`black diamond`, therefore (B. 5. pr. 4),
+   | :byrne-mag:`yellow circle` and :byrne-mag:`black diamond`, therefore :just:`(B. 5. pr. 4) <euclid:V.4>`,
 
    | :byrne-mag:`yellow circle` : :byrne-mag:`red shield` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`black diamond`, but (const.),
-   | :byrne-mag:`yellow circle` = :byrne-mag:`red shield` :byrne-op:`therefore` (B. 5. pr. A.) :byrne-mag:`red diamond` = :byrne-mag:`black diamond`
+   | :byrne-mag:`yellow circle` = :byrne-mag:`red shield` :byrne-op:`therefore` :just:`(B. 5. pr. A.) <byrne-v-a>` :byrne-mag:`red diamond` = :byrne-mag:`black diamond`
    | and :byrne-mag:`black diamond` is the same multiple of :byrne-mag:`blue shield`
    | that :byrne-mag:`yellow circle` is of :byrne-mag:`black square`.
 
@@ -61,7 +62,7 @@ Pickering 1847 Visual Demonstration
    | and also :byrne-mag:`black square` a part of :byrne-mag:`yellow circle`;
    | then :byrne-mag:`blue shield` shall be the same part of :byrne-mag:`red diamond`.
 
-   | Inversely (B. 5.), :byrne-mag:`yellow circle` : :byrne-mag:`black square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue shield`,
+   | Inversely :just:`(B. 5.) <euclid:V.def.13>`, :byrne-mag:`yellow circle` : :byrne-mag:`black square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue shield`,
    | but :byrne-mag:`black square` is a part of :byrne-mag:`yellow circle`;
    | that is, :byrne-mag:`yellow circle` is a multiple of :byrne-mag:`black square`;
    | :byrne-op:`therefore` by the preceding case, :byrne-mag:`red diamond` is the same multiple of :byrne-mag:`blue shield`
@@ -75,7 +76,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 197 (pp. 163–164)
 * **Chiswick Press Visual Design:** Labeled First/Second/Third/Fourth tableau on 0197: 3x :byrne-circle:`yellow`, :byrne-sq:`black filled`, 4x :byrne-mag:`red diamond`, :byrne-mag:`blue shield`, with 3x (red outline arch) and 4x (black outline diamond) beneath.
-* **Cited Deductive Dependencies:** :just:`V.4`, *const*, :just:`V.A`, ``B. 5. (inv.)``
+* **Cited Deductive Dependencies:** :just:`V.4`, *const*, :just:`[V.A] <byrne-v-a>`, :just:`[V.def.13] <euclid:V.def.13>`
 
 ----
 

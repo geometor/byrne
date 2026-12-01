@@ -7,6 +7,7 @@
 :folio: 0209
 :folios: 0209
 :page: 175
+:excerpt: Ratios which are the same with the same ratio are also the same with one another.
 
 .. _byrne-v-11:
 

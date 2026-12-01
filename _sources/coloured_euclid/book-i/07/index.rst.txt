@@ -7,6 +7,7 @@
 :folio: 0041
 :folios: 0041
 :page: 7
+:excerpt: Given two straight lines constructed on a straight line (from its extremities) and meeting in a point, there cannot be constructed on the same straight line (from its extremities), and on the same side of it, two other straight lines meeting in another point and equal to the former two respectively, namely each to that which has the same extremity with it.
 
 .. _byrne-i-7:
 
@@ -30,10 +31,10 @@ Pickering 1847 Visual Demonstration
    |   { :byrne-line:`red solid` = :byrne-line:`red solid`
    |   { :byrne-line:`blue solid` = :byrne-line:`blue solid` }, then
    | draw :byrne-line:`black dotted` and,
-   | :byrne-angle:`red+black` = :byrne-angle:`blue` (pr. 5.)
+   | :byrne-angle:`red+black` = :byrne-angle:`blue` :just:`(pr. 5.) <euclid:I.5>`
    | :byrne-op:`therefore` :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`blue` and
    | :byrne-op:`therefore` :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`blue+yellow` }
-   | but (pr. 5.) :byrne-angle:`red` = :byrne-angle:`blue+yellow` } which is absurd,
+   | but :just:`(pr. 5.) <euclid:I.5>` :byrne-angle:`red` = :byrne-angle:`blue+yellow` } which is absurd,
 
    therefore the two triangles cannot have their conterminous sides equal at both extremities of the base.
 

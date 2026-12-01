@@ -7,6 +7,7 @@
 :folio: 0139
 :folios: 0139
 :page: 105
+:excerpt: The opposite angles of quadrilaterals in circles are equal to two right angles.
 
 .. _byrne-iii-22:
 
@@ -30,7 +31,7 @@ Pickering 1847 Visual Demonstration
 
    add :byrne-angle:`yellow+black` to both.
 
-   :byrne-op:`therefore` :byrne-angle:`red+blue` + :byrne-angle:`yellow+black` = :byrne-angle:`yellow+black` + :byrne-angle:`blue` = :byrne-angle:`red` = two right angles (B. 1. pr. 32.). In like manner it may be shown that,
+   :byrne-op:`therefore` :byrne-angle:`red+blue` + :byrne-angle:`yellow+black` = :byrne-angle:`yellow+black` + :byrne-angle:`blue` = :byrne-angle:`red` = two right angles :just:`(B. 1. pr. 32.) <euclid:I.32>`. In like manner it may be shown that,
 
    :byrne-angle:`black+blue` + :byrne-angle:`yellow+red` = :byrne-op:`two-right-angles` .
 

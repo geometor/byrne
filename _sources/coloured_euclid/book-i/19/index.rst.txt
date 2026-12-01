@@ -7,6 +7,7 @@
 :folio: 0053
 :folios: 0053
 :page: 19
+:excerpt: In any triangle the greater angle is subtended by the greater side.
 
 .. _byrne-i-19:
 
@@ -28,11 +29,11 @@ Pickering 1847 Visual Demonstration
    | :byrne-line:`blue solid` = or :byrne-op:`lt` :byrne-line:`red solid` .
 
    | If :byrne-line:`blue solid` = :byrne-line:`red solid` then
-   | :byrne-angle:`blue` = :byrne-angle:`red` (pr. 5.);
+   | :byrne-angle:`blue` = :byrne-angle:`red` :just:`(pr. 5.) <euclid:I.5>`;
    | which is contrary to the hypothesis.
 
    | :byrne-line:`blue solid` is not less than :byrne-line:`red solid` ; for if it were,
-   | :byrne-angle:`blue` :byrne-op:`lt` :byrne-angle:`red` (pr. 18.)
+   | :byrne-angle:`blue` :byrne-op:`lt` :byrne-angle:`red` :just:`(pr. 18.) <euclid:I.18>`
    | which is contrary to the hypothesis:
    | :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red solid` .
 

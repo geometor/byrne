@@ -7,6 +7,7 @@
 :folio: 0242
 :folios: 0242, 0243, 0244
 :page: 208
+:excerpt: Factoring and cancellation law for general compounded ratios: equal sub-compounds cancel from equal compound ratios, leaving equal remaining ratios.
 
 .. _byrne-v-k:
 

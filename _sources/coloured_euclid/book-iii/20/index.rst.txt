@@ -8,6 +8,7 @@
 :folios: 0136, 0137
 :page: 102
 :featured_image: /_static/figures/iii20.svg
+:excerpt: In a circle the angle at the centre is double of the angle at the circumference, when the angles have the same circumference as base.
 
 .. _byrne-iii-20:
 

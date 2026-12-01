@@ -20,7 +20,7 @@ Pointer-Free Proof Structure
 
 In :ref:`Proposition I.45 <byrne-i-45>`, :person:`Oliver Byrne <byrne>` renders :person:`Euclid's <euclid>` problem from :person:`Robert Simson's <simson>` text into self-naming colour and symbol registers without alphabetic vertex labels. Left side; upper pentagon subdivided into red, yellow, and blue triangles; lower composite parallelogram composed of adjacent blue, yellow, and red parallelograms with yellow, black, and blue base angle sectors.
 
-**Logical Citations in Print:** :just:`I.42`, :just:`I.44`, ``prs. 29, 14, 30``.
+**Logical Citations in Print:** :just:`I.42`, :just:`I.44`, :just:`[I.29] <euclid:I.29>`, :just:`[I.14] <euclid:I.14>`, :just:`[I.30] <euclid:I.30>`.
 
 Folio Audit Trail & Scholarly Provenance
 ----------------------------------------

@@ -7,6 +7,7 @@
 :folio: 0044
 :folios: 0044
 :page: 10
+:excerpt: To bisect a given finite straight line.
 
 .. _byrne-i-10:
 
@@ -24,10 +25,10 @@ Pickering 1847 Visual Demonstration
 
    TO *bisect a given finite straight line* ( :byrne-line:`black solid-dotted` ).
 
-   | Construct :byrne-tri:`yellow/blue/black` (pr. 1.),
-   | draw :byrne-line:`red solid` , making :byrne-angle:`blue` = :byrne-angle:`yellow` (pr. 9.).
+   | Construct :byrne-tri:`yellow/blue/black` :just:`(pr. 1.) <euclid:I.1>`,
+   | draw :byrne-line:`red solid` , making :byrne-angle:`blue` = :byrne-angle:`yellow` :just:`(pr. 9.) <euclid:I.9>`.
 
-   | Then :byrne-line:`black solid` = :byrne-line:`black dotted` by (pr. 4.),
+   | Then :byrne-line:`black solid` = :byrne-line:`black dotted` by :just:`(pr. 4.) <euclid:I.4>`,
    | for :byrne-line:`yellow solid` = :byrne-line:`blue solid` (const.) :byrne-angle:`blue` = :byrne-angle:`yellow`
    | and :byrne-line:`red solid` common to the two triangles.
 

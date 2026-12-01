@@ -20,7 +20,7 @@ Pointer-Free Proof Structure
 
 In :ref:`Proposition III.7 <byrne-iii-7>`, :person:`Oliver Byrne <byrne>` renders :person:`Euclid's <euclid>` theorem from :person:`Robert Simson's <simson>` text into self-naming colour and symbol registers without alphabetic vertex labels. Two blue circles (Fig. I and Fig. II) with vertical diameter through an interior off-center point (dotted black, solid black, yellow), red and blue lines to circumference, dotted radii, and yellow, black, and red angle sectors.
 
-**Logical Citations in Print:** :just:`I.def.15`, :just:`I.20`, ``ax``, :just:`I.24`, :just:`I.4`.
+**Logical Citations in Print:** :just:`I.def.15`, :just:`I.20`, :just:`[Ax. 5] <euclid:i.cn.commentary.other_axioms>`, :just:`I.24`, :just:`I.4`.
 
 Folio Audit Trail & Scholarly Provenance
 ----------------------------------------

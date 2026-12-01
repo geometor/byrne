@@ -7,6 +7,7 @@
 :folio: 0156
 :folios: 0156
 :page: 122
+:excerpt: Converse of tangent-secant power: if a secant and a meeting line from an external point satisfy whole-by-external rectangle equal to the square on the meeting line, then that line touches the circle.
 
 .. _byrne-iii-37:
 
@@ -26,7 +27,7 @@ Pickering 1847 Visual Demonstration
 
    Draw from the given point :byrne-line:`blue solid` , a tangent to the circle, and draw from the centre :byrne-line:`yellow solid` , :byrne-line:`red dotted` , and :byrne-line:`blue dashed` ,
 
-   :byrne-line:`blue solid squared` = :byrne-line:`black solid-dotted` :byrne-op:`rect-by` :byrne-line:`black dashed` (B. 3. pr. 36.)
+   :byrne-line:`blue solid squared` = :byrne-line:`black solid-dotted` :byrne-op:`rect-by` :byrne-line:`black dashed` :just:`(B. 3. pr. 36.) <euclid:III.36>`
 
    but :byrne-line:`red solid squared` = :byrne-line:`black solid-dotted` :byrne-op:`rect-by` :byrne-line:`black dotted` (hyp.),
 
@@ -40,13 +41,13 @@ Pickering 1847 Visual Demonstration
 
    and :byrne-line:`yellow solid` is common,
 
-   :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`red` (B. 1. pr. 8.);
+   :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`red` :just:`(B. 1. pr. 8.) <euclid:I.8>`;
 
-   but :byrne-angle:`red` = :byrne-op:`right-angle` a right angle (B. 3. pr. 18.),
+   but :byrne-angle:`red` = :byrne-op:`right-angle` a right angle :just:`(B. 3. pr. 18.) <euclid:III.18>`,
 
    :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-op:`right-angle` a right angle,
 
-   and :byrne-op:`therefore` :byrne-line:`red solid` is a tangent to the circle (B. 3. pr. 16.).
+   and :byrne-op:`therefore` :byrne-line:`red solid` is a tangent to the circle :just:`(B. 3. pr. 16.) <euclid:III.16>`.
 
    Q. E. D.
 

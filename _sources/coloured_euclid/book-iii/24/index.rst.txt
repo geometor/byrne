@@ -7,6 +7,7 @@
 :folio: 0141
 :folios: 0141
 :page: 107
+:excerpt: Similar segments of circles on equal straight lines are equal to one another.
 
 .. _byrne-iii-24:
 
@@ -30,7 +31,7 @@ Pickering 1847 Visual Demonstration
 
    :byrne-line:`blue solid` must wholly coincide with :byrne-line:`black solid` ;
 
-   and the similar segments being then upon the same straight line and at the same side of it, must also coincide (B. 3. pr. 23.), and are therefore equal.
+   and the similar segments being then upon the same straight line and at the same side of it, must also coincide :just:`(B. 3. pr. 23.) <euclid:III.23>`, and are therefore equal.
 
    Q. E. D.
 

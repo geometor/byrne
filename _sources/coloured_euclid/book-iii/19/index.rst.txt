@@ -7,6 +7,7 @@
 :folio: 0135
 :folios: 0135
 :page: 101
+:excerpt: If a straight line touch a circle, and from the point of contact a straight line be drawn at right angles to the tangent, the centre of the circle will be on the straight line so drawn.
 
 .. _byrne-iii-19:
 
@@ -26,7 +27,7 @@ Pickering 1847 Visual Demonstration
 
    For, if it be possible, let the centre be without :byrne-line:`yellow solid` , and draw :byrne-line:`red dotted` from the supposed centre to the point of contact.
 
-   Because :byrne-line:`red dotted` :byrne-op:`perp` :byrne-line:`blue solid` (B. 3. pr. 18.)
+   Because :byrne-line:`red dotted` :byrne-op:`perp` :byrne-line:`blue solid` :just:`(B. 3. pr. 18.) <euclid:III.18>`
 
    :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-op:`right-angle` , a right angle;
 

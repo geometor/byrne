@@ -7,6 +7,7 @@
 :folio: 0134
 :folios: 0134
 :page: 100
+:excerpt: If a straight line touch a circle, and a straight line be joined from the centre to the point of contact, the straight line so joined will be perpendicular to the tangent.
 
 .. _byrne-iii-18:
 
@@ -30,9 +31,9 @@ Pickering 1847 Visual Demonstration
 
    then because :byrne-angle:`yellow` = :byrne-op:`right-angle` ,
 
-   :byrne-angle:`red` is acute (B. 1. pr. 17.)
+   :byrne-angle:`red` is acute :just:`(B. 1. pr. 17.) <euclid:I.17>`
 
-   :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red solid-dotted` (B. 1. pr. 19.);
+   :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red solid-dotted` :just:`(B. 1. pr. 19.) <euclid:I.19>`;
 
    but :byrne-line:`blue solid` = :byrne-line:`red solid` ,
 

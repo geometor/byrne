@@ -7,6 +7,7 @@
 :folio: 0111
 :folios: 0111
 :page: 77
+:excerpt: If in a circle two straight lines cut one another which are not through the centre, they do not bisect one another.
 
 .. _byrne-iii-4:
 
@@ -30,9 +31,9 @@ Pickering 1847 Visual Demonstration
    | pass through the centre, draw :byrne-line:`black dotted`
    | from the centre to their intersection.
 
-   | If :byrne-line:`black solid` be bisected, :byrne-line:`black dotted` :byrne-op:`perp` to it (B. 3. pr. 3.)
+   | If :byrne-line:`black solid` be bisected, :byrne-line:`black dotted` :byrne-op:`perp` to it :just:`(B. 3. pr. 3.) <euclid:III.3>`
    | :byrne-op:`therefore` :byrne-angle:`blue+yellow` = :byrne-op:`right-angle` and if :byrne-line:`red solid` be
-   | bisected, :byrne-line:`black dotted` :byrne-op:`perp` :byrne-line:`red solid` (B. 3. pr. 3.)
+   | bisected, :byrne-line:`black dotted` :byrne-op:`perp` :byrne-line:`red solid` :just:`(B. 3. pr. 3.) <euclid:III.3>`
    | :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-op:`right-angle`
    | and :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`blue+yellow` ; a part
    | equal to the whole, which is absurd :

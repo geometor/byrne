@@ -7,6 +7,7 @@
 :folio: 0052
 :folios: 0052
 :page: 18
+:excerpt: In any triangle the greater side subtends the greater angle.
 
 .. _byrne-i-18:
 
@@ -26,10 +27,10 @@ Pickering 1847 Visual Demonstration
 
    i. e. :byrne-angle:`black+red` :byrne-op:`gt` :byrne-angle:`yellow`
 
-   Make :byrne-line:`red solid` = :byrne-line:`blue solid` (pr. 3.), draw :byrne-line:`yellow solid` .
+   Make :byrne-line:`red solid` = :byrne-line:`blue solid` :just:`(pr. 3.) <euclid:I.3>`, draw :byrne-line:`yellow solid` .
 
-   | Then will :byrne-angle:`blue` = :byrne-angle:`black` (pr. 5.);
-   | but :byrne-angle:`blue` :byrne-op:`gt` :byrne-angle:`yellow` (pr. 16.)
+   | Then will :byrne-angle:`blue` = :byrne-angle:`black` :just:`(pr. 5.) <euclid:I.5>`;
+   | but :byrne-angle:`blue` :byrne-op:`gt` :byrne-angle:`yellow` :just:`(pr. 16.) <euclid:I.16>`
    | :byrne-op:`therefore` :byrne-angle:`black` :byrne-op:`gt` :byrne-angle:`yellow` and much more
    | is :byrne-angle:`black+red` :byrne-op:`gt` :byrne-angle:`yellow` .
 

@@ -20,7 +20,7 @@ Pointer-Free Proof Structure
 
 In :ref:`Proposition V.19 <byrne-v-19>`, :person:`Oliver Byrne <byrne>` renders :person:`Euclid's <euclid>` theorem from :person:`Robert Simson's <simson>` text into self-naming colour and symbol registers without alphabetic vertex labels. Inline colored symbols: :byrne-mag:`red shield`, (black outline arch), :byrne-sq:`blue filled`, :byrne-mag:`yellow diamond`.
 
-**Logical Citations in Print:** ``alter``, ``divid``, *hyp*, :just:`V.11`.
+**Logical Citations in Print:** :just:`[V.def.12] <euclid:V.def.12>`, :just:`[V.def.15] <euclid:V.def.15>`, *hyp*, :just:`V.11`.
 
 Folio Audit Trail & Scholarly Provenance
 ----------------------------------------

@@ -7,6 +7,7 @@
 :folio: 0153
 :folios: 0153
 :page: 119
+:excerpt: From a given circle to cut off a segment admitting an angle equal to a given rectilineal angle.
 
 .. _byrne-iii-34:
 
@@ -24,7 +25,7 @@ Pickering 1847 Visual Demonstration
 
    *To cut off from a given circle* :byrne-circle:`blue solid` *a segment which shall contain an angle equal to a given angle* :byrne-angle:`red` .
 
-   Draw :byrne-line:`red solid` (B. 3. pr. 17.), a tangent to the circle at any point; at the point of contact make
+   Draw :byrne-line:`red solid` :just:`(B. 3. pr. 17.) <euclid:III.17>`, a tangent to the circle at any point; at the point of contact make
 
    :byrne-angle:`blue` = :byrne-angle:`red` the given angle;
 
@@ -34,7 +35,7 @@ Pickering 1847 Visual Demonstration
 
    and :byrne-line:`black solid` cuts it, the
 
-   angle in :byrne-arc:`yellow solid` = :byrne-angle:`blue` (B. 3. pr. 32.),
+   angle in :byrne-arc:`yellow solid` = :byrne-angle:`blue` :just:`(B. 3. pr. 32.) <euclid:III.32>`,
 
    but :byrne-angle:`blue` = :byrne-angle:`red` (const.)
 

@@ -6,6 +6,7 @@
 :folio: 0157
 :folios: 0157, 0158
 :page: 123
+:excerpt: Book IV Definitions I–VII defining rectilinear figures inscribed in or circumscribed about rectilinear figures and circles, and chords fitted into a circle.
 
 .. _byrne-iv-defs:
 

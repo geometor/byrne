@@ -7,6 +7,7 @@
 :folio: 0221
 :folios: 0221
 :page: 187
+:excerpt: Convertendo: if four magnitudes are proportionals, the first is to its excess above the second as the third is to its excess above the fourth.
 
 .. _byrne-v-e:
 
@@ -43,7 +44,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 221 (p. 187)
 * **Chiswick Press Visual Design:** Inline colored symbols: :byrne-circle:`blue`, (black outline diamond), :byrne-sq:`red filled`, :byrne-mag:`yellow diamond`.
-* **Cited Deductive Dependencies:** ``divid``, ``inver``, ``compo``
+* **Cited Deductive Dependencies:** :just:`[V.def.15] <euclid:V.def.15>`, :just:`[V.def.13] <euclid:V.def.13>`, :just:`[V.def.14] <euclid:V.def.14>`
 
 ----
 

@@ -7,6 +7,7 @@
 :folio: 0213
 :folios: 0213
 :page: 179
+:excerpt: Parts have the same ratio as the same multiples of them taken in corresponding order.
 
 .. _byrne-v-15:
 
@@ -30,7 +31,7 @@ Pickering 1847 Visual Demonstration
    | For :byrne-mag:`red circle` : :byrne-mag:`yellow square` = :byrne-mag:`red circle` : :byrne-mag:`yellow square`
    | = :byrne-mag:`red circle` : :byrne-mag:`yellow square`
    | = :byrne-mag:`red circle` : :byrne-mag:`yellow square`
-   | :byrne-op:`therefore` :byrne-mag:`red circle` : :byrne-mag:`yellow square` :byrne-op:`prop` 4 :byrne-mag:`red circle` : 4 :byrne-mag:`yellow square`. (B. 5. pr. 12).
+   | :byrne-op:`therefore` :byrne-mag:`red circle` : :byrne-mag:`yellow square` :byrne-op:`prop` 4 :byrne-mag:`red circle` : 4 :byrne-mag:`yellow square`. :just:`(B. 5. pr. 12) <euclid:V.12>`.
 
    | And as the same reasoning is generally applicable, we have
    | :byrne-mag:`red circle` : :byrne-mag:`yellow square` :byrne-op:`prop` :math:`M'` :byrne-mag:`red circle` : :math:`M'` :byrne-mag:`yellow square`.

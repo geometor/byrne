@@ -7,6 +7,7 @@
 :folio: 0160
 :folios: 0160
 :page: 126
+:excerpt: In a given circle to inscribe a triangle equiangular with a given triangle.
 
 .. _byrne-iv-2:
 
@@ -24,9 +25,9 @@ Pickering 1847 Visual Demonstration
 
    *IN a given circle* :byrne-circle:`black` *to inscribe a triangle equiangular to a given triangle.*
 
-   To any point of the given circle draw :byrne-line:`red solid`, a tangent (B. 3. pr. 17.); and at the point of contact
+   To any point of the given circle draw :byrne-line:`red solid`, a tangent :just:`(B. 3. pr. 17.) <euclid:III.17>`; and at the point of contact
 
-   make :byrne-angle:`blue` = :byrne-angle:`blue` (B. 1. pr. 23.)
+   make :byrne-angle:`blue` = :byrne-angle:`blue` :just:`(B. 1. pr. 23.) <euclid:I.23>`
 
    and in like manner :byrne-angle:`yellow` = :byrne-angle:`yellow`, and
 
@@ -34,13 +35,13 @@ Pickering 1847 Visual Demonstration
 
    Because :byrne-angle:`blue` = :byrne-angle:`blue` (const.)
 
-   and :byrne-angle:`blue` = :byrne-angle:`black` (B. 3. pr. 32.)
+   and :byrne-angle:`blue` = :byrne-angle:`black` :just:`(B. 3. pr. 32.) <euclid:III.32>`
 
    :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`blue`; also
 
    :byrne-angle:`black outline` = :byrne-angle:`yellow` for the same reason.
 
-   :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`red` (B. 1. pr. 32.),
+   :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`red` :just:`(B. 1. pr. 32.) <euclid:I.32>`,
 
    and therefore the triangle inscribed in the circle is equiangular to the given one.
 

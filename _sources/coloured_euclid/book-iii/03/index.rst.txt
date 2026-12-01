@@ -7,6 +7,7 @@
 :folio: 0110
 :folios: 0110
 :page: 76
+:excerpt: If in a circle a straight line through the centre bisect a straight line not through the centre, it also cuts it at right angles; and if it cut it at right angles, it also bisects it.
 
 .. _byrne-iii-3:
 
@@ -28,14 +29,14 @@ Pickering 1847 Visual Demonstration
 
    | In :byrne-tri:`yellow/black/red` and :byrne-tri:`black/blue/red`
    | :byrne-line:`yellow solid` = :byrne-line:`blue solid` , :byrne-line:`black solid` common, and
-   | :byrne-line:`red solid` = :byrne-line:`red dotted` :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`yellow` (B. 1. pr. 8.)
-   | and :byrne-op:`therefore` :byrne-line:`black solid` :byrne-op:`perp` :byrne-line:`red solid-dotted` (B. 1. def. 7.)
+   | :byrne-line:`red solid` = :byrne-line:`red dotted` :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`yellow` :just:`(B. 1. pr. 8.) <euclid:I.8>`
+   | and :byrne-op:`therefore` :byrne-line:`black solid` :byrne-op:`perp` :byrne-line:`red solid-dotted` :just:`(B. 1. def. 7.) <euclid:I.def.10>`
    | Again let :byrne-line:`black solid` :byrne-op:`perp` :byrne-line:`red solid-dotted`
    | Then in :byrne-tri:`yellow/black/red` and :byrne-tri:`black/blue/red`
-   | :byrne-angle:`blue` = :byrne-angle:`red` (B. 1. pr. 5.)
+   | :byrne-angle:`blue` = :byrne-angle:`red` :just:`(B. 1. pr. 5.) <euclid:I.5>`
    | :byrne-angle:`black` = :byrne-angle:`yellow` (hyp.)
    | and :byrne-line:`yellow solid` = :byrne-line:`blue solid`
-   | :byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`red dotted` (B. 1. pr. 26.)
+   | :byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`red dotted` :just:`(B. 1. pr. 26.) <euclid:I.26>`
    | and :byrne-op:`therefore` :byrne-line:`black solid` bisects :byrne-line:`red solid-dotted` .
 
    Q. E. D.

@@ -7,6 +7,7 @@
 :folio: 0294
 :folios: 0294
 :page: 260
+:excerpt: If two triangles having two sides proportional to two sides be placed together at one angle so that their corresponding sides are also parallel, the remaining sides of the triangles will be in a straight line.
 
 .. _byrne-vi-32:
 
@@ -25,19 +26,19 @@ Pickering 1847 Visual Demonstration
    IF *two triangles* ( :byrne-tri:`blue/red/yellow` *and* :byrne-tri:`black outline` ), *have two sides proportional.* ( :byrne-line:`blue solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`blue dotted` : :byrne-line:`red dotted` ), *and be so placed at an angle that the homologous sides are parallel, the remaining sides* ( :byrne-line:`yellow solid` *and* :byrne-line:`yellow dotted` ) *form one right line.*
 
    | Since :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`blue dotted` ,
-   |     :byrne-angle:`yellow` = :byrne-angle:`yellow` (B. 1. pr. 29);
+   |     :byrne-angle:`yellow` = :byrne-angle:`yellow` :just:`(B. 1. pr. 29) <euclid:I.29>`;
    | and also since :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`red dotted` ,
-   |     :byrne-angle:`yellow` = :byrne-angle:`black` (B. 1. pr. 29);
+   |     :byrne-angle:`yellow` = :byrne-angle:`black` :just:`(B. 1. pr. 29) <euclid:I.29>`;
    | :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`black` ; and since
    | :byrne-line:`blue solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`blue dotted` : :byrne-line:`red dotted` (hyp.),
-   | the triangles are equiangular (B. 6. pr. 6);
+   | the triangles are equiangular :just:`(B. 6. pr. 6) <euclid:VI.6>`;
 
    | :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`black outline` :
    | but :byrne-angle:`yellow` = :byrne-angle:`yellow` ;
 
    | :byrne-op:`therefore` :byrne-angle:`blue` + :byrne-angle:`yellow` + :byrne-angle:`black outline` = :byrne-angle:`blue` + :byrne-angle:`yellow` + :byrne-angle:`red` =
-   | :byrne-op:`two-right-angles` (B. 1. pr. 32), and :byrne-op:`therefore` :byrne-line:`yellow solid` and :byrne-line:`yellow dotted`
-   | lie in the same straight line (B. 1. pr. 14).
+   | :byrne-op:`two-right-angles` :just:`(B. 1. pr. 32) <euclid:I.32>`, and :byrne-op:`therefore` :byrne-line:`yellow solid` and :byrne-line:`yellow dotted`
+   | lie in the same straight line :just:`(B. 1. pr. 14) <euclid:I.14>`.
 
    Q. E. D.
 

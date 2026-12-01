@@ -7,6 +7,7 @@
 :folio: 0181
 :folios: 0181
 :page: 147
+:excerpt: If there be any number of magnitudes whatever which are, respectively, equimultiples of any magnitudes equal in multitude, then, whatever multiple one of the magnitudes is of one, that multiple also will all be of all.
 
 .. _byrne-v-1:
 

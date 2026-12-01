@@ -7,6 +7,7 @@
 :folio: 0159
 :folios: 0159
 :page: 125
+:excerpt: Into a given circle to fit a straight line equal to a given straight line which is not greater than the diameter of the circle.
 
 .. _byrne-iv-1:
 
@@ -32,7 +33,7 @@ Pickering 1847 Visual Demonstration
 
    :byrne-line:`red solid-dotted` :byrne-op:`gt` :byrne-line:`blue solid` (hyp.);
 
-   make :byrne-line:`red dotted` = :byrne-line:`blue solid` (B. 1. pr. 3.) with :byrne-line:`red dashed` as radius,
+   make :byrne-line:`red dotted` = :byrne-line:`blue solid` :just:`(B. 1. pr. 3.) <euclid:I.3>` with :byrne-line:`red dashed` as radius,
 
    describe :byrne-circle:`blue`, cutting :byrne-circle:`yellow`, and
 
@@ -40,7 +41,7 @@ Pickering 1847 Visual Demonstration
 
    For :byrne-line:`yellow solid` = :byrne-line:`red dotted` = :byrne-line:`blue solid`
 
-   (B. 1. def. 15. const.)
+   (:just:`B. 1. def. 15. <euclid:I.def.15>` const.)
 
    Q\. E\. D\.
 

@@ -7,6 +7,7 @@
 :folio: 0190
 :folios: 0190
 :page: 156
+:excerpt: If a magnitude be the same multiple of a magnitude that a part subtracted is of a part subtracted, the remainder will also be the same multiple of the remainder that the whole is of the whole.
 
 .. _byrne-v-5:
 

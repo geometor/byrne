@@ -7,6 +7,7 @@
 :folio: 0056
 :folios: 0056
 :page: 22
+:excerpt: Out of three straight lines, which are equal to three given straight lines, to construct a triangle: thus it is necessary that two of the straight lines taken together in any manner should be greater than the remaining one.
 
 .. _byrne-i-22:
 
@@ -24,12 +25,12 @@ Pickering 1847 Visual Demonstration
 
    Given three right lines { :byrne-line:`black dotted` , :byrne-line:`red dotted` , :byrne-line:`blue dotted` } the sum of any two greater than the third, to construct a triangle whose sides shall be respectively equal to the given lines.
 
-   | Assume :byrne-line:`black solid` = :byrne-line:`black dotted` (pr. 3.).
+   | Assume :byrne-line:`black solid` = :byrne-line:`black dotted` :just:`(pr. 3.) <euclid:I.3>`.
    | Draw :byrne-line:`blue solid` = :byrne-line:`blue dotted`
-   | and :byrne-line:`red solid` = :byrne-line:`red dotted` (pr. 2.).
+   | and :byrne-line:`red solid` = :byrne-line:`red dotted` :just:`(pr. 2.) <euclid:I.2>`.
 
    | With :byrne-line:`blue solid` and :byrne-line:`red solid` as radii,
-   | describe :byrne-circle:`blue solid` and :byrne-circle:`red solid` (post. 3.);
+   | describe :byrne-circle:`blue solid` and :byrne-circle:`red solid` :just:`(post. 3.) <euclid:I.post.3>`;
    | draw :byrne-line:`yellow dotted` and :byrne-line:`yellow solid` ,
    | then will :byrne-tri:`yellow/yellow/black` be the triangle required.
 

@@ -7,6 +7,7 @@
 :folio: 0057
 :folios: 0057
 :page: 23
+:excerpt: On a given straight line and at a point on it to construct a rectilineal angle equal to a given rectilineal angle.
 
 .. _byrne-i-23:
 
@@ -27,11 +28,11 @@ Pickering 1847 Visual Demonstration
    | Draw :byrne-line:`red solid` between any two points
    | in the legs of the given angle.
 
-   | Construct :byrne-tri:`yellow/red/black` (pr. 22.).
+   | Construct :byrne-tri:`yellow/red/black` :just:`(pr. 22.) <euclid:I.22>`.
    | so that :byrne-line:`black solid` = :byrne-line:`black solid` , :byrne-line:`yellow solid` = :byrne-line:`blue solid`
    | and :byrne-line:`red solid` :byrne-line:`red solid` .
 
-   Then :byrne-angle:`blue` = :byrne-angle:`red` (pr. 8.).
+   Then :byrne-angle:`blue` = :byrne-angle:`red` :just:`(pr. 8.) <euclid:I.8>`.
 
    Q. E. D.
 

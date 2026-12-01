@@ -4,6 +4,7 @@
 :folio: 0022
 :folios: 0022, 0023, 0024, 0025, 0026
 :page: xviii
+:excerpt: Robert Simson's 35 Book I Definitions in Chiswick Press four-color register, from points, lines, and angles through circles, triangles, quadrilaterals, and parallel straight lines.
 
 .. _byrne-foundations-defs:
 

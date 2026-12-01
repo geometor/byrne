@@ -7,6 +7,7 @@
 :folio: 0254
 :folios: 0254, 0255
 :page: 220
+:excerpt: If two triangles have their sides proportional, the triangles will be equiangular and will have those angles equal which the corresponding sides subtend.
 
 .. _byrne-vi-5:
 
@@ -31,26 +32,26 @@ Pickering 1847 Visual Demonstration
    From the extremities of :byrne-line:`black solid` , draw :byrne-line:`yellow solid` and :byrne-line:`yellow dashed` , making
 
    | :byrne-angle:`blue` = :byrne-angle:`blue` ,
-   | :byrne-angle:`red` = :byrne-angle:`red` (B. 1. pr. 23);
-   | and consequently :byrne-angle:`black` = :byrne-angle:`yellow` (B. 1. pr. 32),
+   | :byrne-angle:`red` = :byrne-angle:`red` :just:`(B. 1. pr. 23) <euclid:I.23>`;
+   | and consequently :byrne-angle:`black` = :byrne-angle:`yellow` :just:`(B. 1. pr. 32) <euclid:I.32>`,
    | and since the triangles are equiangular,
    | :byrne-line:`red dashed` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black solid`
-   | (B. 6. pr. 4);
+   | :just:`(B. 6. pr. 4) <euclid:VI.4>`;
    | but :byrne-line:`red dashed` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`black solid` (hyp.);
    | :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black solid` ,
-   | and consequently :byrne-line:`red solid` = :byrne-line:`yellow solid` (B. 5. pr. 9).
+   | and consequently :byrne-line:`red solid` = :byrne-line:`yellow solid` :just:`(B. 5. pr. 9) <euclid:V.9>`.
 
    | In the like manner it may be shown that
    | :byrne-line:`blue solid` = :byrne-line:`yellow dashed` .
 
    Therefore, the two triangles having a common base :byrne-line:`black solid` , and their sides equal, have also equal angles opposite to equal sides, i. e.
 
-   | :byrne-angle:`yellow` = :byrne-angle:`blue` and :byrne-angle:`red outline` = :byrne-angle:`red` (B. 1. pr. 8).
+   | :byrne-angle:`yellow` = :byrne-angle:`blue` and :byrne-angle:`red outline` = :byrne-angle:`red` :just:`(B. 1. pr. 8) <euclid:I.8>`.
 
    | But :byrne-angle:`blue` = :byrne-angle:`blue` (const.)
    | and :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`blue` ; for the same
    | reason :byrne-angle:`red outline` = :byrne-angle:`red` , and
-   | consequently :byrne-angle:`black` = :byrne-angle:`yellow` (B. 1. pr. 32);
+   | consequently :byrne-angle:`black` = :byrne-angle:`yellow` :just:`(B. 1. pr. 32) <euclid:I.32>`;
 
    and therefore the triangles are equiangular, and it is evident that the homologous sides subtend the equal angles.
 

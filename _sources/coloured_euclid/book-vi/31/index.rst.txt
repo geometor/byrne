@@ -7,6 +7,7 @@
 :folio: 0293
 :folios: 0293
 :page: 259
+:excerpt: In right-angled triangles the figure on the side subtending the right angle is equal to the similar and similarly described figures on the sides containing the right angle.
 
 .. _byrne-vi-31:
 
@@ -26,13 +27,13 @@ Pickering 1847 Visual Demonstration
 
    | From the right angle draw :byrne-line:`black solid` perpendicular to :byrne-line:`blue solid-dotted` ;
    | then :byrne-line:`blue solid-dotted` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`blue solid`
-   | (B. 6. pr. 8).
+   | :just:`(B. 6. pr. 8) <euclid:VI.8>`.
 
    | :byrne-op:`therefore` :byrne-rect:`red filled` : :byrne-rect:`yellow filled` :byrne-op:`prop` :byrne-line:`blue solid-dotted` : :byrne-line:`blue solid`
-   | (B. 6. pr. 20).
+   | :just:`(B. 6. pr. 20) <euclid:VI.20>`.
 
    | but :byrne-rect:`red filled` : :byrne-rect:`blue filled` :byrne-op:`prop` :byrne-line:`blue solid-dotted` : :byrne-line:`blue dotted`
-   | (B. 6. pr. 20).
+   | :just:`(B. 6. pr. 20) <euclid:VI.20>`.
 
    | Hence :byrne-line:`blue dotted` + :byrne-line:`blue solid` : :byrne-line:`blue solid-dotted`
    |     :byrne-op:`prop` :byrne-rect:`blue filled` + :byrne-rect:`yellow filled` : :byrne-rect:`red filled` ;

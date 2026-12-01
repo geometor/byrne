@@ -8,6 +8,7 @@
 :folios: 0049
 :page: 15
 :featured_image: /_static/figures/i15.svg
+:excerpt: If two straight lines cut one another, they make the vertical angles equal to one another.
 
 .. _byrne-i-15:
 
@@ -28,13 +29,13 @@ Proposition I.15 — Equality of Vertical Angles
 
 .. container:: byrne-eq-block
 
-   **Demonstration (:just:`I.13`, :just:`C.N.1`, :just:`C.N.3`).**
+   **Demonstration (:just:`I.13`, :just:`[C.N.1] <euclid:I.cn.1>`, :just:`[C.N.3] <euclid:I.cn.3>`).**
 
    :byrne-angle:`yellow <i15:< C E A )>` + :byrne-angle:`red <i15:< B E C )>` = :byrne-op:`two-right-angles` (:just:`I.13`),
 
    :byrne-angle:`black <i15:< D E B )>` + :byrne-angle:`red <i15:< B E C )>` = :byrne-op:`two-right-angles` (:just:`I.13`),
 
-   :byrne-op:`therefore` :byrne-angle:`yellow <i15:< C E A )>` = :byrne-angle:`black <i15:< D E B )>` (:just:`C.N.1`, :just:`C.N.3`).
+   :byrne-op:`therefore` :byrne-angle:`yellow <i15:< C E A )>` = :byrne-angle:`black <i15:< D E B )>` (:just:`[C.N.1] <euclid:I.cn.1>`, :just:`[C.N.3] <euclid:I.cn.3>`).
 
    In the same manner it may be shown that
 

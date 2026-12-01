@@ -7,6 +7,7 @@
 :folio: 0088
 :folios: 0088
 :page: 54
+:excerpt: If a straight line be cut at random, the rectangle contained by the whole and both of the segments is equal to the square on the whole.
 
 .. _byrne-ii-2:
 
@@ -27,8 +28,8 @@ Pickering 1847 Visual Demonstration
    | :byrne-line:`blue solid` :byrne-line:`red solid squared` = { :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`blue solid`
    |                                                           { + :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid`
 
-   | Describe :byrne-rect:`red filled` :byrne-rect:`yellow filled` (B. I. pr. 46.)
-   | Draw :byrne-line:`black solid` parallel to :byrne-line:`black dashed` (B. I. pr. 31 )
+   | Describe :byrne-rect:`red filled` :byrne-rect:`yellow filled` :just:`(B. I. pr. 46.) <euclid:I.46>`
+   | Draw :byrne-line:`black solid` parallel to :byrne-line:`black dashed` :just:`(B. I. pr. 31 ) <euclid:I.31>`
 
    | :byrne-rect:`red filled` :byrne-rect:`yellow filled` = :byrne-line:`blue solid` :byrne-line:`red solid squared`
    | :byrne-rect:`red filled` = :byrne-line:`black solid` · :byrne-line:`blue solid` = :byrne-line:`black solid` :byrne-line:`red solid` · :byrne-line:`blue solid`

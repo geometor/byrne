@@ -7,6 +7,7 @@
 :folio: 0250
 :folios: 0250, 0251
 :page: 216
+:excerpt: Angle Bisector Theorem: a straight line bisecting an interior angle of a triangle divides the opposite base in the ratio of the remaining two sides, and conversely.
 
 .. _byrne-vi-3:
 
@@ -33,28 +34,28 @@ Pickering 1847 Visual Demonstration
    **PART I.**
 
    | Draw :byrne-line:`blue dashed` :byrne-op:`parallel` :byrne-line:`blue solid` , to meet :byrne-line:`red dashed` ;
-   | then, :byrne-angle:`yellow` = :byrne-angle:`blue` (B. 1. pr. 29),
+   | then, :byrne-angle:`yellow` = :byrne-angle:`blue` :just:`(B. 1. pr. 29) <euclid:I.29>`,
    | :byrne-op:`therefore` :byrne-angle:`black` = :byrne-angle:`blue` ; but :byrne-angle:`black` = :byrne-angle:`red` , :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`blue` ,
-   | :byrne-op:`therefore` :byrne-line:`red dashed` = :byrne-line:`yellow solid` (B. 1. pr. 6);
+   | :byrne-op:`therefore` :byrne-line:`red dashed` = :byrne-line:`yellow solid` :just:`(B. 1. pr. 6) <euclid:I.6>`;
    | and because :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`blue dashed` ,
    | :byrne-line:`red dashed` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`black dashed` : :byrne-line:`black solid`
-   | (B. 6. pr. 2);
+   | :just:`(B. 6. pr. 2) <euclid:VI.2>`;
    | but :byrne-line:`red dashed` = :byrne-line:`yellow solid` ;
    | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`black dashed` : :byrne-line:`black solid`
-   | (B. 5. pr. 7).
+   | :just:`(B. 5. pr. 7) <euclid:V.7>`.
 
    **PART II.**
 
    | Let the same construction remain,
    | and :byrne-line:`red solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`black dashed`
-   | (B. 6. pr. 2);
+   | :just:`(B. 6. pr. 2) <euclid:VI.2>`;
    | but :byrne-line:`black solid` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` (hyp.)
    | :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid`
-   | (B. 5. pr. 11).
-   | and :byrne-op:`therefore` :byrne-line:`red dashed` = :byrne-line:`yellow solid` (B. 5. pr. 9),
-   | and :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`red` (B. 1. pr. 5); but since
+   | :just:`(B. 5. pr. 11) <euclid:V.11>`.
+   | and :byrne-op:`therefore` :byrne-line:`red dashed` = :byrne-line:`yellow solid` :just:`(B. 5. pr. 9) <euclid:V.9>`,
+   | and :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`red` :just:`(B. 1. pr. 5) <euclid:I.5>`; but since
    | :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`blue dashed` ; :byrne-angle:`black` = :byrne-angle:`red` ,
-   | and :byrne-angle:`yellow` = :byrne-angle:`blue` (B. 1. pr. 29);
+   | and :byrne-angle:`yellow` = :byrne-angle:`blue` :just:`(B. 1. pr. 29) <euclid:I.29>`;
    | :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`red` , and :byrne-angle:`yellow` = :byrne-angle:`black` ,
    | and :byrne-op:`therefore` :byrne-line:`blue solid` bisects :byrne-angle:`yellow+black` .
 

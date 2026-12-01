@@ -7,6 +7,7 @@
 :folio: 0043
 :folios: 0043
 :page: 9
+:excerpt: To bisect a given rectilineal angle.
 
 .. _byrne-i-9:
 
@@ -24,15 +25,15 @@ Pickering 1847 Visual Demonstration
 
    TO *bisect a given rectilinear angle* ( :byrne-angle:`blue+yellow` ).
 
-   | Take :byrne-line:`red solid` = :byrne-line:`red solid` (pr. 3.)
+   | Take :byrne-line:`red solid` = :byrne-line:`red solid` :just:`(pr. 3.) <euclid:I.3>`
    | draw :byrne-line:`yellow solid` , upon which
-   | describe :byrne-tri:`blue/blue/yellow` (pr. 1.),
+   | describe :byrne-tri:`blue/blue/yellow` :just:`(pr. 1.) <euclid:I.1>`,
    | draw :byrne-line:`black solid` .
 
    | Because :byrne-line:`red solid` = :byrne-line:`red solid` (const.)
    | and :byrne-line:`black solid` common to the two triangles
    | and :byrne-line:`blue solid` = :byrne-line:`blue solid` (const.),
-   | :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`yellow` (pr. 8.)
+   | :byrne-op:`therefore` :byrne-angle:`blue` = :byrne-angle:`yellow` :just:`(pr. 8.) <euclid:I.8>`
    | Q. E. D.
 
 Pickering 1847 Visual & Deductive Record

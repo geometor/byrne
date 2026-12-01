@@ -7,6 +7,7 @@
 :folio: 0132
 :folios: 0132, 0133
 :page: 98
+:excerpt: From a given point to draw a straight line touching a given circle.
 
 .. _byrne-iii-17:
 
@@ -24,7 +25,7 @@ Pickering 1847 Visual Demonstration
 
    *To draw a tangent to a given circle* :byrne-circle:`red solid` *from a given point, either in or outside of its circumference.*
 
-   If the given point be in the circumference, as at :byrne-line:`black dotted` :byrne-line:`blue solid` , it is plain that the straight line :byrne-line:`blue solid` :byrne-op:`perp` :byrne-line:`black dotted` the radius, will be the required tangent (B. 3. pr. 16.) But if the given point :byrne-line:`red solid` :byrne-line:`blue solid` be outside of the circumference, draw :byrne-line:`red solid-dotted` from it to the centre, cutting :byrne-circle:`red solid` ; and
+   If the given point be in the circumference, as at :byrne-line:`black dotted` :byrne-line:`blue solid` , it is plain that the straight line :byrne-line:`blue solid` :byrne-op:`perp` :byrne-line:`black dotted` the radius, will be the required tangent :just:`(B. 3. pr. 16.) <euclid:III.16>` But if the given point :byrne-line:`red solid` :byrne-line:`blue solid` be outside of the circumference, draw :byrne-line:`red solid-dotted` from it to the centre, cutting :byrne-circle:`red solid` ; and
 
    draw :byrne-line:`blue dotted` :byrne-op:`perp` :byrne-line:`red dotted` , describe :byrne-circle:`yellow solid`
 
@@ -38,7 +39,7 @@ Pickering 1847 Visual Demonstration
 
    and :byrne-line:`red dotted` = :byrne-line:`black dashed` ,
 
-   :byrne-op:`therefore` (B. 1. pr. 4.) :byrne-angle:`yellow` = :byrne-angle:`yellow` = a right angle,
+   :byrne-op:`therefore` :just:`(B. 1. pr. 4.) <euclid:I.4>` :byrne-angle:`yellow` = :byrne-angle:`yellow` = a right angle,
 
    :byrne-op:`therefore` :byrne-line:`blue solid` is a tangent to :byrne-circle:`red solid` .
 

@@ -4,6 +4,7 @@
 :folio: 0026
 :folios: 0026, 0027
 :page: xxii
+:excerpt: Euclid's three constructive compass-and-straightedge Postulates and Simson's twelve Book I Axioms, illustrated by Byrne's polychrome Parallel Postulate figure (Axiom XII).
 
 .. _byrne-foundations-postulates:
 
@@ -20,14 +21,14 @@ Postulates (I–III) & Axioms (I–XII)
 
 **Axioms (Leaves 26–27, pp. xxii–xxiii)**
 
-* **Axiom I** (:just:`C.N.1`): Things which are equal to the same thing are equal to one another.
-* **Axiom II** (:just:`C.N.2`): If equals be added to equals, the wholes are equal.
+* **Axiom I** (:just:`[C.N.1] <euclid:I.cn.1>`): Things which are equal to the same thing are equal to one another.
+* **Axiom II** (:just:`[C.N.2] <euclid:I.cn.2>`): If equals be added to equals, the wholes are equal.
 
-* **Axiom III** (:just:`C.N.3`): If equals be taken from equals, the remainders are equal.
+* **Axiom III** (:just:`[C.N.3] <euclid:I.cn.3>`): If equals be taken from equals, the remainders are equal.
 * **Axioms IV–V**: If equals be added to or taken from unequals, the wholes or remainders are unequal (:byrne-op:`gt` / :byrne-op:`lt`).
 * **Axioms VI–VII**: Things which are double of the same, or halves of the same, are equal to one another.
-* **Axiom VIII** (:just:`C.N.4`): Magnitudes which coincide with one another, that is, which exactly fill the same space, are equal to one another.
-* **Axiom IX** (:just:`C.N.5`): The whole is greater (:byrne-op:`gt`) than its part.
+* **Axiom VIII** (:just:`[C.N.4] <euclid:I.cn.4>`): Magnitudes which coincide with one another, that is, which exactly fill the same space, are equal to one another.
+* **Axiom IX** (:just:`[C.N.5] <euclid:I.cn.5>`): The whole is greater (:byrne-op:`gt`) than its part.
 * **Axiom X**: Two straight lines cannot enclose a space.
 * **Axiom XI** (:just:`I.post.4` / ``G.27``): All right angles (:byrne-op:`right-angle`) are equal to one another.
 * **Axiom XII** (:just:`I.post.5` / ``G.28``): If a straight line meet two straight lines, so as to make the two interior angles on the same side of it taken together less (:byrne-op:`lt`) than two right angles (:byrne-op:`two-right-angles`), these straight lines, being continually produced, shall at length meet on that side on which are the angles which are less than two right angles.
