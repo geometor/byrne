@@ -7,6 +7,7 @@
 :folio: 0042
 :folios: 0042
 :page: 8
+:excerpt: If two triangles have the two sides equal to two sides respectively, and have also the base equal to the base, they will also have the angles equal which are contained by the equal straight lines.
 
 .. _byrne-i-8:
 

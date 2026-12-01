@@ -7,10 +7,10 @@ Folio 0035 (p. 1)
 
 ON *a given finite straight line* ( :byrne-line:`black solid` ) *to describe an equilateral triangle.*
 
-| Describe :byrne-circle:`blue solid` and :byrne-circle:`red solid` (postulate 3.); draw :byrne-line:`yellow solid` and :byrne-line:`red solid` (post. 1.).
+| Describe :byrne-circle:`blue solid` and :byrne-circle:`red solid` (postulate 3.); draw :byrne-line:`yellow solid` and :byrne-line:`red solid` :just:`(post. 1.) <euclid:I.post.1>`.
 | then will :byrne-tri:`yellow/red/black` be equilateral.
-| For :byrne-line:`black solid` = :byrne-line:`yellow solid` (def. 15.);
-| and :byrne-line:`black solid` = :byrne-line:`red solid` (def. 15.),
+| For :byrne-line:`black solid` = :byrne-line:`yellow solid` :just:`(def. 15.) <euclid:I.def.15>`;
+| and :byrne-line:`black solid` = :byrne-line:`red solid` :just:`(def. 15.) <euclid:I.def.15>`,
 | :byrne-op:`therefore` :byrne-line:`yellow solid` = :byrne-line:`red solid` (axiom. 1.);
 | and therefore :byrne-tri:`yellow/red/black` is the equilateral triangle required.
 | Q. E. D.

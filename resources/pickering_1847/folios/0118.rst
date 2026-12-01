@@ -5,7 +5,7 @@ Folio 0118 (p. 84)
 
 | Then in :byrne-tri:`black/red/black` and :byrne-tri:`blue/black/blue` we have :byrne-line:`red dotted` = :byrne-line:`blue dotted` ,
 | and :byrne-line:`black solid` common, and also :byrne-angle:`blue` = :byrne-angle:`yellow` ,
-| :byrne-op:`therefore` :byrne-line:`black dotted` :byrne-line:`red solid` = :byrne-line:`blue solid` (B. 1. pr. 4.);
+| :byrne-op:`therefore` :byrne-line:`black dotted` :byrne-line:`red solid` = :byrne-line:`blue solid` :just:`(B. 1. pr. 4.) <euclid:I.4>`;
 | but :byrne-line:`blue solid` = :byrne-line:`black dotted` ;
 | :byrne-op:`therefore` :byrne-line:`black dotted` = :byrne-line:`black dotted` :byrne-line:`red solid` , which is absurd.
 | :byrne-op:`therefore` :byrne-line:`blue dotted` is not = :byrne-line:`red dotted` , nor to any part

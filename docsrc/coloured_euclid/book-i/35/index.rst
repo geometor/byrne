@@ -7,6 +7,7 @@
 :folio: 0070
 :folios: 0070
 :page: 36
+:excerpt: Parallelograms which are on the same base and in the same parallels are equal to one another.
 
 .. _byrne-i-35:
 
@@ -25,11 +26,11 @@ Pickering 1847 Visual Demonstration
    Parallelograms on the same base, and between the same parallels, are (in area) equal.
 
    | On account of the parallels,
-   | :byrne-angle:`red` = :byrne-angle:`blue` ; (pr. 29.)
-   | :byrne-angle:`black` = :byrne-angle:`black outline` ; (pr. 29.)
-   | and :byrne-line:`blue solid` = :byrne-line:`red solid` (pr. 34.)
+   | :byrne-angle:`red` = :byrne-angle:`blue` ; :just:`(pr. 29.) <euclid:I.29>`
+   | :byrne-angle:`black` = :byrne-angle:`black outline` ; :just:`(pr. 29.) <euclid:I.29>`
+   | and :byrne-line:`blue solid` = :byrne-line:`red solid` :just:`(pr. 34.) <euclid:I.34>`
 
-   | But, :byrne-tri:`yellow filled` = :byrne-tri:`yellow filled` (pr. 8.)
+   | But, :byrne-tri:`yellow filled` = :byrne-tri:`yellow filled` :just:`(pr. 8.) <euclid:I.8>`
    | :byrne-op:`therefore` :byrne-rect:`yellow filled` :byrne-tri:`blue filled` minus :byrne-tri:`yellow filled` = :byrne-rect:`yellow filled` ,
    | and :byrne-rect:`yellow filled` :byrne-tri:`blue filled` minus :byrne-tri:`yellow filled` = :byrne-rect:`yellow filled` ;
    | :byrne-op:`therefore` :byrne-rect:`yellow filled` = :byrne-rect:`yellow filled` .

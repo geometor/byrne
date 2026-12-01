@@ -7,6 +7,7 @@
 :folio: 0273
 :folios: 0273, 0274
 :page: 239
+:excerpt: On a given straight line to describe a rectilinear figure similar and similarly situated to a given rectilinear figure.
 
 .. _byrne-vi-18:
 
@@ -34,7 +35,7 @@ Pickering 1847 Visual Demonstration
 
    Then :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled` is similar to :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled` .
 
-   It is evident from the construction and (B. 1. pr. 32) that the figures are equiangular ; and since the triangles :byrne-tri:`yellow filled` and :byrne-tri:`yellow filled` are equiangular ; then by (B. 6. pr. 4),
+   It is evident from the construction and :just:`(B. 1. pr. 32) <euclid:I.32>` that the figures are equiangular ; and since the triangles :byrne-tri:`yellow filled` and :byrne-tri:`yellow filled` are equiangular ; then by :just:`(B. 6. pr. 4) <euclid:VI.4>`,
 
    | :byrne-line:`black solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`black dotted` : :byrne-line:`black solid`
    | and :byrne-line:`blue solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`red dashed` .
@@ -43,11 +44,11 @@ Pickering 1847 Visual Demonstration
    | :byrne-line:`red solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`red dotted` : :byrne-line:`yellow solid` ;
    | :byrne-op:`therefore` ex æquali,
    | :byrne-line:`blue solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`yellow solid`
-   | (B. 6. pr. 22.)
+   | :just:`(B. 6. pr. 22.) <euclid:VI.22>`
 
    In like manner it may be shown that the remaining sides of the two figures are proportional.
 
-   | :byrne-op:`therefore` by (B. 6. def. 1.)
+   | :byrne-op:`therefore` by :just:`(B. 6. def. 1.) <euclid:VI.def.1>`
    | :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled` is similar to :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled`
    | and similarly situated ; and on the given line :byrne-line:`black solid` .
 

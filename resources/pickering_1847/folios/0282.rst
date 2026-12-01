@@ -4,7 +4,7 @@ Folio 0282 (p. 248)
 .. rubric:: BOOK VI. PROP. XXII. THEOR.
 
 | :byrne-op:`therefore` :byrne-tri:`yellow filled` : :byrne-tri:`red filled` :byrne-op:`prop` :byrne-sq:`blue filled` : :byrne-sq:`black outline`
-| (B. 5. pr. 11).
+| :just:`(B. 5. pr. 11) <euclid:V.11>`.
 
 PART II.
 
@@ -13,6 +13,6 @@ Let the same construction remain :
 | :byrne-tri:`yellow filled` : :byrne-tri:`red filled` :byrne-op:`prop` :byrne-sq:`blue filled` : :byrne-sq:`black outline` (hyp.),
 | :byrne-op:`therefore` :byrne-line:`black solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`red dotted` (const.)
 | and :byrne-op:`therefore` :byrne-line:`black solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` .
-| (B. 5. pr. 11).
+| :just:`(B. 5. pr. 11) <euclid:V.11>`.
 
 Q. E. D.

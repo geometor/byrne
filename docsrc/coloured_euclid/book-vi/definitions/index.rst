@@ -6,6 +6,7 @@
 :folio: 0245
 :folios: 0245
 :page: 211
+:excerpt: Book VI Definitions I–IV defining similar rectilinear figures, reciprocally proportional figures, extreme and mean ratio, and the altitude of a figure.
 
 .. _byrne-vi-defs:
 

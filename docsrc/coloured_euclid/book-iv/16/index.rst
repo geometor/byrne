@@ -7,6 +7,7 @@
 :folio: 0178
 :folios: 0178
 :page: 144
+:excerpt: In a given circle to inscribe a fifteen-angled figure which shall be both equilateral and equiangular.
 
 .. _byrne-iv-16:
 
@@ -34,7 +35,7 @@ Pickering 1847 Visual Demonstration
 
    :byrne-op:`therefore` the arc subtended by :byrne-line:`black dotted` = 1/15 difference of the whole circumference.
 
-   Hence if straight lines equal to :byrne-line:`black dotted` be placed in the circle (B. 4. pr. 1), an equilateral and equiangular quindecagon will be thus inscribed in the circle.
+   Hence if straight lines equal to :byrne-line:`black dotted` be placed in the circle :just:`(B. 4. pr. 1) <euclid:IV.1>`, an equilateral and equiangular quindecagon will be thus inscribed in the circle.
 
    Q\. E\. D\.
 

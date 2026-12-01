@@ -7,13 +7,13 @@ IF *any similar rectilinear figures be similarly described on the sides of a rig
 
 | From the right angle draw :byrne-line:`black solid` perpendicular to :byrne-line:`blue solid-dotted` ;
 | then :byrne-line:`blue solid-dotted` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`blue solid`
-| (B. 6. pr. 8).
+| :just:`(B. 6. pr. 8) <euclid:VI.8>`.
 
 | :byrne-op:`therefore` :byrne-rect:`red filled` : :byrne-rect:`yellow filled` :byrne-op:`prop` :byrne-line:`blue solid-dotted` : :byrne-line:`blue solid`
-| (B. 6. pr. 20).
+| :just:`(B. 6. pr. 20) <euclid:VI.20>`.
 
 | but :byrne-rect:`red filled` : :byrne-rect:`blue filled` :byrne-op:`prop` :byrne-line:`blue solid-dotted` : :byrne-line:`blue dotted`
-| (B. 6. pr. 20).
+| :just:`(B. 6. pr. 20) <euclid:VI.20>`.
 
 | Hence :byrne-line:`blue dotted` + :byrne-line:`blue solid` : :byrne-line:`blue solid-dotted`
 |     :byrne-op:`prop` :byrne-rect:`blue filled` + :byrne-rect:`yellow filled` : :byrne-rect:`red filled` ;

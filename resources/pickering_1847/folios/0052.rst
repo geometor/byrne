@@ -7,10 +7,10 @@ In any triangle :byrne-tri:`red/blue/black` if one side :byrne-line:`red solid-d
 
 i. e. :byrne-angle:`black+red` :byrne-op:`gt` :byrne-angle:`yellow`
 
-Make :byrne-line:`red solid` = :byrne-line:`blue solid` (pr. 3.), draw :byrne-line:`yellow solid` .
+Make :byrne-line:`red solid` = :byrne-line:`blue solid` :just:`(pr. 3.) <euclid:I.3>`, draw :byrne-line:`yellow solid` .
 
-| Then will :byrne-angle:`blue` = :byrne-angle:`black` (pr. 5.);
-| but :byrne-angle:`blue` :byrne-op:`gt` :byrne-angle:`yellow` (pr. 16.)
+| Then will :byrne-angle:`blue` = :byrne-angle:`black` :just:`(pr. 5.) <euclid:I.5>`;
+| but :byrne-angle:`blue` :byrne-op:`gt` :byrne-angle:`yellow` :just:`(pr. 16.) <euclid:I.16>`
 | :byrne-op:`therefore` :byrne-angle:`black` :byrne-op:`gt` :byrne-angle:`yellow` and much more
 | is :byrne-angle:`black+red` :byrne-op:`gt` :byrne-angle:`yellow` .
 

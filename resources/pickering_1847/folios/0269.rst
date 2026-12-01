@@ -4,18 +4,18 @@ Folio 0269 (p. 235)
 .. rubric:: BOOK VI. PROP. XV. THEOR.
 
 | :byrne-op:`therefore` :byrne-line:`blue solid` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid`
-| (B. 5. pr. 11.)
+| :just:`(B. 5. pr. 11.) <euclid:V.11>`
 
 II.
 
 Let the same construction remain, and
 
-| :byrne-tri:`red filled` : :byrne-tri:`blue filled` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid` (B. 6. pr. 1.)
+| :byrne-tri:`red filled` : :byrne-tri:`blue filled` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid` :just:`(B. 6. pr. 1.) <euclid:VI.1>`
 | and :byrne-line:`red solid` : :byrne-line:`yellow solid` :byrne-op:`prop` :byrne-tri:`yellow filled` : :byrne-tri:`blue filled`
-| (B. 6. pr. 1.)
+| :just:`(B. 6. pr. 1.) <euclid:VI.1>`
 
 | But :byrne-line:`blue solid` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` , (hyp.)
-| :byrne-op:`therefore` :byrne-tri:`red filled` : :byrne-tri:`blue filled` :byrne-op:`prop` :byrne-tri:`yellow filled` : :byrne-tri:`blue filled` (B. 5. pr. 11);
-| :byrne-op:`therefore` :byrne-tri:`red filled` = :byrne-tri:`yellow filled` (B. 5. pr. 9.)
+| :byrne-op:`therefore` :byrne-tri:`red filled` : :byrne-tri:`blue filled` :byrne-op:`prop` :byrne-tri:`yellow filled` : :byrne-tri:`blue filled` :just:`(B. 5. pr. 11) <euclid:V.11>`;
+| :byrne-op:`therefore` :byrne-tri:`red filled` = :byrne-tri:`yellow filled` :just:`(B. 5. pr. 9.) <euclid:V.9>`
 
 Q. E. D.

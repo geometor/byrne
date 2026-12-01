@@ -5,6 +5,8 @@
 :folio: 0007
 :folios: 0007
 :page: title
+:excerpt: Byrne's 1847 preliminary apparatus: polychrome title page, ocular pedagogy Introduction, Simson's 35 Book I Definitions, Postulates, Axioms, Elucidations, Symbols, and Corrigenda.
+:card_image: _static/figures/preliminaries.svg
 
 .. _byrne-preliminaries:
 .. _byrne-foundations:

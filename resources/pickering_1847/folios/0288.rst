@@ -10,6 +10,6 @@ OF *all the rectangles contained by the segments of a given straight line, the g
 
 then :byrne-sq:`red filled` :byrne-rect:`blue filled` :byrne-op:`gt` :byrne-rect:`blue filled` :byrne-rect:`yellow filled` .
 
-For it has been demonstrated already (B. 2. pr. 5), that the square of half the line is equal to the rectangle contained by any unequal segments together with the square of the part intermediate between the middle point and the point of unequal section. The square described on half the line exceeds therefore the rectangle contained by any unequal segments of the line.
+For it has been demonstrated already :just:`(B. 2. pr. 5) <euclid:II.5>`, that the square of half the line is equal to the rectangle contained by any unequal segments together with the square of the part intermediate between the middle point and the point of unequal section. The square described on half the line exceeds therefore the rectangle contained by any unequal segments of the line.
 
 Q. E. D.

@@ -7,6 +7,7 @@
 :folio: 0203
 :folios: 0203, 0204, 0205, 0206
 :page: 169
+:excerpt: Of unequal magnitudes, the greater has to the same a greater ratio than the less has; and the same has to the less a greater ratio than it has to the greater.
 
 .. _byrne-v-8:
 

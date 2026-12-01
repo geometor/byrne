@@ -7,9 +7,9 @@ Straight lines ( :byrne-line:`blue solid` and :byrne-line:`yellow solid` ) which
 
 | Draw :byrne-line:`black solid` the diagonal.
 | :byrne-line:`red solid` = :byrne-line:`red dotted` (hyp.)
-| :byrne-angle:`yellow` = :byrne-angle:`black` (pr. 29.)
+| :byrne-angle:`yellow` = :byrne-angle:`black` :just:`(pr. 29.) <euclid:I.29>`
 | and :byrne-line:`black solid` common to the two triangles;
-| :byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`yellow solid` , and :byrne-angle:`blue` = :byrne-angle:`red` (pr. 4.);
-| and :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`yellow solid` (pr. 27.).
+| :byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`yellow solid` , and :byrne-angle:`blue` = :byrne-angle:`red` :just:`(pr. 4.) <euclid:I.4>`;
+| and :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`yellow solid` :just:`(pr. 27.) <euclid:I.27>`.
 
 Q. E. D.

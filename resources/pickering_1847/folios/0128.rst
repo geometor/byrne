@@ -17,7 +17,7 @@ and :byrne-line:`yellow solid` = :byrne-line:`red solid` ,
 
 :byrne-op:`therefore` :byrne-line:`yellow solid` + :byrne-line:`yellow dashed` = :byrne-line:`red solid` :byrne-line:`black solid`
 
-but :byrne-line:`yellow solid` + :byrne-line:`yellow dotted` :byrne-op:`gt` :byrne-line:`blue solid` (B. 1. pr. 20.)
+but :byrne-line:`yellow solid` + :byrne-line:`yellow dotted` :byrne-op:`gt` :byrne-line:`blue solid` :just:`(B. 1. pr. 20.) <euclid:I.20>`
 
 :byrne-op:`therefore` :byrne-line:`red solid` :byrne-line:`black solid` :byrne-op:`gt` :byrne-line:`blue solid` .
 

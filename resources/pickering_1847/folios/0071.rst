@@ -6,12 +6,12 @@ Folio 0071 (p. 37)
 Parallelograms ( :byrne-rect:`red filled` and :byrne-rect:`yellow filled` ) on equal bases, and between the same parallels, are equal.
 
 | Draw :byrne-line:`yellow solid` and :byrne-line:`black dotted` ,
-| :byrne-line:`black solid` = :byrne-line:`blue solid` = :byrne-line:`red solid` , by (pr. 34, and hyp.);
+| :byrne-line:`black solid` = :byrne-line:`blue solid` = :byrne-line:`red solid` , by (:just:`pr. 34 <euclid:I.34>`, and hyp.);
 | :byrne-op:`therefore` :byrne-line:`black solid` = and :byrne-op:`parallel` :byrne-line:`red solid` ;
-| :byrne-op:`therefore` :byrne-line:`yellow solid` = and :byrne-op:`parallel` :byrne-line:`black dotted` (pr. 33.)
+| :byrne-op:`therefore` :byrne-line:`yellow solid` = and :byrne-op:`parallel` :byrne-line:`black dotted` :just:`(pr. 33.) <euclid:I.33>`
 
 | And therefore :byrne-rect:`blue filled` is a parallelogram:
-| but :byrne-rect:`red filled` = :byrne-rect:`blue filled` = :byrne-rect:`yellow filled` (pr. 35.)
-| :byrne-op:`therefore` :byrne-rect:`red filled` = :byrne-rect:`yellow filled` (ax. 1.).
+| but :byrne-rect:`red filled` = :byrne-rect:`blue filled` = :byrne-rect:`yellow filled` :just:`(pr. 35.) <euclid:I.35>`
+| :byrne-op:`therefore` :byrne-rect:`red filled` = :byrne-rect:`yellow filled` :just:`(ax. 1.) <euclid:I.cn.1>`.
 
 Q. E. D.

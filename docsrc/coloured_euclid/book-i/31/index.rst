@@ -7,6 +7,7 @@
 :folio: 0066
 :folios: 0066
 :page: 32
+:excerpt: Through a given point to draw a straight line parallel to a given straight line.
 
 .. _byrne-i-31:
 
@@ -26,8 +27,8 @@ Pickering 1847 Visual Demonstration
 
    | Draw :byrne-line:`black solid` from the point :byrne-line:`red solid` :byrne-line:`black solid` to any point :byrne-line:`black solid` :byrne-line:`blue solid`
    | in :byrne-line:`blue solid` ,
-   | make :byrne-angle:`yellow` = :byrne-angle:`red` (pr. 23.),
-   | then :byrne-line:`red solid-dotted` :byrne-op:`parallel` :byrne-line:`blue solid` (pr. 27.).
+   | make :byrne-angle:`yellow` = :byrne-angle:`red` :just:`(pr. 23.) <euclid:I.23>`,
+   | then :byrne-line:`red solid-dotted` :byrne-op:`parallel` :byrne-line:`blue solid` :just:`(pr. 27.) <euclid:I.27>`.
 
    Q. E. D.
 

@@ -11,9 +11,9 @@ The angle :byrne-angle:`yellow+black` in a semicircle is a right angle.
 
 Draw :byrne-line:`red solid` and :byrne-line:`blue solid` :byrne-line:`black solid`
 
-:byrne-angle:`red` = :byrne-angle:`yellow` and :byrne-angle:`blue` = :byrne-angle:`black` (B. 1. pr. 5.)
+:byrne-angle:`red` = :byrne-angle:`yellow` and :byrne-angle:`blue` = :byrne-angle:`black` :just:`(B. 1. pr. 5.) <euclid:I.5>`
 
-:byrne-angle:`blue` + :byrne-angle:`red` = :byrne-angle:`yellow+black` = the half of two right angles = a right angle. (B. 1. pr. 32.)
+:byrne-angle:`blue` + :byrne-angle:`red` = :byrne-angle:`yellow+black` = the half of two right angles = a right angle. :just:`(B. 1. pr. 32.) <euclid:I.32>`
 
 FIGURE II.
 

@@ -8,15 +8,15 @@ Folio 0104 (p. 70)
 | *To draw* :byrne-line:`blue solid` *such that,*
 | :byrne-line:`blue solid squared` = :byrne-mag:`yellow pentagon`
 
-| Make :byrne-rect:`red filled` = :byrne-mag:`yellow pentagon` (pr. 45, B. I.),
+| Make :byrne-rect:`red filled` = :byrne-mag:`yellow pentagon` :just:`(pr. 45, B. I.) <euclid:I.45>`,
 | produce :byrne-line:`black dotted` :byrne-line:`black solid` until :byrne-line:`black dotted` = :byrne-line:`yellow solid` ;
-| take :byrne-line:`black dotted` :byrne-line:`black dotted` = :byrne-line:`black solid` (pr. 10, B. I.),
-| Describe :byrne-arc:`red solid` (post. 3.),
+| take :byrne-line:`black dotted` :byrne-line:`black dotted` = :byrne-line:`black solid` :just:`(pr. 10, B. I.) <euclid:I.10>`,
+| Describe :byrne-arc:`red solid` :just:`(post. 3.) <euclid:I.post.3>`,
 | and produce :byrne-line:`yellow solid` to meet it : draw :byrne-line:`red solid` .
 
 | :byrne-line:`black solid squared` or :byrne-line:`red solid squared` = :byrne-line:`black dotted` · :byrne-line:`black dotted` :byrne-line:`black solid` + :byrne-line:`black dotted squared`
-| (pr. 5, B. 2.),
-| but :byrne-line:`red solid squared` = :byrne-line:`blue solid squared` + :byrne-line:`black dotted squared` (pr. 47, B. I.);
+| :just:`(pr. 5, B. 2.) <euclid:II.5>`,
+| but :byrne-line:`red solid squared` = :byrne-line:`blue solid squared` + :byrne-line:`black dotted squared` :just:`(pr. 47, B. I.) <euclid:I.47>`;
 | :byrne-op:`therefore` :byrne-line:`blue solid squared` + :byrne-line:`black dotted squared` = :byrne-line:`black dotted` · :byrne-line:`black dotted` :byrne-line:`black solid` + :byrne-line:`black dotted squared` ,
 | :byrne-op:`therefore` :byrne-line:`blue solid squared` = :byrne-line:`black dotted` · :byrne-line:`black dotted` :byrne-line:`black solid` , and
 | :byrne-op:`therefore` :byrne-line:`blue solid squared` = :byrne-rect:`red filled` = :byrne-mag:`yellow pentagon`

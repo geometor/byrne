@@ -7,6 +7,7 @@
 :folio: 0199
 :folios: 0199
 :page: 165
+:excerpt: Equal magnitudes have to the same the same ratio, as also has the same to equal magnitudes.
 
 .. _byrne-v-7:
 
@@ -33,12 +34,12 @@ Pickering 1847 Visual Demonstration
 
    | :byrne-op:`therefore` if :math:`M` :byrne-mag:`red circle` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`m` :byrne-mag:`yellow square`, then
    | :math:`M` :byrne-mag:`blue diamond` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`m` :byrne-mag:`yellow square`,
-   | and :byrne-op:`therefore` :byrne-mag:`red circle` : :byrne-mag:`yellow square` = :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` (B. 5. def. 5).
+   | and :byrne-op:`therefore` :byrne-mag:`red circle` : :byrne-mag:`yellow square` = :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` :just:`(B. 5. def. 5) <euclid:V.def.5>`.
 
    | From the foregoing reasoning it is evident that,
    | if :math:`m` :byrne-mag:`yellow square` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`M` :byrne-mag:`red circle`, then
    | :math:`m` :byrne-mag:`yellow square` :byrne-op:`gt`, = or :byrne-op:`lt` :math:`M` :byrne-mag:`blue diamond`
-   | :byrne-op:`therefore` :byrne-mag:`yellow square` : :byrne-mag:`red circle` = :byrne-mag:`yellow square` : :byrne-mag:`blue diamond` (B. 5. def. 5).
+   | :byrne-op:`therefore` :byrne-mag:`yellow square` : :byrne-mag:`red circle` = :byrne-mag:`yellow square` : :byrne-mag:`blue diamond` :just:`(B. 5. def. 5) <euclid:V.def.5>`.
 
    :byrne-op:`therefore` Equal magnitudes, &c.
 

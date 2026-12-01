@@ -4,6 +4,7 @@
 :folio: 0005
 :folios: 0005, 0007, 0009
 :page: title
+:excerpt: Half-title, William Pickering's polychrome 1847 title page emblazoned with the Pythagorean Windmill emblem, and Byrne's dedication to Earl Fitzwilliam.
 
 .. _byrne-foundations-title:
 

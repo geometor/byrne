@@ -7,6 +7,7 @@
 :folio: 0298
 :folios: 0298, 0299
 :page: 264
+:excerpt: If an interior angle of a triangle is bisected by a line cutting the base, the rectangle of the sides equals the rectangle of the base segments plus the square on the bisector.
 
 .. _byrne-vi-b:
 
@@ -28,22 +29,22 @@ Pickering 1847 Visual Demonstration
    | :byrne-angle:`red` = :byrne-angle:`blue` ; then shall
    | :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`black solid` = :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`red solid` + :byrne-line:`yellow solid squared` .
 
-   | About :byrne-tri:`blue/black/red` describe :byrne-circle:`yellow solid` (B. 4. pr. 5),
+   | About :byrne-tri:`blue/black/red` describe :byrne-circle:`yellow solid` :just:`(B. 4. pr. 5) <euclid:IV.5>`,
    | produce :byrne-line:`yellow solid` to meet the circle, and draw :byrne-line:`blue dotted` .
 
    | Since :byrne-angle:`red` = :byrne-angle:`blue` (hyp.),
-   | and :byrne-angle:`yellow` = :byrne-angle:`black` (B. 3. pr. 21),
-   | :byrne-op:`therefore` :byrne-tri:`blue/yellow/red` and :byrne-tri:`yellow/black/blue` are equiangular (B. 1. pr. 32);
+   | and :byrne-angle:`yellow` = :byrne-angle:`black` :just:`(B. 3. pr. 21) <euclid:III.21>`,
+   | :byrne-op:`therefore` :byrne-tri:`blue/yellow/red` and :byrne-tri:`yellow/black/blue` are equiangular :just:`(B. 1. pr. 32) <euclid:I.32>`;
    | :byrne-op:`therefore` :byrne-line:`blue solid` : :byrne-line:`yellow solid` :byrne-op:`prop` :byrne-line:`yellow solid-dotted` : :byrne-line:`black solid`
-   | (B. 6. pr. 4);
+   | :just:`(B. 6. pr. 4) <euclid:VI.4>`;
 
    | :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`black solid` = :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`yellow solid-dotted`
-   | (B. 6. pr. 16.)
+   | :just:`(B. 6. pr. 16.) <euclid:VI.16>`
    |     = :byrne-line:`yellow dotted` :byrne-op:`rect-by` :byrne-line:`yellow solid` + :byrne-line:`yellow solid squared`
-   | (B. 2. pr. 3);
+   | :just:`(B. 2. pr. 3) <euclid:II.3>`;
 
    | but :byrne-line:`yellow dotted` :byrne-op:`rect-by` :byrne-line:`yellow solid` = :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`red solid`
-   | (B. 3. pr. 35);
+   | :just:`(B. 3. pr. 35) <euclid:III.35>`;
 
    :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`black solid` = :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`red solid` + :byrne-line:`yellow solid squared` .
 

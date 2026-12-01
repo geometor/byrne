@@ -7,6 +7,7 @@
 :folio: 0040
 :folios: 0040
 :page: 6
+:excerpt: If in a triangle two angles be equal to one another, the sides which subtend the equal angles will also be equal to one another.
 
 .. _byrne-i-6:
 
@@ -24,11 +25,11 @@ Pickering 1847 Visual Demonstration
 
    IN *any triangle* ( :byrne-tri:`black/blue/red` ) *if two angles* ( :byrne-angle:`yellow` *and* :byrne-angle:`black` ) *are equal, the sides* ( :byrne-line:`black solid-dotted` *and* :byrne-line:`blue solid` ) *opposite to them are also equal.*
 
-   For if the sides be not equal, let one of them :byrne-line:`black solid-dotted` be greater than the other :byrne-line:`blue solid` , and from it cut off :byrne-line:`black solid` = :byrne-line:`blue solid` (pr. 3.), draw :byrne-line:`yellow solid` .
+   For if the sides be not equal, let one of them :byrne-line:`black solid-dotted` be greater than the other :byrne-line:`blue solid` , and from it cut off :byrne-line:`black solid` = :byrne-line:`blue solid` :just:`(pr. 3.) <euclid:I.3>`, draw :byrne-line:`yellow solid` .
 
    | Then in :byrne-tri:`black/yellow/red` and :byrne-tri:`black/blue/red` , :byrne-line:`black solid` = :byrne-line:`blue solid` ,
    | (const.) :byrne-angle:`yellow` = :byrne-angle:`black` (hyp.) and :byrne-line:`red solid` common,
-   | :byrne-op:`therefore` the triangles are equal (pr. 4.) a part equal to the whole,
+   | :byrne-op:`therefore` the triangles are equal :just:`(pr. 4.) <euclid:I.4>` a part equal to the whole,
    | which is absurd; :byrne-op:`therefore` neither of the sides :byrne-line:`black solid-dotted` or
    | :byrne-line:`blue solid` is greater than the other, :byrne-op:`therefore` hence they are
    | equal

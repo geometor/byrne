@@ -20,7 +20,7 @@ Pointer-Free Proof Structure
 
 In :ref:`Proposition I.28 <byrne-i-28>`, :person:`Oliver Byrne <byrne>` renders :person:`Euclid's <euclid>` theorem from :person:`Robert Simson's <simson>` text into self-naming colour and symbol registers without alphabetic vertex labels. Upper right; two horizontal parallel lines (red top, yellow bottom) cut by a slanted black line, forming a four-sector colored disk (black, yellow, blue, red) above and a two-sector semicircle (blue, red) below.
 
-**Logical Citations in Print:** :just:`I.15`, :just:`I.27`, :just:`I.13`, :just:`C.N.3`.
+**Logical Citations in Print:** :just:`I.15`, :just:`I.27`, :just:`I.13`, :just:`[C.N.3] <euclid:I.cn.3>`.
 
 Folio Audit Trail & Scholarly Provenance
 ----------------------------------------

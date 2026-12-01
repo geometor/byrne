@@ -7,6 +7,7 @@
 :folio: 0142
 :folios: 0142
 :page: 108
+:excerpt: Given a segment of a circle, to describe the complete circle of which it is a segment.
 
 .. _byrne-iii-25:
 
@@ -32,7 +33,7 @@ Pickering 1847 Visual Demonstration
 
    where they meet is the centre of the circle.
 
-   Because :byrne-line:`blue solid` terminated in the circle is bisected perpendicularly by :byrne-line:`yellow solid` , it passes through the centre (B. 3. pr. 1.), likewise :byrne-line:`red solid` passes through the centre, therefore the centre is in the intersection of these perpendiculars.
+   Because :byrne-line:`blue solid` terminated in the circle is bisected perpendicularly by :byrne-line:`yellow solid` , it passes through the centre :just:`(B. 3. pr. 1.) <euclid:III.1>`, likewise :byrne-line:`red solid` passes through the centre, therefore the centre is in the intersection of these perpendiculars.
 
    Q. E. D.
 

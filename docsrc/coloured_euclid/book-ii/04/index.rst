@@ -8,6 +8,7 @@
 :folios: 0090, 0091
 :page: 56
 :featured_image: /_static/figures/ii4.svg
+:excerpt: If a straight line be cut at random, the square on the whole is equal to the squares on the segments and twice the rectangle contained by the segments.
 
 .. _byrne-ii-4:
 

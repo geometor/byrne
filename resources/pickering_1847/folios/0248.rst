@@ -18,8 +18,8 @@ PART I.
 | :byrne-line:`yellow solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`yellow dashed` : :byrne-line:`blue dashed` .
 
 | Draw :byrne-line:`red solid` and :byrne-line:`blue solid` ,
-| and :byrne-tri:`yellow/red/black` = :byrne-tri:`blue/yellow/black` (B. 1. pr. 37);
-| :byrne-op:`therefore` :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` (B. 5. pr. 7); but
-| :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red dashed` (B. 6. pr. 1),
+| and :byrne-tri:`yellow/red/black` = :byrne-tri:`blue/yellow/black` :just:`(B. 1. pr. 37) <euclid:I.37>`;
+| :byrne-op:`therefore` :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` :just:`(B. 5. pr. 7) <euclid:V.7>`; but
+| :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red dashed` :just:`(B. 6. pr. 1) <euclid:VI.1>`,
 | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`yellow dashed` : :byrne-line:`blue dashed` .
-| (B. 5. pr. 11).
+| :just:`(B. 5. pr. 11) <euclid:V.11>`.

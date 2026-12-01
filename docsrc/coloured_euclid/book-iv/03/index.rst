@@ -7,6 +7,7 @@
 :folio: 0161
 :folios: 0161, 0162
 :page: 127
+:excerpt: About a given circle to circumscribe a triangle equiangular with a given triangle.
 
 .. _byrne-iv-3:
 
@@ -26,19 +27,19 @@ Pickering 1847 Visual Demonstration
 
    Produce any side :byrne-line:`black solid`, of the given triangle both ways; from the centre of the given circle draw :byrne-line:`red solid`, any radius.
 
-   Make :byrne-angle:`yellow` = :byrne-angle:`yellow` (B. 1. pr. 23.)
+   Make :byrne-angle:`yellow` = :byrne-angle:`yellow` :just:`(B. 1. pr. 23.) <euclid:I.23>`
 
    and :byrne-angle:`blue` = :byrne-angle:`blue`.
 
-   At the extremities of the three radii, draw :byrne-line:`blue solid`, :byrne-line:`yellow solid` and :byrne-line:`red dashed`, tangents to the given circle. (B. 3. pr. 17.)
+   At the extremities of the three radii, draw :byrne-line:`blue solid`, :byrne-line:`yellow solid` and :byrne-line:`red dashed`, tangents to the given circle. :just:`(B. 3. pr. 17.) <euclid:III.17>`
 
-   The four angles of :byrne-rect:`black outline`, taken together, are equal to four right angles. (B. 1. pr. 32.)
+   The four angles of :byrne-rect:`black outline`, taken together, are equal to four right angles. :just:`(B. 1. pr. 32.) <euclid:I.32>`
 
    but :byrne-angle:`black` and :byrne-angle:`black` are right angles (const.)
 
    :byrne-op:`therefore` :byrne-angle:`red` + :byrne-angle:`yellow` = :byrne-op:`two-right-angles`, two right angles
 
-   but :byrne-angle:`yellow+red` = :byrne-op:`two-right-angles` (B. 1. pr. 13.)
+   but :byrne-angle:`yellow+red` = :byrne-op:`two-right-angles` :just:`(B. 1. pr. 13.) <euclid:I.13>`
 
    and :byrne-angle:`yellow` = :byrne-angle:`yellow` (const.)
 
@@ -48,7 +49,7 @@ Pickering 1847 Visual Demonstration
 
    :byrne-angle:`black outline` = :byrne-angle:`black outline`;
 
-   :byrne-op:`therefore` :byrne-angle:`red+blue` = :byrne-angle:`red+blue` (B. 1. pr. 32.)
+   :byrne-op:`therefore` :byrne-angle:`red+blue` = :byrne-angle:`red+blue` :just:`(B. 1. pr. 32.) <euclid:I.32>`
 
    and therefore the triangle circumscribed about the given circle is equiangular to the given triangle.
 

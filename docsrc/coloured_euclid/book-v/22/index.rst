@@ -7,6 +7,7 @@
 :folio: 0227
 :folios: 0227, 0228
 :page: 193
+:excerpt: If there be any number of magnitudes whatever, and others equal to them in multitude, which taken two and two together are in the same ratio, they will also be in the same ratio ex aequali.
 
 .. _byrne-v-22:
 

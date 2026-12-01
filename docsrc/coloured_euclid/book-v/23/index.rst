@@ -7,6 +7,7 @@
 :folio: 0229
 :folios: 0229, 0230, 0231
 :page: 195
+:excerpt: If there be three magnitudes, and others equal to them in multitude, which taken two and two together are in the same ratio, and the proportion of them be perturbed, they will also be in the same ratio ex aequali.
 
 .. _byrne-v-23:
 
@@ -38,22 +39,22 @@ Pickering 1847 Visual Demonstration
 
    | :byrne-mag:`yellow shield` , :byrne-mag:`blue shield` , :byrne-mag:`red square` , :byrne-mag:`yellow diamond` , :byrne-mag:`blue pentagon` , :byrne-mag:`red circle` ,
    | M :byrne-mag:`yellow shield` , M :byrne-mag:`blue shield` , *m* :byrne-mag:`red square` , M :byrne-mag:`yellow diamond` , *m* :byrne-mag:`blue pentagon` , *m* :byrne-mag:`red circle` ,
-   | then :byrne-mag:`yellow shield` : :byrne-mag:`blue shield` :byrne-op:`prop` M :byrne-mag:`yellow shield` : M :byrne-mag:`blue shield` (B. 5. pr. 15);
+   | then :byrne-mag:`yellow shield` : :byrne-mag:`blue shield` :byrne-op:`prop` M :byrne-mag:`yellow shield` : M :byrne-mag:`blue shield` :just:`(B. 5. pr. 15) <euclid:V.15>`;
    | and for the same reason
    | :byrne-mag:`blue pentagon` : :byrne-mag:`red circle` :byrne-op:`prop` *m* :byrne-mag:`blue pentagon` : *m* :byrne-mag:`red circle` ;
    | but :byrne-mag:`yellow shield` : :byrne-mag:`blue shield` :byrne-op:`prop` :byrne-mag:`blue pentagon` : :byrne-mag:`red circle` (hyp.),
 
-   | :byrne-op:`therefore` M :byrne-mag:`yellow shield` : M :byrne-mag:`blue shield` :byrne-op:`prop` :byrne-mag:`blue pentagon` : :byrne-mag:`red circle` (B. 5. pr. 11);
+   | :byrne-op:`therefore` M :byrne-mag:`yellow shield` : M :byrne-mag:`blue shield` :byrne-op:`prop` :byrne-mag:`blue pentagon` : :byrne-mag:`red circle` :just:`(B. 5. pr. 11) <euclid:V.11>`;
    | and because :byrne-mag:`blue shield` : :byrne-mag:`red square` :byrne-op:`prop` :byrne-mag:`yellow diamond` : :byrne-mag:`blue pentagon` (hyp.),
-   | :byrne-op:`therefore` M :byrne-mag:`blue shield` : *m* :byrne-mag:`red square` :byrne-op:`prop` :byrne-mag:`yellow diamond` : *m* :byrne-mag:`blue pentagon` (B. 5. pr. 4);
+   | :byrne-op:`therefore` M :byrne-mag:`blue shield` : *m* :byrne-mag:`red square` :byrne-op:`prop` :byrne-mag:`yellow diamond` : *m* :byrne-mag:`blue pentagon` :just:`(B. 5. pr. 4) <euclid:V.4>`;
    | then, because there are three magnitudes,
    | M :byrne-mag:`yellow shield` , M :byrne-mag:`blue shield` , *m* :byrne-mag:`red square` ,
    | and other three, M :byrne-mag:`yellow diamond` , *m* :byrne-mag:`blue pentagon` , *m* :byrne-mag:`red circle` ,
    | which, taken two and two in a cross order, have
    | the same ratio;
    | therefore, if M :byrne-mag:`yellow shield` :byrne-op:`gt` , =, or :byrne-op:`lt` *m* :byrne-mag:`red square` ,
-   | then will M :byrne-mag:`yellow diamond` :byrne-op:`gt` , =, or :byrne-op:`lt` *m* :byrne-mag:`red circle` (B. 5. pr. 21),
-   | and :byrne-op:`therefore` :byrne-mag:`yellow shield` : :byrne-mag:`red square` :byrne-op:`prop` :byrne-mag:`yellow diamond` : :byrne-mag:`red circle` (B. 5. def. 5).
+   | then will M :byrne-mag:`yellow diamond` :byrne-op:`gt` , =, or :byrne-op:`lt` *m* :byrne-mag:`red circle` :just:`(B. 5. pr. 21) <euclid:V.21>`,
+   | and :byrne-op:`therefore` :byrne-mag:`yellow shield` : :byrne-mag:`red square` :byrne-op:`prop` :byrne-mag:`yellow diamond` : :byrne-mag:`red circle` :just:`(B. 5. def. 5) <euclid:V.def.5>`.
 
    | Next, let there be four magnitudes,
    | :byrne-mag:`yellow shield` , :byrne-mag:`blue shield` , :byrne-mag:`red square` , :byrne-mag:`yellow diamond` ,

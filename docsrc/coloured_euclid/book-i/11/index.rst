@@ -7,6 +7,7 @@
 :folio: 0045
 :folios: 0045
 :page: 11
+:excerpt: To draw a straight line at right angles to a given straight line from a given point on it.
 
 .. _byrne-i-11:
 
@@ -25,16 +26,16 @@ Pickering 1847 Visual Demonstration
    From a given point ( :byrne-line:`black solid` :byrne-line:`red solid` ), in a given straight line ( :byrne-line:`black solid` :byrne-line:`red solid` ), to draw a perpendicular.
 
    | Take any point ( :byrne-line:`red solid-dotted` ) in the given line,
-   | cut off :byrne-line:`black solid` = :byrne-line:`red solid` (pr. 3.),
-   | construct :byrne-tri:`blue/blue/red` (pr. 1.),
+   | cut off :byrne-line:`black solid` = :byrne-line:`red solid` :just:`(pr. 3.) <euclid:I.3>`,
+   | construct :byrne-tri:`blue/blue/red` :just:`(pr. 1.) <euclid:I.1>`,
    | draw :byrne-line:`yellow solid` and it shall be perpendicular to the given line.
 
    | For :byrne-line:`blue solid` = :byrne-line:`blue solid` (const.)
    | :byrne-line:`black solid` = :byrne-line:`red solid` (const.)
    | and :byrne-line:`yellow solid` common to the two triangles.
 
-   | Therefore :byrne-angle:`red` = :byrne-angle:`blue` (pr. 8.)
-   | :byrne-op:`therefore` :byrne-line:`yellow solid` :byrne-op:`perp` :byrne-line:`black solid` :byrne-line:`red solid` (def. 10.).
+   | Therefore :byrne-angle:`red` = :byrne-angle:`blue` :just:`(pr. 8.) <euclid:I.8>`
+   | :byrne-op:`therefore` :byrne-line:`yellow solid` :byrne-op:`perp` :byrne-line:`black solid` :byrne-line:`red solid` :just:`(def. 10.) <euclid:I.def.10>`.
 
    Q. E. D.
 

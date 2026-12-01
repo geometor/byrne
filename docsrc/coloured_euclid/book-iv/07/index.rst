@@ -7,6 +7,7 @@
 :folio: 0166
 :folios: 0166
 :page: 132
+:excerpt: About a given circle to circumscribe a square.
 
 .. _byrne-iv-7:
 
@@ -28,7 +29,7 @@ Pickering 1847 Visual Demonstration
 
    and :byrne-sq:`black outline` is a square.
 
-   :byrne-angle:`yellow` = :byrne-op:`right-angle` a right angle, (B. 3. pr. 18.)
+   :byrne-angle:`yellow` = :byrne-op:`right-angle` a right angle, :just:`(B. 3. pr. 18.) <euclid:III.18>`
 
    also :byrne-angle:`black` = :byrne-op:`right-angle` (const.),
 
@@ -38,7 +39,7 @@ Pickering 1847 Visual Demonstration
 
    because :byrne-angle:`yellow` = :byrne-angle:`red` = :byrne-angle:`red` = :byrne-angle:`red` = :byrne-angle:`red`
 
-   they are all right angles (B. 1. pr. 34):
+   they are all right angles :just:`(B. 1. pr. 34) <euclid:I.34>`:
 
    it is also evident that :byrne-line:`blue solid`, :byrne-line:`red solid`, :byrne-line:`black solid` and :byrne-line:`yellow solid` are equal.
 

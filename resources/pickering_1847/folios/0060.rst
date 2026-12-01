@@ -17,4 +17,4 @@ CASE I.
 
 | In :byrne-tri:`red/black/blue` and :byrne-tri:`red/yellow/blue` we have
 | :byrne-line:`red solid` = :byrne-line:`red solid` , :byrne-angle:`yellow` = :byrne-angle:`yellow` , :byrne-line:`blue solid` = :byrne-line:`blue solid` ;
-| :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`black` (pr. 4.)
+| :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`black` :just:`(pr. 4.) <euclid:I.4>`

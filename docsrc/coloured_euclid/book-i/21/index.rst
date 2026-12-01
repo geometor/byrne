@@ -7,6 +7,7 @@
 :folio: 0055
 :folios: 0055
 :page: 21
+:excerpt: If on one of the sides of a triangle, from its extremities, there be constructed two straight lines meeting within the triangle, the straight lines so constructed will be less than the remaining two sides of the triangle, but will contain a greater angle.
 
 .. _byrne-i-21:
 
@@ -25,16 +26,16 @@ Pickering 1847 Visual Demonstration
    If from any point ( :byrne-line:`black solid` :byrne-line:`yellow solid` ) within a triangle :byrne-tri:`blue/red/black` straight lines be drawn to the extremities of one side ( :byrne-line:`black dotted` ), these lines must be together less than the other two sides, but must contain a greater angle.
 
    | Produce :byrne-line:`black solid` ,
-   | :byrne-line:`blue solid` + :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`black solid-dotted` (pr. 20.),
+   | :byrne-line:`blue solid` + :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`black solid-dotted` :just:`(pr. 20.) <euclid:I.20>`,
    | add :byrne-line:`red dotted` to each,
-   | :byrne-line:`blue solid` + :byrne-line:`red solid-dotted` :byrne-op:`gt` :byrne-line:`black solid-dotted` + :byrne-line:`red dotted` (ax. 4.)
+   | :byrne-line:`blue solid` + :byrne-line:`red solid-dotted` :byrne-op:`gt` :byrne-line:`black solid-dotted` + :byrne-line:`red dotted` :just:`(ax. 4.) <euclid:i.cn.commentary.other_axioms>`
    | In the same manner it may be shown that
    | :byrne-line:`black solid-dotted` + :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`black solid` + :byrne-line:`yellow solid` , :byrne-op:`therefore`
    | :byrne-line:`blue solid` + :byrne-line:`red solid-dotted` :byrne-op:`gt` :byrne-line:`black solid` + :byrne-line:`yellow solid` ,
    | which was to be proved.
 
-   | Again :byrne-angle:`blue` :byrne-op:`gt` :byrne-angle:`yellow` (pr. 16.),
-   | and also :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`blue` (pr. 16.),
+   | Again :byrne-angle:`blue` :byrne-op:`gt` :byrne-angle:`yellow` :just:`(pr. 16.) <euclid:I.16>`,
+   | and also :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`blue` :just:`(pr. 16.) <euclid:I.16>`,
    | :byrne-op:`therefore` :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`yellow` .
 
    Q. E. D.

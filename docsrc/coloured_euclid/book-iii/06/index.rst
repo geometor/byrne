@@ -7,6 +7,7 @@
 :folio: 0113
 :folios: 0113
 :page: 79
+:excerpt: If two circles touch one another, they will not have the same centre.
 
 .. _byrne-iii-6:
 
@@ -28,8 +29,8 @@ Pickering 1847 Visual Demonstration
    | centre ; from such a supposed centre draw :byrne-line:`blue solid`
    | cutting both circles, and :byrne-line:`yellow solid` to the point of contact.
 
-   | Then :byrne-line:`yellow solid` = :byrne-line:`blue dotted` (B. 1. def. 15.)
-   | and :byrne-line:`yellow solid` = :byrne-line:`blue dotted` :byrne-line:`blue solid` (B. 1. def. 15.)
+   | Then :byrne-line:`yellow solid` = :byrne-line:`blue dotted` :just:`(B. 1. def. 15.) <euclid:I.def.15>`
+   | and :byrne-line:`yellow solid` = :byrne-line:`blue dotted` :byrne-line:`blue solid` :just:`(B. 1. def. 15.) <euclid:I.def.15>`
    | :byrne-op:`therefore` :byrne-line:`blue dotted` = :byrne-line:`blue dotted` :byrne-line:`blue solid` ; a part
    | equal to the whole, which is absurd ;
    | therefore the assumed point is not the centre of both circles ; and in the same manner it can be demonstrated that no other point is.

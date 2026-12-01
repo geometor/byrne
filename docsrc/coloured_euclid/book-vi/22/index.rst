@@ -7,6 +7,7 @@
 :folio: 0281
 :folios: 0281, 0282
 :page: 247
+:excerpt: If four straight lines be proportional, the rectilineal figures similar and similarly described upon them will also be proportional; and, if the rectilineal figures similar and similarly described upon them be proportional, the straight lines will themselves also be proportional.
 
 .. _byrne-vi-22:
 
@@ -32,7 +33,7 @@ Pickering 1847 Visual Demonstration
 
    PART I.
 
-   Take :byrne-line:`blue dotted` a third proportional to :byrne-line:`black solid` and :byrne-line:`blue solid` , and :byrne-line:`red dotted` a third proportional to :byrne-line:`red solid` and :byrne-line:`yellow solid` (B. 6. pr. 11);
+   Take :byrne-line:`blue dotted` a third proportional to :byrne-line:`black solid` and :byrne-line:`blue solid` , and :byrne-line:`red dotted` a third proportional to :byrne-line:`red solid` and :byrne-line:`yellow solid` :just:`(B. 6. pr. 11) <euclid:VI.11>`;
 
    | since :byrne-line:`black solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` (hyp.),
    | :byrne-line:`blue solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red dotted` (const.)
@@ -41,12 +42,12 @@ Pickering 1847 Visual Demonstration
    | :byrne-line:`black solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`red dotted` ;
 
    | but :byrne-tri:`yellow filled` : :byrne-tri:`red filled` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`blue dotted`
-   | (B. 6. pr. 20),
+   | :just:`(B. 6. pr. 20) <euclid:VI.20>`,
 
    and :byrne-sq:`blue filled` : :byrne-sq:`black outline` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`red dotted` ;
 
    | :byrne-op:`therefore` :byrne-tri:`yellow filled` : :byrne-tri:`red filled` :byrne-op:`prop` :byrne-sq:`blue filled` : :byrne-sq:`black outline`
-   | (B. 5. pr. 11).
+   | :just:`(B. 5. pr. 11) <euclid:V.11>`.
 
    PART II.
 
@@ -55,7 +56,7 @@ Pickering 1847 Visual Demonstration
    | :byrne-tri:`yellow filled` : :byrne-tri:`red filled` :byrne-op:`prop` :byrne-sq:`blue filled` : :byrne-sq:`black outline` (hyp.),
    | :byrne-op:`therefore` :byrne-line:`black solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`red dotted` (const.)
    | and :byrne-op:`therefore` :byrne-line:`black solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` .
-   | (B. 5. pr. 11).
+   | :just:`(B. 5. pr. 11) <euclid:V.11>`.
 
    Q. E. D.
 

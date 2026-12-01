@@ -13,10 +13,10 @@ II.
 
 I.
 
-Let the triangles be so placed that the equal angles :byrne-angle:`blue` and :byrne-angle:`red` may be vertically opposite, that is to say, so that :byrne-line:`blue solid` and :byrne-line:`black solid` may be in the same straight line. Whence also :byrne-line:`red solid` and :byrne-line:`yellow solid` must be in the same straight line. (B. 1. pr. 14.)
+Let the triangles be so placed that the equal angles :byrne-angle:`blue` and :byrne-angle:`red` may be vertically opposite, that is to say, so that :byrne-line:`blue solid` and :byrne-line:`black solid` may be in the same straight line. Whence also :byrne-line:`red solid` and :byrne-line:`yellow solid` must be in the same straight line. :just:`(B. 1. pr. 14.) <euclid:I.14>`
 
 Draw :byrne-line:`black dashed` , then
 
-| :byrne-line:`blue solid` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-tri:`red filled` : :byrne-tri:`blue filled` (B. 6. pr. 1.)
-|     :byrne-op:`prop` :byrne-tri:`yellow filled` : :byrne-tri:`blue filled` (B. 5. pr. 7.)
-|     :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` (B. 6. pr. 1.)
+| :byrne-line:`blue solid` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-tri:`red filled` : :byrne-tri:`blue filled` :just:`(B. 6. pr. 1.) <euclid:VI.1>`
+|     :byrne-op:`prop` :byrne-tri:`yellow filled` : :byrne-tri:`blue filled` :just:`(B. 5. pr. 7.) <euclid:V.7>`
+|     :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` :just:`(B. 6. pr. 1.) <euclid:VI.1>`

@@ -13,8 +13,8 @@ If it be possible, let :byrne-line:`red solid` , which meets the circle again, b
 
 Then, because :byrne-line:`blue solid` = :byrne-line:`black solid` ,
 
-:byrne-angle:`yellow` = :byrne-angle:`black` (B. 1. pr. 5.),
+:byrne-angle:`yellow` = :byrne-angle:`black` :just:`(B. 1. pr. 5.) <euclid:I.5>`,
 
-and :byrne-op:`therefore` each of these angles is acute. (B. 1. pr. 17.)
+and :byrne-op:`therefore` each of these angles is acute. :just:`(B. 1. pr. 17.) <euclid:I.17>`
 
 but :byrne-angle:`yellow` = :byrne-op:`right-angle` (hyp.), which is absurd, therefore :byrne-line:`red solid` drawn :byrne-op:`perp` :byrne-line:`black solid` does not meet the circle again.

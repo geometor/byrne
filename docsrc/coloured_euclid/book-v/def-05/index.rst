@@ -6,6 +6,7 @@
 :folio: 0185
 :folios: 0185, 0186, 0187, 0188
 :page: 151
+:excerpt: Eudoxus's criterion of the same ratio rendered in Byrne's colored magnitude emblems: four magnitudes are proportional when every integer equimultiple pair agrees in order.
 
 .. _byrne-v-def-5:
 

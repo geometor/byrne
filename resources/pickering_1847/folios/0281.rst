@@ -13,7 +13,7 @@ PART II.
 
 PART I.
 
-Take :byrne-line:`blue dotted` a third proportional to :byrne-line:`black solid` and :byrne-line:`blue solid` , and :byrne-line:`red dotted` a third proportional to :byrne-line:`red solid` and :byrne-line:`yellow solid` (B. 6. pr. 11);
+Take :byrne-line:`blue dotted` a third proportional to :byrne-line:`black solid` and :byrne-line:`blue solid` , and :byrne-line:`red dotted` a third proportional to :byrne-line:`red solid` and :byrne-line:`yellow solid` :just:`(B. 6. pr. 11) <euclid:VI.11>`;
 
 | since :byrne-line:`black solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` (hyp.),
 | :byrne-line:`blue solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red dotted` (const.)
@@ -22,6 +22,6 @@ Take :byrne-line:`blue dotted` a third proportional to :byrne-line:`black solid`
 | :byrne-line:`black solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`red dotted` ;
 
 | but :byrne-tri:`yellow filled` : :byrne-tri:`red filled` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`blue dotted`
-| (B. 6. pr. 20),
+| :just:`(B. 6. pr. 20) <euclid:VI.20>`,
 
 and :byrne-sq:`blue filled` : :byrne-sq:`black outline` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`red dotted` ;

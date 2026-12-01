@@ -7,6 +7,7 @@
 :folio: 0264
 :folios: 0264
 :page: 230
+:excerpt: To three given straight lines to find a fourth proportional.
 
 .. _byrne-vi-12:
 
@@ -35,15 +36,15 @@ Pickering 1847 Visual Demonstration
    | also :byrne-line:`yellow solid` = :byrne-line:`yellow dashed` ,
    | draw :byrne-line:`black solid` ,
    | and :byrne-line:`black dashed` :byrne-op:`parallel` :byrne-line:`black solid` ;
-   | (B. 1. pr. 31);
+   | :just:`(B. 1. pr. 31) <euclid:I.31>`;
    | :byrne-line:`black solid` is the fourth proportional.
 
    | On account of the parallels,
    | :byrne-line:`blue solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black solid`
-   | (B. 6. pr. 2);
+   | :just:`(B. 6. pr. 2) <euclid:VI.2>`;
    | but { :byrne-line:`blue dashed` , :byrne-line:`red dashed` , :byrne-line:`yellow dashed` } = { :byrne-line:`blue solid` , :byrne-line:`red solid` , :byrne-line:`yellow solid` } (const.);
    | :byrne-op:`therefore` :byrne-line:`blue dashed` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`yellow dashed` : :byrne-line:`black solid` .
-   | (B. 5. pr. 7).
+   | :just:`(B. 5. pr. 7) <euclid:V.7>`.
 
    Q. E. D.
 

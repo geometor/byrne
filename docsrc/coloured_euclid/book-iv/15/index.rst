@@ -7,6 +7,7 @@
 :folio: 0177
 :folios: 0177
 :page: 143
+:excerpt: In a given circle to inscribe an equilateral and equiangular hexagon.
 
 .. _byrne-iv-15:
 
@@ -28,13 +29,13 @@ Pickering 1847 Visual Demonstration
 
    Since :byrne-line:`black solid` passes through the centres of the circles, :byrne-tri:`blue/black/black` and :byrne-tri:`black/yellow/red` are equilateral triangles,
 
-   hence :byrne-angle:`red` = :byrne-angle:`blue` = one-third of two right angles; (B. 1. pr. 32) but :byrne-angle:`red+blue` :byrne-angle:`black` = :byrne-op:`two-right-angles`
+   hence :byrne-angle:`red` = :byrne-angle:`blue` = one-third of two right angles; :just:`(B. 1. pr. 32) <euclid:I.32>` but :byrne-angle:`red+blue` :byrne-angle:`black` = :byrne-op:`two-right-angles`
 
-   (B. 1. pr. 13);
+   :just:`(B. 1. pr. 13) <euclid:I.13>`;
 
    :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`blue` = :byrne-angle:`black` = one-third of :byrne-op:`two-right-angles`
 
-   (B. 1. pr. 32), and the angles vertically opposite to these are all equal to one another (B. 1. pr. 15), and stand on equal arches (B. 3. pr. 26), which are subtended by equal chords (B. 3. pr. 29); and since each of the angles of the hexagon is double of the angle of an equilateral triangle, it is also equiangular.
+   :just:`(B. 1. pr. 32) <euclid:I.32>`, and the angles vertically opposite to these are all equal to one another :just:`(B. 1. pr. 15) <euclid:I.15>`, and stand on equal arches :just:`(B. 3. pr. 26) <euclid:III.26>`, which are subtended by equal chords :just:`(B. 3. pr. 29) <euclid:III.29>`; and since each of the angles of the hexagon is double of the angle of an equilateral triangle, it is also equiangular.
 
    Q\. E\. D\.
 

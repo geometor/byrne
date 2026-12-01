@@ -217,10 +217,26 @@ def test_apparatus_json_and_rst_anchor_integrity() -> None:
     assert "rougeux:2018" in citations
     assert "rougeux:2018-making" in citations
 
-    codex_dir = REPO_ROOT / "docsrc" / "coloured_euclid"
-    persons_rst = "\n".join(p.read_text(encoding="utf-8") for p in sorted((codex_dir / "people").glob("*.rst")))
-    bib_rst = (codex_dir / "bibliography.rst").read_text(encoding="utf-8")
-    gloss_rst = (codex_dir / "glossary.rst").read_text(encoding="utf-8")
+    docsrc_dir = REPO_ROOT / "docsrc"
+    codex_dir = docsrc_dir / "coloured_euclid"
+    persons_rst = "\n".join(
+        p.read_text(encoding="utf-8")
+        for base in (codex_dir / "people", docsrc_dir / "people")
+        if base.is_dir()
+        for p in sorted(base.glob("*.rst"))
+    )
+    bib_rst = "\n".join(
+        p.read_text(encoding="utf-8")
+        for sub in ("bibliography", "sources", "concordance")
+        if (docsrc_dir / sub).is_dir()
+        for p in sorted((docsrc_dir / sub).glob("*.rst"))
+    )
+    gloss_paths = [codex_dir / "glossary.rst"]
+    if (docsrc_dir / "glossary").is_dir():
+        gloss_paths.extend(sorted((docsrc_dir / "glossary").glob("*.rst")))
+    gloss_rst = "\n".join(
+        p.read_text(encoding="utf-8") for p in gloss_paths if p.is_file()
+    )
 
     def _slug(key: str) -> str:
         return re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")

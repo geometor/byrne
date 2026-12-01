@@ -9,7 +9,7 @@ For in :byrne-tri:`red/blue/black` and :byrne-tri:`red/blue/black`
 
 and :byrne-line:`red dotted` = :byrne-line:`black dashed` ,
 
-:byrne-op:`therefore` (B. 1. pr. 4.) :byrne-angle:`yellow` = :byrne-angle:`yellow` = a right angle,
+:byrne-op:`therefore` :just:`(B. 1. pr. 4.) <euclid:I.4>` :byrne-angle:`yellow` = :byrne-angle:`yellow` = a right angle,
 
 :byrne-op:`therefore` :byrne-line:`blue solid` is a tangent to :byrne-circle:`red solid` .
 

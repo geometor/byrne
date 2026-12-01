@@ -4,12 +4,12 @@ Folio 0299 (p. 265)
 .. rubric:: BOOK VI. PROP. B. THEOR.
 
 | :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`black solid` = :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`yellow solid-dotted`
-| (B. 6. pr. 16.)
+| :just:`(B. 6. pr. 16.) <euclid:VI.16>`
 |     = :byrne-line:`yellow dotted` :byrne-op:`rect-by` :byrne-line:`yellow solid` + :byrne-line:`yellow solid squared`
-| (B. 2. pr. 3);
+| :just:`(B. 2. pr. 3) <euclid:II.3>`;
 
 | but :byrne-line:`yellow dotted` :byrne-op:`rect-by` :byrne-line:`yellow solid` = :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`red solid`
-| (B. 3. pr. 35);
+| :just:`(B. 3. pr. 35) <euclid:III.35>`;
 
 :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`rect-by` :byrne-line:`black solid` = :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`red solid` + :byrne-line:`yellow solid squared` .
 

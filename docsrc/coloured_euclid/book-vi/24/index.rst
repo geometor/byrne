@@ -7,6 +7,7 @@
 :folio: 0284
 :folios: 0284
 :page: 250
+:excerpt: In any parallelogram the parallelograms about the diameter are similar both to the whole and to one another.
 
 .. _byrne-vi-24:
 
@@ -26,7 +27,7 @@ Pickering 1847 Visual Demonstration
 
    | As :byrne-sq:`yellow filled` :byrne-sq:`red half` :byrne-sq:`blue half` :byrne-sq:`black outline` and :byrne-sq:`blue half` have a common angle they are equiangular ;
    | but because :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`blue solid-dotted`
-   | :byrne-tri:`blue filled` and :byrne-tri:`blue filled` :byrne-rect:`yellow filled` :byrne-tri:`red filled` are similar (B. 6. pr. 4),
+   | :byrne-tri:`blue filled` and :byrne-tri:`blue filled` :byrne-rect:`yellow filled` :byrne-tri:`red filled` are similar :just:`(B. 6. pr. 4) <euclid:VI.4>`,
    | :byrne-op:`therefore` :byrne-line:`yellow solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`yellow solid` :byrne-line:`red dotted` : :byrne-line:`blue solid-dotted` ;
    | and the remaining opposite sides are equal to those,
    | :byrne-op:`therefore` :byrne-sq:`blue half` and :byrne-sq:`yellow filled` :byrne-sq:`red half` :byrne-sq:`blue half` :byrne-sq:`black outline` have the sides about the equal angles proportional, and are therefore similar.

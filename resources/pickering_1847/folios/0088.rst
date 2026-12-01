@@ -8,8 +8,8 @@ Folio 0088 (p. 54)
 | :byrne-line:`blue solid` :byrne-line:`red solid squared` = { :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`blue solid`
 |                                                           { + :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid`
 
-| Describe :byrne-rect:`red filled` :byrne-rect:`yellow filled` (B. I. pr. 46.)
-| Draw :byrne-line:`black solid` parallel to :byrne-line:`black dashed` (B. I. pr. 31 )
+| Describe :byrne-rect:`red filled` :byrne-rect:`yellow filled` :just:`(B. I. pr. 46.) <euclid:I.46>`
+| Draw :byrne-line:`black solid` parallel to :byrne-line:`black dashed` :just:`(B. I. pr. 31 ) <euclid:I.31>`
 
 | :byrne-rect:`red filled` :byrne-rect:`yellow filled` = :byrne-line:`blue solid` :byrne-line:`red solid squared`
 | :byrne-rect:`red filled` = :byrne-line:`black solid` · :byrne-line:`blue solid` = :byrne-line:`black solid` :byrne-line:`red solid` · :byrne-line:`blue solid`

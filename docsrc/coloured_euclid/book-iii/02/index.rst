@@ -7,6 +7,7 @@
 :folio: 0109
 :folios: 0109
 :page: 75
+:excerpt: If on the circumference of a circle two points be taken at random, the straight line joining the points will fall within the circle.
 
 .. _byrne-iii-2:
 
@@ -24,14 +25,14 @@ Pickering 1847 Visual Demonstration
 
    A STRAIGHT *line* ( :byrne-line:`red solid` ) *joining two points in the circumference of a circle* :byrne-circle:`red solid` , *lies wholly within the circle.*
 
-   | Find the centre of :byrne-circle:`red solid` (B.3.pr.1.);
+   | Find the centre of :byrne-circle:`red solid` :just:`(B.3.pr.1.) <euclid:III.1>`;
    | from the centre draw :byrne-line:`black solid` to any point in :byrne-line:`red solid` ,
    | meeting the circumference from the centre ;
    | draw :byrne-line:`yellow solid` and :byrne-line:`blue solid` .
 
-   | Then :byrne-angle:`blue` = :byrne-angle:`black` (B. 1. pr. 5.)
-   | but :byrne-angle:`yellow` :byrne-op:`gt` :byrne-angle:`blue` or :byrne-op:`gt` :byrne-angle:`black` (B. 1. pr. 16.)
-   | :byrne-op:`therefore` :byrne-line:`yellow solid` :byrne-op:`gt` :byrne-line:`black solid` (B. 1. pr. 19.)
+   | Then :byrne-angle:`blue` = :byrne-angle:`black` :just:`(B. 1. pr. 5.) <euclid:I.5>`
+   | but :byrne-angle:`yellow` :byrne-op:`gt` :byrne-angle:`blue` or :byrne-op:`gt` :byrne-angle:`black` :just:`(B. 1. pr. 16.) <euclid:I.16>`
+   | :byrne-op:`therefore` :byrne-line:`yellow solid` :byrne-op:`gt` :byrne-line:`black solid` :just:`(B. 1. pr. 19.) <euclid:I.19>`
    | but :byrne-line:`yellow solid` = :byrne-line:`black solid-dotted` ,
    | :byrne-op:`therefore` :byrne-line:`black solid-dotted` :byrne-op:`gt` :byrne-line:`black solid` ;
    | :byrne-op:`therefore` :byrne-line:`black solid` :byrne-op:`lt` :byrne-line:`black solid-dotted` ;

@@ -5,7 +5,7 @@ Folio 0144 (p. 110)
 
 If therefore the equal segments be taken from the equal circles, the remaining segments will be equal;
 
-hence :byrne-arc:`yellow solid` = :byrne-arc:`yellow solid` (ax. 3.);
+hence :byrne-arc:`yellow solid` = :byrne-arc:`yellow solid` :just:`(ax. 3.) <euclid:I.cn.3>`;
 
 and :byrne-op:`therefore` :byrne-arc:`black solid` = :byrne-arc:`black solid` .
 

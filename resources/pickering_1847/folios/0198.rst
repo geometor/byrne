@@ -4,7 +4,7 @@ Folio 0198 (p. 164)
 .. rubric:: BOOK V. PROP. D. THEOR.
 
 | :byrne-mag:`yellow circle` : :byrne-mag:`red shield` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`black diamond`, but (const.),
-| :byrne-mag:`yellow circle` = :byrne-mag:`red shield` :byrne-op:`therefore` (B. 5. pr. A.) :byrne-mag:`red diamond` = :byrne-mag:`black diamond`
+| :byrne-mag:`yellow circle` = :byrne-mag:`red shield` :byrne-op:`therefore` :just:`(B. 5. pr. A.) <byrne-v-a>` :byrne-mag:`red diamond` = :byrne-mag:`black diamond`
 | and :byrne-mag:`black diamond` is the same multiple of :byrne-mag:`blue shield`
 | that :byrne-mag:`yellow circle` is of :byrne-mag:`black square`.
 
@@ -12,7 +12,7 @@ Folio 0198 (p. 164)
 | and also :byrne-mag:`black square` a part of :byrne-mag:`yellow circle`;
 | then :byrne-mag:`blue shield` shall be the same part of :byrne-mag:`red diamond`.
 
-| Inversely (B. 5.), :byrne-mag:`yellow circle` : :byrne-mag:`black square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue shield`,
+| Inversely :just:`(B. 5.) <euclid:V.def.13>`, :byrne-mag:`yellow circle` : :byrne-mag:`black square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue shield`,
 | but :byrne-mag:`black square` is a part of :byrne-mag:`yellow circle`;
 | that is, :byrne-mag:`yellow circle` is a multiple of :byrne-mag:`black square`;
 | :byrne-op:`therefore` by the preceding case, :byrne-mag:`red diamond` is the same multiple of :byrne-mag:`blue shield`

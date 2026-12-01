@@ -11,9 +11,9 @@ let :byrne-line:`red solid-dotted` be :byrne-op:`perp` :byrne-line:`blue dotted`
 
 then because :byrne-angle:`yellow` = :byrne-op:`right-angle` ,
 
-:byrne-angle:`red` is acute (B. 1. pr. 17.)
+:byrne-angle:`red` is acute :just:`(B. 1. pr. 17.) <euclid:I.17>`
 
-:byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red solid-dotted` (B. 1. pr. 19.);
+:byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`red solid-dotted` :just:`(B. 1. pr. 19.) <euclid:I.19>`;
 
 but :byrne-line:`blue solid` = :byrne-line:`red solid` ,
 

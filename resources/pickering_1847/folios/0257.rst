@@ -4,12 +4,12 @@ Folio 0257 (p. 223)
 .. rubric:: BOOK VI. PROP. VI. THEOR.
 
 | :byrne-op:`therefore` :byrne-tri:`red/blue/black` = :byrne-tri:`yellow/yellow/black` in every respect.
-| (B. 1. pr. 4).
+| :just:`(B. 1. pr. 4) <euclid:I.4>`.
 
 | But :byrne-angle:`blue` = :byrne-angle:`blue` (const.),
 | and :byrne-op:`therefore` :byrne-angle:`blue outline` = :byrne-angle:`blue` ; and
 | since also :byrne-angle:`red outline` = :byrne-angle:`red` ,
-| :byrne-angle:`yellow outline` = :byrne-angle:`yellow` (B. 1. pr. 32);
+| :byrne-angle:`yellow outline` = :byrne-angle:`yellow` :just:`(B. 1. pr. 32) <euclid:I.32>`;
 
 | and :byrne-op:`therefore` :byrne-tri:`red/blue/black` and :byrne-tri:`red/blue/black` are equiangular, with
 | their equal angles opposite to homologous sides.

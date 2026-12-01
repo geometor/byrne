@@ -7,6 +7,7 @@
 :folio: 0146
 :folios: 0146
 :page: 112
+:excerpt: In equal circles equal straight lines cut off equal circumferences, the greater equal to the greater and the less to the less.
 
 .. _byrne-iii-28:
 
@@ -34,9 +35,9 @@ Pickering 1847 Visual Demonstration
 
    :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`yellow`
 
-   :byrne-op:`therefore` :byrne-arc:`blue solid` = :byrne-arc:`red solid` (B. 3. pr. 26.)
+   :byrne-op:`therefore` :byrne-arc:`blue solid` = :byrne-arc:`red solid` :just:`(B. 3. pr. 26.) <euclid:III.26>`
 
-   and :byrne-op:`therefore` :byrne-arc:`yellow solid` = :byrne-arc:`black solid` (ax. 3.)
+   and :byrne-op:`therefore` :byrne-arc:`yellow solid` = :byrne-arc:`black solid` :just:`(ax. 3.) <euclid:I.cn.3>`
 
    Q. E. D.
 
@@ -45,7 +46,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 146 (p. 112)
 * **Chiswick Press Visual Design:** Two equal circles: top yellow circle with blue lower arc, solid red chord, black and blue radii, and red central angle; bottom black circle with red lower arc, dotted red chord, dotted black and dotted blue radii, and yellow central angle.
-* **Cited Deductive Dependencies:** :just:`III.26`, :just:`C.N.3`
+* **Cited Deductive Dependencies:** :just:`III.26`, :just:`[C.N.3] <euclid:I.cn.3>`
 
 ----
 

@@ -7,6 +7,7 @@
 :folio: 0262
 :folios: 0262
 :page: 228
+:excerpt: To cut a given uncut straight line similarly to a given cut straight line.
 
 .. _byrne-vi-10:
 
@@ -28,14 +29,14 @@ Pickering 1847 Visual Demonstration
 
    TO *divide a straight line* ( :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` ) *similarly to a given divided line* ( :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` ).
 
-   From either extremity of the given line :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` draw :byrne-line:`blue dashed` :byrne-line:`red dashed` :byrne-line:`yellow dashed` making any angle; take :byrne-line:`blue dashed` , :byrne-line:`red dashed` and :byrne-line:`yellow dashed` equal to :byrne-line:`blue solid` , :byrne-line:`red solid` and :byrne-line:`yellow solid` respectively (B. 1. pr. 2); draw :byrne-line:`black solid` , and draw :byrne-line:`black dashed` and :byrne-line:`black solid` :byrne-op:`parallel` to it.
+   From either extremity of the given line :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` draw :byrne-line:`blue dashed` :byrne-line:`red dashed` :byrne-line:`yellow dashed` making any angle; take :byrne-line:`blue dashed` , :byrne-line:`red dashed` and :byrne-line:`yellow dashed` equal to :byrne-line:`blue solid` , :byrne-line:`red solid` and :byrne-line:`yellow solid` respectively :just:`(B. 1. pr. 2) <euclid:I.2>`; draw :byrne-line:`black solid` , and draw :byrne-line:`black dashed` and :byrne-line:`black solid` :byrne-op:`parallel` to it.
 
    | Since { :byrne-line:`black solid` , :byrne-line:`black dashed` , :byrne-line:`black solid` } are :byrne-op:`parallel` ,
    | :byrne-line:`yellow solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`yellow dashed` : :byrne-line:`red dashed`
-   | (B. 6. pr. 2),
+   | :just:`(B. 6. pr. 2) <euclid:VI.2>`,
    | or :byrne-line:`yellow solid` : :byrne-line:`red solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red solid` (const.),
    | and :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red dashed` : :byrne-line:`blue dashed`
-   | (B. 6. pr. 2),
+   | :just:`(B. 6. pr. 2) <euclid:VI.2>`,
    | :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`blue solid` (const.),
    | and :byrne-op:`therefore` the given line :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` is divided
    | similarly to :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` .

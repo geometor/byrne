@@ -7,6 +7,7 @@
 :folio: 0138
 :folios: 0138
 :page: 104
+:excerpt: In a circle the angles in the same segment are equal to one another.
 
 .. _byrne-iii-21:
 
@@ -28,7 +29,7 @@ Pickering 1847 Visual Demonstration
 
    Let the segment be greater than a semicircle, and draw :byrne-line:`red solid` and :byrne-line:`blue solid` to the centre.
 
-   :byrne-angle:`yellow` = twice :byrne-angle:`red` or twice = :byrne-angle:`blue` (B. 3. pr. 20.);
+   :byrne-angle:`yellow` = twice :byrne-angle:`red` or twice = :byrne-angle:`blue` :just:`(B. 3. pr. 20.) <euclid:III.20>`;
 
    :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`blue` .
 

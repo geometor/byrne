@@ -20,7 +20,7 @@ Let the given area be = :byrne-line:`yellow dotted squared` .
 | with :byrne-line:`red solid` :byrne-line:`black dotted` as radius describe a circle cutting the given line ; draw :byrne-line:`yellow solid` .
 
 | Then :byrne-line:`red dotted` :byrne-op:`rect-by` :byrne-line:`blue solid-dotted` + :byrne-line:`blue solid squared` = :byrne-line:`red dotted` :byrne-line:`blue solid squared`
-| (B. 2. pr. 5.) = :byrne-line:`yellow solid squared` .
+| :just:`(B. 2. pr. 5.) <euclid:II.5>` = :byrne-line:`yellow solid squared` .
 
 | But :byrne-line:`yellow solid squared` = :byrne-line:`red solid squared` + :byrne-line:`blue solid squared`
-| (B. 1. pr. 47);
+| :just:`(B. 1. pr. 47) <euclid:I.47>`;

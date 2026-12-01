@@ -7,6 +7,6 @@ IN *equal circles* ( :byrne-circle:`red solid` , :byrne-circle:`blue solid` ), *
 
 Take in the circumference of :byrne-circle:`red solid` any number of arcs :byrne-arc:`red solid` , :byrne-arc:`blue solid` , &c. each = :byrne-arc:`black solid` , and also in the circumference of :byrne-circle:`blue solid` take any number of arcs :byrne-arc:`red dotted` , :byrne-arc:`blue dotted` , &c. each = :byrne-arc:`yellow dotted` , draw the radii to the extremities of the equal arcs.
 
-Then since the arcs :byrne-arc:`black solid` , :byrne-arc:`red solid` , :byrne-arc:`blue solid` , &c. are all equal, the angles :byrne-angle:`black` , :byrne-angle:`red` , :byrne-angle:`blue` , &c. are also equal (B. 3. pr. 27);
+Then since the arcs :byrne-arc:`black solid` , :byrne-arc:`red solid` , :byrne-arc:`blue solid` , &c. are all equal, the angles :byrne-angle:`black` , :byrne-angle:`red` , :byrne-angle:`blue` , &c. are also equal :just:`(B. 3. pr. 27) <euclid:III.27>`;
 
 :byrne-op:`therefore` :byrne-angle:`black` :byrne-angle:`red` :byrne-angle:`blue` is the same multiple of :byrne-angle:`black` which the arc :byrne-arc:`black solid` :byrne-arc:`red solid` :byrne-arc:`blue solid` is of :byrne-arc:`black solid` ; and in the same manner :byrne-angle:`black outline` :byrne-angle:`red outline` :byrne-angle:`blue outline` is the same multiple of :byrne-angle:`black outline` , which the arc :byrne-arc:`yellow dotted` :byrne-arc:`red dotted` :byrne-arc:`blue dotted` is of the arc :byrne-arc:`yellow dotted` .

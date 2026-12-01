@@ -6,6 +6,7 @@
 :folio: 0218
 :folios: 0218
 :page: 184
+:excerpt: Book V Definition XV (Componendo): taking the antecedent together with the consequent as one magnitude in relation to the consequent.
 
 .. _byrne-v-def-15:
 

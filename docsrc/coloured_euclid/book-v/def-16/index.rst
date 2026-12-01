@@ -6,6 +6,7 @@
 :folio: 0216
 :folios: 0216
 :page: 182
+:excerpt: Book V Definition XVI (Dividendo): taking the excess by which the antecedent exceeds the consequent in relation to the consequent.
 
 .. _byrne-v-def-16:
 

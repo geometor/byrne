@@ -7,6 +7,7 @@
 :folio: 0220
 :folios: 0220
 :page: 186
+:excerpt: If, as a whole is to a whole, so is a part subtracted to a part subtracted, the remainder will also be to the remainder as whole to whole.
 
 .. _byrne-v-19:
 
@@ -32,7 +33,7 @@ Pickering 1847 Visual Demonstration
    | again :byrne-mag:`black shield` : :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`red shield` : :byrne-mag:`blue square` (alter.),
    | but :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`red shield` : :byrne-mag:`blue square` hyp.);
    | therefore :byrne-mag:`black shield` : :byrne-mag:`yellow diamond` :byrne-op:`prop` :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`blue square` + :byrne-mag:`yellow diamond`
-   | (B. 5. pr. 11).
+   | :just:`(B. 5. pr. 11) <euclid:V.11>`.
 
    :byrne-op:`therefore` If a whole magnitude be to a whole, &c.
 
@@ -45,7 +46,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 220 (p. 186)
 * **Chiswick Press Visual Design:** Inline colored symbols: :byrne-mag:`red shield`, (black outline arch), :byrne-sq:`blue filled`, :byrne-mag:`yellow diamond`.
-* **Cited Deductive Dependencies:** ``alter``, ``divid``, *hyp*, :just:`V.11`
+* **Cited Deductive Dependencies:** :just:`[V.def.12] <euclid:V.def.12>`, :just:`[V.def.15] <euclid:V.def.15>`, *hyp*, :just:`V.11`
 
 ----
 

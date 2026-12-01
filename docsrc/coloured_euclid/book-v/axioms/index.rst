@@ -6,6 +6,7 @@
 :folio: 0180
 :folios: 0180
 :page: 146
+:excerpt: Simson's three Book V Axioms making explicit that equimultiples and equisubmultiples preserve equality and strict order among continuous magnitudes.
 
 .. _byrne-v-axioms:
 

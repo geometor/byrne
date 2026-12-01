@@ -7,6 +7,7 @@
 :folio: 0176
 :folios: 0176
 :page: 142
+:excerpt: About a given pentagon, which is equilateral and equiangular, to circumscribe a circle.
 
 .. _byrne-iv-14:
 
@@ -28,7 +29,7 @@ Pickering 1847 Visual Demonstration
 
    :byrne-angle:`black+yellow` = :byrne-angle:`yellow+red`,
 
-   :byrne-angle:`yellow` = :byrne-angle:`yellow`, :byrne-op:`therefore` :byrne-line:`blue dotted` = :byrne-line:`red dotted` (B. 1. pr. 6);
+   :byrne-angle:`yellow` = :byrne-angle:`yellow`, :byrne-op:`therefore` :byrne-line:`blue dotted` = :byrne-line:`red dotted` :just:`(B. 1. pr. 6) <euclid:I.6>`;
 
    and since in :byrne-tri:`blue/black/red` and :byrne-tri:`red/blue/red`,
 
@@ -36,7 +37,7 @@ Pickering 1847 Visual Demonstration
 
    also :byrne-angle:`black` = :byrne-angle:`yellow`;
 
-   :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`blue dotted` (B. 1. pr. 4).
+   :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`blue dotted` :just:`(B. 1. pr. 4) <euclid:I.4>`.
 
    In like manner it may be proved that
 

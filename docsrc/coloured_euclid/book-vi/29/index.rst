@@ -7,6 +7,7 @@
 :folio: 0291
 :folios: 0291
 :page: 257
+:excerpt: To a given straight line to apply a parallelogram equal to a given rectilineal figure and exceeding by a parallelogrammic figure similar to a given one.
 
 .. _byrne-vi-29:
 
@@ -30,9 +31,9 @@ Pickering 1847 Visual Demonstration
    | with the radius :byrne-line:`red solid` , describe a circle meeting :byrne-line:`blue solid-dotted` produced.
 
    | Then :byrne-line:`blue solid-dotted` :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`yellow solid` + :byrne-line:`blue dotted squared` =
-   |     :byrne-line:`blue dotted` :byrne-line:`yellow solid squared` (B. 2. pr. 6.) = :byrne-line:`red solid squared` .
+   |     :byrne-line:`blue dotted` :byrne-line:`yellow solid squared` :just:`(B. 2. pr. 6.) <euclid:II.6>` = :byrne-line:`red solid squared` .
 
-   | But :byrne-line:`red solid squared` = :byrne-line:`red dotted squared` + :byrne-line:`blue dotted squared` (B. 1. pr. 47.)
+   | But :byrne-line:`red solid squared` = :byrne-line:`red dotted squared` + :byrne-line:`blue dotted squared` :just:`(B. 1. pr. 47.) <euclid:I.47>`
    | :byrne-op:`therefore` :byrne-line:`blue solid-dotted` :byrne-line:`yellow solid` :byrne-op:`rect-by` :byrne-line:`yellow solid` + :byrne-line:`blue dotted squared` =
    |     :byrne-line:`red dotted squared` + :byrne-line:`blue dotted squared` ,
    | from both take :byrne-line:`blue dotted squared` ,

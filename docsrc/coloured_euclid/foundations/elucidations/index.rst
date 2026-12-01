@@ -4,6 +4,7 @@
 :folio: 0028
 :folios: 0028, 0029, 0030
 :page: xxiv
+:excerpt: Byrne's preparatory elucidations on angular magnitude, compass-and-straightedge conventions, and the Proclean parts of a Euclidean problem and theorem.
 
 .. _byrne-foundations-elucidations:
 

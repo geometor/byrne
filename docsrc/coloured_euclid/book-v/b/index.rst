@@ -7,6 +7,7 @@
 :folio: 0193
 :folios: 0193
 :page: 159
+:excerpt: Invertendo: if four magnitudes are proportionals, they are also proportionals when taken inversely (the second to the first as the fourth to the third).
 
 .. _byrne-v-b:
 

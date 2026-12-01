@@ -7,6 +7,7 @@
 :folio: 0065
 :folios: 0065
 :page: 31
+:excerpt: Straight lines parallel to the same straight line are also parallel to one another.
 
 .. _byrne-i-30:
 
@@ -25,9 +26,9 @@ Pickering 1847 Visual Demonstration
    Straight lines ( :byrne-line:`red solid` :byrne-line:`blue solid` ) which are parallel to the same straight line ( :byrne-line:`yellow solid` ), are parallel to one another.
 
    | Let :byrne-line:`black solid` intersect { :byrne-line:`red solid` , :byrne-line:`yellow solid` , :byrne-line:`blue solid` };
-   | Then, :byrne-angle:`yellow` = :byrne-angle:`blue` = :byrne-angle:`red` (pr. 29.),
+   | Then, :byrne-angle:`yellow` = :byrne-angle:`blue` = :byrne-angle:`red` :just:`(pr. 29.) <euclid:I.29>`,
    | :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`red`
-   | :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`blue solid` (pr. 27.)
+   | :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`blue solid` :just:`(pr. 27.) <euclid:I.27>`
 
    Q. E. D.
 

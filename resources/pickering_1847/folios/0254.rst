@@ -12,14 +12,14 @@ IF *two triangles have their sides proportional* ( :byrne-line:`blue dashed` : :
 From the extremities of :byrne-line:`black solid` , draw :byrne-line:`yellow solid` and :byrne-line:`yellow dashed` , making
 
 | :byrne-angle:`blue` = :byrne-angle:`blue` ,
-| :byrne-angle:`red` = :byrne-angle:`red` (B. 1. pr. 23);
-| and consequently :byrne-angle:`black` = :byrne-angle:`yellow` (B. 1. pr. 32),
+| :byrne-angle:`red` = :byrne-angle:`red` :just:`(B. 1. pr. 23) <euclid:I.23>`;
+| and consequently :byrne-angle:`black` = :byrne-angle:`yellow` :just:`(B. 1. pr. 32) <euclid:I.32>`,
 | and since the triangles are equiangular,
 | :byrne-line:`red dashed` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black solid`
-| (B. 6. pr. 4);
+| :just:`(B. 6. pr. 4) <euclid:VI.4>`;
 | but :byrne-line:`red dashed` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`black solid` (hyp.);
 | :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`black solid` ,
-| and consequently :byrne-line:`red solid` = :byrne-line:`yellow solid` (B. 5. pr. 9).
+| and consequently :byrne-line:`red solid` = :byrne-line:`yellow solid` :just:`(B. 5. pr. 9) <euclid:V.9>`.
 
 | In the like manner it may be shown that
 | :byrne-line:`blue solid` = :byrne-line:`yellow dashed` .

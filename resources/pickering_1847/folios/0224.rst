@@ -15,8 +15,8 @@ Folio 0224 (p. 190)
 | From the hypothesis, by alternando, we have
 | :byrne-mag:`blue shield` : :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`red shield` : :byrne-mag:`red diamond`,
 | and :byrne-mag:`red shield` : :byrne-mag:`red diamond` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`yellow circle`;
-| :byrne-op:`therefore` :byrne-mag:`blue shield` : :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`yellow circle` (B. 5. pr. 11);
+| :byrne-op:`therefore` :byrne-mag:`blue shield` : :byrne-mag:`blue diamond` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`yellow circle` :just:`(B. 5. pr. 11) <euclid:V.11>`;
 | :byrne-op:`therefore` if :byrne-mag:`blue shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :byrne-mag:`yellow square`, then will :byrne-mag:`blue diamond` :byrne-op:`gt`, =,
-| or :byrne-op:`lt` :byrne-mag:`yellow circle` (B. 5. pr. 14).
+| or :byrne-op:`lt` :byrne-mag:`yellow circle` :just:`(B. 5. pr. 14) <euclid:V.14>`.
 
 :byrne-op:`therefore` If there be three magnitudes, &c.

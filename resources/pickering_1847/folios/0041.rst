@@ -11,10 +11,10 @@ When two triangles stand on the same base, and on the same side of it, the verte
 |   { :byrne-line:`red solid` = :byrne-line:`red solid`
 |   { :byrne-line:`blue solid` = :byrne-line:`blue solid` }, then
 | draw :byrne-line:`black dotted` and,
-| :byrne-angle:`red+black` = :byrne-angle:`blue` (pr. 5.)
+| :byrne-angle:`red+black` = :byrne-angle:`blue` :just:`(pr. 5.) <euclid:I.5>`
 | :byrne-op:`therefore` :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`blue` and
 | :byrne-op:`therefore` :byrne-angle:`red` :byrne-op:`gt` :byrne-angle:`blue+yellow` }
-| but (pr. 5.) :byrne-angle:`red` = :byrne-angle:`blue+yellow` } which is absurd,
+| but :just:`(pr. 5.) <euclid:I.5>` :byrne-angle:`red` = :byrne-angle:`blue+yellow` } which is absurd,
 
 therefore the two triangles cannot have their conterminous sides equal at both extremities of the base.
 

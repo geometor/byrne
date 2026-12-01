@@ -7,6 +7,7 @@
 :folio: 0096
 :folios: 0096
 :page: 62
+:excerpt: If a straight line be cut at random, four times the rectangle contained by the whole and one of the segments together with the square on the remaining segment is equal to the square described on the whole and the aforesaid segment as on one straight line.
 
 .. _byrne-ii-8:
 
@@ -27,17 +28,17 @@ Pickering 1847 Visual Demonstration
    | :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid squared` = 4 · :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` + :byrne-line:`blue solid squared` ,
 
    | Produce :byrne-line:`blue solid` :byrne-line:`red solid` and make :byrne-line:`yellow solid` = :byrne-line:`red solid`
-   | Construct :byrne-sq:`black outline` (pr. 46, B. I.);
+   | Construct :byrne-sq:`black outline` :just:`(pr. 46, B. I.) <euclid:I.46>`;
    | draw :byrne-line:`black solid` ,
    | :byrne-line:`blue solid` :byrne-line:`blue dotted` } :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`yellow solid` :byrne-line:`red solid` }
-   | :byrne-line:`blue solid` :byrne-line:`black dotted` }                                                                                             } (pr. 31, B. I.)
+   | :byrne-line:`blue solid` :byrne-line:`black dotted` }                                                                                             } :just:`(pr. 31, B. I.) <euclid:I.31>`
    | :byrne-line:`black dotted` :byrne-line:`red solid` } :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` }
    | :byrne-line:`red dotted` :byrne-line:`red solid` }                                                                                                     }
 
    | :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid squared` = :byrne-line:`yellow solid squared` + :byrne-line:`blue solid` :byrne-line:`red solid squared` + 2 · :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`yellow solid`
-   | (pr. 4, B. II.)
+   | :just:`(pr. 4, B. II.) <euclid:II.4>`
    | but :byrne-line:`red solid squared` + :byrne-line:`blue solid` :byrne-line:`red solid squared` = 2 · :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` + :byrne-line:`blue solid squared`
-   | (pr. 7, B. II.)
+   | :just:`(pr. 7, B. II.) <euclid:II.7>`
    | :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid squared` = 4 · :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` + :byrne-line:`blue solid squared` .
 
    Q. E. D.
@@ -47,7 +48,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 96 (p. 62)
 * **Chiswick Press Visual Design:** Unshaded 3x3 subdivided square with a solid black diagonal from bottom-left to top-right; grid lines are colored/dotted (blue, red, yellow segments along edges; interior vertical lines solid blue below diagonal and dotted above; interior horizontal lines solid red on right and dotted on left).
-* **Cited Deductive Dependencies:** ``pr. 46, B. 1``, ``pr. 31, B. 1``, ``pr. 4, B. II``, ``pr. 7, B. II``
+* **Cited Deductive Dependencies:** :just:`[I.46] <euclid:I.46>`, :just:`[I.31] <euclid:I.31>`, :just:`[II.4] <euclid:II.4>`, :just:`[II.7] <euclid:II.7>`
 
 ----
 

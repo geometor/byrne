@@ -8,6 +8,7 @@
 :folios: 0067
 :page: 33
 :featured_image: /_static/figures/i32.svg
+:excerpt: In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to two right angles.
 
 .. _byrne-i-32:
 
@@ -34,7 +35,7 @@ Proposition I.32 — Exterior Angle & Angle Sum of a Triangle
 
    Then :byrne-angle:`red <i32:< E C A )>` = :byrne-angle:`blue <i32:< B A C )>` (alternate, :just:`I.29`), and :byrne-angle:`black <i32:< D C E )>` = :byrne-angle:`yellow <i32:< C B A )>` (corresponding, :just:`I.29`),
 
-   :byrne-op:`therefore` :byrne-angle:`blue <i32:< B A C )>` + :byrne-angle:`yellow <i32:< C B A )>` = :byrne-angle:`red <i32:< E C A )>` + :byrne-angle:`black <i32:< D C E )>` (:just:`C.N.2`),
+   :byrne-op:`therefore` :byrne-angle:`blue <i32:< B A C )>` + :byrne-angle:`yellow <i32:< C B A )>` = :byrne-angle:`red <i32:< E C A )>` + :byrne-angle:`black <i32:< D C E )>` (:just:`[C.N.2] <euclid:I.cn.2>`),
 
    and therefore adding the third interior angle :byrne-angle:`black <i32:< A C B )>`:
 

@@ -6,9 +6,9 @@ Folio 0082 (p. 48)
 In a right angled triangle :byrne-tri:`yellow/blue/red` the square on the hypotenuse :byrne-line:`red solid` is equal to the sum of the squares of the sides, ( :byrne-line:`blue solid` and :byrne-line:`yellow solid` ).
 
 | On :byrne-line:`red solid` , :byrne-line:`blue solid` and :byrne-line:`yellow solid`
-| describe squares, (pr. 46.)
+| describe squares, :just:`(pr. 46.) <euclid:I.46>`
 
-| Draw :byrne-line:`black dotted` :byrne-op:`parallel` :byrne-line:`red dotted` (pr. 31.)
+| Draw :byrne-line:`black dotted` :byrne-op:`parallel` :byrne-line:`red dotted` :just:`(pr. 31.) <euclid:I.31>`
 | also draw :byrne-line:`black solid` and :byrne-line:`black solid` .
 
 | :byrne-angle:`yellow` = :byrne-angle:`yellow` ,

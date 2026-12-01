@@ -14,10 +14,10 @@ Folio 0225 (p. 191)
 
 | First, let :byrne-mag:`yellow shield` be :byrne-op:`gt` :byrne-mag:`blue square`:
 | then, because :byrne-mag:`red pentagon` is any other magnitude,
-| :byrne-mag:`yellow shield` : :byrne-mag:`red pentagon` :byrne-op:`gt` :byrne-mag:`blue square` : :byrne-mag:`red pentagon` (B. 5. pr. 8);
+| :byrne-mag:`yellow shield` : :byrne-mag:`red pentagon` :byrne-op:`gt` :byrne-mag:`blue square` : :byrne-mag:`red pentagon` :just:`(B. 5. pr. 8) <euclid:V.8>`;
 | but :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` :byrne-op:`prop` :byrne-mag:`yellow shield` : :byrne-mag:`red pentagon` (hyp.);
-| :byrne-op:`therefore` :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` :byrne-op:`gt` :byrne-mag:`blue square` : :byrne-mag:`red pentagon` (B. 5. pr. 13);
+| :byrne-op:`therefore` :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` :byrne-op:`gt` :byrne-mag:`blue square` : :byrne-mag:`red pentagon` :just:`(B. 5. pr. 13) <euclid:V.13>`;
 | and because :byrne-mag:`red pentagon` : :byrne-mag:`blue square` :byrne-op:`prop` :byrne-mag:`blue diamond` : :byrne-mag:`red diamond` (hyp.);
 | :byrne-op:`therefore` :byrne-mag:`blue square` : :byrne-mag:`red pentagon` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`blue diamond` (inv.),
 | and it was shown that :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` :byrne-op:`gt` :byrne-mag:`blue square` : :byrne-mag:`red pentagon`,
-| :byrne-op:`therefore` :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` :byrne-op:`gt` :byrne-mag:`red diamond` : :byrne-mag:`blue diamond` (B. 5. pr. 13);
+| :byrne-op:`therefore` :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` :byrne-op:`gt` :byrne-mag:`red diamond` : :byrne-mag:`blue diamond` :just:`(B. 5. pr. 13) <euclid:V.13>`;

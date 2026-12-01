@@ -7,6 +7,7 @@
 :folio: 0258
 :folios: 0258, 0259
 :page: 224
+:excerpt: If two triangles have one angle equal to one angle, the sides about other angles proportional, and the remaining angles either both less or both not less than a right angle, the triangles will be equiangular and will have those angles equal, the sides about which are proportional.
 
 .. _byrne-vi-7:
 
@@ -33,24 +34,24 @@ Pickering 1847 Visual Demonstration
    | :byrne-angle:`black outline` = :byrne-angle:`blue outline` .
 
    | Because :byrne-angle:`blue` = :byrne-angle:`yellow outline` (hyp.), and :byrne-angle:`black outline` = :byrne-angle:`blue outline` (const.)
-   | :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`red outline` (B. 1. pr. 32);
+   | :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`red outline` :just:`(B. 1. pr. 32) <euclid:I.32>`;
 
    | :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red dashed` : :byrne-line:`yellow dashed`
-   | (B. 6. pr. 4),
+   | :just:`(B. 6. pr. 4) <euclid:VI.4>`,
    | but :byrne-line:`red solid` : :byrne-line:`yellow solid` :byrne-op:`prop` :byrne-line:`red dashed` : :byrne-line:`yellow dashed` (hyp.)
    | :byrne-op:`therefore` :byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid` ;
-   | :byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`yellow solid` (B. 5. pr. 9),
-   | and :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`red` (B. 1. pr. 5).
+   | :byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`yellow solid` :just:`(B. 5. pr. 9) <euclid:V.9>`,
+   | and :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`red` :just:`(B. 1. pr. 5) <euclid:I.5>`.
 
    | But :byrne-angle:`red` is less than a right angle (hyp.)
    | :byrne-op:`therefore` :byrne-angle:`red` is less than a right angle; and :byrne-op:`therefore` :byrne-angle:`yellow` must
-   | be greater than a right angle (B. 1. pr. 13), but it has been
+   | be greater than a right angle :just:`(B. 1. pr. 13) <euclid:I.13>`, but it has been
    | proved = :byrne-angle:`red outline` and therefore less than a right angle,
    | which is absurd. :byrne-op:`therefore` :byrne-angle:`black outline` and :byrne-angle:`blue outline` are not unequal;
    | :byrne-op:`therefore` they are equal, and since :byrne-angle:`blue` = :byrne-angle:`yellow outline` (hyp.)
-   | :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`red outline` (B. 1. pr. 32), and therefore the triangles are equiangular.
+   | :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`red outline` :just:`(B. 1. pr. 32) <euclid:I.32>`, and therefore the triangles are equiangular.
 
-   But if :byrne-angle:`red` and :byrne-angle:`red outline` be assumed to be each not less than a right angle, it may be proved as before, that the triangles are equiangular, and have the sides about the equal angles proportional. (B. 6. pr. 4).
+   But if :byrne-angle:`red` and :byrne-angle:`red outline` be assumed to be each not less than a right angle, it may be proved as before, that the triangles are equiangular, and have the sides about the equal angles proportional. :just:`(B. 6. pr. 4) <euclid:VI.4>`.
 
    Q. E. D.
 

@@ -13,10 +13,10 @@ IF *two triangles* ( :byrne-tri:`red/blue/black` *and* :byrne-tri:`red/blue/blac
 | of :byrne-tri:`red/blue/black` , about :byrne-angle:`red outline` , draw
 | :byrne-line:`yellow solid` and :byrne-line:`yellow dashed` , making
 | :byrne-angle:`red` = :byrne-angle:`red` , and :byrne-angle:`blue` = :byrne-angle:`blue` ; then :byrne-angle:`black` = :byrne-angle:`yellow`
-| (B. 1. pr. 32), and two triangles being equiangular,
+| :just:`(B. 1. pr. 32) <euclid:I.32>`, and two triangles being equiangular,
 | :byrne-line:`blue dashed` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`yellow dashed` : :byrne-line:`black solid`
-| (B. 6. pr. 4);
+| :just:`(B. 6. pr. 4) <euclid:VI.4>`;
 | but :byrne-line:`blue dashed` : :byrne-line:`black dashed` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid` (hyp.);
 | :byrne-op:`therefore` :byrne-line:`yellow dashed` : :byrne-line:`black solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid`
-| (B. 5. pr. 11),
-| and consequently :byrne-line:`yellow dashed` = :byrne-line:`blue solid` (B. 5. pr. 9);
+| :just:`(B. 5. pr. 11) <euclid:V.11>`,
+| and consequently :byrne-line:`yellow dashed` = :byrne-line:`blue solid` :just:`(B. 5. pr. 9) <euclid:V.9>`;

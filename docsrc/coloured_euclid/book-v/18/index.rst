@@ -7,6 +7,7 @@
 :folio: 0219
 :folios: 0219
 :page: 185
+:excerpt: If magnitudes be proportional separando, they will also be proportional componendo.
 
 .. _byrne-v-18:
 

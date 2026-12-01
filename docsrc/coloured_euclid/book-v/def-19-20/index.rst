@@ -6,6 +6,7 @@
 :folio: 0222
 :folios: 0222, 0223
 :page: 188
+:excerpt: Book V Definitions XIX–XX defining proportion Ex Aequali (from equality) and perturbed proportion across parallel chains of magnitudes.
 
 .. _byrne-v-def-19-20:
 

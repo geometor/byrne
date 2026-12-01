@@ -7,11 +7,11 @@ Folio 0274 (p. 240)
 | :byrne-line:`red solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`red dotted` : :byrne-line:`yellow solid` ;
 | :byrne-op:`therefore` ex æquali,
 | :byrne-line:`blue solid` : :byrne-line:`blue dotted` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`yellow solid`
-| (B. 6. pr. 22.)
+| :just:`(B. 6. pr. 22.) <euclid:VI.22>`
 
 In like manner it may be shown that the remaining sides of the two figures are proportional.
 
-| :byrne-op:`therefore` by (B. 6. def. 1.)
+| :byrne-op:`therefore` by :just:`(B. 6. def. 1.) <euclid:VI.def.1>`
 | :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled` is similar to :byrne-tri:`yellow filled` :byrne-tri:`blue filled` :byrne-tri:`red filled`
 | and similarly situated ; and on the given line :byrne-line:`black solid` .
 

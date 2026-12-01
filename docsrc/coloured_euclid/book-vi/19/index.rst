@@ -7,6 +7,7 @@
 :folio: 0275
 :folios: 0275, 0276
 :page: 241
+:excerpt: Similar triangles are to one another in the duplicate ratio of the corresponding sides.
 
 .. _byrne-vi-19:
 
@@ -30,26 +31,26 @@ Pickering 1847 Visual Demonstration
    | draw :byrne-line:`yellow dotted` .
 
    | :byrne-line:`black solid-dotted` : :byrne-line:`yellow solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`red solid`
-   | (B. 6. pr. 4);
+   | :just:`(B. 6. pr. 4) <euclid:VI.4>`;
 
    | :byrne-op:`therefore` :byrne-line:`black solid-dotted` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red solid`
-   | (B. 5. pr. 16, alt.),
+   | :just:`(B. 5. pr. 16, alt.) <euclid:V.16>`,
    | but :byrne-line:`black solid-dotted` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black dotted` (const.),
    | :byrne-op:`therefore` :byrne-line:`blue solid` : :byrne-line:`black dotted` :byrne-op:`prop` :byrne-line:`yellow solid` : :byrne-line:`red solid` conse-
 
    | quently :byrne-tri:`yellow filled` = :byrne-tri:`blue filled` for they have the sides about
    | the equal angles :byrne-angle:`black` and :byrne-angle:`red` reciprocally proportional
-   | (B. 6. pr. 15);
+   | :just:`(B. 6. pr. 15) <euclid:VI.15>`;
 
    | :byrne-op:`therefore` :byrne-tri:`red filled` :byrne-tri:`blue filled` : :byrne-tri:`yellow filled` :byrne-op:`prop` :byrne-tri:`red filled` :byrne-tri:`blue filled` : :byrne-tri:`blue filled`
-   | (B. 5 pr. 7);
+   | :just:`(B. 5 pr. 7) <euclid:V.7>`;
 
    | but :byrne-tri:`red filled` :byrne-tri:`blue filled` : :byrne-tri:`blue filled` :byrne-op:`prop` :byrne-line:`black solid-dotted` : :byrne-line:`black dotted`
-   | (B. 6. pr. 1),
+   | :just:`(B. 6. pr. 1) <euclid:VI.1>`,
 
    | :byrne-op:`therefore` :byrne-tri:`red filled` :byrne-tri:`blue filled` : :byrne-tri:`yellow filled` :byrne-op:`prop` :byrne-line:`black solid-dotted` : :byrne-line:`black dotted` ,
    | that is to say, the triangles are to one another in the duplicate ratio of their homologous sides
-   | :byrne-line:`blue solid` and :byrne-line:`black solid-dotted` (B. 5. def. 11).
+   | :byrne-line:`blue solid` and :byrne-line:`black solid-dotted` :just:`(B. 5. def. 11) <euclid:V.def.9, euclid:V.def.11>`.
 
    Q. E. D.
 

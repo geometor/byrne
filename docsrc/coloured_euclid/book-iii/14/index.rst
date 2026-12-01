@@ -7,6 +7,7 @@
 :folio: 0126
 :folios: 0126, 0127
 :page: 92
+:excerpt: In a circle equal straight lines are equally distant from the centre, and those which are equally distant from the centre are equal to one another.
 
 .. _byrne-iii-14:
 
@@ -26,21 +27,21 @@ Pickering 1847 Visual Demonstration
 
    From the centre of :byrne-circle:`blue solid` draw :byrne-line:`black dashed` :byrne-op:`perp` to :byrne-line:`red solid-dotted` and :byrne-line:`blue dashed` :byrne-op:`perp` :byrne-line:`yellow solid-dotted` , join :byrne-line:`black solid` and :byrne-line:`blue solid` .
 
-   Then :byrne-line:`yellow solid` = half :byrne-line:`yellow solid-dotted` (B. 3. pr. 3.)
+   Then :byrne-line:`yellow solid` = half :byrne-line:`yellow solid-dotted` :just:`(B. 3. pr. 3.) <euclid:III.3>`
 
-   and :byrne-line:`red solid` = ½ :byrne-line:`red solid-dotted` (B. 3. pr. 3.)
+   and :byrne-line:`red solid` = ½ :byrne-line:`red solid-dotted` :just:`(B. 3. pr. 3.) <euclid:III.3>`
 
    since :byrne-line:`yellow solid-dotted` = :byrne-line:`red solid-dotted` (hyp.)
 
    :byrne-op:`therefore` :byrne-line:`yellow solid` = :byrne-line:`red solid` ,
 
-   and :byrne-line:`black solid` = :byrne-line:`blue solid` (B. 1. def. 15.)
+   and :byrne-line:`black solid` = :byrne-line:`blue solid` :just:`(B. 1. def. 15.) <euclid:I.def.15>`
 
    :byrne-op:`therefore` :byrne-line:`black solid squared` = :byrne-line:`blue solid squared` ;
 
    but since :byrne-angle:`yellow` is a right angle
 
-   :byrne-line:`black solid squared` = :byrne-line:`black dashed squared` + :byrne-line:`red solid squared` (B. 1. pr. 47.)
+   :byrne-line:`black solid squared` = :byrne-line:`black dashed squared` + :byrne-line:`red solid squared` :just:`(B. 1. pr. 47.) <euclid:I.47>`
 
    and :byrne-line:`blue solid squared` = :byrne-line:`blue dotted squared` + :byrne-line:`yellow solid squared` for the same reason,
 

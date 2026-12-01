@@ -11,11 +11,11 @@ PART II.
 
 | Let the same construction remain,
 | because :byrne-line:`yellow solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` }
-| and :byrne-line:`yellow dashed` : :byrne-line:`blue dashed` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` } (B. 6. pr. 1);
+| and :byrne-line:`yellow dashed` : :byrne-line:`blue dashed` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` } :just:`(B. 6. pr. 1) <euclid:VI.1>`;
 | but :byrne-line:`yellow solid` : :byrne-line:`red dashed` :byrne-op:`prop` :byrne-line:`yellow dashed` : :byrne-line:`blue dashed` (hyp.),
-| :byrne-op:`therefore` :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` (B. 5. pr. 11.)
-| :byrne-op:`therefore` :byrne-tri:`yellow/red/black` = :byrne-tri:`blue/yellow/black` (B. 5. pr. 9);
+| :byrne-op:`therefore` :byrne-tri:`yellow/red/black` : :byrne-tri:`red/blue/black` :byrne-op:`prop` :byrne-tri:`blue/yellow/black` : :byrne-tri:`red/blue/black` :just:`(B. 5. pr. 11.) <euclid:V.11>`
+| :byrne-op:`therefore` :byrne-tri:`yellow/red/black` = :byrne-tri:`blue/yellow/black` :just:`(B. 5. pr. 9) <euclid:V.9>`;
 | but they are on the same base :byrne-line:`black dashed` , and at the same side of it, and
-| :byrne-op:`therefore` :byrne-line:`black solid` :byrne-op:`parallel` :byrne-line:`black dashed` (B. 1. pr. 39).
+| :byrne-op:`therefore` :byrne-line:`black solid` :byrne-op:`parallel` :byrne-line:`black dashed` :just:`(B. 1. pr. 39) <euclid:I.39>`.
 
 Q. E. D.

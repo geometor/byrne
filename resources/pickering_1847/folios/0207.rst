@@ -8,7 +8,7 @@ Folio 0207 (p. 173)
 Let :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`red circle` : :byrne-mag:`yellow square`, then :byrne-mag:`blue diamond` = :byrne-mag:`red circle`.
 
 | For, if not, let :byrne-mag:`blue diamond` :byrne-op:`gt` :byrne-mag:`red circle`, then will
-| :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` :byrne-op:`gt` :byrne-mag:`red circle` : :byrne-mag:`yellow square` (B. 5. pr. 8),
+| :byrne-mag:`blue diamond` : :byrne-mag:`yellow square` :byrne-op:`gt` :byrne-mag:`red circle` : :byrne-mag:`yellow square` :just:`(B. 5. pr. 8) <euclid:V.8>`,
 | which is absurd according to the hypothesis.
 | :byrne-op:`therefore` :byrne-mag:`blue diamond` is not :byrne-op:`gt` :byrne-mag:`red circle`.
 

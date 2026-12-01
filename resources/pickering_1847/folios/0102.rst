@@ -12,10 +12,10 @@ Folio 0102 (p. 68)
 | :byrne-line:`blue solid squared` :byrne-op:`lt` :byrne-line:`red solid squared` + :byrne-line:`black solid squared` by 2 · :byrne-line:`black solid` · :byrne-line:`black solid-dotted` .
 
 | First, suppose the perpendicular to fall within the
-| triangle, then (pr. 7, B. 2.)
+| triangle, then :just:`(pr. 7, B. 2.) <euclid:II.7>`
 | :byrne-line:`black solid-dotted squared` + :byrne-line:`black solid squared` = 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid` + :byrne-line:`black dotted squared` ,
 | add to each :byrne-line:`yellow solid squared` then,
 | :byrne-line:`black solid-dotted squared` + :byrne-line:`black solid squared` + :byrne-line:`yellow solid squared` = 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid`
 | + :byrne-line:`black dotted squared` + :byrne-line:`yellow solid squared`
-| :byrne-op:`therefore` (pr. 47, B. I.)
+| :byrne-op:`therefore` :just:`(pr. 47, B. I.) <euclid:I.47>`
 | :byrne-line:`black solid-dotted squared` + :byrne-line:`red solid squared` = 2 · :byrne-line:`black solid-dotted` · :byrne-line:`black solid` + :byrne-line:`blue solid squared` ,

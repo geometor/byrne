@@ -9,7 +9,7 @@ Draw the diagonals :byrne-line:`blue solid-dotted` and :byrne-line:`black solid-
 
 because :byrne-tri:`red filled` and :byrne-tri:`yellow filled` have their sides equal, and the base :byrne-line:`blue solid-dotted` common to both,
 
-:byrne-angle:`yellow` = :byrne-angle:`black` (B. 1. pr. 8),
+:byrne-angle:`yellow` = :byrne-angle:`black` :just:`(B. 1. pr. 8) <euclid:I.8>`,
 
 or :byrne-angle:`yellow+black` is bisected : in like manner it can be shown
 
@@ -19,7 +19,7 @@ but :byrne-angle:`yellow+black` = :byrne-angle:`red+blue`,
 
 hence :byrne-angle:`black` = :byrne-angle:`red` their halves,
 
-:byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`blue solid`; (B. 1. pr. 6.)
+:byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`blue solid`; :just:`(B. 1. pr. 6.) <euclid:I.6>`
 
 and in like manner it can be proved that
 

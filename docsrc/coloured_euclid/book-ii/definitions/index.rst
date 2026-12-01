@@ -6,6 +6,7 @@
 :folio: 0085
 :folios: 0085, 0086
 :page: 51
+:excerpt: Book II Definitions I–II defining rectangles contained by two adjacent straight lines and the colored gnomon formed by a diagonal parallelogram with its two complements.
 
 .. _byrne-ii-defs:
 

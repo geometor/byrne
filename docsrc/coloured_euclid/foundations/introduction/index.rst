@@ -4,6 +4,7 @@
 :folio: 0011
 :folios: 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021
 :page: vii
+:excerpt: Byrne's ocular pedagogy manifesto arguing that colored diagrams and inline geometric glyphs replace alphabetic point letters to sharpen visual memory and deductive clarity.
 
 .. _byrne-foundations-intro:
 

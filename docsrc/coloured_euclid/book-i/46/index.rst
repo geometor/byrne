@@ -8,6 +8,7 @@
 :folios: 0081
 :page: 47
 :featured_image: /_static/figures/i46.svg
+:excerpt: On a given straight line to describe a square.
 
 .. _byrne-i-46:
 

@@ -7,6 +7,7 @@
 :folio: 0121
 :folios: 0121, 0122
 :page: 87
+:excerpt: If two circles touch one another internally, and their centres be taken, the straight line joining their centres, if it be also produced, will fall on the point of contact of the circles.
 
 .. _byrne-iii-11:
 
@@ -26,7 +27,7 @@ Pickering 1847 Visual Demonstration
 
    For, if it be possible, let :byrne-line:`black solid` join their centres, and produce it both ways; from a point of contact draw :byrne-line:`red solid` to the centre of :byrne-circle:`blue solid` , and from the same point of contact draw :byrne-line:`blue dotted` to the centre of :byrne-circle:`black solid` .
 
-   Because in :byrne-tri:`yellow filled` ; :byrne-line:`black solid` + :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`blue dotted` (B. 1. pr. 20.),
+   Because in :byrne-tri:`yellow filled` ; :byrne-line:`black solid` + :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`blue dotted` :just:`(B. 1. pr. 20.) <euclid:I.20>`,
 
    and :byrne-line:`blue dotted` = :byrne-line:`yellow solid-dotted` :byrne-line:`black solid` as they are radii of :byrne-circle:`black solid` ,
 

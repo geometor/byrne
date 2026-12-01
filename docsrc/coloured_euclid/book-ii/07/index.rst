@@ -7,6 +7,7 @@
 :folio: 0095
 :folios: 0095
 :page: 61
+:excerpt: If a straight line be cut at random, the square on the whole and that on one of the segments both together are equal to twice the rectangle contained by the whole and the said segment and the square on the remaining segment.
 
 .. _byrne-ii-7:
 
@@ -27,15 +28,15 @@ Pickering 1847 Visual Demonstration
    | :byrne-line:`blue solid` :byrne-line:`red solid squared` + :byrne-line:`red solid squared` =
    | 2 :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` + :byrne-line:`blue solid squared`
 
-   | Describe :byrne-rect:`yellow filled` :byrne-sq:`blue filled` :byrne-sq:`red filled` :byrne-rect:`black filled` = , (pr. 46, B. I.).
-   | Draw :byrne-line:`black solid` (post. 1.),
-   | and { :byrne-line:`blue solid` :byrne-line:`black dotted` :byrne-op:`parallel` :byrne-line:`yellow solid` } (pr. 31, B. I.).
+   | Describe :byrne-rect:`yellow filled` :byrne-sq:`blue filled` :byrne-sq:`red filled` :byrne-rect:`black filled` = , :just:`(pr. 46, B. I.) <euclid:I.46>`.
+   | Draw :byrne-line:`black solid` :just:`(post. 1.) <euclid:I.post.1>`,
+   | and { :byrne-line:`blue solid` :byrne-line:`black dotted` :byrne-op:`parallel` :byrne-line:`yellow solid` } :just:`(pr. 31, B. I.) <euclid:I.31>`.
    |     { :byrne-line:`black dotted` :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`red solid` }
 
-   | :byrne-rect:`yellow filled` = :byrne-rect:`black filled` (pr. 43, B. I.),
-   | add :byrne-sq:`blue filled` = :byrne-line:`red solid squared` to both, (cor. 4, B. 2.)
+   | :byrne-rect:`yellow filled` = :byrne-rect:`black filled` :just:`(pr. 43, B. I.) <euclid:I.43>`,
+   | add :byrne-sq:`blue filled` = :byrne-line:`red solid squared` to both, :just:`(cor. 4, B. 2.) <euclid:II.4>`
    | :byrne-rect:`yellow filled` :byrne-sq:`blue filled` = :byrne-sq:`blue filled` :byrne-rect:`black filled` = :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid`
-   | :byrne-sq:`red filled` = :byrne-line:`blue solid squared` (cor. 4, B. 2.)
+   | :byrne-sq:`red filled` = :byrne-line:`blue solid squared` :just:`(cor. 4, B. 2.) <euclid:II.4>`
    | :byrne-op:`therefore` :byrne-rect:`yellow filled` :byrne-sq:`blue filled` + :byrne-sq:`blue filled` :byrne-rect:`black filled` + :byrne-sq:`red filled` = 2 :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` +
    | :byrne-line:`blue solid squared` = :byrne-rect:`yellow filled` :byrne-sq:`blue filled` :byrne-sq:`red filled` :byrne-rect:`black filled` + :byrne-sq:`blue filled` ;
    | :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-line:`red solid squared` + :byrne-line:`red solid squared` = 2 :byrne-line:`blue solid` :byrne-line:`red solid` · :byrne-line:`red solid` + :byrne-line:`blue solid squared` .
@@ -47,7 +48,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 95 (p. 61)
 * **Chiswick Press Visual Design:** Large square divided by a solid black diagonal and black-dotted lines into a large lower-left solid red square, a small upper-right solid blue square, an upper-left yellow rectangle, and a lower-right solid black rectangle.
-* **Cited Deductive Dependencies:** ``pr. 46, B. 1``, :just:`I.post.1`, ``pr. 31, B. 1``, ``pr. 43, B. 1``, ``cor. 4, B. 2``
+* **Cited Deductive Dependencies:** :just:`[I.46] <euclid:I.46>`, :just:`I.post.1`, :just:`[I.31] <euclid:I.31>`, :just:`[I.43] <euclid:I.43>`, :just:`[II.4 cor.] <euclid:II.4>`
 
 ----
 

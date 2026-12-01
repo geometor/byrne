@@ -6,6 +6,8 @@
 :folio: 0179
 :folios: 0179
 :page: 145
+:excerpt: Eudoxus's general theory of proportion recast by Byrne into typed colored magnitude emblems across 25 canonical propositions and Simson's 9 supplementary theorems (V.A–V.K).
+:card_image: _static/figures/v_defs.svg
 
 .. _byrne-book-v:
 .. _byrne-unit-5-en:

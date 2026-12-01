@@ -7,14 +7,14 @@ Folio 0100 (p. 66)
 
 | :byrne-line:`red solid-dotted` · :byrne-line:`red dotted` = :byrne-line:`red solid squared` .
 
-| Describe :byrne-rect:`yellow filled` :byrne-rect:`blue filled` (pr. 46, B. I.),
-| make :byrne-line:`blue solid` = :byrne-line:`blue dotted` (pr. 10, B. I.),
+| Describe :byrne-rect:`yellow filled` :byrne-rect:`blue filled` :just:`(pr. 46, B. I.) <euclid:I.46>`,
+| make :byrne-line:`blue solid` = :byrne-line:`blue dotted` :just:`(pr. 10, B. I.) <euclid:I.10>`,
 | draw :byrne-line:`black solid` ,
-| take :byrne-line:`blue solid` :byrne-line:`yellow solid` = :byrne-line:`black solid` (pr. 3, B. I.),
-| on :byrne-line:`yellow solid` describe :byrne-sq:`blue filled` (pr. 46, B. I.),
-| Produce :byrne-line:`black dotted` (post. 2.).
+| take :byrne-line:`blue solid` :byrne-line:`yellow solid` = :byrne-line:`black solid` :just:`(pr. 3, B. I.) <euclid:I.3>`,
+| on :byrne-line:`yellow solid` describe :byrne-sq:`blue filled` :just:`(pr. 46, B. I.) <euclid:I.46>`,
+| Produce :byrne-line:`black dotted` :just:`(post. 2.) <euclid:I.post.2>`.
 
-| Then, (pr. 6, B. 2.) :byrne-line:`blue dotted` :byrne-line:`blue solid` :byrne-line:`yellow solid` · :byrne-line:`yellow solid` +
+| Then, :just:`(pr. 6, B. 2.) <euclid:II.6>` :byrne-line:`blue dotted` :byrne-line:`blue solid` :byrne-line:`yellow solid` · :byrne-line:`yellow solid` +
 | :byrne-line:`blue solid squared` = :byrne-line:`blue solid` :byrne-line:`yellow solid squared` = :byrne-line:`black solid squared` = :byrne-line:`red solid-dotted squared` +
 | :byrne-line:`blue solid squared` :byrne-op:`therefore` :byrne-line:`blue dotted` :byrne-line:`blue solid` :byrne-line:`yellow solid` · :byrne-line:`yellow solid` = :byrne-line:`red solid-dotted squared` , or,
 | :byrne-rect:`yellow filled` :byrne-sq:`blue filled` = :byrne-rect:`yellow filled` :byrne-rect:`blue filled` :byrne-op:`therefore` :byrne-sq:`blue filled` = :byrne-rect:`blue filled` :byrne-op:`therefore`

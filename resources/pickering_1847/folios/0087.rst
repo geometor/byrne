@@ -11,10 +11,10 @@ Folio 0087 (p. 53)
 
 *is equal to the sum of the rectangles contained by the undivided line, and the several parts of the divided line.*
 
-| Draw :byrne-line:`black solid` :byrne-op:`perp` :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` and = :byrne-line:`black solid` (prs. 2. 3. B. I.);
+| Draw :byrne-line:`black solid` :byrne-op:`perp` :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` and = :byrne-line:`black solid` :just:`(prs. 2. 3. B. I.) <euclid:I.2, euclid:I.3>`;
 | complete the parallelograms, that is to say,
 
-| Draw { :byrne-line:`blue dotted` :byrne-line:`red dotted` :byrne-line:`yellow dotted` :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` } (pr. 31. B. I.)
+| Draw { :byrne-line:`blue dotted` :byrne-line:`red dotted` :byrne-line:`yellow dotted` :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`red solid` :byrne-line:`yellow solid` } :just:`(pr. 31. B. I.) <euclid:I.31>`
 |      { :byrne-line:`black dotted` / :byrne-line:`black dotted` / :byrne-line:`black dotted` :byrne-op:`parallel` :byrne-line:`black solid` }
 
 | :byrne-rect:`yellow filled` :byrne-rect:`blue filled` :byrne-rect:`red filled` = :byrne-rect:`yellow filled` + :byrne-rect:`blue filled` + :byrne-rect:`red filled`

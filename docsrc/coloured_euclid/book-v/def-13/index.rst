@@ -6,6 +6,7 @@
 :folio: 0214
 :folios: 0214
 :page: 180
+:excerpt: Book V Definition XIII (Permutando / Alternando): taking the antecedent in relation to the antecedent and the consequent in relation to the consequent.
 
 .. _byrne-v-def-13:
 

@@ -9,7 +9,7 @@ Draw two diameters of the given circle perpendicular to each other, and through 
 
 and :byrne-sq:`black outline` is a square.
 
-:byrne-angle:`yellow` = :byrne-op:`right-angle` a right angle, (B. 3. pr. 18.)
+:byrne-angle:`yellow` = :byrne-op:`right-angle` a right angle, :just:`(B. 3. pr. 18.) <euclid:III.18>`
 
 also :byrne-angle:`black` = :byrne-op:`right-angle` (const.),
 
@@ -19,7 +19,7 @@ also :byrne-angle:`black` = :byrne-op:`right-angle` (const.),
 
 because :byrne-angle:`yellow` = :byrne-angle:`red` = :byrne-angle:`red` = :byrne-angle:`red` = :byrne-angle:`red`
 
-they are all right angles (B. 1. pr. 34):
+they are all right angles :just:`(B. 1. pr. 34) <euclid:I.34>`:
 
 it is also evident that :byrne-line:`blue solid`, :byrne-line:`red solid`, :byrne-line:`black solid` and :byrne-line:`yellow solid` are equal.
 

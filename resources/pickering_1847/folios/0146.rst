@@ -15,8 +15,8 @@ also :byrne-line:`red solid` = :byrne-line:`red dotted` (hyp.)
 
 :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`yellow`
 
-:byrne-op:`therefore` :byrne-arc:`blue solid` = :byrne-arc:`red solid` (B. 3. pr. 26.)
+:byrne-op:`therefore` :byrne-arc:`blue solid` = :byrne-arc:`red solid` :just:`(B. 3. pr. 26.) <euclid:III.26>`
 
-and :byrne-op:`therefore` :byrne-arc:`yellow solid` = :byrne-arc:`black solid` (ax. 3.)
+and :byrne-op:`therefore` :byrne-arc:`yellow solid` = :byrne-arc:`black solid` :just:`(ax. 3.) <euclid:I.cn.3>`
 
 Q. E. D.

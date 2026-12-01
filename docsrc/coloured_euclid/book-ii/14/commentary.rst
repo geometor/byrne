@@ -20,7 +20,7 @@ Pointer-Free Proof Structure
 
 In :ref:`Proposition II.14 <byrne-ii-14>`, :person:`Oliver Byrne <byrne>` renders :person:`Euclid's <euclid>` problem from :person:`Robert Simson's <simson>` text into self-naming colour and symbol registers without alphabetic vertex labels. Top: a solid yellow irregular pentagon. Left: a solid red rectangle whose top edge is extended leftward as a black-dotted line to form the diameter of a red semicircle, with a solid blue vertical perpendicular from the top-left corner of the rectangle to the semicircle, a solid red radius, and two black chords from that point on the semicircle to the endpoints of the diameter.
 
-**Logical Citations in Print:** ``pr. 45, B. 1``, ``pr. 10, B. 1``, ``pr. 3, B. 1``, :just:`I.post.3`, ``pr. 5, B. 2``, ``pr. 47, B. 1``.
+**Logical Citations in Print:** :just:`[I.45] <euclid:I.45>`, :just:`[I.10] <euclid:I.10>`, :just:`[I.3] <euclid:I.3>`, :just:`I.post.3`, :just:`[II.5] <euclid:II.5>`, :just:`[I.47] <euclid:I.47>`.
 
 Folio Audit Trail & Scholarly Provenance
 ----------------------------------------

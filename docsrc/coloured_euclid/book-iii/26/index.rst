@@ -7,6 +7,7 @@
 :folio: 0143
 :folios: 0143, 0144
 :page: 109
+:excerpt: In equal circles equal angles stand on equal circumferences, whether they stand at the centres or at the circumferences.
 
 .. _byrne-iii-26:
 
@@ -36,17 +37,17 @@ Pickering 1847 Visual Demonstration
 
    and :byrne-angle:`yellow` = :byrne-angle:`black` ,
 
-   :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black dashed` (B. 1. pr. 4.).
+   :byrne-op:`therefore` :byrne-line:`black solid` = :byrne-line:`black dashed` :just:`(B. 1. pr. 4.) <euclid:I.4>`.
 
-   But :byrne-angle:`red` = :byrne-angle:`blue` (B. 3. pr. 20.);
+   But :byrne-angle:`red` = :byrne-angle:`blue` :just:`(B. 3. pr. 20.) <euclid:III.20>`;
 
-   :byrne-op:`therefore` :byrne-arc:`blue solid` and :byrne-arc:`red solid` are similar (B. 3. def. 10.);
+   :byrne-op:`therefore` :byrne-arc:`blue solid` and :byrne-arc:`red solid` are similar :just:`(B. 3. def. 10.) <euclid:III.def.11>`;
 
-   they are also equal (B. 3. pr. 24.)
+   they are also equal :just:`(B. 3. pr. 24.) <euclid:III.24>`
 
    If therefore the equal segments be taken from the equal circles, the remaining segments will be equal;
 
-   hence :byrne-arc:`yellow solid` = :byrne-arc:`yellow solid` (ax. 3.);
+   hence :byrne-arc:`yellow solid` = :byrne-arc:`yellow solid` :just:`(ax. 3.) <euclid:I.cn.3>`;
 
    and :byrne-op:`therefore` :byrne-arc:`black solid` = :byrne-arc:`black solid` .
 
@@ -59,7 +60,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 143 (pp. 109–110)
 * **Chiswick Press Visual Design:** Two equal circles (top blue, bottom red) each with an inscribed angle (red in top, blue in bottom), a central angle (yellow in top, black in bottom), and a yellow-filled base segment.
-* **Cited Deductive Dependencies:** :just:`I.4`, :just:`III.20`, :just:`III.def.10`, :just:`III.24`, :just:`C.N.3`
+* **Cited Deductive Dependencies:** :just:`I.4`, :just:`III.20`, :just:`III.def.10`, :just:`III.24`, :just:`[C.N.3] <euclid:I.cn.3>`
 
 ----
 

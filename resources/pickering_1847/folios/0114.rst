@@ -19,11 +19,11 @@ FIGURE I.
 ---------
 
 | To the centre of the circle draw :byrne-line:`red dotted` and :byrne-line:`blue dotted` ;
-| then :byrne-line:`black dotted` = :byrne-line:`red dotted` (B. 1. def. 15.)
-| :byrne-line:`black dotted` :byrne-line:`black solid` = :byrne-line:`black solid` + :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`red solid` (B. 1. pr. 20.)
+| then :byrne-line:`black dotted` = :byrne-line:`red dotted` :just:`(B. 1. def. 15.) <euclid:I.def.15>`
+| :byrne-line:`black dotted` :byrne-line:`black solid` = :byrne-line:`black solid` + :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`red solid` :just:`(B. 1. pr. 20.) <euclid:I.20>`
 | in like manner :byrne-line:`black dotted` :byrne-line:`black solid` may be shewn to be greater than
 | :byrne-line:`blue solid` , or any other line drawn from the same point
-| to the circumference. Again, by (B. 1. pr. 20.)
+| to the circumference. Again, by :just:`(B. 1. pr. 20.) <euclid:I.20>`
 | :byrne-line:`black solid` + :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`blue dotted` = :byrne-line:`yellow solid` + :byrne-line:`black solid` ,
-| take :byrne-line:`black solid` from both ; :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`yellow solid` (ax.),
+| take :byrne-line:`black solid` from both ; :byrne-op:`therefore` :byrne-line:`blue solid` :byrne-op:`gt` :byrne-line:`yellow solid` :just:`(ax.) <euclid:i.cn.commentary.other_axioms>`,
 | and in like manner it may be shewn that :byrne-line:`yellow solid` is less

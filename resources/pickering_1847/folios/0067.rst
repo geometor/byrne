@@ -6,14 +6,14 @@ Folio 0067 (p. 33)
 If any side ( :byrne-line:`black solid` ) of a triangle be produced, the external angle ( :byrne-angle:`red+black` ) is equal to the sum of the two internal and opposite angles ( :byrne-angle:`yellow` and :byrne-angle:`black` ), and the three internal angles of every triangle taken together are equal to two right angles.
 
 | Through the point :byrne-line:`black solid` :byrne-line:`yellow solid` draw
-| :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`red solid` (pr. 31.).
+| :byrne-line:`blue solid` :byrne-op:`parallel` :byrne-line:`red solid` :just:`(pr. 31.) <euclid:I.31>`.
 
 | Then { :byrne-angle:`red` = :byrne-angle:`yellow`
-| :byrne-angle:`black` = :byrne-angle:`black` } (pr. 29.),
-| :byrne-op:`therefore` :byrne-angle:`yellow` + :byrne-angle:`black` = :byrne-angle:`red+black` (ax. 2.),
+| :byrne-angle:`black` = :byrne-angle:`black` } :just:`(pr. 29.) <euclid:I.29>`,
+| :byrne-op:`therefore` :byrne-angle:`yellow` + :byrne-angle:`black` = :byrne-angle:`red+black` :just:`(ax. 2.) <euclid:I.cn.2>`,
 
 | and therefore
 | :byrne-angle:`yellow` + :byrne-angle:`blue` + :byrne-angle:`black` = :byrne-angle:`red+black` :byrne-angle:`blue` = :byrne-op:`two-right-angles`
-| (pr. 13.).
+| :just:`(pr. 13.) <euclid:I.13>`.
 
 Q. E. D.

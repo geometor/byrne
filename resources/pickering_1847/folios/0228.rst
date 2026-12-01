@@ -8,8 +8,8 @@ Folio 0228 (p. 194)
 | which, taken two and two, have the same ratio;
 
 | :byrne-op:`therefore` if :math:`M` :byrne-mag:`red shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`N` :byrne-mag:`yellow square`
-| then will :math:`M` :byrne-mag:`red diamond` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`N` :byrne-mag:`yellow circle`, by (B. 5. pr. 20);
-| and :byrne-op:`therefore` :byrne-mag:`red shield` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` (def. 5).
+| then will :math:`M` :byrne-mag:`red diamond` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`N` :byrne-mag:`yellow circle`, by :just:`(B. 5. pr. 20) <euclid:V.20>`;
+| and :byrne-op:`therefore` :byrne-mag:`red shield` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` :just:`(def. 5) <euclid:V.def.5>`.
 
 | Next, let there be four magnitudes, :byrne-mag:`blue shield`, :byrne-mag:`black diamond`, :byrne-mag:`yellow square`, :byrne-mag:`red diamond`,
 | and other four, :byrne-mag:`blue pentagon`, :byrne-mag:`black circle`, :byrne-rect:`yellow filled`, :byrne-tri:`red filled`,

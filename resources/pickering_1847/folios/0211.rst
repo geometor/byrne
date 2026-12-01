@@ -15,7 +15,7 @@ For, because :byrne-mag:`red square` : :byrne-mag:`yellow diamond` :byrne-op:`gt
 
 | Let these multiples be taken, and take the same multiples
 | of :byrne-mag:`blue shield` and :byrne-sq:`blue outline`.
-| :byrne-op:`therefore` (B. 5. def. 5.) if :math:`M'` :byrne-mag:`blue shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m'` :byrne-sq:`blue outline`;
+| :byrne-op:`therefore` :just:`(B. 5. def. 5.) <euclid:V.def.5>` if :math:`M'` :byrne-mag:`blue shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m'` :byrne-sq:`blue outline`;
 | then will :math:`M'` :byrne-mag:`red square` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m'` :byrne-mag:`yellow diamond`,
 | but :math:`M'` :byrne-mag:`red square` :byrne-op:`gt` :math:`m'` :byrne-mag:`yellow diamond` (construction);
 

@@ -6,15 +6,15 @@ Folio 0081 (p. 47)
 Upon a given straight line ( :byrne-line:`black solid` ) to construct a square.
 
 | Draw :byrne-line:`blue solid` :byrne-op:`perp` and = :byrne-line:`black solid`
-| (pr. 11. and 3.)
+| :just:`(pr. 11. and 3.) <euclid:I.11, euclid:I.3>`
 
 | Draw :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`black solid` , and meeting :byrne-line:`yellow solid` drawn :byrne-op:`parallel` :byrne-line:`blue solid` .
 
 | In :byrne-sq:`black outline` :byrne-line:`blue solid` = :byrne-line:`black solid` (const.)
 | :byrne-angle:`yellow` = a right angle (const.)
-| :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`yellow` = a right angle (pr. 29.),
+| :byrne-op:`therefore` :byrne-angle:`red` = :byrne-angle:`yellow` = a right angle :just:`(pr. 29.) <euclid:I.29>`,
 | and the remaining sides and angles must
-| be equal, (pr. 34.)
-| and :byrne-op:`therefore` :byrne-sq:`black outline` is a square. (def. 27.)
+| be equal, :just:`(pr. 34.) <euclid:I.34>`
+| and :byrne-op:`therefore` :byrne-sq:`black outline` is a square. :just:`(def. 27.) <euclid:I.def.22>`
 
 Q. E. D.

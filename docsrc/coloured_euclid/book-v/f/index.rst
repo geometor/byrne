@@ -7,6 +7,7 @@
 :folio: 0237
 :folios: 0237, 0238
 :page: 203
+:excerpt: Ratios which are compounded of the same component ratios are the same to one another.
 
 .. _byrne-v-f:
 

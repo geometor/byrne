@@ -9,10 +9,10 @@ Folio 0219 (p. 185)
 | then :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`yellow square` + :byrne-mag:`blue diamond` : :byrne-mag:`blue diamond`;
 | for if not, let :byrne-mag:`red shield` + :byrne-mag:`black shield` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`yellow square` + :byrne-mag:`black circle` : :byrne-mag:`black circle`,
 | supposing :byrne-mag:`black circle` not = :byrne-mag:`blue diamond`;
-| :byrne-op:`therefore` :byrne-mag:`red shield` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`black circle` (B. 5. pr. 17);
+| :byrne-op:`therefore` :byrne-mag:`red shield` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`black circle` :just:`(B. 5. pr. 17) <euclid:V.17>`;
 | but :byrne-mag:`red shield` : :byrne-mag:`black shield` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`blue diamond` (hyp.);
-| :byrne-op:`therefore` :byrne-mag:`yellow square` : :byrne-mag:`black circle` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`blue diamond` (B. 5. pr. 11);
-| :byrne-op:`therefore` :byrne-mag:`black circle` = :byrne-mag:`blue diamond` (B. 5. pr. 9),
+| :byrne-op:`therefore` :byrne-mag:`yellow square` : :byrne-mag:`black circle` :byrne-op:`prop` :byrne-mag:`yellow square` : :byrne-mag:`blue diamond` :just:`(B. 5. pr. 11) <euclid:V.11>`;
+| :byrne-op:`therefore` :byrne-mag:`black circle` = :byrne-mag:`blue diamond` :just:`(B. 5. pr. 9) <euclid:V.9>`,
 | which is contrary to the supposition;
 | :byrne-op:`therefore` :byrne-mag:`black circle` is not unequal to :byrne-mag:`blue diamond`;
 | that is :byrne-mag:`black circle` = :byrne-mag:`blue diamond`;

@@ -8,6 +8,7 @@
 :folios: 0035
 :page: 1
 :featured_image: /_static/figures/i1.svg
+:excerpt: On a given finite straight line to construct an equilateral triangle.
 
 .. _byrne-i-1:
 
@@ -36,7 +37,7 @@ Proposition I.1 — Equilateral Triangle
 
    :byrne-line:`red solid <i1:/ B C />` = :byrne-line:`black solid <i1:/ A B />` (:just:`I.def.15`, radii of :byrne-circle:`red <i1:( B A )>`),
 
-   :byrne-op:`therefore` :byrne-line:`yellow solid <i1:/ A C />` = :byrne-line:`red solid <i1:/ B C />` = :byrne-line:`black solid <i1:/ A B />` (:just:`C.N.1`).
+   :byrne-op:`therefore` :byrne-line:`yellow solid <i1:/ A C />` = :byrne-line:`red solid <i1:/ B C />` = :byrne-line:`black solid <i1:/ A B />` (:just:`[C.N.1] <euclid:I.cn.1>`).
 
    :byrne-op:`therefore` :byrne-tri:`yellow/red/black <i1:< A B C >>` is equilateral (:just:`I.def.20`). **Q.E.F.**
 

@@ -7,6 +7,7 @@
 :folio: 0239
 :folios: 0239
 :page: 205
+:excerpt: If several ratios are respectively equal to several other ratios, the ratio compounded of ratios equal to the first equals the ratio compounded of ratios equal to the second.
 
 .. _byrne-v-g:
 

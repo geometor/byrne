@@ -9,11 +9,11 @@ Folio 0226 (p. 192)
 Secondly, let :byrne-mag:`yellow shield` = :byrne-mag:`blue square`; then shall :byrne-mag:`blue diamond` = :byrne-mag:`yellow circle`.
 
 | For because :byrne-mag:`yellow shield` = :byrne-mag:`blue square`,
-| :byrne-mag:`yellow shield` : :byrne-mag:`red pentagon` = :byrne-mag:`blue square` : :byrne-mag:`red pentagon` (B. 5. pr. 7);
+| :byrne-mag:`yellow shield` : :byrne-mag:`red pentagon` = :byrne-mag:`blue square` : :byrne-mag:`red pentagon` :just:`(B. 5. pr. 7) <euclid:V.7>`;
 | but :byrne-mag:`yellow shield` : :byrne-mag:`red pentagon` = :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` (hyp.),
 | and :byrne-mag:`blue square` : :byrne-mag:`red pentagon` = :byrne-mag:`red diamond` : :byrne-mag:`blue diamond` (hyp. and inv.),
-| :byrne-op:`therefore` :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` = :byrne-mag:`red diamond` : :byrne-mag:`blue diamond` (B. 5. pr. 11),
-| :byrne-op:`therefore` :byrne-mag:`blue diamond` = :byrne-mag:`yellow circle` (B. 5. pr. 9).
+| :byrne-op:`therefore` :byrne-mag:`red diamond` : :byrne-mag:`yellow circle` = :byrne-mag:`red diamond` : :byrne-mag:`blue diamond` :just:`(B. 5. pr. 11) <euclid:V.11>`,
+| :byrne-op:`therefore` :byrne-mag:`blue diamond` = :byrne-mag:`yellow circle` :just:`(B. 5. pr. 9) <euclid:V.9>`.
 
 | Next, let :byrne-mag:`yellow shield` be :byrne-op:`lt` :byrne-mag:`blue square`, then :byrne-mag:`blue diamond` shall be :byrne-op:`lt` :byrne-mag:`yellow circle`;
 | for :byrne-mag:`blue square` :byrne-op:`gt` :byrne-mag:`yellow shield`,

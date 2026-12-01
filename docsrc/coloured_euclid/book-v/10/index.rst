@@ -7,6 +7,7 @@
 :folio: 0208
 :folios: 0208
 :page: 174
+:excerpt: Of magnitudes which have a ratio to the same, that which has a greater ratio is greater; and that to which the same has a greater ratio is less.
 
 .. _byrne-v-10:
 
@@ -27,8 +28,8 @@ Pickering 1847 Visual Demonstration
    Let :byrne-mag:`blue shield` : :byrne-mag:`yellow square` :byrne-op:`gt` :byrne-mag:`red circle` : :byrne-mag:`yellow square`, then :byrne-mag:`blue shield` :byrne-op:`gt` :byrne-mag:`red circle`.
 
    | For if not, let :byrne-mag:`blue shield` = or :byrne-op:`lt` :byrne-mag:`red circle`;
-   | then, :byrne-mag:`blue shield` : :byrne-mag:`yellow square` = :byrne-mag:`red circle` : :byrne-mag:`yellow square` (B. 5. pr. 7) or
-   | :byrne-mag:`blue shield` : :byrne-mag:`yellow square` :byrne-op:`lt` :byrne-mag:`red circle` : :byrne-mag:`yellow square` (B. 5. pr. 8) and (invert.),
+   | then, :byrne-mag:`blue shield` : :byrne-mag:`yellow square` = :byrne-mag:`red circle` : :byrne-mag:`yellow square` :just:`(B. 5. pr. 7) <euclid:V.7>` or
+   | :byrne-mag:`blue shield` : :byrne-mag:`yellow square` :byrne-op:`lt` :byrne-mag:`red circle` : :byrne-mag:`yellow square` :just:`(B. 5. pr. 8) <euclid:V.8>` and (invert.),
    | which is absurd according to the hypothesis.
 
    | :byrne-op:`therefore` :byrne-mag:`blue shield` is not = or :byrne-op:`lt` :byrne-mag:`red circle`; and
@@ -38,8 +39,8 @@ Pickering 1847 Visual Demonstration
    | then, :byrne-mag:`red circle` :byrne-op:`lt` :byrne-mag:`blue shield`.
 
    | For if not, :byrne-mag:`red circle` must be :byrne-op:`gt` or = :byrne-mag:`blue shield`,
-   | then :byrne-mag:`yellow square` : :byrne-mag:`red circle` :byrne-op:`lt` :byrne-mag:`yellow square` : :byrne-mag:`blue shield` (B. 5. pr. 8) and (invert.);
-   | or :byrne-mag:`yellow square` : :byrne-mag:`red circle` = :byrne-mag:`yellow square` : :byrne-mag:`blue shield` (B. 5. pr. 7), which is absurd (hyp.);
+   | then :byrne-mag:`yellow square` : :byrne-mag:`red circle` :byrne-op:`lt` :byrne-mag:`yellow square` : :byrne-mag:`blue shield` :just:`(B. 5. pr. 8) <euclid:V.8>` and (invert.);
+   | or :byrne-mag:`yellow square` : :byrne-mag:`red circle` = :byrne-mag:`yellow square` : :byrne-mag:`blue shield` :just:`(B. 5. pr. 7) <euclid:V.7>`, which is absurd (hyp.);
    | :byrne-op:`therefore` :byrne-mag:`red circle` is not :byrne-op:`gt` or = :byrne-mag:`blue shield`,
    | and :byrne-op:`therefore` :byrne-mag:`red circle` must be :byrne-op:`lt` :byrne-mag:`blue shield`.
 
@@ -50,7 +51,7 @@ Pickering 1847 Visual & Deductive Record
 
 * **Archival Folio Witness:** Leaf 208 (p. 174)
 * **Chiswick Press Visual Design:** Inline colored symbols: :byrne-mag:`blue shield`, :byrne-sq:`yellow filled`, :byrne-circle:`red`.
-* **Cited Deductive Dependencies:** :just:`V.7`, :just:`V.8`, ``invert``, *hyp*
+* **Cited Deductive Dependencies:** :just:`V.7`, :just:`V.8`, :just:`[V.def.13] <euclid:V.def.13>`, *hyp*
 
 ----
 

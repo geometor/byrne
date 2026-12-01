@@ -7,6 +7,7 @@
 :folio: 0280
 :folios: 0280
 :page: 246
+:excerpt: Figures which are similar to the same rectilineal figure are also similar to one another.
 
 .. _byrne-vi-21:
 
@@ -24,7 +25,7 @@ Pickering 1847 Visual Demonstration
 
    RECTILINEAR *figures* ( :byrne-tri:`red filled` *and* :byrne-tri:`blue filled` ) *which are similar to the same figure* ( :byrne-tri:`yellow filled` ) *are similar also to each other.*
 
-   Since :byrne-tri:`red filled` and :byrne-tri:`yellow filled` are similar, they are equiangular, and have the sides about the equal angles proportional (B. 6. def. 1); and since the figures :byrne-tri:`blue filled` and :byrne-tri:`yellow filled` are also similar, they are equiangular, and have the sides about the equal angles proportional; therefore :byrne-tri:`red filled` and :byrne-tri:`blue filled` are also equiangular, and have the sides about the equal angles proportional (B. 5. pr. 11), and are therefore similar.
+   Since :byrne-tri:`red filled` and :byrne-tri:`yellow filled` are similar, they are equiangular, and have the sides about the equal angles proportional :just:`(B. 6. def. 1) <euclid:VI.def.1>`; and since the figures :byrne-tri:`blue filled` and :byrne-tri:`yellow filled` are also similar, they are equiangular, and have the sides about the equal angles proportional; therefore :byrne-tri:`red filled` and :byrne-tri:`blue filled` are also equiangular, and have the sides about the equal angles proportional :just:`(B. 5. pr. 11) <euclid:V.11>`, and are therefore similar.
 
    Q. E. D.
 

@@ -7,6 +7,7 @@
 :folio: 0148
 :folios: 0148
 :page: 114
+:excerpt: To bisect a given circumference.
 
 .. _byrne-iii-30:
 
@@ -38,9 +39,9 @@ Pickering 1847 Visual Demonstration
 
    and :byrne-angle:`blue` = :byrne-angle:`red` (const.)
 
-   :byrne-op:`therefore` :byrne-line:`blue dotted` = :byrne-line:`blue solid` (B. 1. pr. 4.)
+   :byrne-op:`therefore` :byrne-line:`blue dotted` = :byrne-line:`blue solid` :just:`(B. 1. pr. 4.) <euclid:I.4>`
 
-   :byrne-arc:`red solid` = :byrne-arc:`red dotted` (B. 3. pr. 28.),
+   :byrne-arc:`red solid` = :byrne-arc:`red dotted` :just:`(B. 3. pr. 28.) <euclid:III.28>`,
 
    and therefore the given arc is bisected.
 

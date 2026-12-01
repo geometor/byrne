@@ -8,6 +8,7 @@
 :folios: 0171
 :page: 137
 :featured_image: /_static/figures/iv11.svg
+:excerpt: In a given circle to inscribe an equilateral and equiangular pentagon.
 
 .. _byrne-iv-11:
 

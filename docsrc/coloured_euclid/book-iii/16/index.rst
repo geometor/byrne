@@ -7,6 +7,7 @@
 :folio: 0130
 :folios: 0130, 0131
 :page: 96
+:excerpt: The straight line drawn at right angles to the diameter of a circle from its extremity will fall outside the circle, and into the space between the straight line and the circumference another straight line cannot be interposed; further the angle of the semicircle is greater, and the remaining angle less, than any acute rectilineal angle.
 
 .. _byrne-iii-16:
 
@@ -32,9 +33,9 @@ Pickering 1847 Visual Demonstration
 
    Then, because :byrne-line:`blue solid` = :byrne-line:`black solid` ,
 
-   :byrne-angle:`yellow` = :byrne-angle:`black` (B. 1. pr. 5.),
+   :byrne-angle:`yellow` = :byrne-angle:`black` :just:`(B. 1. pr. 5.) <euclid:I.5>`,
 
-   and :byrne-op:`therefore` each of these angles is acute. (B. 1. pr. 17.)
+   and :byrne-op:`therefore` each of these angles is acute. :just:`(B. 1. pr. 17.) <euclid:I.17>`
 
    but :byrne-angle:`yellow` = :byrne-op:`right-angle` (hyp.), which is absurd, therefore :byrne-line:`red solid` drawn :byrne-op:`perp` :byrne-line:`black solid` does not meet the circle again.
 

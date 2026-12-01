@@ -4,7 +4,7 @@ Folio 0117 (p. 83)
 .. rubric:: BOOK III. PROP. VIII. THEOR. — 83
 
 | and :byrne-line:`black solid` common, but :byrne-angle:`yellow+black` :byrne-op:`gt` :byrne-angle:`yellow` ,
-| :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`blue solid` (B. 1. pr. 24.);
+| :byrne-op:`therefore` :byrne-line:`red solid` :byrne-op:`gt` :byrne-line:`blue solid` :just:`(B. 1. pr. 24.) <euclid:I.24>`;
 | and in like manner :byrne-line:`red solid` may be shewn :byrne-op:`gt` than any
 | other line more remote from :byrne-line:`black solid-dotted` .
 
@@ -13,11 +13,11 @@ II.
 
 *Of those lines falling on the convex circumference the least is that* ( :byrne-line:`black dotted` ) *which being produced would pass through the centre, and the line which is nearer to the least is less than that which is more remote.*
 
-| For, since :byrne-line:`red solid` + :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`black solid-dotted` (B. 1. pr. 20.)
+| For, since :byrne-line:`red solid` + :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`black solid-dotted` :just:`(B. 1. pr. 20.) <euclid:I.20>`
 | and :byrne-line:`red solid` = :byrne-line:`black solid` ,
-| :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`black dotted` (ax. 5.)
+| :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-op:`gt` :byrne-line:`black dotted` :just:`(ax. 5.) <euclid:i.cn.commentary.other_axioms>`
 | And again, since :byrne-line:`blue solid` + :byrne-line:`blue dotted` :byrne-op:`gt`
-| :byrne-line:`red solid` + :byrne-line:`red dotted` (B. 1. pr. 21.),
+| :byrne-line:`red solid` + :byrne-line:`red dotted` :just:`(B. 1. pr. 21.) <euclid:I.21>`,
 | and :byrne-line:`blue solid` = :byrne-line:`red solid` ,
 | :byrne-op:`therefore` :byrne-line:`red dotted` :byrne-op:`lt` :byrne-line:`blue dotted` . And so of others.
 

@@ -7,6 +7,7 @@
 :folio: 0174
 :folios: 0174, 0175
 :page: 140
+:excerpt: In a given pentagon, which is equilateral and equiangular, to inscribe a circle.
 
 .. _byrne-iv-13:
 
@@ -26,7 +27,7 @@ Pickering 1847 Visual Demonstration
 
    Let :byrne-mag:`black pentagon` be a given equiangular and equilateral pentagon; it is required to inscribe a circle in it.
 
-   Make :byrne-angle:`blue` = :byrne-angle:`blue`, and :byrne-angle:`red` = :byrne-angle:`red` (B. 1. pr. 9.)
+   Make :byrne-angle:`blue` = :byrne-angle:`blue`, and :byrne-angle:`red` = :byrne-angle:`red` :just:`(B. 1. pr. 9.) <euclid:I.9>`
 
    Draw :byrne-line:`yellow dotted`, :byrne-line:`black solid`, :byrne-line:`red solid`, :byrne-line:`red dashed`, &c.
 
@@ -34,7 +35,7 @@ Pickering 1847 Visual Demonstration
 
    :byrne-tri:`yellow/red/black` and :byrne-tri:`black/yellow/yellow`;
 
-   :byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`yellow dotted` and :byrne-angle:`yellow` = :byrne-angle:`red` (B. 1. pr. 4.)
+   :byrne-op:`therefore` :byrne-line:`red solid` = :byrne-line:`yellow dotted` and :byrne-angle:`yellow` = :byrne-angle:`red` :just:`(B. 1. pr. 4.) <euclid:I.4>`
 
    And because :byrne-angle:`yellow` = :byrne-angle:`red` = twice :byrne-angle:`red`
 
@@ -50,11 +51,11 @@ Pickering 1847 Visual Demonstration
 
    and :byrne-angle:`black` = :byrne-angle:`black` = a right angle;
 
-   :byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`blue dotted`. (B. 1. pr. 26.)
+   :byrne-op:`therefore` :byrne-line:`blue solid` = :byrne-line:`blue dotted`. :just:`(B. 1. pr. 26.) <euclid:I.26>`
 
    In the same way it may be shown that the five perpendiculars on the sides of the pentagon are equal to one another.
 
-   Describe :byrne-circle:`yellow` with any one of the perpendiculars as radius, and it will be the inscribed circle required. For if it does not touch the sides of the pentagon, but cut them, then a line drawn from the extremity at right angles to the diameter of a circle will fall within the circle, which has been shown to be absurd. (B. 3. pr. 16.)
+   Describe :byrne-circle:`yellow` with any one of the perpendiculars as radius, and it will be the inscribed circle required. For if it does not touch the sides of the pentagon, but cut them, then a line drawn from the extremity at right angles to the diameter of a circle will fall within the circle, which has been shown to be absurd. :just:`(B. 3. pr. 16.) <euclid:III.16>`
 
    Q\. E\. D\.
 

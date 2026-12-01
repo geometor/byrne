@@ -20,7 +20,7 @@ Pointer-Free Proof Structure
 
 In :ref:`Proposition II.12 <byrne-ii-12>`, :person:`Oliver Byrne <byrne>` renders :person:`Euclid's <euclid>` theorem from :person:`Robert Simson's <simson>` text into self-naming colour and symbol registers without alphabetic vertex labels. Obtuse-angled triangle with a solid blue side opposite the obtuse angle, solid black base, and solid red right side; the black base is extended rightward as a black-dotted line to meet a vertical yellow perpendicular dropped from the apex.
 
-**Logical Citations in Print:** ``pr. 4, B. 2``, ``pr. 47, B. 1``.
+**Logical Citations in Print:** :just:`[II.4] <euclid:II.4>`, :just:`[I.47] <euclid:I.47>`.
 
 Folio Audit Trail & Scholarly Provenance
 ----------------------------------------

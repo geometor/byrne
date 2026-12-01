@@ -7,12 +7,12 @@ Folio 0092 (p. 58)
 
 | :byrne-line:`red solid` · :byrne-line:`blue solid` :byrne-line:`yellow solid` + :byrne-line:`blue solid squared` = :byrne-line:`yellow solid squared` = :byrne-line:`red solid` :byrne-line:`blue solid squared` ,
 
-| Describe :byrne-rect:`yellow filled` :byrne-sq:`red filled` :byrne-sq:`blue filled` :byrne-rect:`yellow filled` (pr. 46, B. I.), draw :byrne-line:`black solid` and
+| Describe :byrne-rect:`yellow filled` :byrne-sq:`red filled` :byrne-sq:`blue filled` :byrne-rect:`yellow filled` :just:`(pr. 46, B. I.) <euclid:I.46>`, draw :byrne-line:`black solid` and
 | { :byrne-line:`red solid` :byrne-line:`black dotted` :byrne-op:`parallel` :byrne-line:`red solid` :byrne-line:`blue dotted` }
-| { :byrne-line:`black dotted` :byrne-line:`yellow solid` :byrne-op:`parallel` :byrne-line:`red solid` :byrne-line:`blue solid` :byrne-line:`yellow solid` } (pr. 31, B. I.)
+| { :byrne-line:`black dotted` :byrne-line:`yellow solid` :byrne-op:`parallel` :byrne-line:`red solid` :byrne-line:`blue solid` :byrne-line:`yellow solid` } :just:`(pr. 31, B. I.) <euclid:I.31>`
 | { :byrne-line:`red dotted` :byrne-op:`parallel` :byrne-line:`red solid` :byrne-line:`blue dotted` }
 
-| :byrne-rect:`black filled` = :byrne-sq:`blue filled` :byrne-rect:`yellow filled` (p. 36, B. I.)
-| :byrne-rect:`yellow filled` = :byrne-rect:`yellow filled` (p. 43, B. I.)
-| :byrne-op:`therefore` (ax. 2.) :byrne-rect:`yellow filled` :byrne-sq:`blue filled` :byrne-rect:`yellow filled` = :byrne-rect:`yellow filled` :byrne-rect:`black filled` =
+| :byrne-rect:`black filled` = :byrne-sq:`blue filled` :byrne-rect:`yellow filled` :just:`(p. 36, B. I.) <euclid:I.36>`
+| :byrne-rect:`yellow filled` = :byrne-rect:`yellow filled` :just:`(p. 43, B. I.) <euclid:I.43>`
+| :byrne-op:`therefore` :just:`(ax. 2.) <euclid:I.cn.2>` :byrne-rect:`yellow filled` :byrne-sq:`blue filled` :byrne-rect:`yellow filled` = :byrne-rect:`yellow filled` :byrne-rect:`black filled` =
 | :byrne-line:`blue solid` :byrne-line:`yellow solid` · :byrne-line:`red solid`

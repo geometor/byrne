@@ -8,11 +8,11 @@ Folio 0090 (p. 56)
 | :byrne-line:`blue solid` :byrne-line:`red solid squared` = :byrne-line:`blue solid squared` + :byrne-line:`red solid squared` +
 | twice :byrne-line:`blue solid` · :byrne-line:`red solid` .
 
-| Describe :byrne-sq:`black outline` (pr. 46, B. I.)
-| draw :byrne-line:`black solid-dotted` (post. 1.),
-| and { :byrne-line:`blue solid` :byrne-line:`black dotted` :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`red solid` } (pr. 31, B. I.)
+| Describe :byrne-sq:`black outline` :just:`(pr. 46, B. I.) <euclid:I.46>`
+| draw :byrne-line:`black solid-dotted` :just:`(post. 1.) <euclid:I.post.1>`,
+| and { :byrne-line:`blue solid` :byrne-line:`black dotted` :byrne-op:`parallel` :byrne-line:`blue solid` :byrne-line:`red solid` } :just:`(pr. 31, B. I.) <euclid:I.31>`
 |     { :byrne-line:`red dotted` :byrne-line:`red solid` :byrne-op:`parallel` :byrne-line:`red solid` :byrne-line:`blue solid` }
 
-| :byrne-angle:`blue` = :byrne-angle:`yellow` (pr. 5, B. I.),
-| :byrne-angle:`blue` = :byrne-angle:`red` (pr. 29, B. I.)
+| :byrne-angle:`blue` = :byrne-angle:`yellow` :just:`(pr. 5, B. I.) <euclid:I.5>`,
+| :byrne-angle:`blue` = :byrne-angle:`red` :just:`(pr. 29, B. I.) <euclid:I.29>`
 | :byrne-op:`therefore` :byrne-angle:`yellow` = :byrne-angle:`red`

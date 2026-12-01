@@ -7,6 +7,7 @@
 :folio: 0211
 :folios: 0211
 :page: 177
+:excerpt: If a first magnitude have to a second the same ratio as a third to a fourth, and the third have to the fourth a greater ratio than a fifth has to a sixth, the first will also have to the second a greater ratio than the fifth to the sixth.
 
 .. _byrne-v-13:
 
@@ -34,7 +35,7 @@ Pickering 1847 Visual Demonstration
 
    | Let these multiples be taken, and take the same multiples
    | of :byrne-mag:`blue shield` and :byrne-sq:`blue outline`.
-   | :byrne-op:`therefore` (B. 5. def. 5.) if :math:`M'` :byrne-mag:`blue shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m'` :byrne-sq:`blue outline`;
+   | :byrne-op:`therefore` :just:`(B. 5. def. 5.) <euclid:V.def.5>` if :math:`M'` :byrne-mag:`blue shield` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m'` :byrne-sq:`blue outline`;
    | then will :math:`M'` :byrne-mag:`red square` :byrne-op:`gt`, =, or :byrne-op:`lt` :math:`m'` :byrne-mag:`yellow diamond`,
    | but :math:`M'` :byrne-mag:`red square` :byrne-op:`gt` :math:`m'` :byrne-mag:`yellow diamond` (construction);
 

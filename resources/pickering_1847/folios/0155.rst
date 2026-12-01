@@ -11,20 +11,20 @@ Let :byrne-line:`black solid` :byrne-line:`red solid-dotted` pass through the ce
 
 draw :byrne-line:`yellow solid` from the centre to the point of contact;
 
-:byrne-line:`blue solid squared` = :byrne-line:`red solid-dotted squared` minus :byrne-line:`yellow solid squared` (B. 1. pr. 47),
+:byrne-line:`blue solid squared` = :byrne-line:`red solid-dotted squared` minus :byrne-line:`yellow solid squared` :just:`(B. 1. pr. 47) <euclid:I.47>`,
 
 or :byrne-line:`blue solid squared` = :byrne-line:`red solid-dotted squared` minus :byrne-line:`red dotted squared` ,
 
-:byrne-op:`therefore` :byrne-line:`blue solid squared` = :byrne-line:`black solid` :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red solid` (B. 2. pr. 6).
+:byrne-op:`therefore` :byrne-line:`blue solid squared` = :byrne-line:`black solid` :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red solid` :just:`(B. 2. pr. 6) <euclid:II.6>`.
 
 FIGURE II.
 
 If :byrne-line:`red solid-dotted` do not pass through the centre, draw :byrne-line:`yellow dotted` and :byrne-line:`blue dotted` .
 
-Then :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red solid` = :byrne-line:`black solid squared` minus :byrne-line:`blue dotted squared` (B. 2. pr. 6), that is,
+Then :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red solid` = :byrne-line:`black solid squared` minus :byrne-line:`blue dotted squared` :just:`(B. 2. pr. 6) <euclid:II.6>`, that is,
 
 :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red solid` = :byrne-line:`black solid squared` minus :byrne-line:`yellow solid squared` ,
 
-:byrne-op:`therefore` :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red solid` = :byrne-line:`blue solid squared` (B. 3. pr. 18).
+:byrne-op:`therefore` :byrne-line:`red solid-dotted` :byrne-op:`rect-by` :byrne-line:`red solid` = :byrne-line:`blue solid squared` :just:`(B. 3. pr. 18) <euclid:III.18>`.
 
 Q. E. D.

@@ -7,6 +7,7 @@
 :folio: 0215
 :folios: 0215
 :page: 181
+:excerpt: If four magnitudes be proportional, they will also be proportional alternately.
 
 .. _byrne-v-16:
 

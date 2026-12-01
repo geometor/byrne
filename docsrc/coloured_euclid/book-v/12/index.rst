@@ -7,6 +7,7 @@
 :folio: 0210
 :folios: 0210
 :page: 176
+:excerpt: If any number of magnitudes be proportional, as one of the antecedents is to one of the consequents, so will all the antecedents be to all the consequents.
 
 .. _byrne-v-12:
 
@@ -30,7 +31,7 @@ Pickering 1847 Visual Demonstration
 
    | For if :math:`M` :byrne-mag:`red square` :byrne-op:`gt` :math:`m` :byrne-mag:`red circle`, then :math:`M` :byrne-mag:`black shield` :byrne-op:`gt` :math:`m` :byrne-mag:`black diamond`,
    | and :math:`M` :byrne-mag:`yellow diamond` :byrne-op:`gt` :math:`m` :byrne-mag:`yellow shield` :math:`M` :byrne-mag:`blue circle` :byrne-op:`gt` :math:`m` :byrne-tri:`blue filled`,
-   | also :math:`M` :byrne-tri:`black filled` :byrne-op:`gt` :math:`m` :byrne-mag:`black circle`. (B. 5. def. 5.)
+   | also :math:`M` :byrne-tri:`black filled` :byrne-op:`gt` :math:`m` :byrne-mag:`black circle`. :just:`(B. 5. def. 5.) <euclid:V.def.5>`
 
    | Therefore, if :math:`M` :byrne-mag:`red square` :byrne-op:`gt` :math:`m` :byrne-mag:`red circle`, then will
    | :math:`M` :byrne-mag:`red square` + :math:`M` :byrne-mag:`black shield` + :math:`M` :byrne-mag:`yellow diamond` + :math:`M` :byrne-mag:`blue circle` + :math:`M` :byrne-tri:`black filled`,
