@@ -1,13 +1,13 @@
 :layout: book
-:book: I
 :type: book
 :order: 1
 :title: Book I — Congruence, Parallels & The Pythagorean Theorem
-:folio: 0035
 :folios: 0035
+:folio: 0035
 :page: 1
 :excerpt: Forty-eight propositions on triangles, congruence, parallels, and area equality, ascending from the equilateral triangle (I.1) to Byrne's iconic four-color Pythagorean Windmill (I.47).
 :card_image: _static/figures/i47.svg
+:book: I
 
 .. _byrne-book-i:
 .. _byrne-unit-2-en:

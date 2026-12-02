@@ -1,13 +1,13 @@
 :layout: book
-:book: IV
 :type: book
 :order: 4
 :title: Book IV — Inscribed Circles, The Golden Triangle & Regular Pentagon
-:folio: 0157
 :folios: 0157
+:folio: 0157
 :page: 123
 :excerpt: Sixteen constructive propositions inscribing and circumscribing rectilinear figures and circles, crowned by the 36-72-72 Golden Triangle (IV.10) and the regular pentagon (IV.11).
 :card_image: _static/figures/iv11.svg
+:book: IV
 
 .. _byrne-book-iv:
 

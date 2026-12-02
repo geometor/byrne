@@ -1,13 +1,13 @@
 :layout: book
-:book: VI
 :type: book
 :order: 6
 :title: Book VI — Similar Figures & Extreme and Mean Ratio
-:folio: 0245
 :folios: 0245
+:folio: 0245
 :page: 211
 :excerpt: Thirty-seven propositions uniting Eudoxian proportion with planar similarity, mean proportionals, application of areas, extreme and mean ratio (VI.30), and Ptolemy's theorem (VI.D).
 :card_image: _static/figures/vi30.svg
+:book: VI
 
 .. _byrne-book-vi:
 .. _byrne-unit-6-en:
