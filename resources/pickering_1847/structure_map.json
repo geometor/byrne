@@ -2471,5 +2471,245 @@
       "note": "Back marbled cover & leather binding",
       "kind": "blank"
     }
-  }
+  },
+  "book_docsrc": "coloured_euclid",
+  "collections": [
+    {
+      "path": "book-i",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "order": "1",
+        "title": "Book I — Congruence, Parallels & The Pythagorean Theorem",
+        "folios": "0035",
+        "folio": "0035",
+        "page": "1",
+        "excerpt": "Forty-eight propositions on triangles, congruence, parallels, and area equality, ascending from the equilateral triangle (I.1) to Byrne's iconic four-color Pythagorean Windmill (I.47).",
+        "card_image": "_static/figures/i47.svg",
+        "book": "I"
+      },
+      "anchors": [
+        "byrne-book-i",
+        "byrne-unit-2-en"
+      ],
+      "title": "Book I — Congruence, Parallels & The Pythagorean Theorem",
+      "rubric": "Showcase Propositions of Book I (*Pickering pp. 1–50, Leaves 35–84*)",
+      "intro": "Book I ascends from elementary compass-and-straightedge construction (:ref:`I.1 <byrne-i-1>`) through triangle congruence (:ref:`I.4 <byrne-i-4>`, :ref:`I.5 <byrne-i-5>`), vertical angles (:ref:`I.15 <byrne-i-15>`), and parallel transport (:ref:`I.32 <byrne-i-32>`) to square construction (:ref:`I.46 <byrne-i-46>`) and :person:`Oliver Byrne's <byrne>` four-color Pythagorean climax (:ref:`I.47 <byrne-i-47>`).\n\n.. picture:: /_static/figures/i47.svg\n   :alt: Book I Featured Plate — Oliver Byrne's four-color Pythagorean Windmill (Proposition I.47).\n   :caption: **Book I Climax — Proposition I.47 (pp. 48–49 · G.140).** :byrne-rect:`yellow filled <i47:< B L M D >>` + :byrne-rect:`blue filled <i47:< C L M E >>` = :byrne-sq:`black filled <i47:< A B F G >>` + :byrne-sq:`red filled <i47:< A C K H >>`.",
+      "separator_before_collection": false,
+      "collection_heading": "Propositions in Book I",
+      "collection": {
+        "type": "proposition",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary\n   notes"
+      ]
+    },
+    {
+      "path": "book-ii",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "order": "2",
+        "title": "Book II — Geometric Algebra & The Golden Section",
+        "folios": "0085",
+        "folio": "0085",
+        "page": "51",
+        "excerpt": "Fourteen propositions of geometric algebra rendered through colored squares, contained rectangles, and gnomons, culminating in the binomial square (II.4) and the Golden Section (II.11).",
+        "card_image": "_static/figures/ii11.svg",
+        "book": "II"
+      },
+      "anchors": [
+        "byrne-book-ii",
+        "byrne-unit-3-en"
+      ],
+      "title": "Book II — Geometric Algebra & The Golden Section",
+      "rubric": "Coloured Rectangles, Gnomons & Extreme and Mean Ratio (*Pickering pp. 51–70, Leaves 85–104*)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Book II translates quadratic algebraic identities into direct visual area decompositions—partitioning squares, contained rectangles (:byrne-op:`rect-by`), and :term:`gnomons <gnomon>` across the binomial square (:ref:`II.4 <byrne-ii-4>`), difference of squares (:ref:`II.5 <byrne-ii-5>`), and the Golden Section (:ref:`II.11 <byrne-ii-11>`).\n\n.. picture:: /_static/figures/ii11.svg\n   :alt: Book II Featured Plate — Division of a line into extreme and mean ratio by colored areas (Proposition II.11).\n   :caption: **Book II Climax — Proposition II.11 (p. 66 · G.154).** Cutting a line in extreme and mean ratio over :math:`\\mathbb{Q}(\\phi)` by equating the blue square on the greater segment to the yellow rectangle on the whole and lesser segment.\n\nDefinitions in Book II\n----------------------\n\n.. collection::\n   :type: definitions\n   :sort: order\n\nPropositions in Book II\n-----------------------\n\n.. collection::\n   :type: proposition\n   :sort: order\n\n.. toctree::\n   :hidden:\n\n   summary\n   notes"
+      ]
+    },
+    {
+      "path": "book-iii",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "order": "3",
+        "title": "Book III — Circles, Inscribed Angles & Tangent-Secant Power",
+        "folios": "0105",
+        "folio": "0105",
+        "page": "71",
+        "excerpt": "Thirty-seven propositions on circles, chords, tangents, inscribed angles, and tangent-secant power, featuring central-to-inscribed angle doubling (III.20) and Thales's theorem (III.31).",
+        "card_image": "_static/figures/iii31.svg",
+        "book": "III"
+      },
+      "anchors": [
+        "byrne-book-iii",
+        "byrne-unit-4-en"
+      ],
+      "title": "Book III — Circles, Inscribed Angles & Tangent-Secant Power",
+      "rubric": "Cyclic Angles, Semicircular Right Angles & Power of a Point (*Pickering pp. 71–122, Leaves 105–156*)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Book III investigates the incidence and angular geometry of circles, culminating in three foundational theorems rendered with crystalline economy in Byrne's four-color notation: central-to-inscribed angle doubling (:ref:`III.20 <byrne-iii-20>`), Thales's semicircle theorem (:ref:`III.31 <byrne-iii-31>`), and the tangent-secant power of an external point (:ref:`III.36 <byrne-iii-36>`).\n\n.. picture:: /_static/figures/iii31.svg\n   :alt: Book III Featured Plate — Angle in a semicircle is a right angle (Proposition III.31).\n   :caption: **Book III Showcase — Proposition III.31 (p. 115 · G.196).** Partitioning the angle in a semicircle by a radius into two isosceles colored angle pairs proves that every semicircular angle equals one right angle.\n\nDefinitions in Book III\n-----------------------\n\n.. collection::\n   :type: definitions\n   :sort: order\n\nPropositions in Book III\n------------------------\n\n.. collection::\n   :type: proposition\n   :sort: order\n\n.. toctree::\n   :hidden:\n\n   summary\n   notes"
+      ]
+    },
+    {
+      "path": "book-iv",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "order": "4",
+        "title": "Book IV — Inscribed Circles, The Golden Triangle & Regular Pentagon",
+        "folios": "0157",
+        "folio": "0157",
+        "page": "123",
+        "excerpt": "Sixteen constructive propositions inscribing and circumscribing rectilinear figures and circles, crowned by the 36-72-72 Golden Triangle (IV.10) and the regular pentagon (IV.11).",
+        "card_image": "_static/figures/iv11.svg",
+        "book": "IV"
+      },
+      "anchors": [
+        "byrne-book-iv"
+      ],
+      "title": "Book IV — Inscribed Circles, The Golden Triangle & Regular Pentagon",
+      "rubric": "Incircles, Cyclotomic Symmetry & Chromatic Register Mastery (*Pickering pp. 123–144, Leaves 157–178*)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Book IV unites the triangle congruence of Book I, the golden-section area algebra of Book II (:ref:`II.11 <byrne-ii-11>`), and the tangent-chord circle theorems of Book III (:ref:`III.36 <byrne-iii-36>`–``III.37``) to construct inscribed circles (:ref:`IV.4 <byrne-iv-4>`), the :math:`36^\\circ\\text{–}72^\\circ\\text{–}72^\\circ` Golden Triangle (:ref:`IV.10 <byrne-iv-10>`), and the regular pentagon (:ref:`IV.11 <byrne-iv-11>`).\n\n.. picture:: /_static/figures/iv11.svg\n   :alt: Book IV Featured Plate — Regular pentagon inscribed in a circle (Proposition IV.11).\n   :caption: **Book IV Climax — Proposition IV.11 (p. 137 · G.224).** Inscribing an equilateral and equiangular pentagon in a given circle via the Golden Triangle (:ref:`IV.10 <byrne-iv-10>`) and stroke-modulated chromatic registers.\n\nDefinitions in Book IV\n----------------------\n\n.. collection::\n   :type: definitions\n   :sort: order\n\nPropositions in Book IV\n-----------------------\n\n.. collection::\n   :type: proposition\n   :sort: order\n\n.. toctree::\n   :hidden:\n\n   summary\n   notes"
+      ]
+    },
+    {
+      "path": "book-v",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "order": "5",
+        "title": "Book V — Color-Coded Symbolic Algebra of Eudoxian Proportions",
+        "folios": "0179",
+        "folio": "0179",
+        "page": "145",
+        "excerpt": "Eudoxus's general theory of proportion recast by Byrne into typed colored magnitude emblems across 25 canonical propositions and Simson's 9 supplementary theorems (V.A–V.K).",
+        "card_image": "_static/figures/v_defs.svg",
+        "book": "V"
+      },
+      "anchors": [
+        "byrne-book-v",
+        "byrne-unit-5-en"
+      ],
+      "title": "Book V — Color-Coded Symbolic Algebra of Eudoxian Proportions",
+      "rubric": "Abstract Magnitude Tokens & Equimultiple Calculus (*Pickering pp. 145–210, Leaves 179–244*)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "In Book V, :person:`Eudoxus <eudoxus>` and :person:`Euclid <euclid>` generalize ratio and proportion from spatial lines to *arbitrary continuous magnitudes of the same kind*—lengths, planar areas, polyhedral volumes, or angles. Recognizing that line diagrams obscure this universality, :person:`Oliver Byrne <byrne>` abandons spatial figures across pages ``153–212`` and introduces **typed colored magnitude symbols** (:byrne-mag:`red circle`, :byrne-mag:`yellow square`, :byrne-mag:`blue diamond`, :byrne-mag:`black shield`).\n\n.. picture:: /_static/figures/v_defs.svg\n   :alt: Book V Featured Plate — Eudoxus's Criterion of Same Ratio in Oliver Byrne's colored magnitude tokens (Definition V, p. 154).\n   :caption: **Book V, Definition V (p. 154).** Byrne's Chiswick Press colored magnitude tokens (:byrne-mag:`red circle` : :byrne-mag:`yellow square` :byrne-op:`prop` :byrne-mag:`blue diamond` : :byrne-mag:`black shield`) and universal integer equimultiple test :math:`M, m \\in \\mathbb{N}^+`.\n\nDefinitions & Axioms in Book V\n------------------------------\n\n.. collection::\n   :type: definitions\n   :sort: order\n\nPropositions in Book V\n----------------------\n\n.. collection::\n   :type: proposition\n   :sort: order\n\n.. toctree::\n   :hidden:\n\n   summary\n   notes"
+      ]
+    },
+    {
+      "path": "book-vi",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "order": "6",
+        "title": "Book VI — Similar Figures & Extreme and Mean Ratio",
+        "folios": "0245",
+        "folio": "0245",
+        "page": "211",
+        "excerpt": "Thirty-seven propositions uniting Eudoxian proportion with planar similarity, mean proportionals, application of areas, extreme and mean ratio (VI.30), and Ptolemy's theorem (VI.D).",
+        "card_image": "_static/figures/vi30.svg",
+        "book": "VI"
+      },
+      "anchors": [
+        "byrne-book-vi",
+        "byrne-unit-6-en"
+      ],
+      "title": "Book VI — Similar Figures & Extreme and Mean Ratio",
+      "rubric": "Proportional Geometry & Application of Areas (*Pickering pp. 211–268, Leaves 245–302*)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Book VI reunites the abstract Eudoxian proportion calculus of :ref:`Book V <byrne-book-v>` with planar figures—developing similarity, parallel proportion, mean proportionals, and the proportional division of a line into extreme and mean ratio (:ref:`VI.30 <byrne-vi-30>`).\n\n.. picture:: /_static/figures/vi30.svg\n   :alt: Book VI Featured Plate — Cutting a finite straight line in extreme and mean ratio by application of areas (Proposition VI.30).\n   :caption: **Book VI Climax — Proposition VI.30 (p. 258 · G.328).** Proportional counterpart to :ref:`II.11 <byrne-ii-11>`, cutting a line in extreme and mean ratio (:math:`1 : \\phi`) via similar rectangles.\n\nDefinitions in Book VI\n----------------------\n\n.. collection::\n   :type: definitions\n   :sort: order\n\nPropositions in Book VI\n-----------------------\n\n.. collection::\n   :type: proposition\n   :sort: order\n\n.. toctree::\n   :hidden:\n\n   summary\n   notes"
+      ]
+    },
+    {
+      "path": "foundations",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "order": "0",
+        "title": "Preliminaries — Introduction, Definitions, Postulates, Axioms & Symbols",
+        "folios": "0007",
+        "folio": "0007",
+        "page": "title",
+        "excerpt": "Byrne's 1847 preliminary apparatus: polychrome title page, ocular pedagogy Introduction, Simson's 35 Book I Definitions, Postulates, Axioms, Elucidations, Symbols, and Corrigenda.",
+        "card_image": "_static/figures/preliminaries.svg"
+      },
+      "anchors": [
+        "byrne-preliminaries",
+        "byrne-foundations",
+        "byrne-foundations-en",
+        "byrne-unit-1-en"
+      ],
+      "title": "Preliminaries — Introduction, Definitions, Postulates, Axioms & Symbols",
+      "rubric": "Oliver Byrne — *Pickering Edition* (pp. i–xxix, Leaves 5–33)",
+      "intro": ":person:`Oliver Byrne's <byrne>` 1847 preliminary apparatus spans leaves ``0005``–``0033``: half-title, main polychrome title page, dedication to Earl Fitzwilliam, the ocular pedagogy *Introduction* (pp. vii–xvii), :person:`Robert Simson's <simson>` 35 Book I Definitions, 3 Postulates, and 12 Axioms, Byrne's *Elucidations*, complete operator *Symbols and Abbreviations*, and *Corrigenda*.\n\n.. picture:: /_static/figures/preliminaries.svg\n   :alt: Oliver Byrne 1847 Preliminaries plate showing the self-naming colored right triangle (pp. x–xi), Definition IX angle, Definition XXXIII rhomboid, parallel lines, and Postulates I–III circles.\n   :caption: **Preliminaries Synthesis (pp. x–xxiii).** Self-naming right triangle, definitions, parallels, and compass postulates in Chiswick Press register.",
+      "separator_before_collection": false,
+      "collection_heading": "Sections in Preliminaries",
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary\n   notes"
+      ]
+    },
+    {
+      "path": "",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "navigation": "header",
+        "order": "1",
+        "nav_title": "The First Six Books of Euclid",
+        "breadcrumb_title": "The First Six Books of Euclid",
+        "title": "The First Six Books of the Elements of Euclid",
+        "book_title": "The First Six Books of the Elements of Euclid",
+        "book_subtitle": "In Which Coloured Diagrams and Symbols Are Used Instead of Letters — Oliver Byrne (1847)",
+        "author": "Oliver Byrne",
+        "year": "1847",
+        "folios": "0007",
+        "folio": "0007",
+        "page": "title",
+        "kicker": "Chiswick Press Edition · 1847 · Books I–VI · 186 Propositions",
+        "description": "Byrne's iconic four-color visual treatise, transcribed across Foundations and Books I–VI with 34 cropped 1847 polychrome plates, 29 calibrated interactive vector diagrams, inline SVG color…",
+        "excerpt": "Oliver Byrne's landmark 1847 Chiswick Press edition using brilliant four-color diagrams and symbols in place of letters for Euclid's Books I–VI.",
+        "card_image": "coloured_euclid/book-i/47/0082.g1.png",
+        "media_style": "matted-plate"
+      },
+      "anchors": [
+        "coloured-euclid-index"
+      ],
+      "title": "The First Six Books of the Elements of Euclid",
+      "rubric": "*In Which Coloured Diagrams and Symbols Are Used Instead of Letters for the Greater Ease of Learners* — Oliver Byrne (1847)",
+      "title_page_lines": [
+        "| **Author:** :person:`Oliver Byrne <byrne>`",
+        "| **First Edition (London, 1847):** Published by :person:`William Pickering <pickering>`, printed by :person:`Charles Whittingham <whittingham>` at the Chiswick Press, 1847 (Internet Archive ``firstsixbooksofe00eucl``).",
+        "| **Euclidean Base Text:** :person:`Robert Simson's <simson>` :cite:`1756 Glasgow Edition <simson:1756>` (35 Definitions, 3 Postulates, 12 Axioms).",
+        "| **Digital Critical Codex:** Book Collection galleries with graphics across Books I–VI, dedicated per-proposition pages (**Proposition · Commentary**), Pickering 1847 folio scans, interactive inline SVG color tokens, and exact ``geometor.model`` plates."
+      ],
+      "intro": ".. epigraph::\n\n   “*Segnius irritant animos demissa per aurem,*\n   *Quam quæ sunt oculis subjecta fidelibus, et quæ*\n   *Ipse sibi tradit spectator.*”\n\n   “What finds entrance through the ear strikes the mind less vividly than what is brought before the trusty eyes of the spectator himself.”\n\n   — :person:`Horace <horace>`, :cite:`*Ars Poetica* 180–182 <horace:ars>` (quoted by :person:`Oliver Byrne <byrne>`, *Introduction*, p. viii)",
+      "separator_before_collection": true,
+      "collection_heading": "Books & Sections",
+      "collection": {
+        "type": "book",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nScholarly Apparatus\n-------------------\n\n* :ref:`Byrne–Simson–Heath–G-Index Master Concordance <concordance>`\n* :ref:`Systematic Bibliography <bibliography>`\n* :ref:`Prosopographical Index of Persons <persons>`\n* :ref:`Visual & Euclidean Glossary <glossary>`\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   summary\n   concordance\n   people/index\n   glossary"
+      ]
+    }
+  ]
 }

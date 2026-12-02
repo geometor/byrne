@@ -1,13 +1,13 @@
 :layout: book
-:book: III
 :type: book
 :order: 3
 :title: Book III — Circles, Inscribed Angles & Tangent-Secant Power
-:folio: 0105
 :folios: 0105
+:folio: 0105
 :page: 71
 :excerpt: Thirty-seven propositions on circles, chords, tangents, inscribed angles, and tangent-secant power, featuring central-to-inscribed angle doubling (III.20) and Thales's theorem (III.31).
 :card_image: _static/figures/iii31.svg
+:book: III
 
 .. _byrne-book-iii:
 .. _byrne-unit-4-en:
