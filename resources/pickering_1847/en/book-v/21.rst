@@ -1,0 +1,36 @@
+:canonical_id: V.21
+:book: V
+:proposition: 21
+:order: 26
+:type: proposition
+:title: Proposition V.21 — Ex Aequali Perturbata Order Preservation (Three Magnitudes)
+:folio: 0225
+:folios: 0225, 0226
+:page: 191
+:excerpt: If there be three magnitudes, and others equal to them in multitude, which taken two and two together are in the same ratio, and the proportion of them be perturbed, then, if ex aequali the first magnitude is greater than the third, the fourth will also be greater than the sixth; if equal, equal; and if less, less.
+
+.. _byrne-v-21:
+
+Proposition V.21 — Ex Aequali Perturbata Order Preservation (Three Magnitudes)
+==============================================================================
+
+.. rubric:: Book V, Proposition XXI. Theorem (*Pickering pp. 191–192*)
+
+If there be three magnitudes, and other three which have the same ratio, taken two and two, but in a cross order; then if the first magnitude be greater than the third, the fourth shall be greater than the sixth; and if equal, equal; and if less, less.
+
+Pickering 1847 Visual & Deductive Record
+----------------------------------------
+
+* **Archival Folio Witness:** Leaf 225 (pp. 191–192)
+* **Chiswick Press Visual Design:** Inline colored symbols: :byrne-mag:`yellow shield`, :byrne-mag:`red pentagon`, :byrne-sq:`blue filled`, :byrne-mag:`blue diamond`, (red outline diamond), :byrne-circle:`yellow`.
+* **Cited Deductive Dependencies:** :just:`V.8`, *hyp*, :just:`V.13`, :just:`[V.def.13] <euclid:V.def.13>`, :just:`V.7`, :just:`V.11`, :just:`V.9`
+
+----
+
+See :ref:`Commentary on Proposition V.21 <byrne-v-21-commentary>`.
+
+.. toctree::
+   :hidden:
+
+   summary
+   commentary

@@ -1,20 +1,29 @@
-"""Deterministic folio-to-codex assembler for Oliver Byrne's *Coloured Euclid* (1847).
+"""Deterministic 100% source-first assembler for Oliver Byrne's *Coloured Euclid* (1847).
 
-Verifies and compiles the 306-folio archival layer under ``resources/pickering_1847/``
-into the Digital Scriptorium Book Codex under ``docsrc/coloured_euclid/``:
+Compiles the ENTIRE Digital Scriptorium Book Codex under ``docsrc/coloured_euclid/``
+deterministically from canonical primary sources under ``resources/pickering_1847/``:
 
-- Audits ``resources/pickering_1847/structure_map.json`` against all 306 Pickering 1847 scans
-  (294 transcribed content folios + 12 cover, blank, and Internet Archive boilerplate leaves).
-- Syncs all 34 curated 1847 Chiswick Press full-RGB polychrome plates (``*.g1.png``,
-  ``invert_png: false`` — **never inverted**) and 34 calibrated ``.euclid-graphic`` vector SVGs
-  (``*.g1.svg``) from ``resources/pickering_1847/folios/`` into their owning codex directories.
-- Assembles the visually transcribed ``:byrne-*:`` visual demonstrations from
-  ``resources/pickering_1847/folios/<NNNN>.rst`` into all non-showcase proposition pages while
-  preserving the 21 hand-wired interactive showcase plates intact.
-- Migrates all inline ``.. folio::`` directives into frontmatter ``:folios:`` for footer-only
-  source folio pills (``nav.book-footer-folios``), keeping prose unbroken.
-- Injects auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every
-  proposition/section ``commentary.rst`` and book container ``notes.rst``.
+- ``structure_map.json``: Audits all 306 Pickering 1847 scans (294 visually transcribed
+  content folios + 12 cover, blank, and Internet Archive boilerplate leaves) and
+  declaratively generates all 8 ``.. collection::`` container ``index.rst`` pages
+  (Book Root, Preliminaries, and Books I–VI).
+- ``folios/``: 306 archival scans, 294 diplomatic ``<NNNN>.rst`` transcriptions +
+  ``<NNNN>.notes.rst`` decision logs, 34 curated 1847 Chiswick Press full-RGB polychrome
+  plates (``*.g1.png``, ``invert_png: false`` — **never inverted**), and 34 calibrated
+  ``.euclid-graphic`` vector SVGs (``*.g1.svg``). Compiles live ``:byrne-*:`` visual
+  demonstrations directly into all 165 non-showcase proposition pages and powers every
+  auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` table.
+- ``en/``: Primary English/Byrne unit sources (206 leaf units + ``visual_encoding``),
+  preserving the 21 hand-wired interactive showcase plates, 7 Foundations leaves, and
+  13 Book II–VI definition/axiom leaves while compiling the 165 visual demonstration
+  blocks freshly from ``folios/<NNNN>.rst``.
+- ``summaries/``: Universal ``summary.rst`` sources for the Book Root (``index.rst``),
+  all 8 book/section containers, and all 206 leaf units (215 summaries).
+- ``notes/``: Prose-only commentary and notes sources (without duplicated provenance
+  tables) for all 8 containers and all 206 leaf units (214 notes/commentaries), into
+  which GitHub PR provenance tables are freshly injected during assembly.
+- ``frontmatter/``: Book-level reference apparatus (``concordance.rst``, ``glossary.rst``,
+  and ``people/*.rst``).
 """
 
 from __future__ import annotations
@@ -31,6 +40,7 @@ from typing import Any
 try:
     from photon_platform.publish.folio_assemble import (
         FolioRecord,
+        assemble_collection_containers,
         audit_edition_structure,
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
@@ -43,6 +53,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         sys.path.insert(0, str(_publish_src))
     from photon_platform.publish.folio_assemble import (
         FolioRecord,
+        assemble_collection_containers,
         audit_edition_structure,
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
@@ -55,6 +66,17 @@ BOOK_SLUG = "coloured_euclid"
 GH_ORG = "geometor"
 GH_REPO = "byrne"
 GH_BRANCH = "main"
+
+CONTAINER_DIRS: tuple[str, ...] = (
+    "foundations",
+    "book-i",
+    "book-ii",
+    "book-iii",
+    "book-iv",
+    "book-v",
+    "book-vi",
+    "visual_encoding",
+)
 
 _PROVENANCE_HEADING = "Folio Audit Trail & Scholarly Provenance"
 _DEMO_HEADING = "Pickering 1847 Visual Demonstration"
@@ -128,6 +150,37 @@ def _extract_ordered_folios(rst_text: str) -> list[str]:
     if m_single:
         _add(m_single.group(1))
     return sorted(found)
+
+
+def _extract_container_lead_folios(
+    smap: dict[str, Any],
+    en_dir: Path,
+    container_rel: str,
+) -> list[str]:
+    """Resolve a container's lead folio IDs strictly from ``resources/`` (never ``docsrc/``)."""
+    for spec in smap.get("collections", []):
+        if not isinstance(spec, dict):
+            continue
+        spec_path = str(spec.get("path") or "").strip().strip("/")
+        if spec_path != container_rel:
+            continue
+        meta = spec.get("meta") if isinstance(spec.get("meta"), dict) else {}
+        found: list[str] = []
+        for raw_val in (
+            meta.get("folios"),
+            meta.get("folio"),
+            spec.get("folios"),
+            spec.get("folio"),
+        ):
+            if raw_val:
+                found.extend(re.findall(r"\d{4}", str(raw_val)))
+        if found:
+            return sorted(set(found))
+
+    en_src = en_dir / f"{container_rel}.rst"
+    if en_src.is_file():
+        return _extract_ordered_folios(en_src.read_text(encoding="utf-8"))
+    return []
 
 
 def _clean_folio_body_for_container(raw_rst: str) -> str:
@@ -243,18 +296,27 @@ def _update_notes_provenance(notes_text: str, provenance_block: str) -> str:
     return f"{notes_text.rstrip()}\n\n{provenance_block.strip()}\n"
 
 
+def _count_source_files(res_dir: Path) -> dict[str, int]:
+    """Count RST source files across canonical sibling source folders."""
+    counts: dict[str, int] = {}
+    for folder in ("en", "summaries", "notes", "frontmatter"):
+        sub = res_dir / folder
+        counts[folder] = sum(1 for _ in sub.rglob("*.rst")) if sub.is_dir() else 0
+    return counts
+
+
 def assemble_edition(
     repo_root: Path | str | None = None,
     *,
     check: bool = False,
     notes_only: bool = False,
 ) -> dict[str, Any]:
-    """Assemble and verify the GEOMETOR Byrne Book Codex deterministically.
+    """Deterministically compile 100% of ``docsrc/coloured_euclid/`` from ``resources/pickering_1847/``.
 
     Args:
         repo_root: Repository root directory (defaults to package ancestor).
-        check: If ``True``, report drift without writing any files.
-        notes_only: If ``True``, update/verify only provenance tables in notes/commentary.
+        check: If ``True``, verify full parity without modifying any files.
+        notes_only: If ``True``, compile/verify only commentary and notes tracks.
 
     Returns:
         Structured summary dictionary consumed by ``publish assemble``.
@@ -266,6 +328,10 @@ def assemble_edition(
     )
     res_dir = root / "resources" / EDITION_SLUG
     folios_dir = res_dir / "folios"
+    en_dir = res_dir / "en"
+    summaries_dir = res_dir / "summaries"
+    notes_dir = res_dir / "notes"
+    frontmatter_dir = res_dir / "frontmatter"
     docsrc = root / "docsrc"
     book_dir = docsrc / BOOK_SLUG
 
@@ -275,6 +341,7 @@ def assemble_edition(
 
     diffs: list[str] = []
     units_summary: list[dict[str, Any]] = []
+    expected_outputs: set[Path] = set()
     synced_plates = 0
     synced_svgs = 0
     enriched_propositions = 0
@@ -290,7 +357,18 @@ def assemble_edition(
             )
         return record_cache[fid]
 
-    # 1. Build unit -> sorted content folio IDs from structure_map.json
+    # 1. Compile all declarative `.. collection::` container pages from structure_map.json
+    if not notes_only:
+        collections = assemble_collection_containers(res_dir, book_dir, write=not check)
+        for c_info in collections:
+            target = Path(c_info["target"]).resolve()
+            expected_outputs.add(target)
+            if check and c_info.get("changed"):
+                diffs.append(f"collection_drift:{target.relative_to(root).as_posix()}")
+    else:
+        collections = []
+
+    # 2. Build unit -> sorted content folio IDs from structure_map.json
     unit_to_folios: dict[str, list[str]] = {}
     for fid, meta in sorted(folios_map.items()):
         if not isinstance(meta, dict) or meta.get("status") != "content":
@@ -305,7 +383,7 @@ def assemble_edition(
             set(unit_to_folios["foundations/postulates-axioms"])
         )
 
-    # 2. Sync all 34 polychrome plates (.g1.png, UN-INVERTED) & 34 paired .g1.svg vectors
+    # 3. Sync all 34 polychrome plates (.g1.png, UN-INVERTED) & 34 paired .g1.svg vectors
     if not notes_only:
         for jp in sorted(folios_dir.glob("[0-9][0-9][0-9][0-9].json")):
             manifest = json.loads(jp.read_text(encoding="utf-8"))
@@ -313,8 +391,6 @@ def assemble_edition(
             if not unit_rel:
                 continue
             target_dir = book_dir / unit_rel
-            if not target_dir.is_dir():
-                continue
             for gfx in manifest.get("graphics", []):
                 crop_name = str(gfx.get("file") or gfx.get("crop_file") or "").strip()
                 svg_name = str(gfx.get("svg_file") or "").strip()
@@ -322,38 +398,42 @@ def assemble_edition(
                     src_png = folios_dir / crop_name
                     if src_png.is_file():
                         # CRITICAL: Byrne 1847 plates are full-RGB polychrome — NEVER invert!
+                        dst_png = target_dir / crop_name
                         _sync_copied_file(
                             src_png,
-                            target_dir / crop_name,
+                            dst_png,
                             check=check,
                             diffs=diffs,
                             rel_root=root,
                         )
+                        expected_outputs.add(dst_png.resolve())
                         synced_plates += 1
                 if svg_name:
                     src_svg = folios_dir / svg_name
                     if src_svg.is_file():
+                        dst_svg = target_dir / svg_name
                         _sync_copied_file(
                             src_svg,
-                            target_dir / svg_name,
+                            dst_svg,
                             check=check,
                             diffs=diffs,
                             rel_root=root,
                         )
+                        expected_outputs.add(dst_svg.resolve())
                         synced_svgs += 1
 
-    # 3. Process all 206 leaf directories (foundations/* + book-i..vi/*)
+    # 4. Compile all 206 leaf units (foundations/* + book-i..vi/*) from resources/
     for unit_rel, fids in sorted(unit_to_folios.items()):
         unit_dir = book_dir / unit_rel
-        if not unit_dir.is_dir():
-            continue
         records = [_get_record(fid) for fid in fids if (folios_dir / f"{fid}.rst").is_file()]
 
         if not notes_only:
-            # Assemble index.rst (enrich stub propositions + footer-only :folios:)
-            idx_path = unit_dir / "index.rst"
-            if idx_path.is_file():
-                raw_idx = idx_path.read_text(encoding="utf-8")
+            # Primary track: en/<unit_rel>.rst + folios/<NNNN>.rst visual demonstration -> index.rst
+            en_src = en_dir / f"{unit_rel}.rst"
+            if not en_src.is_file():
+                diffs.append(f"missing_source:{en_src.relative_to(root).as_posix()}")
+            else:
+                raw_idx = en_src.read_text(encoding="utf-8")
                 updated_idx = raw_idx
                 if _RECORD_HEADING in updated_idx and records:
                     demo_sec = _build_demo_section(records, folios_dir)
@@ -364,79 +444,103 @@ def assemble_edition(
                     updated_idx,
                     explicit_folios=fids,
                 )
-                _sync_file_text(idx_path, migrated_idx, check=check, diffs=diffs, rel_root=root)
+                idx_dst = unit_dir / "index.rst"
+                _sync_file_text(idx_dst, migrated_idx, check=check, diffs=diffs, rel_root=root)
+                expected_outputs.add(idx_dst.resolve())
 
-            # Ensure summary.rst carries footer-only :folios: with zero inline directives
-            sum_path = unit_dir / "summary.rst"
-            if sum_path.is_file():
-                raw_sum = sum_path.read_text(encoding="utf-8")
+            # Summary track: summaries/<unit_rel>.rst -> summary.rst
+            sum_src = summaries_dir / f"{unit_rel}.rst"
+            if not sum_src.is_file():
+                diffs.append(f"missing_source:{sum_src.relative_to(root).as_posix()}")
+            else:
+                raw_sum = sum_src.read_text(encoding="utf-8")
                 migrated_sum = migrate_inline_folios_to_frontmatter(
                     raw_sum,
                     explicit_folios=fids,
                 )
-                _sync_file_text(sum_path, migrated_sum, check=check, diffs=diffs, rel_root=root)
+                sum_dst = unit_dir / "summary.rst"
+                _sync_file_text(sum_dst, migrated_sum, check=check, diffs=diffs, rel_root=root)
+                expected_outputs.add(sum_dst.resolve())
 
-        # Update commentary.rst with footer-only :folios: + GitHub PR provenance table
-        comm_path = unit_dir / "commentary.rst"
-        if comm_path.is_file() and records:
-            raw_comm = comm_path.read_text(encoding="utf-8")
+        # Commentary track: notes/<unit_rel>.rst + generated provenance table -> commentary.rst
+        comm_src = notes_dir / f"{unit_rel}.rst"
+        if not comm_src.is_file():
+            diffs.append(f"missing_source:{comm_src.relative_to(root).as_posix()}")
+        else:
+            raw_comm = comm_src.read_text(encoding="utf-8")
             migrated_comm = migrate_inline_folios_to_frontmatter(
                 raw_comm,
                 explicit_folios=fids,
             )
-            prov_table = render_provenance_table(
-                records,
-                repo_root=root,
-                gh_org=GH_ORG,
-                gh_repo=GH_REPO,
-                gh_branch=GH_BRANCH,
-                unit_rel_docsrc=f"{BOOK_SLUG}/{unit_rel}",
-            )
-            updated_comm = _update_notes_provenance(migrated_comm, prov_table)
-            _sync_file_text(comm_path, updated_comm, check=check, diffs=diffs, rel_root=root)
+            if records:
+                prov_table = render_provenance_table(
+                    records,
+                    repo_root=root,
+                    gh_org=GH_ORG,
+                    gh_repo=GH_REPO,
+                    gh_branch=GH_BRANCH,
+                    unit_rel_docsrc=f"{BOOK_SLUG}/{unit_rel}",
+                )
+                updated_comm = _update_notes_provenance(migrated_comm, prov_table)
+            else:
+                updated_comm = migrated_comm
+            comm_dst = unit_dir / "commentary.rst"
+            _sync_file_text(comm_dst, updated_comm, check=check, diffs=diffs, rel_root=root)
+            expected_outputs.add(comm_dst.resolve())
 
         units_summary.append({"unit": unit_rel, "folios": fids})
 
-    # 4. Process the 8 book/section container directories + top-level book files
-    container_dirs = [
-        "foundations",
-        "book-i",
-        "book-ii",
-        "book-iii",
-        "book-iv",
-        "book-v",
-        "book-vi",
-        "visual_encoding",
-    ]
-    for c_rel in container_dirs:
+    # 5. Compile the 8 book/section container tracks from resources/
+    for c_rel in CONTAINER_DIRS:
         c_dir = book_dir / c_rel
-        if not c_dir.is_dir():
-            continue
-        idx_path = c_dir / "index.rst"
-        lead_folios = (
-            _extract_ordered_folios(idx_path.read_text(encoding="utf-8"))
-            if idx_path.is_file()
-            else []
-        )
-        if not notes_only:
-            for fname in ("index.rst", "summary.rst"):
-                fpath = c_dir / fname
-                if not fpath.is_file():
-                    continue
-                raw = fpath.read_text(encoding="utf-8")
-                explicit = _extract_ordered_folios(raw) or lead_folios
-                migrated = migrate_inline_folios_to_frontmatter(raw, explicit_folios=explicit)
-                _sync_file_text(fpath, migrated, check=check, diffs=diffs, rel_root=root)
+        lead_folios = _extract_container_lead_folios(smap, en_dir, c_rel)
 
-        notes_path = c_dir / "notes.rst"
-        if notes_path.is_file():
-            raw_notes = notes_path.read_text(encoding="utf-8")
-            explicit = _extract_ordered_folios(raw_notes) or lead_folios
-            migrated_notes = migrate_inline_folios_to_frontmatter(
-                raw_notes,
-                explicit_folios=explicit,
+        if not notes_only:
+            # Non-collection section primary page (e.g. visual_encoding/index.rst)
+            c_en_src = en_dir / f"{c_rel}.rst"
+            if c_en_src.is_file():
+                raw_c_en = c_en_src.read_text(encoding="utf-8")
+                explicit_en = _extract_ordered_folios(raw_c_en) or lead_folios
+                migrated_c_en = (
+                    migrate_inline_folios_to_frontmatter(raw_c_en, explicit_folios=explicit_en)
+                    if explicit_en
+                    else raw_c_en
+                )
+                c_idx_dst = c_dir / "index.rst"
+                _sync_file_text(c_idx_dst, migrated_c_en, check=check, diffs=diffs, rel_root=root)
+                expected_outputs.add(c_idx_dst.resolve())
+
+            # Container summary: summaries/<c_rel>.rst -> <c_rel>/summary.rst
+            c_sum_src = summaries_dir / f"{c_rel}.rst"
+            if not c_sum_src.is_file():
+                diffs.append(f"missing_source:{c_sum_src.relative_to(root).as_posix()}")
+            else:
+                raw_c_sum = c_sum_src.read_text(encoding="utf-8")
+                explicit_sum = _extract_ordered_folios(raw_c_sum) or lead_folios
+                migrated_c_sum = (
+                    migrate_inline_folios_to_frontmatter(raw_c_sum, explicit_folios=explicit_sum)
+                    if explicit_sum
+                    else raw_c_sum
+                )
+                c_sum_dst = c_dir / "summary.rst"
+                _sync_file_text(c_sum_dst, migrated_c_sum, check=check, diffs=diffs, rel_root=root)
+                expected_outputs.add(c_sum_dst.resolve())
+
+        # Container notes: notes/<c_rel>.rst + generated provenance table -> <c_rel>/notes.rst
+        c_notes_src = notes_dir / f"{c_rel}.rst"
+        if not c_notes_src.is_file():
+            diffs.append(f"missing_source:{c_notes_src.relative_to(root).as_posix()}")
+        else:
+            raw_notes = c_notes_src.read_text(encoding="utf-8")
+            explicit_notes = _extract_ordered_folios(raw_notes) or lead_folios
+            migrated_notes = (
+                migrate_inline_folios_to_frontmatter(raw_notes, explicit_folios=explicit_notes)
+                if explicit_notes
+                else raw_notes
             )
-            recs = [_get_record(fid) for fid in explicit if (folios_dir / f"{fid}.rst").is_file()]
+            recs = [
+                _get_record(fid) for fid in explicit_notes if (folios_dir / f"{fid}.rst").is_file()
+            ]
             if recs:
                 prov = render_provenance_table(
                     recs,
@@ -447,22 +551,52 @@ def assemble_edition(
                     unit_rel_docsrc=f"{BOOK_SLUG}/{c_rel}",
                 )
                 migrated_notes = _update_notes_provenance(migrated_notes, prov)
-            _sync_file_text(notes_path, migrated_notes, check=check, diffs=diffs, rel_root=root)
+            c_notes_dst = c_dir / "notes.rst"
+            _sync_file_text(c_notes_dst, migrated_notes, check=check, diffs=diffs, rel_root=root)
+            expected_outputs.add(c_notes_dst.resolve())
 
-    # Top-level book files (leave docsrc/bibliography*, sources*, concordance/ untouched!)
+    # 6. Compile book-root summary and book frontmatter/apparatus pages from resources/
     if not notes_only:
-        for top_name in ("index.rst", "summary.rst", "glossary.rst", "concordance.rst"):
-            top_path = book_dir / top_name
-            if not top_path.is_file():
-                continue
-            raw = top_path.read_text(encoding="utf-8")
-            explicit = _extract_ordered_folios(raw)
-            if not explicit:
-                continue
-            migrated = migrate_inline_folios_to_frontmatter(raw, explicit_folios=explicit)
-            _sync_file_text(top_path, migrated, check=check, diffs=diffs, rel_root=root)
+        root_sum_src = summaries_dir / "index.rst"
+        if not root_sum_src.is_file():
+            diffs.append(f"missing_source:{root_sum_src.relative_to(root).as_posix()}")
+        else:
+            raw_root_sum = root_sum_src.read_text(encoding="utf-8")
+            explicit_root_sum = _extract_ordered_folios(raw_root_sum)
+            migrated_root_sum = (
+                migrate_inline_folios_to_frontmatter(
+                    raw_root_sum, explicit_folios=explicit_root_sum
+                )
+                if explicit_root_sum
+                else raw_root_sum
+            )
+            root_sum_dst = book_dir / "summary.rst"
+            _sync_file_text(root_sum_dst, migrated_root_sum, check=check, diffs=diffs, rel_root=root)
+            expected_outputs.add(root_sum_dst.resolve())
 
-    # 5. Update resources/folio_reviews.json statuses when all folios are verified
+        if not frontmatter_dir.is_dir():
+            diffs.append(f"missing_source:{frontmatter_dir.relative_to(root).as_posix()}")
+        else:
+            for fm_src in sorted(frontmatter_dir.rglob("*.rst")):
+                rel_fm = fm_src.relative_to(frontmatter_dir)
+                raw_fm = fm_src.read_text(encoding="utf-8")
+                explicit_fm = _extract_ordered_folios(raw_fm)
+                rendered_fm = (
+                    migrate_inline_folios_to_frontmatter(raw_fm, explicit_folios=explicit_fm)
+                    if explicit_fm
+                    else raw_fm
+                )
+                fm_dst = book_dir / rel_fm
+                _sync_file_text(fm_dst, rendered_fm, check=check, diffs=diffs, rel_root=root)
+                expected_outputs.add(fm_dst.resolve())
+
+        # 7. Guarantee 100% source-first ownership: zero unmanaged files in docsrc/coloured_euclid/
+        if book_dir.is_dir():
+            for existing in sorted(p for p in book_dir.rglob("*") if p.is_file()):
+                if existing.resolve() not in expected_outputs:
+                    diffs.append(f"unmanaged_output:{existing.relative_to(root).as_posix()}")
+
+    # 8. Update resources/folio_reviews.json statuses when all folios are verified
     reviews_path = root / "resources" / "folio_reviews.json"
     if not check and reviews_path.is_file():
         reviews = json.loads(reviews_path.read_text(encoding="utf-8"))
@@ -491,6 +625,10 @@ def assemble_edition(
         "mode": "check" if check else "assembled",
         "audit": audit,
         "units": units_summary,
+        "collections": collections,
+        "collections_count": len(collections),
+        "assembled_files": len(expected_outputs),
+        "sources": _count_source_files(res_dir),
         "synced_plates": synced_plates,
         "synced_svgs": synced_svgs,
         "enriched_propositions": enriched_propositions,
