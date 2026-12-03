@@ -5,23 +5,32 @@ geometor.byrne.assemble
 
 .. autoapi-nested-parse::
 
-   Deterministic folio-to-codex assembler for Oliver Byrne's *Coloured Euclid* (1847).
+   Deterministic 100% source-first assembler for Oliver Byrne's *Coloured Euclid* (1847).
 
-   Verifies and compiles the 306-folio archival layer under ``resources/pickering_1847/``
-   into the Digital Scriptorium Book Codex under ``docsrc/coloured_euclid/``:
+   Compiles the ENTIRE Digital Scriptorium Book Codex under ``docsrc/coloured_euclid/``
+   deterministically from canonical primary sources under ``resources/pickering_1847/``:
 
-   - Audits ``resources/pickering_1847/structure_map.json`` against all 306 Pickering 1847 scans
-     (294 transcribed content folios + 12 cover, blank, and Internet Archive boilerplate leaves).
-   - Syncs all 34 curated 1847 Chiswick Press full-RGB polychrome plates (``*.g1.png``,
-     ``invert_png: false`` — **never inverted**) and 34 calibrated ``.euclid-graphic`` vector SVGs
-     (``*.g1.svg``) from ``resources/pickering_1847/folios/`` into their owning codex directories.
-   - Assembles the visually transcribed ``:byrne-*:`` visual demonstrations from
-     ``resources/pickering_1847/folios/<NNNN>.rst`` into all non-showcase proposition pages while
-     preserving the 21 hand-wired interactive showcase plates intact.
-   - Migrates all inline ``.. folio::`` directives into frontmatter ``:folios:`` for footer-only
-     source folio pills (``nav.book-footer-folios``), keeping prose unbroken.
-   - Injects auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every
-     proposition/section ``commentary.rst`` and book container ``notes.rst``.
+   - ``structure_map.json``: Audits all 306 Pickering 1847 scans (294 visually transcribed
+     content folios + 12 cover, blank, and Internet Archive boilerplate leaves) and
+     declaratively generates all 8 ``.. collection::`` container ``index.rst`` pages
+     (Book Root, Preliminaries, and Books I–VI).
+   - ``folios/``: 306 archival scans, 294 diplomatic ``<NNNN>.rst`` transcriptions +
+     ``<NNNN>.notes.rst`` decision logs, 34 curated 1847 Chiswick Press full-RGB polychrome
+     plates (``*.g1.png``, ``invert_png: false`` — **never inverted**), and 34 calibrated
+     ``.euclid-graphic`` vector SVGs (``*.g1.svg``). Compiles live ``:byrne-*:`` visual
+     demonstrations directly into all 165 non-showcase proposition pages and powers every
+     auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` table.
+   - ``en/``: Primary English/Byrne unit sources (206 leaf units + ``visual_encoding``),
+     preserving the 21 hand-wired interactive showcase plates, 7 Foundations leaves, and
+     13 Book II–VI definition/axiom leaves while compiling the 165 visual demonstration
+     blocks freshly from ``folios/<NNNN>.rst``.
+   - ``summaries/``: Universal ``summary.rst`` sources for the Book Root (``index.rst``),
+     all 8 book/section containers, and all 206 leaf units (215 summaries).
+   - ``notes/``: Prose-only commentary and notes sources (without duplicated provenance
+     tables) for all 8 containers and all 206 leaf units (214 notes/commentaries), into
+     which GitHub PR provenance tables are freshly injected during assembly.
+   - ``frontmatter/``: Book-level reference apparatus (``concordance.rst``, ``glossary.rst``,
+     and ``people/*.rst``).
 
 
 
@@ -35,6 +44,7 @@ Attributes
    geometor.byrne.assemble.GH_ORG
    geometor.byrne.assemble.GH_REPO
    geometor.byrne.assemble.GH_BRANCH
+   geometor.byrne.assemble.CONTAINER_DIRS
 
 
 Functions
@@ -69,13 +79,18 @@ Module Contents
    :value: 'main'
 
 
+.. py:data:: CONTAINER_DIRS
+   :type:  tuple[str, ...]
+   :value: ('foundations', 'book-i', 'book-ii', 'book-iii', 'book-iv', 'book-v', 'book-vi', 'visual_encoding')
+
+
 .. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, check: bool = False, notes_only: bool = False) -> dict[str, Any]
 
-   Assemble and verify the GEOMETOR Byrne Book Codex deterministically.
+   Deterministically compile 100% of ``docsrc/coloured_euclid/`` from ``resources/pickering_1847/``.
 
    :param repo_root: Repository root directory (defaults to package ancestor).
-   :param check: If ``True``, report drift without writing any files.
-   :param notes_only: If ``True``, update/verify only provenance tables in notes/commentary.
+   :param check: If ``True``, verify full parity without modifying any files.
+   :param notes_only: If ``True``, compile/verify only commentary and notes tracks.
 
    :returns: Structured summary dictionary consumed by ``publish assemble``.
 

@@ -10570,7 +10570,7 @@
       "title": "geometor.byrne.assemble",
       "url": "https://geometor.github.io/byrne/modules/api/geometor/byrne/assemble/",
       "kicker": "GEOMETOR • byrne",
-      "description": "Deterministic folio-to-codex assembler for Oliver Byrne’s Coloured Euclid (1847).",
+      "description": "Deterministic 100% source-first assembler for Oliver Byrne’s Coloured Euclid (1847).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/byrne/_static/medallion.svg",
       "image_alt": "geometor.byrne.assemble"

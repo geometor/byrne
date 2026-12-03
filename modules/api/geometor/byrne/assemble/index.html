@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/byrne/modules/api/geometor/byrne/assemble/" />
-  <meta name="description" content="Deterministic folio-to-codex assembler for Oliver Byrne’s Coloured Euclid (1847)." />
+  <meta name="description" content="Deterministic 100% source-first assembler for Oliver Byrne’s Coloured Euclid (1847)." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="geometor.byrne.assemble — Oliver Byrne • GEOMETOR" />
-  <meta property="og:description" content="Deterministic folio-to-codex assembler for Oliver Byrne’s Coloured Euclid (1847)." />
+  <meta property="og:description" content="Deterministic 100% source-first assembler for Oliver Byrne’s Coloured Euclid (1847)." />
   <meta property="og:url" content="https://geometor.github.io/byrne/modules/api/geometor/byrne/assemble/" />
   <meta property="og:image" content="https://geometor.github.io/byrne/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Oliver Byrne — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="geometor.byrne.assemble — Oliver Byrne • GEOMETOR" />
-  <meta name="twitter:description" content="Deterministic folio-to-codex assembler for Oliver Byrne’s Coloured Euclid (1847)." />
+  <meta name="twitter:description" content="Deterministic 100% source-first assembler for Oliver Byrne’s Coloured Euclid (1847)." />
   <meta name="twitter:image" content="https://geometor.github.io/byrne/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Oliver Byrne — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -113,22 +113,31 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="module-geometor.byrne.assemble">
         <span id="geometor-byrne-assemble"></span><h1>geometor.byrne.assemble<a class="headerlink" href="#module-geometor.byrne.assemble" title="Link to this heading">¶</a></h1>
-        <p>Deterministic folio-to-codex assembler for Oliver Byrne’s <em>Coloured Euclid</em> (1847).</p>
-        <p>Verifies and compiles the 306-folio archival layer under <code class="docutils literal notranslate"><span class="pre">resources/pickering_1847/</span></code>
-        into the Digital Scriptorium Book Codex under <code class="docutils literal notranslate"><span class="pre">docsrc/coloured_euclid/</span></code>:</p>
+        <p>Deterministic 100% source-first assembler for Oliver Byrne’s <em>Coloured Euclid</em> (1847).</p>
+        <p>Compiles the ENTIRE Digital Scriptorium Book Codex under <code class="docutils literal notranslate"><span class="pre">docsrc/coloured_euclid/</span></code>
+        deterministically from canonical primary sources under <code class="docutils literal notranslate"><span class="pre">resources/pickering_1847/</span></code>:</p>
         <ul class="simple">
-        <li><p>Audits <code class="docutils literal notranslate"><span class="pre">resources/pickering_1847/structure_map.json</span></code> against all 306 Pickering 1847 scans
-        (294 transcribed content folios + 12 cover, blank, and Internet Archive boilerplate leaves).</p></li>
-        <li><p>Syncs all 34 curated 1847 Chiswick Press full-RGB polychrome plates (<code class="docutils literal notranslate"><span class="pre">*.g1.png</span></code>,
-        <code class="docutils literal notranslate"><span class="pre">invert_png:</span> <span class="pre">false</span></code> — <strong>never inverted</strong>) and 34 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> vector SVGs
-        (<code class="docutils literal notranslate"><span class="pre">*.g1.svg</span></code>) from <code class="docutils literal notranslate"><span class="pre">resources/pickering_1847/folios/</span></code> into their owning codex directories.</p></li>
-        <li><p>Assembles the visually transcribed <code class="docutils literal notranslate"><span class="pre">:byrne-*:</span></code> visual demonstrations from
-        <code class="docutils literal notranslate"><span class="pre">resources/pickering_1847/folios/&lt;NNNN&gt;.rst</span></code> into all non-showcase proposition pages while
-        preserving the 21 hand-wired interactive showcase plates intact.</p></li>
-        <li><p>Migrates all inline <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">folio::</span></code> directives into frontmatter <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> for footer-only
-        source folio pills (<code class="docutils literal notranslate"><span class="pre">nav.book-footer-folios</span></code>), keeping prose unbroken.</p></li>
-        <li><p>Injects auditable GitHub PR <code class="docutils literal notranslate"><span class="pre">Folio</span> <span class="pre">Audit</span> <span class="pre">Trail</span> <span class="pre">&amp;</span> <span class="pre">Scholarly</span> <span class="pre">Provenance</span></code> tables into every
-        proposition/section <code class="docutils literal notranslate"><span class="pre">commentary.rst</span></code> and book container <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>: Audits all 306 Pickering 1847 scans (294 visually transcribed
+        content folios + 12 cover, blank, and Internet Archive boilerplate leaves) and
+        declaratively generates all 8 <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> pages
+        (Book Root, Preliminaries, and Books I–VI).</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">folios/</span></code>: 306 archival scans, 294 diplomatic <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.rst</span></code> transcriptions +
+        <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.notes.rst</span></code> decision logs, 34 curated 1847 Chiswick Press full-RGB polychrome
+        plates (<code class="docutils literal notranslate"><span class="pre">*.g1.png</span></code>, <code class="docutils literal notranslate"><span class="pre">invert_png:</span> <span class="pre">false</span></code> — <strong>never inverted</strong>), and 34 calibrated
+        <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> vector SVGs (<code class="docutils literal notranslate"><span class="pre">*.g1.svg</span></code>). Compiles live <code class="docutils literal notranslate"><span class="pre">:byrne-*:</span></code> visual
+        demonstrations directly into all 165 non-showcase proposition pages and powers every
+        auditable GitHub PR <code class="docutils literal notranslate"><span class="pre">Folio</span> <span class="pre">Audit</span> <span class="pre">Trail</span> <span class="pre">&amp;</span> <span class="pre">Scholarly</span> <span class="pre">Provenance</span></code> table.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">en/</span></code>: Primary English/Byrne unit sources (206 leaf units + <code class="docutils literal notranslate"><span class="pre">visual_encoding</span></code>),
+        preserving the 21 hand-wired interactive showcase plates, 7 Foundations leaves, and
+        13 Book II–VI definition/axiom leaves while compiling the 165 visual demonstration
+        blocks freshly from <code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.rst</span></code>.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">summaries/</span></code>: Universal <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> sources for the Book Root (<code class="docutils literal notranslate"><span class="pre">index.rst</span></code>),
+        all 8 book/section containers, and all 206 leaf units (215 summaries).</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">notes/</span></code>: Prose-only commentary and notes sources (without duplicated provenance
+        tables) for all 8 containers and all 206 leaf units (214 notes/commentaries), into
+        which GitHub PR provenance tables are freshly injected during assembly.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">frontmatter/</span></code>: Book-level reference apparatus (<code class="docutils literal notranslate"><span class="pre">concordance.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">glossary.rst</span></code>,
+        and <code class="docutils literal notranslate"><span class="pre">people/*.rst</span></code>).</p></li>
         </ul>
         <section class="level-2" id="attributes">
         <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
@@ -149,6 +158,9 @@
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.byrne.assemble.GH_BRANCH" title="geometor.byrne.assemble.GH_BRANCH"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GH_BRANCH</span></code></a></p></td>
         <td><p></p></td>
         </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.byrne.assemble.CONTAINER_DIRS" title="geometor.byrne.assemble.CONTAINER_DIRS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">CONTAINER_DIRS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
         </tbody>
         </table>
         </section>
@@ -157,7 +169,7 @@
         <table class="autosummary longtable docutils align-default">
         <tbody>
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.byrne.assemble.assemble_edition" title="geometor.byrne.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, check, notes_only]) → dict[str, Any]</p></td>
-        <td><p>Assemble and verify the GEOMETOR Byrne Book Codex deterministically.</p></td>
+        <td><p>Deterministically compile 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/coloured_euclid/</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/pickering_1847/</span></code>.</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.byrne.assemble.main" title="geometor.byrne.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
         <td><p>CLI entry point for <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">geometor.byrne.assemble</span></code>.</p></td>
@@ -192,16 +204,21 @@
         <span class="sig-prename descclassname"><span class="pre">geometor.byrne.assemble.</span></span><span class="sig-name descname"><span class="pre">GH_BRANCH</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'main'</span></span><a class="headerlink" href="#geometor.byrne.assemble.GH_BRANCH" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.byrne.assemble.CONTAINER_DIRS">
+        <span class="sig-prename descclassname"><span class="pre">geometor.byrne.assemble.</span></span><span class="sig-name descname"><span class="pre">CONTAINER_DIRS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">('foundations',</span> <span class="pre">'book-i',</span> <span class="pre">'book-ii',</span> <span class="pre">'book-iii',</span> <span class="pre">'book-iv',</span> <span class="pre">'book-v',</span> <span class="pre">'book-vi',</span> <span class="pre">'visual_encoding')</span></span><a class="headerlink" href="#geometor.byrne.assemble.CONTAINER_DIRS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.byrne.assemble.assemble_edition">
         <span class="sig-prename descclassname"><span class="pre">geometor.byrne.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">notes_only</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.byrne.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
-        <dd><p>Assemble and verify the GEOMETOR Byrne Book Codex deterministically.</p>
+        <dd><p>Deterministically compile 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/coloured_euclid/</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/pickering_1847/</span></code>.</p>
         <dl class="field-list simple">
         <dt class="field-odd">Parameters<span class="colon">:</span></dt>
         <dd class="field-odd"><ul class="simple">
         <li><p><strong>repo_root</strong> – Repository root directory (defaults to package ancestor).</p></li>
-        <li><p><strong>check</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, report drift without writing any files.</p></li>
-        <li><p><strong>notes_only</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, update/verify only provenance tables in notes/commentary.</p></li>
+        <li><p><strong>check</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, verify full parity without modifying any files.</p></li>
+        <li><p><strong>notes_only</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, compile/verify only commentary and notes tracks.</p></li>
         </ul>
         </dd>
         <dt class="field-even">Returns<span class="colon">:</span></dt>
@@ -297,7 +314,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=71d9d8e6"></script>
+  <script src="../../../../../_static/documentation_options.js?v=d5a15cff"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
