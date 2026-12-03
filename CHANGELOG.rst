@@ -2,6 +2,12 @@
 Changelog
 =========
 
+0.3.3 (2026-12-03)
+------------------
+
+- **100% Canonical Source-First Digital Scriptorium Architecture**: Migrated all non-folio codex sources into canonical sibling directories under ``resources/pickering_1847/`` (``en/`` [207], ``summaries/`` [215], ``notes/`` [214 prose-only without duplicated provenance tables], and ``frontmatter/`` [18]), while keeping ``resources/pickering_1847/folios/`` (306 scans, 294 diplomatic ``<NNNN>.rst`` + ``<NNNN>.notes.rst``, 34 full-RGB plates, 34 calibrated SVGs) as the untouched primary witness layer.
+- **changed**: Upgraded ``geometor.byrne.assemble`` so ``publish assemble`` deterministically compiles 100% of ``docsrc/coloured_euclid/`` (all 730 files: 8 ``.. collection::`` containers, 206 leaf units with live visual demonstrations compiled from ``folios/``, 8 container sections, 215 summaries, 214 notes/commentaries with freshly generated GitHub PR provenance tables, 18 frontmatter/apparatus files, and all 68 plates/SVGs) purely from ``resources/pickering_1847/`` with unmanaged-file drift detection and full from-scratch idempotence verification in ``tests/test_assemble.py``.
+
 0.3.2 (2026-12-01)
 ------------------
 

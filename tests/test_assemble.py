@@ -1,9 +1,10 @@
-"""Deterministic folio-assembly, polychrome plate, and footer-folio tests for ``geometor.byrne``."""
+"""Deterministic source-first assembly, polychrome plate, and footer-folio tests for ``geometor.byrne``."""
 
 from __future__ import annotations
 
 import json
 import re
+import shutil
 from pathlib import Path
 
 import numpy as np
@@ -13,11 +14,12 @@ from geometor.byrne.assemble import assemble_edition
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 BOOK_DIR = REPO_ROOT / "docsrc" / "coloured_euclid"
-FOLIOS_DIR = REPO_ROOT / "resources" / "pickering_1847" / "folios"
+EDITION_DIR = REPO_ROOT / "resources" / "pickering_1847"
+FOLIOS_DIR = EDITION_DIR / "folios"
 
 
 def test_deterministic_assembly_parity() -> None:
-    """Verify all 306 scans, 294 content folios, 34 polychrome plates, and 0 assembly diffs."""
+    """Verify all 306 scans, 294 content folios, 730 compiled outputs, and 0 assembly diffs."""
     res = assemble_edition(REPO_ROOT, check=True)
     assert res["ok"] is True, f"Assembly drift or audit error: {res['diffs'][:10]} | {res['audit']}"
     assert res["diffs"] == []
@@ -29,9 +31,114 @@ def test_deterministic_assembly_parity() -> None:
     assert res["audit"]["missing_notes"] == []
     assert res["audit"]["missing_crops"] == []
     assert res["audit"]["missing_svgs"] == []
+    assert res["collections_count"] == 8
+    assert res["assembled_files"] == 730
+    assert res["sources"] == {
+        "en": 207,
+        "summaries": 215,
+        "notes": 214,
+        "frontmatter": 18,
+    }
     assert res["synced_plates"] == 34
     assert res["synced_svgs"] == 34
     assert res["enriched_propositions"] == 165
+
+    # Verify --notes-only check mode also passes cleanly
+    notes_res = assemble_edition(REPO_ROOT, check=True, notes_only=True)
+    assert notes_res["ok"] is True
+    assert notes_res["diffs"] == []
+
+
+def test_resources_source_tree_purity_and_completeness() -> None:
+    """Verify canonical sibling folders under ``resources/pickering_1847/`` are complete and clean."""
+    expected_counts = {
+        "en": 207,
+        "summaries": 215,
+        "notes": 214,
+        "frontmatter": 18,
+    }
+    four_digit_re = re.compile(r"^\d{4}\.rst$")
+    inline_folio_re = re.compile(r"^\.\.\s+folio::", re.MULTILINE)
+
+    for folder, expected_count in expected_counts.items():
+        sub = EDITION_DIR / folder
+        assert sub.is_dir(), f"Missing canonical source folder: {sub}"
+        files = sorted(sub.rglob("*.rst"))
+        assert len(files) == expected_count, f"{folder}: expected {expected_count}, got {len(files)}"
+        for rst_file in files:
+            assert not four_digit_re.match(rst_file.name), (
+                f"4-digit folio filename forbidden outside folios/: {rst_file}"
+            )
+            txt = rst_file.read_text(encoding="utf-8")
+            assert not inline_folio_re.search(txt), f"Inline .. folio:: in source {rst_file}"
+
+    # Generated Visual Demonstration blocks live strictly in folios/<NNNN>.rst, not duplicated in en/
+    for en_file in sorted((EDITION_DIR / "en").rglob("*.rst")):
+        assert "Pickering 1847 Visual Demonstration" not in en_file.read_text(encoding="utf-8"), (
+            f"Generated demonstration duplicated in {en_file}"
+        )
+
+    # Generated GitHub PR provenance tables are compiled dynamically, never duplicated in notes/
+    for notes_file in sorted((EDITION_DIR / "notes").rglob("*.rst")):
+        assert "Folio Audit Trail & Scholarly Provenance" not in notes_file.read_text(
+            encoding="utf-8"
+        ), f"Generated provenance table duplicated in {notes_file}"
+
+
+def test_full_from_scratch_source_first_assembly(tmp_path: Path) -> None:
+    """Verify 100% of ``docsrc/coloured_euclid/`` rebuilds byte-identically from ``resources/`` alone."""
+    stage_res = tmp_path / "resources" / "pickering_1847"
+    stage_res.mkdir(parents=True)
+    shutil.copy2(EDITION_DIR / "structure_map.json", stage_res / "structure_map.json")
+
+    for folder in ("en", "summaries", "notes", "frontmatter"):
+        shutil.copytree(EDITION_DIR / folder, stage_res / folder)
+
+    stage_folios = stage_res / "folios"
+    stage_folios.mkdir()
+    scan_re = re.compile(r"^\d{4}\.png$")
+    for src_item in FOLIOS_DIR.iterdir():
+        if not src_item.is_file():
+            continue
+        dst_item = stage_folios / src_item.name
+        if scan_re.match(src_item.name):
+            # Full 300-DPI scans are only checked for existence/path traceability during assembly
+            dst_item.write_bytes(b"")
+        else:
+            shutil.copy2(src_item, dst_item)
+
+    # Assemble completely from scratch into an empty docsrc/coloured_euclid/
+    build_res = assemble_edition(tmp_path, check=False)
+    assert build_res["ok"] is True, f"From-scratch build failed: {build_res['diffs'][:10]}"
+    assert build_res["diffs"] == []
+    assert build_res["collections_count"] == 8
+    assert build_res["assembled_files"] == 730
+    assert build_res["synced_plates"] == 34
+    assert build_res["synced_svgs"] == 34
+    assert build_res["enriched_propositions"] == 165
+
+    # Idempotence: immediate --check must report 0 diffs
+    check_res = assemble_edition(tmp_path, check=True)
+    assert check_res["ok"] is True
+    assert check_res["diffs"] == []
+
+    # Byte-for-byte parity across every single file in docsrc/coloured_euclid/
+    stage_book = tmp_path / "docsrc" / "coloured_euclid"
+    built_files = sorted(p.relative_to(stage_book).as_posix() for p in stage_book.rglob("*") if p.is_file())
+    repo_files = sorted(p.relative_to(BOOK_DIR).as_posix() for p in BOOK_DIR.rglob("*") if p.is_file())
+    assert built_files == repo_files
+    assert len(built_files) == 730
+    for rel in built_files:
+        assert (stage_book / rel).read_bytes() == (BOOK_DIR / rel).read_bytes(), (
+            f"Byte mismatch in from-scratch rebuild: {rel}"
+        )
+
+    # Guardrail: unmanaged stray files in docsrc/coloured_euclid/ must be caught by --check
+    stray = stage_book / "stray_unmanaged.rst"
+    stray.write_text("stray\n", encoding="utf-8")
+    stray_res = assemble_edition(tmp_path, check=True)
+    assert stray_res["ok"] is False
+    assert "unmanaged_output:docsrc/coloured_euclid/stray_unmanaged.rst" in stray_res["diffs"]
 
 
 def test_polychrome_plates_never_inverted() -> None:
