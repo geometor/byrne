@@ -3,16 +3,17 @@
 :proposition: 25
 :order: 25
 :type: proposition
-:title: Proposition I.25 — Converse of the Hinge Theorem
+:title: Proposition I.25 — Theorem
+:breadcrumb_title: Proposition I.25 — Theorem
 :folio: 0059
 :folios: 0059
 :page: 25
-:excerpt: If two triangles have the two sides equal to two sides respectively, but have the base greater than the base, they will also have the one of the angles contained by the equal straight lines greater than the other.
+:excerpt: Converse of the Hinge Theorem — If two triangles have the two sides equal to two sides respectively, but have the base greater than the base, they will also have the one of the angles contained by the equal straight lines greater than the other.
 
 .. _byrne-i-25:
 
-Proposition I.25 — Converse of the Hinge Theorem
-================================================
+Proposition I.25 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXV. Theorem (*Pickering p. 25*)
 

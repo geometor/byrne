@@ -10,10 +10,10 @@
 
 .. _byrne-i-21-commentary:
 
-Commentary on Proposition I.21: Interior Cevian Triangle Inequality and Greater Angle
-=====================================================================================
+Commentary — Proposition I.21
+=============================
 
-.. rubric:: Pickering Folio 0055 (p. 21) · Book I Chromatic Apparatus
+.. rubric:: Interior Cevian Triangle Inequality and Greater Angle · Pickering Folio 0055 (p. 21) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

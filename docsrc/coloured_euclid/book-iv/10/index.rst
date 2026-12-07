@@ -3,17 +3,18 @@
 :proposition: 10
 :order: 10
 :type: proposition
-:title: Proposition IV.10 — Isosceles Golden Triangle
+:title: Proposition IV.10 — Problem
+:breadcrumb_title: Proposition IV.10 — Problem
 :folio: 0169
 :folios: 0169, 0170
 :page: 135
 :featured_image: /_static/figures/iv10.svg
-:excerpt: To construct an isosceles triangle having each of the angles at the base double of the remaining one.
+:excerpt: Isosceles Golden Triangle — To construct an isosceles triangle having each of the angles at the base double of the remaining one.
 
 .. _byrne-iv-10:
 
-Proposition IV.10 — Isosceles Golden Triangle
-=============================================
+Proposition IV.10 — Problem
+===========================
 
 .. rubric:: Book IV, Proposition X. Problem (*Pickering p. 135* · ``G.223``)
 

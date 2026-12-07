@@ -7,8 +7,10 @@
 
 .. _byrne-iii-37-summary:
 
-Summary — Proposition III.37: Converse of Tangent-Secant Power
-==============================================================
+Summary — Proposition III.37
+============================
+
+.. rubric:: Converse of Tangent-Secant Power
 
 Proposition ``III.37`` crowns Book III with the converse of ``III.36``: if from an exterior point the square on a segment meeting a circle equals the rectangle of a whole secant and its external part, then that segment is tangent to the circle.
 

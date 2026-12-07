@@ -10,10 +10,10 @@
 
 .. _byrne-iii-15-commentary:
 
-Commentary on Proposition III.15: Diameter Greatest and Closer Chords Greater
-=============================================================================
+Commentary — Proposition III.15
+===============================
 
-.. rubric:: Pickering Folio 0128 (pp. 94–95) · Book III Chromatic Apparatus
+.. rubric:: Diameter Greatest and Closer Chords Greater · Pickering Folio 0128 (pp. 94–95) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -3,16 +3,17 @@
 :proposition: 12
 :order: 16
 :type: proposition
-:title: Proposition V.12 — Ratio of Sum of Antecedents to Sum of Consequents
+:title: Proposition V.12 — Theorem
+:breadcrumb_title: Proposition V.12 — Theorem
 :folio: 0210
 :folios: 0210
 :page: 176
-:excerpt: If any number of magnitudes be proportional, as one of the antecedents is to one of the consequents, so will all the antecedents be to all the consequents.
+:excerpt: Ratio of Sum of Antecedents to Sum of Consequents — If any number of magnitudes be proportional, as one of the antecedents is to one of the consequents, so will all the antecedents be to all the consequents.
 
 .. _byrne-v-12:
 
-Proposition V.12 — Ratio of Sum of Antecedents to Sum of Consequents
-====================================================================
+Proposition V.12 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XII. Theorem (*Pickering p. 176*)
 

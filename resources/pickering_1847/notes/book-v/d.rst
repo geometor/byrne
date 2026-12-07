@@ -10,10 +10,10 @@
 
 .. _byrne-v-d-commentary:
 
-Commentary on Proposition V.D: Submultiple Proportionality from Same Ratio
-==========================================================================
+Commentary — Proposition V.D
+============================
 
-.. rubric:: Pickering Folio 0197 (pp. 163–164) · Book V Chromatic Apparatus
+.. rubric:: Submultiple Proportionality from Same Ratio · Pickering Folio 0197 (pp. 163–164) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

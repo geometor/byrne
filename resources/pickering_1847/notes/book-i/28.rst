@@ -10,10 +10,10 @@
 
 .. _byrne-i-28-commentary:
 
-Commentary on Proposition I.28: Exterior or Supplementary Interior Angles Imply Parallels
-=========================================================================================
+Commentary — Proposition I.28
+=============================
 
-.. rubric:: Pickering Folio 0063 (p. 29) · Book I Chromatic Apparatus
+.. rubric:: Exterior or Supplementary Interior Angles Imply Parallels · Pickering Folio 0063 (p. 29) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

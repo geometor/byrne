@@ -10,10 +10,10 @@
 
 .. _byrne-v-g-commentary:
 
-Commentary on Proposition V.G: Composition of Multiple Equal Ratios
-===================================================================
+Commentary — Proposition V.G
+============================
 
-.. rubric:: Pickering Folio 0239 (p. 205) · Book V Chromatic Apparatus
+.. rubric:: Composition of Multiple Equal Ratios · Pickering Folio 0239 (p. 205) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

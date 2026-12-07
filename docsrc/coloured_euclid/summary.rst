@@ -1,15 +1,15 @@
 :type: summary
-:title: Executive Summary — The First Six Books of the Elements of Euclid (1847)
+:title: Summary — The First Six Books of the Elements of Euclid
 :folios: 0005, 0007, 0009, 0011, 0035, 0082, 0302
 :page: title
 :folio: 0005
 
 .. _coloured-euclid-summary:
 
-Summary: Oliver Byrne's 1847 Chromatic Euclid
-=============================================
+Summary — The First Six Books of the Elements of Euclid
+=======================================================
 
-.. rubric:: Executive Overview of the Pickering / Chiswick Press Edition (Books I–VI · 186 Propositions)
+.. rubric:: Executive Overview of Oliver Byrne's 1847 Chiswick Press Edition (Books I–VI · 186 Propositions)
 
 **Oliver Byrne's** *The First Six Books of the Elements of Euclid* (London: :person:`William Pickering <pickering>`, printed by :person:`Charles Whittingham <whittingham>` at the Chiswick Press, 1847) replaces alphabetic vertex pointers (``AB``, ``ABC``, ``∠BAC``) with direct four-color typographic value tokens—vermilion red, Prussian blue, ochre yellow, and black ink—combined with solid, dashed, and dotted stroke modulation and formal algebraic operators (:byrne-op:`therefore`, :byrne-op:`because`, :byrne-op:`parallel`, :byrne-op:`perp`, :byrne-op:`right-angle`, :byrne-op:`two-right-angles`, :byrne-op:`gt`, :byrne-op:`lt`, :byrne-op:`prop`).
 

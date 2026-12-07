@@ -10,10 +10,10 @@
 
 .. _byrne-vi-22-commentary:
 
-Commentary on Proposition VI.22: Proportionality of Similar Figures on Four Proportional Lines
-==============================================================================================
+Commentary — Proposition VI.22
+==============================
 
-.. rubric:: Pickering Folio 0281 (pp. 247–248) · Book VI Chromatic Apparatus
+.. rubric:: Proportionality of Similar Figures on Four Proportional Lines · Pickering Folio 0281 (pp. 247–248) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -7,8 +7,10 @@
 
 .. _byrne-ii-6-summary:
 
-Summary — Proposition II.6: Bisected Line Produced (Difference of Squares)
-==========================================================================
+Summary — Proposition II.6
+==========================
+
+.. rubric:: Bisected Line Produced (Difference of Squares)
 
 Proposition ``II.6`` is the external twin of ``II.5``: when a bisected line is produced to any point, the rectangle contained by the whole extended line and the produced part, together with the square on the half, equals the square on the half plus the extension, giving :math:`(2a + b)b + a^2 = (a + b)^2`.
 

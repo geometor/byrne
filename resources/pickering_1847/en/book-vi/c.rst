@@ -3,16 +3,17 @@
 :proposition: C
 :order: 36
 :type: proposition
-:title: Proposition VI.C — Rectangle of Sides Equals Altitude by Circumdiameter
+:title: Proposition VI.C — Theorem
+:breadcrumb_title: Proposition VI.C — Theorem
 :folio: 0300
 :folios: 0300
 :page: 266
-:excerpt: If a perpendicular is dropped from a vertex of a triangle to the base, the rectangle contained by the two sides equals the rectangle of the altitude and the circumdiameter.
+:excerpt: Rectangle of Sides Equals Altitude by Circumdiameter — If a perpendicular is dropped from a vertex of a triangle to the base, the rectangle contained by the two sides equals the rectangle of the altitude and the circumdiameter.
 
 .. _byrne-vi-c:
 
-Proposition VI.C — Rectangle of Sides Equals Altitude by Circumdiameter
-=======================================================================
+Proposition VI.C — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition C. Theorem (*Pickering p. 266*)
 

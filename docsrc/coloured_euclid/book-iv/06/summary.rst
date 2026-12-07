@@ -7,8 +7,10 @@
 
 .. _byrne-iv-6-summary:
 
-Summary — Proposition IV.6: Inscribing a Square in a Circle
-===========================================================
+Summary — Proposition IV.6
+==========================
+
+.. rubric:: Inscribing a Square in a Circle
 
 Proposition IV.6 inscribes a square inside a given circle :byrne-circle:`red`. Drawing two mutually perpendicular diameters splits the circumference into four endpoints whose connecting chords form a quadrilateral. Because the four central right angles enclose equal radii (``I.def.15``), side-angle-side congruence (``I.4``) guarantees four equal sides, while Thales's theorem (``III.31``) ensures every corner angle stands in a semicircle and is therefore right (reinforced via ``I.28`` and ``I.34``).
 

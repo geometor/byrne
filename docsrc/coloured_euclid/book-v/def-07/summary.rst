@@ -1,14 +1,16 @@
 :book: V
 :type: summary
-:title: Summary — Book V Definition VII
+:title: Summary — Book V, Definition VII
 :folios: 0200, 0201, 0202
 :page: 166
 :folio: 0200
 
 .. _byrne-v-def-7-summary:
 
-Summary — Book V Definition VII: Criterion of Greater Ratio
-===========================================================
+Summary — Book V, Definition VII
+================================
+
+.. rubric:: Criterion of Greater Ratio — Witness Multiples for Ratio Inequality
 
 Book V Definition VII defines strict inequality between two ratios as the existential negation of Eudoxus's equality test. A first magnitude has a *greater ratio* to a second than a third has to a fourth whenever there exist some positive integers ``M`` and ``m`` such that ``M`` times the first exceeds (:byrne-op:`gt`) ``m`` times the second, while ``M`` times the third does *not* exceed ``m`` times the fourth.
 

@@ -7,8 +7,10 @@
 
 .. _byrne-ii-13-summary:
 
-Summary — Proposition II.13: Acute-Triangle Law of Cosines
-==========================================================
+Summary — Proposition II.13
+===========================
+
+.. rubric:: Acute-Triangle Law of Cosines
 
 Proposition ``II.13`` establishes the acute-triangle Law of Cosines: the square on the side opposite an acute angle falls short of the sum of the squares on the containing sides by twice the rectangle of either side and the segment between the acute vertex and the foot of the altitude.
 

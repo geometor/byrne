@@ -3,16 +3,17 @@
 :proposition: 18
 :order: 22
 :type: proposition
-:title: Proposition V.18 — Componendo (Joint Proportion)
+:title: Proposition V.18 — Theorem
+:breadcrumb_title: Proposition V.18 — Theorem
 :folio: 0219
 :folios: 0219
 :page: 185
-:excerpt: If magnitudes be proportional separando, they will also be proportional componendo.
+:excerpt: Componendo (Joint Proportion) — If magnitudes be proportional separando, they will also be proportional componendo.
 
 .. _byrne-v-18:
 
-Proposition V.18 — Componendo (Joint Proportion)
-================================================
+Proposition V.18 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XVIII. Theorem (*Pickering p. 185* · ``G.278``)
 

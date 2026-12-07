@@ -10,10 +10,10 @@
 
 .. _byrne-v-e-commentary:
 
-Commentary on Proposition V.E: Convertendo (Proportion by Conversion)
-=====================================================================
+Commentary — Proposition V.E
+============================
 
-.. rubric:: Pickering Folio 0221 (p. 187) · Book V Chromatic Apparatus
+.. rubric:: Convertendo (Proportion by Conversion) · Pickering Folio 0221 (p. 187) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

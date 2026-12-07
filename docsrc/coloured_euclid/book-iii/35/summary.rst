@@ -7,8 +7,10 @@
 
 .. _byrne-iii-35-summary:
 
-Summary — Proposition III.35: Intersecting Chords Power Theorem
-===============================================================
+Summary — Proposition III.35
+============================
+
+.. rubric:: Intersecting Chords Power Theorem
 
 Proposition ``III.35`` proves the interior Power of a Point theorem: when two chords intersect inside a circle, the rectangle contained by the segments of one equals the rectangle contained by the segments of the other—uniting Book II's area algebra with Book III's circles.
 

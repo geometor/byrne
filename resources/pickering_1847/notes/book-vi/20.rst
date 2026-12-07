@@ -10,10 +10,10 @@
 
 .. _byrne-vi-20-commentary:
 
-Commentary on Proposition VI.20: Similar Polygons Divide into Similar Triangles (Duplicate Ratio)
-=================================================================================================
+Commentary — Proposition VI.20
+==============================
 
-.. rubric:: Pickering Folio 0277 (pp. 243–245) · Book VI Chromatic Apparatus
+.. rubric:: Similar Polygons Divide into Similar Triangles (Duplicate Ratio) · Pickering Folio 0277 (pp. 243–245) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

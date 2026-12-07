@@ -3,16 +3,17 @@
 :proposition: 13
 :order: 17
 :type: proposition
-:title: Proposition V.13 — Substitution Preserves Greater Ratio
+:title: Proposition V.13 — Theorem
+:breadcrumb_title: Proposition V.13 — Theorem
 :folio: 0211
 :folios: 0211
 :page: 177
-:excerpt: If a first magnitude have to a second the same ratio as a third to a fourth, and the third have to the fourth a greater ratio than a fifth has to a sixth, the first will also have to the second a greater ratio than the fifth to the sixth.
+:excerpt: Substitution Preserves Greater Ratio — If a first magnitude have to a second the same ratio as a third to a fourth, and the third have to the fourth a greater ratio than a fifth has to a sixth, the first will also have to the second a greater ratio than the fifth to the sixth.
 
 .. _byrne-v-13:
 
-Proposition V.13 — Substitution Preserves Greater Ratio
-=======================================================
+Proposition V.13 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XIII. Theorem (*Pickering p. 177*)
 

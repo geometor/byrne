@@ -10,10 +10,10 @@
 
 .. _byrne-ii-8-commentary:
 
-Commentary on Proposition II.8: Four Times Rectangle Plus Square on Remainder
-=============================================================================
+Commentary — Proposition II.8
+=============================
 
-.. rubric:: Pickering Folio 0096 (p. 62) · Book II Chromatic Apparatus
+.. rubric:: Four Times Rectangle Plus Square on Remainder · Pickering Folio 0096 (p. 62) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

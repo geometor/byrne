@@ -10,10 +10,10 @@
 
 .. _byrne-iii-30-commentary:
 
-Commentary on Proposition III.30: Bisecting a Given Circumference
-=================================================================
+Commentary — Proposition III.30
+===============================
 
-.. rubric:: Pickering Folio 0148 (p. 114) · Book III Chromatic Apparatus
+.. rubric:: Bisecting a Given Circumference · Pickering Folio 0148 (p. 114) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

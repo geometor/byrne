@@ -3,16 +3,17 @@
 :proposition: 16
 :order: 16
 :type: proposition
-:title: Proposition VI.16 — Rectangle of Extremes Equals Rectangle of Means
+:title: Proposition VI.16 — Theorem
+:breadcrumb_title: Proposition VI.16 — Theorem
 :folio: 0270
 :folios: 0270, 0271
 :page: 236
-:excerpt: If four straight lines be proportional, the rectangle contained by the extremes is equal to the rectangle contained by the means; and, if the rectangle contained by the extremes be equal to the rectangle contained by the means, the four straight lines will be proportional.
+:excerpt: Rectangle of Extremes Equals Rectangle of Means — If four straight lines be proportional, the rectangle contained by the extremes is equal to the rectangle contained by the means; and, if the rectangle contained by the extremes be equal to the rectangle contained by the means, the four straight lines will be proportional.
 
 .. _byrne-vi-16:
 
-Proposition VI.16 — Rectangle of Extremes Equals Rectangle of Means
-===================================================================
+Proposition VI.16 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XVI. Theorem (*Pickering pp. 236–237*)
 

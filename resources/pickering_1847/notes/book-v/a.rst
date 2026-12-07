@@ -10,10 +10,10 @@
 
 .. _byrne-v-a-commentary:
 
-Commentary on Proposition V.A: Four Proportionals Preserve Order Relations (Inversion Prep.)
-============================================================================================
+Commentary — Proposition V.A
+============================
 
-.. rubric:: Pickering Folio 0192 (p. 158) · Book V Chromatic Apparatus
+.. rubric:: Four Proportionals Preserve Order Relations (Inversion Prep.) · Pickering Folio 0192 (p. 158) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

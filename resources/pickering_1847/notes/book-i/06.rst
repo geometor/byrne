@@ -10,10 +10,10 @@
 
 .. _byrne-i-6-commentary:
 
-Commentary on Proposition I.6: Converse of Isosceles Base Angles
-================================================================
+Commentary — Proposition I.6
+============================
 
-.. rubric:: Pickering Folio 0040 (p. 6) · Book I Chromatic Apparatus
+.. rubric:: Converse of Isosceles Base Angles · Pickering Folio 0040 (p. 6) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

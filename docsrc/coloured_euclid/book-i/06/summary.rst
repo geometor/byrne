@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.6: Converse of Isosceles Base Angles
+:title: Summary — Proposition I.6
 :folios: 0040
 :page: 6
 :folio: 0040
 
 .. _byrne-i-6-summary:
 
-Summary — Proposition I.6: Converse of Isosceles Base Angles
-============================================================
+Summary — Proposition I.6
+=========================
+
+.. rubric:: Converse of Isosceles Base Angles
 
 Proposition I.6 proves the converse of the *Pons Asinorum*: if two angles of a triangle (:byrne-angle:`yellow` and :byrne-angle:`black`) are equal, the opposite sides (:byrne-line:`black solid-dotted` and :byrne-line:`blue solid`) must also be equal. Proceeding by *reductio ad absurdum*—the first indirect proof in the *Elements*—Euclid assumes one side longer, cuts off a part equal to the shorter side (I.3), and joins an interior chord to form a smaller triangle.
 

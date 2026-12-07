@@ -10,10 +10,10 @@
 
 .. _byrne-iii-27-commentary:
 
-Commentary on Proposition III.27: Angles Standing on Equal Arcs Are Equal
-=========================================================================
+Commentary — Proposition III.27
+===============================
 
-.. rubric:: Pickering Folio 0145 (p. 111) · Book III Chromatic Apparatus
+.. rubric:: Angles Standing on Equal Arcs Are Equal · Pickering Folio 0145 (p. 111) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

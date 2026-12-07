@@ -3,16 +3,17 @@
 :proposition: 32
 :order: 32
 :type: proposition
-:title: Proposition III.32 — Alternate Segment Theorem (Tangent-Chord Angle)
+:title: Proposition III.32 — Theorem
+:breadcrumb_title: Proposition III.32 — Theorem
 :folio: 0151
 :folios: 0151
 :page: 117
-:excerpt: If a straight line touch a circle, and from the point of contact there be drawn across, in the circle, a straight line cutting the circle, the angles which it makes with the tangent will be equal to the angles in the alternate segments of the circle.
+:excerpt: Alternate Segment Theorem (Tangent-Chord Angle) — If a straight line touch a circle, and from the point of contact there be drawn across, in the circle, a straight line cutting the circle, the angles which it makes with the tangent will be equal to the angles in the alternate segments of the circle.
 
 .. _byrne-iii-32:
 
-Proposition III.32 — Alternate Segment Theorem (Tangent-Chord Angle)
-====================================================================
+Proposition III.32 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXXII. Theorem (*Pickering p. 117*)
 

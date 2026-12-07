@@ -10,10 +10,10 @@
 
 .. _byrne-i-29-commentary:
 
-Commentary on Proposition I.29: Parallel Transversal Angle Equalities
-=====================================================================
+Commentary — Proposition I.29
+=============================
 
-.. rubric:: Pickering Folio 0064 (p. 30) · Book I Chromatic Apparatus
+.. rubric:: Parallel Transversal Angle Equalities · Pickering Folio 0064 (p. 30) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

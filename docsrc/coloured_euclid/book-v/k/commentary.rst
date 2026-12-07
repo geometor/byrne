@@ -10,10 +10,10 @@
 
 .. _byrne-v-k-commentary:
 
-Commentary on Proposition V.K: Factoring and Reordering Compound Ratios
-=======================================================================
+Commentary — Proposition V.K
+============================
 
-.. rubric:: Pickering Folio 0242 (pp. 208–210) · Book V Chromatic Apparatus
+.. rubric:: Factoring and Reordering Compound Ratios · Pickering Folio 0242 (pp. 208–210) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,30 +22,6 @@ In :ref:`Proposition V.K <byrne-v-k>`, :person:`Oliver Byrne <byrne>` renders :p
 
 **Logical Citations in Print:** ``definition of a compound ratio``, *hypothesis*, ``composition of the ratios``.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0242``
-     - 208
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0242.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0242.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0242.notes.rst>`_
-   * - ``0243``
-     - 209
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0243.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0243.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0243.notes.rst>`_
-   * - ``0244``
-     - 210
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0244.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0244.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0244.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-v/k <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-v/k>`_.
+   **Archival Provenance:** Folios ``0242``–``0244`` (pp. 208–210) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-v/k>`_.

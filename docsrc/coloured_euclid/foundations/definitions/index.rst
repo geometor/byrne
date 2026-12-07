@@ -1,6 +1,7 @@
 :type: section
 :order: 3
-:title: Book I Definitions (I–XXXV)
+:title: Book I Definitions
+:breadcrumb_title: Book I Definitions
 :folio: 0022
 :folios: 0022, 0023, 0024, 0025, 0026
 :page: xviii
@@ -8,10 +9,10 @@
 
 .. _byrne-foundations-defs:
 
-Book I Definitions (I–XXXV)
-===========================
+Book I Definitions
+==================
 
-.. rubric:: Robert Simson's 35 Definitions in Chiswick Press Register (pp. xviii–xxii, Leaves 22–26)
+.. rubric:: Definitions I–XXXV — Robert Simson's 35 Definitions in Chiswick Press Register (pp. xviii–xxii, Leaves 22–26)
 
 .. picture:: 0022.g1.png
    :alt: Book I Definitions parallel lines and rectilinear plates on Leaf 22 (p. xviii).

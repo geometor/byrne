@@ -3,16 +3,17 @@
 :proposition: 29
 :order: 29
 :type: proposition
-:title: Proposition III.29 — Equal Arcs Are Subtended by Equal Chords
+:title: Proposition III.29 — Theorem
+:breadcrumb_title: Proposition III.29 — Theorem
 :folio: 0147
 :folios: 0147
 :page: 113
-:excerpt: In equal circles equal circumferences are subtended by equal straight lines.
+:excerpt: Equal Arcs Are Subtended by Equal Chords — In equal circles equal circumferences are subtended by equal straight lines.
 
 .. _byrne-iii-29:
 
-Proposition III.29 — Equal Arcs Are Subtended by Equal Chords
-=============================================================
+Proposition III.29 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXIX. Theorem (*Pickering p. 113*)
 

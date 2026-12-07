@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.48: Converse of the Pythagorean Theorem
+:title: Summary — Proposition I.48
 :folios: 0084
 :page: 50
 :folio: 0084
 
 .. _byrne-i-48-summary:
 
-Summary — Proposition I.48: Converse of the Pythagorean Theorem
-===============================================================
+Summary — Proposition I.48
+==========================
+
+.. rubric:: Converse of the Pythagorean Theorem
 
 Closing Book I on page 50, Proposition I.48 proves the converse of the Pythagorean Theorem: if the square on one side (:byrne-line:`red solid`) of a triangle equals the squares on the other two sides (:byrne-line:`blue solid` and :byrne-line:`black solid`), then the subtended angle (:byrne-angle:`yellow`) is a right angle. Erecting a perpendicular equal to the black side from one end of the blue side (I.11, I.3) builds an auxiliary right triangle whose hypotenuse square equals the same sum by Proposition I.47.
 

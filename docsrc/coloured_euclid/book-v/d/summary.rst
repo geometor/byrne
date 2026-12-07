@@ -7,8 +7,10 @@
 
 .. _byrne-v-d-summary:
 
-Summary — Proposition V.D: Submultiple Proportionality from Same Ratio
-======================================================================
+Summary — Proposition V.D
+=========================
+
+.. rubric:: Submultiple Proportionality from Same Ratio
 
 Proposition V.D proves the converse of ``V.C``: if ``a : b :: c : d`` and the first magnitude is a multiple (or aliquot part) of the second, then the third is that exact same multiple (or aliquot part) of the fourth. Constructing the corresponding multiple of the fourth term, scaling the consequents via ``V.4``, and applying order preservation (``V.A``) forces equality in the multiple case, while *invertendo* (``V.B``) reduces the submultiple case to the first.
 

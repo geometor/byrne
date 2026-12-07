@@ -10,10 +10,10 @@
 
 .. _byrne-i-24-commentary:
 
-Commentary on Proposition I.24: Hinge Theorem (Greater Contained Angle)
-=======================================================================
+Commentary — Proposition I.24
+=============================
 
-.. rubric:: Pickering Folio 0058 (p. 24) · Book I Chromatic Apparatus
+.. rubric:: Hinge Theorem (Greater Contained Angle) · Pickering Folio 0058 (p. 24) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

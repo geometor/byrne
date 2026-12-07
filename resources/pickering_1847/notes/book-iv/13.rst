@@ -10,10 +10,10 @@
 
 .. _byrne-iv-13-commentary:
 
-Commentary on Proposition IV.13: Inscribing a Circle in a Regular Pentagon
-==========================================================================
+Commentary — Proposition IV.13
+==============================
 
-.. rubric:: Pickering Folio 0174 (pp. 140–141) · Book IV Chromatic Apparatus
+.. rubric:: Inscribing a Circle in a Regular Pentagon · Pickering Folio 0174 (pp. 140–141) · Book IV Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

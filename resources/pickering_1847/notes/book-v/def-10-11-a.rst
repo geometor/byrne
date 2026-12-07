@@ -2,16 +2,16 @@
 :book: V
 :order: 41
 :type: commentary
-:title: Commentary — Book V Definitions X, XI & A — Duplicate, Triplicate & Compound Ratio
+:title: Commentary — Book V, Definitions X, XI & A
 :folio: 0234
 :folios: 0234, 0235, 0236
 :page: 200
 
 .. _byrne-v-def-10-11-a-commentary:
 
-Commentary on Book V Definitions X, XI & A — Duplicate, Triplicate & Compound Ratio
-===================================================================================
+Commentary — Book V, Definitions X, XI & A
+==========================================
 
-.. rubric:: Pickering Leaf 234 (p. 200)
+.. rubric:: Duplicate, Triplicate & Compound Ratio · Pickering Leaves 234–236 (pp. 200–202)
 
 Byrne interleaves Book V's technical definitions directly adjacent to the theorems that invoke them, turning Euclid's prose nomenclature (*Alternando*, *Dividendo*, *Componendo*, *Ex æquali*, *Duplicate/Compound Ratio*) into an inline visual-symbolic toolkit.

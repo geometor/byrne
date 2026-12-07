@@ -3,16 +3,17 @@
 :proposition: 12
 :order: 12
 :type: proposition
-:title: Proposition I.12 — Perpendicular from an External Point
+:title: Proposition I.12 — Problem
+:breadcrumb_title: Proposition I.12 — Problem
 :folio: 0046
 :folios: 0046
 :page: 12
-:excerpt: To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.
+:excerpt: Perpendicular from an External Point — To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.
 
 .. _byrne-i-12:
 
-Proposition I.12 — Perpendicular from an External Point
-=======================================================
+Proposition I.12 — Problem
+==========================
 
 .. rubric:: Book I, Proposition XII. Problem (*Pickering p. 12*)
 

@@ -1,6 +1,6 @@
 :book: V
 :type: notes
-:title: Book V Notes — Bridge to geometor/codes & Dedekind Cuts
+:title: Notes — Book V
 :folio: 0179
 :folios: 0179
 :page: 145
@@ -8,10 +8,10 @@
 .. _byrne-book-v-notes:
 .. _byrne-unit-5-notes:
 
-Book V Notes: Direct Bridge to ``geometor/codes`` & Dedekind Cuts
-=================================================================
+Notes — Book V
+==============
 
-.. rubric:: Algebraic & Archival Commentary on Book V
+.. rubric:: Direct Bridge to ``geometor/codes``, Dedekind Cuts & Algebraic Commentary on Book V
 
 Resonance with ``geometor/codes``
 ---------------------------------

@@ -7,8 +7,10 @@
 
 .. _byrne-iv-15-summary:
 
-Summary — Proposition IV.15: Regular Hexagon Inscribed in a Circle
-==================================================================
+Summary — Proposition IV.15
+===========================
+
+.. rubric:: Regular Hexagon Inscribed in a Circle
 
 Proposition IV.15 inscribes a regular hexagon in a given circle :byrne-circle:`yellow`, establishing the corollary that a regular hexagon's side equals the radius. Describing a second circle centered at a diameter endpoint through the given center creates two equilateral triangles of ``60°`` central angles (``I.32``); extending their radii into three diameters completes six equal ``60°`` central angles (``I.13``, ``I.15``), intercepting six equal arcs (``III.26``) and chords (``III.29``).
 

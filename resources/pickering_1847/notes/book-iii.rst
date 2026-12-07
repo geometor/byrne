@@ -1,6 +1,6 @@
 :book: III
 :type: notes
-:title: Book III Notes — Multi-Case Plates & Rational Circle Models
+:title: Notes — Book III
 :folio: 0105
 :folios: 0105
 :page: 71
@@ -8,10 +8,10 @@
 .. _byrne-book-iii-notes:
 .. _byrne-unit-4-notes:
 
-Book III Notes: Multi-Case Plates & Rational Circle Parameterizations
-=====================================================================
+Notes — Book III
+================
 
-.. rubric:: Chiswick Press Case Splits & Exact Rational Points on the Circle
+.. rubric:: Multi-Case Plates, Chiswick Press Case Splits & Exact Rational Circle Parameterizations
 
 Multi-Figure Layouts on Pickering pp. 102, 115 & 121
 ----------------------------------------------------

@@ -3,17 +3,18 @@
 :proposition: 15
 :order: 15
 :type: proposition
-:title: Proposition I.15 — Equality of Vertical Angles
+:title: Proposition I.15 — Theorem
+:breadcrumb_title: Proposition I.15 — Theorem
 :folio: 0049
 :folios: 0049
 :page: 15
 :featured_image: /_static/figures/i15.svg
-:excerpt: If two straight lines cut one another, they make the vertical angles equal to one another.
+:excerpt: Equality of Vertical Angles — If two straight lines cut one another, they make the vertical angles equal to one another.
 
 .. _byrne-i-15:
 
-Proposition I.15 — Equality of Vertical Angles
-==============================================
+Proposition I.15 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XV. Theorem (*Pickering p. 15* · ``G.104``)
 

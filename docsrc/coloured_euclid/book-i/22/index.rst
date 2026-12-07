@@ -3,16 +3,17 @@
 :proposition: 22
 :order: 22
 :type: proposition
-:title: Proposition I.22 — Constructing a Triangle from Three Given Lines
+:title: Proposition I.22 — Problem
+:breadcrumb_title: Proposition I.22 — Problem
 :folio: 0056
 :folios: 0056
 :page: 22
-:excerpt: Out of three straight lines, which are equal to three given straight lines, to construct a triangle: thus it is necessary that two of the straight lines taken together in any manner should be greater than the remaining one.
+:excerpt: Constructing a Triangle from Three Given Lines — Out of three straight lines, which are equal to three given straight lines, to construct a triangle: thus it is necessary that two of the straight lines taken together in any manner should be greater than the remaining one.
 
 .. _byrne-i-22:
 
-Proposition I.22 — Constructing a Triangle from Three Given Lines
-=================================================================
+Proposition I.22 — Problem
+==========================
 
 .. rubric:: Book I, Proposition XXII. Problem (*Pickering p. 22*)
 

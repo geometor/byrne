@@ -7,8 +7,10 @@
 
 .. _byrne-iii-18-summary:
 
-Summary — Proposition III.18: Radius to Point of Contact Is Perpendicular
-=========================================================================
+Summary — Proposition III.18
+============================
+
+.. rubric:: Radius to Point of Contact Is Perpendicular
 
 Proposition ``III.18`` proves the converse of ``III.16``: whenever a straight line touches a circle, the radius drawn from the centre to the point of contact is perpendicular to that tangent.
 

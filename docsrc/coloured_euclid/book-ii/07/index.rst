@@ -3,16 +3,17 @@
 :proposition: 7
 :order: 7
 :type: proposition
-:title: Proposition II.7 — Square on Whole Plus Square on Part
+:title: Proposition II.7 — Theorem
+:breadcrumb_title: Proposition II.7 — Theorem
 :folio: 0095
 :folios: 0095
 :page: 61
-:excerpt: If a straight line be cut at random, the square on the whole and that on one of the segments both together are equal to twice the rectangle contained by the whole and the said segment and the square on the remaining segment.
+:excerpt: Square on Whole Plus Square on Part — If a straight line be cut at random, the square on the whole and that on one of the segments both together are equal to twice the rectangle contained by the whole and the said segment and the square on the remaining segment.
 
 .. _byrne-ii-7:
 
-Proposition II.7 — Square on Whole Plus Square on Part
-======================================================
+Proposition II.7 — Theorem
+==========================
 
 .. rubric:: Book II, Proposition VII. Theorem (*Pickering p. 61*)
 

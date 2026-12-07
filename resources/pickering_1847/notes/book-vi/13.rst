@@ -10,10 +10,10 @@
 
 .. _byrne-vi-13-commentary:
 
-Commentary on Proposition VI.13: Mean Proportional Between Two Straight Lines
-=============================================================================
+Commentary — Proposition VI.13
+==============================
 
-.. rubric:: Pickering Folio 0265 (p. 231) · Book VI Chromatic Apparatus
+.. rubric:: Mean Proportional Between Two Straight Lines · Pickering Folio 0265 (p. 231) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

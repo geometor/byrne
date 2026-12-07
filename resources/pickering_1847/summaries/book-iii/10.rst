@@ -7,8 +7,10 @@
 
 .. _byrne-iii-10-summary:
 
-Summary — Proposition III.10: Two Circles Intersect in at Most Two Points
-=========================================================================
+Summary — Proposition III.10
+============================
+
+.. rubric:: Two Circles Intersect in at Most Two Points
 
 Proposition ``III.10`` establishes the foundational incidence bound of Euclidean circle geometry: one circle cannot intersect another in more than two points.
 

@@ -3,16 +3,17 @@
 :proposition: 1
 :order: 1
 :type: proposition
-:title: Proposition VI.1 — Triangles and Parallelograms of Equal Altitude Are as Bases
+:title: Proposition VI.1 — Theorem
+:breadcrumb_title: Proposition VI.1 — Theorem
 :folio: 0246
 :folios: 0246, 0247
 :page: 212
-:excerpt: Triangles and parallelograms which are under the same height are to one another as their bases.
+:excerpt: Triangles and Parallelograms of Equal Altitude Are as Bases — Triangles and parallelograms which are under the same height are to one another as their bases.
 
 .. _byrne-vi-1:
 
-Proposition VI.1 — Triangles and Parallelograms of Equal Altitude Are as Bases
-==============================================================================
+Proposition VI.1 — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition I. Theorem (*Pickering pp. 212–213*)
 

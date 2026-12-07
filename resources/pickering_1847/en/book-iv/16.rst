@@ -3,16 +3,17 @@
 :proposition: 16
 :order: 16
 :type: proposition
-:title: Proposition IV.16 — Regular Quindecagon Inscribed in a Circle
+:title: Proposition IV.16 — Problem
+:breadcrumb_title: Proposition IV.16 — Problem
 :folio: 0178
 :folios: 0178
 :page: 144
-:excerpt: In a given circle to inscribe a fifteen-angled figure which shall be both equilateral and equiangular.
+:excerpt: Regular Quindecagon Inscribed in a Circle — In a given circle to inscribe a fifteen-angled figure which shall be both equilateral and equiangular.
 
 .. _byrne-iv-16:
 
-Proposition IV.16 — Regular Quindecagon Inscribed in a Circle
-=============================================================
+Proposition IV.16 — Problem
+===========================
 
 .. rubric:: Book IV, Proposition XVI. Problem (*Pickering p. 144*)
 

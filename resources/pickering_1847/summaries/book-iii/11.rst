@@ -7,8 +7,10 @@
 
 .. _byrne-iii-11-summary:
 
-Summary — Proposition III.11: Line of Centres Passes Through Internal Contact
-=============================================================================
+Summary — Proposition III.11
+============================
+
+.. rubric:: Line of Centres Passes Through Internal Contact
 
 Proposition ``III.11`` proves that whenever two circles touch internally, the straight line joining their centres, when produced, passes through the point of contact.
 

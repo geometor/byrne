@@ -7,8 +7,10 @@
 
 .. _byrne-v-11-summary:
 
-Summary — Proposition V.11: Transitivity of Ratios
-==================================================
+Summary — Proposition V.11
+==========================
+
+.. rubric:: Transitivity of Ratios
 
 Proposition V.11 establishes transitivity of ratio equality: ratios that are the same to the same ratio are the same to one another. Applying Eudoxus's definition (``V.def.5``) twice for arbitrary multipliers ``M`` and ``m`` transfers the trichotomy (:byrne-op:`gt`, ``=``, :byrne-op:`lt`) from the first pair through the mediating pair directly to the third pair. Crucially, homogeneity is required only *within* each ratio pair, allowing ratios of heterogeneous geometric kinds—such as areas and line segments in Book VI—to be equated.
 

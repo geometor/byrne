@@ -7,8 +7,10 @@
 
 .. _byrne-iii-9-summary:
 
-Summary — Proposition III.9: Point with Three Equal Segments Is the Centre
-==========================================================================
+Summary — Proposition III.9
+===========================
+
+.. rubric:: Point with Three Equal Segments Is the Centre
 
 Proposition ``III.9`` gives a pure metric characterization of a circle's centre: if more than two equal straight lines can be drawn from an interior point to the circumference, that point must be the centre.
 

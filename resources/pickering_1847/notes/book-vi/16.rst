@@ -10,10 +10,10 @@
 
 .. _byrne-vi-16-commentary:
 
-Commentary on Proposition VI.16: Rectangle of Extremes Equals Rectangle of Means
-================================================================================
+Commentary — Proposition VI.16
+==============================
 
-.. rubric:: Pickering Folio 0270 (pp. 236–237) · Book VI Chromatic Apparatus
+.. rubric:: Rectangle of Extremes Equals Rectangle of Means · Pickering Folio 0270 (pp. 236–237) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -78,11 +78,15 @@ def test_resources_source_tree_purity_and_completeness() -> None:
             f"Generated demonstration duplicated in {en_file}"
         )
 
-    # Generated GitHub PR provenance tables are compiled dynamically, never duplicated in notes/
+    # Generated provenance colophons are compiled dynamically, never duplicated in notes/
     for notes_file in sorted((EDITION_DIR / "notes").rglob("*.rst")):
-        assert "Folio Audit Trail & Scholarly Provenance" not in notes_file.read_text(
-            encoding="utf-8"
-        ), f"Generated provenance table duplicated in {notes_file}"
+        notes_txt = notes_file.read_text(encoding="utf-8")
+        assert "Folio Audit Trail & Scholarly Provenance" not in notes_txt, (
+            f"Legacy provenance table duplicated in {notes_file}"
+        )
+        assert ".. container:: provenance-colophon" not in notes_txt, (
+            f"Generated provenance colophon duplicated in {notes_file}"
+        )
 
 
 def test_full_from_scratch_source_first_assembly(tmp_path: Path) -> None:
@@ -198,3 +202,160 @@ def test_zero_inline_folio_directives_and_zero_sketch_svgs() -> None:
         n_poly = txt.count("<polygon")
         n_lines = txt.count("<path") + txt.count("<line")
         assert not (n_circ == 0 and n_poly == 0 and n_lines >= 40), f"Sketch-like SVG: {svg}"
+
+
+def _parse_rst_header(path: Path) -> tuple[dict[str, str], str, str, int]:
+    """Return ``(frontmatter, h1, rubric, h1_underline_len)`` for an RST file."""
+    lines = path.read_text(encoding="utf-8").splitlines()
+    meta: dict[str, str] = {}
+    idx = 0
+    while idx < len(lines):
+        stripped = lines[idx].strip()
+        if not stripped:
+            if meta:
+                break
+            idx += 1
+            continue
+        if stripped.startswith(":") and ":" in stripped[1:]:
+            k, v = stripped[1:].split(":", 1)
+            meta[k.strip()] = v.strip()
+            idx += 1
+            continue
+        break
+
+    h1 = ""
+    h1_ulen = 0
+    rubric = ""
+    for j in range(idx, min(len(lines) - 1, idx + 45)):
+        cur = lines[j].strip()
+        nxt = lines[j + 1].strip()
+        if not h1 and cur and not cur.startswith((":", "..")) and nxt and set(nxt) <= {"="} and len(nxt) >= 3:
+            h1 = cur
+            h1_ulen = len(nxt)
+        if not rubric and cur.startswith(".. rubric::"):
+            rubric = cur[len(".. rubric::") :].strip()
+    return meta, h1, rubric, h1_ulen
+
+
+def test_primary_source_title_parity_and_provenance_colophon() -> None:
+    """Enforce 1847 Pickering title parity across all containers, leaves, summaries, and notes."""
+    expected_containers = {
+        "index.rst": ("The First Six Books of the Elements of Euclid", "The First Six Books of Euclid"),
+        "foundations/index.rst": ("Preliminaries", "Preliminaries"),
+        "book-i/index.rst": ("Book I", "Book I"),
+        "book-ii/index.rst": ("Book II", "Book II"),
+        "book-iii/index.rst": ("Book III", "Book III"),
+        "book-iv/index.rst": ("Book IV", "Book IV"),
+        "book-v/index.rst": ("Book V", "Book V"),
+        "book-vi/index.rst": ("Book VI", "Book VI"),
+        "visual_encoding/index.rst": ("Pointer-Free Visual Pseudocode", "Visual Pseudocode"),
+    }
+    for rel, (expected_title, expected_bc) in expected_containers.items():
+        meta, h1, rubric, ulen = _parse_rst_header(BOOK_DIR / rel)
+        assert h1 == expected_title, f"{rel}: unexpected H1 {h1!r}"
+        assert meta.get("title") == expected_title, f"{rel}: unexpected :title: {meta.get('title')!r}"
+        assert meta.get("breadcrumb_title") == expected_bc, (
+            f"{rel}: unexpected :breadcrumb_title: {meta.get('breadcrumb_title')!r}"
+        )
+        assert ulen >= len(h1), f"{rel}: H1 underline shorter than heading"
+        assert rubric, f"{rel}: missing rubric"
+
+    expected_non_props = {
+        "foundations/title/index.rst": "Title Page & Dedication",
+        "foundations/introduction/index.rst": "Introduction",
+        "foundations/definitions/index.rst": "Book I Definitions",
+        "foundations/postulates-axioms/index.rst": "Postulates & Axioms",
+        "foundations/elucidations/index.rst": "Elucidations",
+        "foundations/symbols/index.rst": "Symbols and Abbreviations",
+        "foundations/corrigenda/index.rst": "Corrigenda",
+        "book-ii/definitions/index.rst": "Book II Definitions",
+        "book-iii/definitions/index.rst": "Book III Definitions",
+        "book-iv/definitions/index.rst": "Book IV Definitions",
+        "book-v/definitions/index.rst": "Book V Definitions",
+        "book-v/axioms/index.rst": "Book V Axioms",
+        "book-v/def-05/index.rst": "Book V, Definition V",
+        "book-v/def-07/index.rst": "Book V, Definition VII",
+        "book-v/def-13/index.rst": "Book V, Definition XIII",
+        "book-v/def-15/index.rst": "Book V, Definition XV",
+        "book-v/def-16/index.rst": "Book V, Definition XVI",
+        "book-v/def-19-20/index.rst": "Book V, Definitions XIX–XX",
+        "book-v/def-10-11-a/index.rst": "Book V, Definitions X, XI & A",
+        "book-vi/definitions/index.rst": "Book VI Definitions",
+    }
+    for rel, expected_title in expected_non_props.items():
+        meta, h1, rubric, ulen = _parse_rst_header(BOOK_DIR / rel)
+        assert h1 == expected_title, f"{rel}: unexpected H1 {h1!r}"
+        assert meta.get("title") == expected_title, f"{rel}: unexpected :title: {meta.get('title')!r}"
+        assert meta.get("breadcrumb_title") == expected_title, (
+            f"{rel}: unexpected :breadcrumb_title: {meta.get('breadcrumb_title')!r}"
+        )
+        assert ulen >= len(h1), f"{rel}: H1 underline shorter than heading"
+        assert rubric, f"{rel}: missing rubric"
+
+    prop_re = re.compile(r"^Proposition (?:I|II|III|IV|V|VI)\.(?:\d+|[A-K]) — (Problem|Theorem)$")
+    roman_re = re.compile(r"^[IVXLCDM]+$")
+    underline_re = re.compile(r"^[=\-~^\"+#*`]{3,}$")
+    problems = 0
+    theorems = 0
+    summaries_checked = 0
+    notes_checked = 0
+
+    for rst in sorted(BOOK_DIR.rglob("*.rst")):
+        rel = rst.relative_to(BOOK_DIR).as_posix()
+        if rel.startswith("people/"):
+            continue
+        txt = rst.read_text(encoding="utf-8")
+        lines = txt.splitlines()
+        for i in range(len(lines) - 1):
+            cur = lines[i].rstrip()
+            nxt = lines[i + 1].strip()
+            if cur and not cur.startswith((" ", ":", "..", "|", "*", "-")) and underline_re.match(nxt):
+                assert len(nxt) >= len(cur), f"Short underline in {rel}:{i + 1}: {cur!r}"
+
+        meta, h1, rubric, ulen = _parse_rst_header(rst)
+        assert ":math:" not in h1, f":math: forbidden in H1 of {rel}: {h1!r}"
+        assert ":math:" not in meta.get("title", ""), f":math: forbidden in :title: of {rel}"
+        assert ulen >= len(h1), f"H1 underline shorter than heading in {rel}"
+
+        for word in re.findall(r"\b[A-Z]{4,}\b", h1):
+            assert roman_re.match(word), f"ALL-CAPS word {word!r} forbidden in H1 of {rel}: {h1!r}"
+
+        if rst.name == "index.rst" and meta.get("type") == "proposition":
+            match = prop_re.match(h1)
+            assert match, f"Non-authentic proposition H1 in {rel}: {h1!r}"
+            assert meta.get("title") == h1, f":title: mismatch in {rel}"
+            assert meta.get("breadcrumb_title") == h1, f":breadcrumb_title: mismatch in {rel}"
+            assert meta.get("excerpt"), f"Missing :excerpt: in {rel}"
+            assert rubric, f"Missing rubric in {rel}"
+            if match.group(1) == "Problem":
+                problems += 1
+            else:
+                theorems += 1
+
+        if rst.name == "summary.rst":
+            assert h1.startswith("Summary — "), f"Non-standard summary H1 in {rel}: {h1!r}"
+            assert meta.get("title") == h1, f"Summary :title: mismatch in {rel}"
+            assert rubric, f"Summary missing topic rubric in {rel}"
+            summaries_checked += 1
+
+        if rst.name in ("commentary.rst", "notes.rst"):
+            expected_prefix = "Commentary — " if rst.name == "commentary.rst" else "Notes — "
+            assert h1.startswith(expected_prefix), f"Non-standard notes H1 in {rel}: {h1!r}"
+            assert meta.get("title") == h1, f"Notes :title: mismatch in {rel}"
+            assert rubric, f"Notes missing topic rubric in {rel}"
+            assert ".. container:: provenance-colophon" in txt, f"Missing provenance-colophon in {rel}"
+            assert "Folio Audit Trail & Scholarly Provenance" not in txt, (
+                f"Legacy provenance table remains in {rel}"
+            )
+            notes_checked += 1
+
+    assert problems == 48
+    assert theorems == 138
+    assert summaries_checked == 215
+    assert notes_checked == 214
+
+    # Preserve pre-existing docsrc/sources/ hygiene (no _stats.rst.inc)
+    assert not (REPO_ROOT / "docsrc" / "sources" / "_stats.rst.inc").exists()
+    assert "_stats.rst.inc" not in (REPO_ROOT / "docsrc" / "sources" / "index.rst").read_text(
+        encoding="utf-8"
+    )

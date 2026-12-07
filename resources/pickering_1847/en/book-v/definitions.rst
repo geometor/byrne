@@ -2,7 +2,8 @@
 :book: V
 :order: 1
 :type: definitions
-:title: Book V Definitions I–IV (Part, Multiple & Ratio)
+:title: Book V Definitions
+:breadcrumb_title: Book V Definitions
 :folio: 0179
 :folios: 0179
 :page: 145
@@ -10,10 +11,10 @@
 
 .. _byrne-v-defs:
 
-Book V Definitions I–IV (Part, Multiple & Ratio)
-================================================
+Book V Definitions
+==================
 
-.. rubric:: Submultiples, Equimultiples & Homogeneous Magnitudes (*Pickering p. [145], Leaf 179*)
+.. rubric:: Definitions I–IV — Part, Multiple & Ratio (*Pickering p. [145], Leaf 179*)
 
 * **I.** A less magnitude is said to be an *aliquot part* or *submultiple* of a greater magnitude, when the less measures the greater; that is, when the less is contained a certain number of times exactly in the greater.
 * **II.** A greater magnitude is said to be a *multiple* of a less, when the greater is measured by the less; that is, when the greater contains the less a certain number of times exactly.

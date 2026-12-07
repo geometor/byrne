@@ -1,6 +1,7 @@
 :type: section
 :order: 5
-:title: Elucidations — Angles & Proclean Structure
+:title: Elucidations
+:breadcrumb_title: Elucidations
 :folio: 0028
 :folios: 0028, 0029, 0030
 :page: xxiv
@@ -8,10 +9,10 @@
 
 .. _byrne-foundations-elucidations:
 
-Elucidations — Angles & Proclean Structure
-==========================================
+Elucidations
+============
 
-.. rubric:: Angle Measure & Proposition Taxonomy (pp. xxiv–xxvi, Leaves 28–30)
+.. rubric:: Angles, Space & Proclean Proposition Taxonomy (pp. xxiv–xxvi, Leaves 28–30)
 
 The twelfth axiom may be expressed in any of the following ways:
 

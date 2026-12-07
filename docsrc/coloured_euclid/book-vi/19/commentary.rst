@@ -10,10 +10,10 @@
 
 .. _byrne-vi-19-commentary:
 
-Commentary on Proposition VI.19: Ratio of Similar Triangles Is Duplicate Ratio of Sides
-=======================================================================================
+Commentary — Proposition VI.19
+==============================
 
-.. rubric:: Pickering Folio 0275 (pp. 241–242) · Book VI Chromatic Apparatus
+.. rubric:: Ratio of Similar Triangles Is Duplicate Ratio of Sides · Pickering Folio 0275 (pp. 241–242) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,26 +22,6 @@ In :ref:`Proposition VI.19 <byrne-vi-19>`, :person:`Oliver Byrne <byrne>` render
 
 **Logical Citations in Print:** :just:`VI.4`, :just:`V.16`, :just:`VI.15`, :just:`V.7`, :just:`VI.1`, :just:`V.def.11`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0275``
-     - 241
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0275.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0275.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0275.notes.rst>`_
-   * - ``0276``
-     - 242
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0276.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0276.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0276.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-vi/19 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-vi/19>`_.
+   **Archival Provenance:** Folios ``0275``–``0276`` (pp. 241–242) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-vi/19>`_.

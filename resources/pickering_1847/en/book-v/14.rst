@@ -3,16 +3,17 @@
 :proposition: 14
 :order: 18
 :type: proposition
-:title: Proposition V.14 — Order Preservation Among Proportionals of Same Kind
+:title: Proposition V.14 — Theorem
+:breadcrumb_title: Proposition V.14 — Theorem
 :folio: 0212
 :folios: 0212
 :page: 178
-:excerpt: If a first magnitude have to a second the same ratio as a third has to a fourth, and the first be greater than the third, the second will also be greater than the fourth; if equal, equal; and if less, less.
+:excerpt: Order Preservation Among Proportionals of Same Kind — If a first magnitude have to a second the same ratio as a third has to a fourth, and the first be greater than the third, the second will also be greater than the fourth; if equal, equal; and if less, less.
 
 .. _byrne-v-14:
 
-Proposition V.14 — Order Preservation Among Proportionals of Same Kind
-======================================================================
+Proposition V.14 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XIV. Theorem (*Pickering p. 178*)
 

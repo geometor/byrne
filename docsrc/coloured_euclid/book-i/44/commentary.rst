@@ -10,10 +10,10 @@
 
 .. _byrne-i-44-commentary:
 
-Commentary on Proposition I.44: Applying a Parallelogram Equal to a Triangle
-============================================================================
+Commentary — Proposition I.44
+=============================
 
-.. rubric:: Pickering Folio 0079 (p. 45) · Book I Chromatic Apparatus
+.. rubric:: Applying a Parallelogram Equal to a Triangle · Pickering Folio 0079 (p. 45) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,22 +22,6 @@ In :ref:`Proposition I.44 <byrne-i-44>`, :person:`Oliver Byrne <byrne>` renders 
 
 **Logical Citations in Print:** :just:`I.42`, :just:`I.43`, *const*, :just:`[I.29] <euclid:I.29>`, *const.*.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0079``
-     - 45
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0079.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0079.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0079.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-i/44 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-i/44>`_.
+   **Archival Provenance:** Folio ``0079`` (p. 45) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-i/44>`_.

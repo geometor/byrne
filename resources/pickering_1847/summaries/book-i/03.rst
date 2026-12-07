@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.3: Cutting Off a Part Equal to a Less Line
+:title: Summary — Proposition I.3
 :folios: 0037
 :page: 3
 :folio: 0037
 
 .. _byrne-i-3-summary:
 
-Summary — Proposition I.3: Cutting Off a Part Equal to a Less Line
-==================================================================
+Summary — Proposition I.3
+=========================
+
+.. rubric:: Cutting Off a Part Equal to a Less Line
 
 Given two unequal straight lines—a greater (:byrne-line:`black solid-dotted`) and a lesser (:byrne-line:`blue solid`)—Proposition I.3 cuts from the greater a segment equal to the lesser. Using Proposition I.2 to place a :byrne-line:`red solid` copy of the shorter line at one extremity of the longer, the construction sweeps a :byrne-circle:`blue` circle whose intersection divides the longer line into a solid black radius and a dotted remainder.
 

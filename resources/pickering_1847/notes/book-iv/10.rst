@@ -10,10 +10,10 @@
 
 .. _byrne-iv-10-commentary:
 
-Commentary on Proposition IV.10: Golden Ratio Meets Tangent-Chord Geometry in Q(phi, sqrt(10 - 2*sqrt(5)))
-==========================================================================================================
+Commentary — Proposition IV.10
+==============================
 
-.. rubric:: Pickering Folios 0169–0170 (pp. 135–136) & Cyclotomic Field Verification (IV.10 · G.223)
+.. rubric:: Isosceles Golden Triangle — Golden Ratio Meets Tangent-Chord Geometry in Q(phi, sqrt(10 - 2*sqrt(5))) · Pickering Folios 0169–0170 (pp. 135–136) & Cyclotomic Field Verification (IV.10 · G.223)
 
 Architectural Keystone of Books I–IV
 ------------------------------------

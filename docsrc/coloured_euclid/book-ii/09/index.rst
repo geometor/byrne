@@ -3,16 +3,17 @@
 :proposition: 9
 :order: 9
 :type: proposition
-:title: Proposition II.9 — Sum of Squares of Equal and Unequal Segments
+:title: Proposition II.9 — Theorem
+:breadcrumb_title: Proposition II.9 — Theorem
 :folio: 0097
 :folios: 0097
 :page: 63
-:excerpt: If a straight line be cut into equal and unequal segments, the squares on the unequal segments of the whole are double of the square on the half and of the square on the straight line between the points of section.
+:excerpt: Sum of Squares of Equal and Unequal Segments — If a straight line be cut into equal and unequal segments, the squares on the unequal segments of the whole are double of the square on the half and of the square on the straight line between the points of section.
 
 .. _byrne-ii-9:
 
-Proposition II.9 — Sum of Squares of Equal and Unequal Segments
-===============================================================
+Proposition II.9 — Theorem
+==========================
 
 .. rubric:: Book II, Proposition IX. Theorem (*Pickering p. 63*)
 

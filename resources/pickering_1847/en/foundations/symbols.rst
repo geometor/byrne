@@ -1,6 +1,7 @@
 :type: section
 :order: 6
 :title: Symbols and Abbreviations
+:breadcrumb_title: Symbols and Abbreviations
 :folio: 0031
 :folios: 0031, 0032
 :page: xxvii

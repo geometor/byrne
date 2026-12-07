@@ -3,16 +3,17 @@
 :proposition: 2
 :order: 2
 :type: proposition
-:title: Proposition II.2 — Sum of Rectangles on Parts Equals Square
+:title: Proposition II.2 — Theorem
+:breadcrumb_title: Proposition II.2 — Theorem
 :folio: 0088
 :folios: 0088
 :page: 54
-:excerpt: If a straight line be cut at random, the rectangle contained by the whole and both of the segments is equal to the square on the whole.
+:excerpt: Sum of Rectangles on Parts Equals Square — If a straight line be cut at random, the rectangle contained by the whole and both of the segments is equal to the square on the whole.
 
 .. _byrne-ii-2:
 
-Proposition II.2 — Sum of Rectangles on Parts Equals Square
-===========================================================
+Proposition II.2 — Theorem
+==========================
 
 .. rubric:: Book II, Proposition II. Theorem (*Pickering p. 54*)
 

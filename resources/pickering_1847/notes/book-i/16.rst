@@ -10,10 +10,10 @@
 
 .. _byrne-i-16-commentary:
 
-Commentary on Proposition I.16: Exterior Angle Exceeds Either Remote Interior
-=============================================================================
+Commentary — Proposition I.16
+=============================
 
-.. rubric:: Pickering Folio 0050 (p. 16) · Book I Chromatic Apparatus
+.. rubric:: Exterior Angle Exceeds Either Remote Interior · Pickering Folio 0050 (p. 16) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

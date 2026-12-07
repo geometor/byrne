@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.4: Side-Angle-Side Congruence
+:title: Summary — Proposition I.4
 :folios: 0038
 :page: 4
 :folio: 0038
 
 .. _byrne-i-4-summary:
 
-Summary — Proposition I.4: Side-Angle-Side Congruence
-=====================================================
+Summary — Proposition I.4
+=========================
+
+.. rubric:: Side-Angle-Side Congruence
 
 Proposition I.4 establishes Euclid's first triangle congruence theorem (SAS): if two triangles have two pairs of equal sides and equal contained angles, then their third sides, remaining angles, and enclosed areas are equal. Because no earlier congruence theorem exists, Euclid argues by superposition—placing one triangle directly upon the other so equal segments and angles coincide.
 

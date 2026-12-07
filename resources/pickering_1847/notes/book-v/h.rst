@@ -10,10 +10,10 @@
 
 .. _byrne-v-h-commentary:
 
-Commentary on Proposition V.H: Cancelation in Compounded Ratios
-===============================================================
+Commentary — Proposition V.H
+============================
 
-.. rubric:: Pickering Folio 0240 (pp. 206–207) · Book V Chromatic Apparatus
+.. rubric:: Cancelation in Compounded Ratios · Pickering Folio 0240 (pp. 206–207) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

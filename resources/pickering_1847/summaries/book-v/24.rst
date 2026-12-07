@@ -7,8 +7,10 @@
 
 .. _byrne-v-24-summary:
 
-Summary — Proposition V.24: Sum of First and Fifth Proportionals
-================================================================
+Summary — Proposition V.24
+==========================
+
+.. rubric:: Sum of First and Fifth Proportionals
 
 Proposition V.24 proves additive combination of antecedents sharing common consequents: if ``a : b :: c : d`` and ``e : b :: f : d``, then ``(a + e) : b :: (c + f) : d``. Inverting the second proportion (``V.B``) places the common consequents in the middle so ``V.22`` yields ``a : e :: c : f``; *componendo* (``V.18``) gives ``(a + e) : e :: (c + f) : f``, and a second ``V.22`` restores ``b`` and ``d``.
 

@@ -3,16 +3,17 @@
 :proposition: 42
 :order: 42
 :type: proposition
-:title: Proposition I.42 — Parallelogram Equal to a Given Triangle
+:title: Proposition I.42 — Problem
+:breadcrumb_title: Proposition I.42 — Problem
 :folio: 0077
 :folios: 0077
 :page: 43
-:excerpt: To construct, in a given rectilineal angle, a parallelogram equal to a given triangle.
+:excerpt: Parallelogram Equal to a Given Triangle — To construct, in a given rectilineal angle, a parallelogram equal to a given triangle.
 
 .. _byrne-i-42:
 
-Proposition I.42 — Parallelogram Equal to a Given Triangle
-==========================================================
+Proposition I.42 — Problem
+==========================
 
 .. rubric:: Book I, Proposition XLII. Problem (*Pickering p. 43*)
 

@@ -7,8 +7,10 @@
 
 .. _byrne-iv-13-summary:
 
-Summary — Proposition IV.13: Inscribing a Circle in a Regular Pentagon
-======================================================================
+Summary — Proposition IV.13
+===========================
+
+.. rubric:: Inscribing a Circle in a Regular Pentagon
 
 Proposition IV.13 inscribes a circle inside a given equilateral and equiangular pentagon. Bisecting two adjacent interior angles (``I.9``) locates the common center, and joining this center to the remaining three vertices propagates equal half-angles around the entire polygon by side-angle-side congruence (``I.4``). Dropping perpendiculars from the center to all five sides then yields five equal inradii by angle-angle-side congruence (``I.26``), guaranteeing fivefold tangency (``III.16``).
 

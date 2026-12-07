@@ -3,17 +3,18 @@
 :proposition: 46
 :order: 46
 :type: proposition
-:title: Proposition I.46 — Construction of the Square
+:title: Proposition I.46 — Problem
+:breadcrumb_title: Proposition I.46 — Problem
 :folio: 0081
 :folios: 0081
 :page: 47
 :featured_image: /_static/figures/i46.svg
-:excerpt: On a given straight line to describe a square.
+:excerpt: Construction of the Square — On a given straight line to describe a square.
 
 .. _byrne-i-46:
 
-Proposition I.46 — Construction of the Square
-=============================================
+Proposition I.46 — Problem
+==========================
 
 .. rubric:: Book I, Proposition XLVI. Problem (*Pickering p. 47* · ``G.139``)
 

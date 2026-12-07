@@ -10,10 +10,10 @@
 
 .. _byrne-i-4-commentary:
 
-Commentary on Proposition I.4: Congruence-Twin Coloring & Superposition (*Epharmozein*)
-=======================================================================================
+Commentary — Proposition I.4
+============================
 
-.. rubric:: Chromatic Equivalence Classes & Rational Coordinates (I.4 · G.90)
+.. rubric:: Side-Angle-Side Congruence — Congruence-Twin Coloring & Superposition (*Epharmozein*) · Chromatic Equivalence Classes & Rational Coordinates (I.4 · G.90)
 
 Intentional Congruence-Twin Registers
 -------------------------------------

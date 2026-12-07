@@ -3,16 +3,17 @@
 :proposition: 35
 :order: 35
 :type: proposition
-:title: Proposition III.35 — Intersecting Chords Power Theorem
+:title: Proposition III.35 — Theorem
+:breadcrumb_title: Proposition III.35 — Theorem
 :folio: 0154
 :folios: 0154
 :page: 120
-:excerpt: If in a circle two straight lines cut one another, the rectangle contained by the segments of the one is equal to the rectangle contained by the segments of the other.
+:excerpt: Intersecting Chords Power Theorem — If in a circle two straight lines cut one another, the rectangle contained by the segments of the one is equal to the rectangle contained by the segments of the other.
 
 .. _byrne-iii-35:
 
-Proposition III.35 — Intersecting Chords Power Theorem
-======================================================
+Proposition III.35 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXXV. Theorem (*Pickering p. 120*)
 

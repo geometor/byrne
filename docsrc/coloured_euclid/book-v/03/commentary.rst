@@ -10,10 +10,10 @@
 
 .. _byrne-v-3-commentary:
 
-Commentary on Proposition V.3: Equimultiples of Equimultiples Are Equimultiples
-===============================================================================
+Commentary — Proposition V.3
+============================
 
-.. rubric:: Pickering Folio 0183 (pp. 149–150) · Book V Chromatic Apparatus
+.. rubric:: Equimultiples of Equimultiples Are Equimultiples · Pickering Folio 0183 (pp. 149–150) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,26 +22,6 @@ In :ref:`Proposition V.3 <byrne-v-3>`, :person:`Oliver Byrne <byrne>` renders :p
 
 **Logical Citations in Print:** *Direct inspection of Byrne's 1847 plate.*.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0183``
-     - 149
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0183.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0183.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0183.notes.rst>`_
-   * - ``0184``
-     - 150
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0184.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0184.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0184.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-v/03 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-v/03>`_.
+   **Archival Provenance:** Folios ``0183``–``0184`` (pp. 149–150) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-v/03>`_.

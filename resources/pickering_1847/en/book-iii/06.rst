@@ -3,16 +3,17 @@
 :proposition: 6
 :order: 6
 :type: proposition
-:title: Proposition III.6 — Internally Touching Circles Are Not Concentric
+:title: Proposition III.6 — Theorem
+:breadcrumb_title: Proposition III.6 — Theorem
 :folio: 0113
 :folios: 0113
 :page: 79
-:excerpt: If two circles touch one another, they will not have the same centre.
+:excerpt: Internally Touching Circles Are Not Concentric — If two circles touch one another, they will not have the same centre.
 
 .. _byrne-iii-6:
 
-Proposition III.6 — Internally Touching Circles Are Not Concentric
-==================================================================
+Proposition III.6 — Theorem
+===========================
 
 .. rubric:: Book III, Proposition VI. Theorem (*Pickering p. 79*)
 

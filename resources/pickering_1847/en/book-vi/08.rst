@@ -3,16 +3,17 @@
 :proposition: 8
 :order: 8
 :type: proposition
-:title: Proposition VI.8 — Altitude in Right Triangle Yields Similar Subtriangles
+:title: Proposition VI.8 — Theorem
+:breadcrumb_title: Proposition VI.8 — Theorem
 :folio: 0260
 :folios: 0260
 :page: 226
-:excerpt: If in a right-angled triangle a perpendicular be drawn from the right angle to the base, the triangles adjoining the perpendicular are similar both to the whole and to one another.
+:excerpt: Altitude in Right Triangle Yields Similar Subtriangles — If in a right-angled triangle a perpendicular be drawn from the right angle to the base, the triangles adjoining the perpendicular are similar both to the whole and to one another.
 
 .. _byrne-vi-8:
 
-Proposition VI.8 — Altitude in Right Triangle Yields Similar Subtriangles
-=========================================================================
+Proposition VI.8 — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition VIII. Theorem (*Pickering p. 226*)
 

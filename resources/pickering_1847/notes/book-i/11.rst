@@ -10,10 +10,10 @@
 
 .. _byrne-i-11-commentary:
 
-Commentary on Proposition I.11: Perpendicular from a Point on a Line
-====================================================================
+Commentary — Proposition I.11
+=============================
 
-.. rubric:: Pickering Folio 0045 (p. 11) · Book I Chromatic Apparatus
+.. rubric:: Perpendicular from a Point on a Line · Pickering Folio 0045 (p. 11) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

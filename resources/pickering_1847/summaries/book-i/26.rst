@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.26: Angle-Side-Angle and Angle-Angle-Side Congruence
+:title: Summary — Proposition I.26
 :folios: 0060, 0061
 :page: 26
 :folio: 0060
 
 .. _byrne-i-26-summary:
 
-Summary — Proposition I.26: Angle-Side-Angle and Angle-Angle-Side Congruence
-============================================================================
+Summary — Proposition I.26
+==========================
+
+.. rubric:: Angle-Side-Angle and Angle-Angle-Side Congruence
 
 Spanning Pickering pages 26–27 (Leaves 60–61), Proposition I.26 completes Euclid's triangle congruence criteria by proving both Angle-Side-Angle (ASA) and Angle-Angle-Side (AAS): if two triangles share two pairs of equal angles (:byrne-angle:`yellow` with :byrne-angle:`yellow`, :byrne-angle:`red` with :byrne-angle:`black`) and one correspondingly placed equal side, all remaining sides and angles are equal.
 

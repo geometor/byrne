@@ -3,16 +3,17 @@
 :proposition: 8
 :order: 8
 :type: proposition
-:title: Proposition I.8 — Side-Side-Side Congruence
+:title: Proposition I.8 — Theorem
+:breadcrumb_title: Proposition I.8 — Theorem
 :folio: 0042
 :folios: 0042
 :page: 8
-:excerpt: If two triangles have the two sides equal to two sides respectively, and have also the base equal to the base, they will also have the angles equal which are contained by the equal straight lines.
+:excerpt: Side-Side-Side Congruence — If two triangles have the two sides equal to two sides respectively, and have also the base equal to the base, they will also have the angles equal which are contained by the equal straight lines.
 
 .. _byrne-i-8:
 
-Proposition I.8 — Side-Side-Side Congruence
-===========================================
+Proposition I.8 — Theorem
+=========================
 
 .. rubric:: Book I, Proposition VIII. Theorem (*Pickering p. 8*)
 

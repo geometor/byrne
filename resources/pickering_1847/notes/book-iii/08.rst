@@ -10,10 +10,10 @@
 
 .. _byrne-iii-8-commentary:
 
-Commentary on Proposition III.8: Secants and Tangents from an Exterior Point
-============================================================================
+Commentary — Proposition III.8
+==============================
 
-.. rubric:: Pickering Folio 0116 (pp. 82–84) · Book III Chromatic Apparatus
+.. rubric:: Secants and Tangents from an Exterior Point · Pickering Folio 0116 (pp. 82–84) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

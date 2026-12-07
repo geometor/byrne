@@ -7,8 +7,10 @@
 
 .. _byrne-vi-3-summary:
 
-Summary — Proposition VI.3: Internal Angle Bisector Divides Opposite Side Proportionally
-========================================================================================
+Summary — Proposition VI.3
+==========================
+
+.. rubric:: Internal Angle Bisector Divides Opposite Side Proportionally
 
 Proposition VI.3 establishes the internal angle-bisector theorem and its converse: a straight line (:byrne-line:`blue solid`) bisecting a triangle's angle divides the opposite base into segments (:byrne-line:`black solid`, :byrne-line:`black dashed`) proportional to the adjacent sides (:byrne-line:`red solid`, :byrne-line:`yellow solid`), and proportional base division forces bisection. Producing the red side to meet a parallel from the opposite vertex forms an auxiliary isosceles triangle (``I.29``, ``I.6``, ``I.5``), reducing the proof directly to ``VI.2`` and ``V.7``–``V.11``.
 

@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.29: Parallel Transversal Angle Equalities
+:title: Summary — Proposition I.29
 :folios: 0064
 :page: 30
 :folio: 0064
 
 .. _byrne-i-29-summary:
 
-Summary — Proposition I.29: Parallel Transversal Angle Equalities
-=================================================================
+Summary — Proposition I.29
+==========================
+
+.. rubric:: Parallel Transversal Angle Equalities
 
 Proposition I.29 is the decisive pivot of the *Elements*: here Euclid invokes the Parallel Postulate (Simson's Axiom XII) for the very first time to prove the converse of I.27 and I.28. When a :byrne-line:`blue solid` transversal falls across parallel :byrne-line:`yellow solid` and :byrne-line:`red solid` lines, alternate angles are equal, corresponding angles are equal, and same-side interior angles sum to :byrne-op:`two-right-angles`.
 

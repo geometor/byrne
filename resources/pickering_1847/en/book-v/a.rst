@@ -3,16 +3,17 @@
 :proposition: A
 :order: 7
 :type: proposition
-:title: Proposition V.A — Four Proportionals Preserve Order Relations (Inversion Prep.)
+:title: Proposition V.A — Theorem
+:breadcrumb_title: Proposition V.A — Theorem
 :folio: 0192
 :folios: 0192
 :page: 158
-:excerpt: If the first of four proportional magnitudes is greater than, equal to, or less than the second, the third is correspondingly greater than, equal to, or less than the fourth.
+:excerpt: Four Proportionals Preserve Order Relations (Inversion Prep.) — If the first of four proportional magnitudes is greater than, equal to, or less than the second, the third is correspondingly greater than, equal to, or less than the fourth.
 
 .. _byrne-v-a:
 
-Proposition V.A — Four Proportionals Preserve Order Relations (Inversion Prep.)
-===============================================================================
+Proposition V.A — Theorem
+=========================
 
 .. rubric:: Book V, Proposition A. Theorem (*Pickering p. 158*)
 

@@ -3,16 +3,17 @@
 :proposition: K
 :order: 34
 :type: proposition
-:title: Proposition V.K — Factoring and Reordering Compound Ratios
+:title: Proposition V.K — Theorem
+:breadcrumb_title: Proposition V.K — Theorem
 :folio: 0242
 :folios: 0242, 0243, 0244
 :page: 208
-:excerpt: Factoring and cancellation law for general compounded ratios: equal sub-compounds cancel from equal compound ratios, leaving equal remaining ratios.
+:excerpt: Factoring and Reordering Compound Ratios — Factoring and cancellation law for general compounded ratios: equal sub-compounds cancel from equal compound ratios, leaving equal remaining ratios.
 
 .. _byrne-v-k:
 
-Proposition V.K — Factoring and Reordering Compound Ratios
-==========================================================
+Proposition V.K — Theorem
+=========================
 
 .. rubric:: Book V, Proposition K. Theorem (*Pickering pp. 208–210*)
 

@@ -7,8 +7,10 @@
 
 .. _byrne-v-17-summary:
 
-Summary — Proposition V.17: Dividendo (Proportion by Division)
-==============================================================
+Summary — Proposition V.17
+==========================
+
+.. rubric:: Dividendo (Proportion by Division)
 
 Proposition V.17 proves *dividendo*: if magnitudes taken jointly are proportionals—``(a + b) : b :: (c + d) : d``—then taken separately they remain proportionals, ``a : b :: c : d``. Taking arbitrary equimultiples ``M`` of the parts and ``m`` of the consequents, adding ``M`` times each consequent shifts the comparison to ``M(a + b)`` versus ``(M + m)b`` and ``M(c + d)`` versus ``(M + m)d``, which agree in order by hypothesis and ``V.def.5``.
 

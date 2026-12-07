@@ -7,8 +7,10 @@
 
 .. _byrne-v-a-summary:
 
-Summary — Proposition V.A: Four Proportionals Preserve Order Relations
-======================================================================
+Summary — Proposition V.A
+=========================
+
+.. rubric:: Four Proportionals Preserve Order Relations (Inversion Prep.)
 
 Proposition V.A—first of Simson's four lettered interpolations (``V.A``–``V.D``) inserted after ``V.6``—states that if four magnitudes are proportionals (``a : b :: c : d``), then ``a`` is greater than, equal to, or less than ``b`` precisely as ``c`` is greater than, equal to, or less than ``d``. Choosing unit equimultiples (``M = m = 1``, or any single common multiple) makes the result an immediate one-step consequence of Eudoxus's criterion (``V.def.5``).
 

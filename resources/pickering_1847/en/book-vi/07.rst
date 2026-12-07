@@ -3,16 +3,17 @@
 :proposition: 7
 :order: 7
 :type: proposition
-:title: Proposition VI.7 — SSA Similarity with Equal Remaining Angles
+:title: Proposition VI.7 — Theorem
+:breadcrumb_title: Proposition VI.7 — Theorem
 :folio: 0258
 :folios: 0258, 0259
 :page: 224
-:excerpt: If two triangles have one angle equal to one angle, the sides about other angles proportional, and the remaining angles either both less or both not less than a right angle, the triangles will be equiangular and will have those angles equal, the sides about which are proportional.
+:excerpt: SSA Similarity with Equal Remaining Angles — If two triangles have one angle equal to one angle, the sides about other angles proportional, and the remaining angles either both less or both not less than a right angle, the triangles will be equiangular and will have those angles equal, the sides about which are proportional.
 
 .. _byrne-vi-7:
 
-Proposition VI.7 — SSA Similarity with Equal Remaining Angles
-=============================================================
+Proposition VI.7 — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition VII. Theorem (*Pickering pp. 224–225*)
 

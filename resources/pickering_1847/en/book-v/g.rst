@@ -3,16 +3,17 @@
 :proposition: G
 :order: 32
 :type: proposition
-:title: Proposition V.G — Composition of Multiple Equal Ratios
+:title: Proposition V.G — Theorem
+:breadcrumb_title: Proposition V.G — Theorem
 :folio: 0239
 :folios: 0239
 :page: 205
-:excerpt: If several ratios are respectively equal to several other ratios, the ratio compounded of ratios equal to the first equals the ratio compounded of ratios equal to the second.
+:excerpt: Composition of Multiple Equal Ratios — If several ratios are respectively equal to several other ratios, the ratio compounded of ratios equal to the first equals the ratio compounded of ratios equal to the second.
 
 .. _byrne-v-g:
 
-Proposition V.G — Composition of Multiple Equal Ratios
-======================================================
+Proposition V.G — Theorem
+=========================
 
 .. rubric:: Book V, Proposition G. Theorem (*Pickering p. 205*)
 

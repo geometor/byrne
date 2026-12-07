@@ -7,8 +7,10 @@
 
 .. _byrne-v-7-summary:
 
-Summary — Proposition V.7: Equal Magnitudes Have Same Ratio to the Same
-=======================================================================
+Summary — Proposition V.7
+=========================
+
+.. rubric:: Equal Magnitudes Have Same Ratio to the Same
 
 Proposition V.7 proves substitution of equal magnitudes into either position of a ratio: equal magnitudes have the same ratio to any third homogeneous magnitude (``a = b`` implies ``a : c :: b : c``), and the third magnitude has the same ratio to equal magnitudes (``c : a :: c : b``). Because equimultiples of equal magnitudes are equal (``V.ax.1``), both halves follow directly from Eudoxus's criterion (``V.def.5``).
 

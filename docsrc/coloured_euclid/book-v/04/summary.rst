@@ -7,8 +7,10 @@
 
 .. _byrne-v-4-summary:
 
-Summary — Proposition V.4: Same Ratio Preserved Under Equimultiples
-===================================================================
+Summary — Proposition V.4
+=========================
+
+.. rubric:: Same Ratio Preserved Under Equimultiples
 
 Proposition V.4 is the first theorem after Definition V, proving that multiplying antecedents by one integer and consequents by another preserves proportion: if ``a : b :: c : d``, then ``ma : nb :: mc : nd`` for all positive integers ``m, n``. Taking arbitrary test equimultiples of the scaled terms and invoking ``V.3`` shows that equimultiples of equimultiples remain equimultiples of the original terms, letting the hypothesis and ``V.def.5`` transfer the order relation immediately.
 

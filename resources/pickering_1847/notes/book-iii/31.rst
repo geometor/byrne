@@ -10,10 +10,10 @@
 
 .. _byrne-iii-31-commentary:
 
-Commentary on Proposition III.31: Split Semicircular Angle Wedge & Unit Spread Orthogonality
-============================================================================================
+Commentary — Proposition III.31
+===============================
 
-.. rubric:: Pickering Folio 0149 (p. 115) & Exact Rational Semicircle (III.31 · G.196)
+.. rubric:: Angle in a Semicircle (Thales's Theorem) — Split Semicircular Angle Wedge & Unit Spread Orthogonality · Pickering Folio 0149 (p. 115) & Exact Rational Semicircle (III.31 · G.196)
 
 Bicolor Decomposition of the Inscribed Right Angle
 --------------------------------------------------

@@ -10,10 +10,10 @@
 
 .. _byrne-i-26-commentary:
 
-Commentary on Proposition I.26: Angle-Side-Angle and Angle-Angle-Side Congruence
-================================================================================
+Commentary — Proposition I.26
+=============================
 
-.. rubric:: Pickering Folio 0060 (pp. 26–27) · Book I Chromatic Apparatus
+.. rubric:: Angle-Side-Angle and Angle-Angle-Side Congruence · Pickering Folio 0060 (pp. 26–27) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

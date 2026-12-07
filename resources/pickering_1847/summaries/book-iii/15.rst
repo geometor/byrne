@@ -7,8 +7,10 @@
 
 .. _byrne-iii-15-summary:
 
-Summary — Proposition III.15: Diameter Greatest and Closer Chords Greater
-=========================================================================
+Summary — Proposition III.15
+============================
+
+.. rubric:: Diameter Greatest and Closer Chords Greater
 
 Proposition ``III.15`` proves that the diameter is the greatest straight line in a circle and that among all other chords, one nearer the centre is strictly greater than one more remote—and conversely.
 

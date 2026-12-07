@@ -10,10 +10,10 @@
 
 .. _byrne-v-18-commentary:
 
-Commentary on Proposition V.18: Componendo, Existence of the Fourth Proportional & Golden Ratio Recurrence
-==========================================================================================================
+Commentary — Proposition V.18
+=============================
 
-.. rubric:: Pickering Folio 0219 (p. 185) & Axiom of Completeness Note (V.18 · G.278)
+.. rubric:: Componendo, Existence of the Fourth Proportional & Golden Ratio Recurrence · Pickering Folio 0219 (p. 185) & Axiom of Completeness Note (V.18 · G.278)
 
 Historical & Logical Commentary on ``V.18``
 -------------------------------------------

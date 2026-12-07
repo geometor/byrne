@@ -10,10 +10,10 @@
 
 .. _byrne-vi-5-commentary:
 
-Commentary on Proposition VI.5: Triangles with Proportional Sides Are Equiangular
-=================================================================================
+Commentary — Proposition VI.5
+=============================
 
-.. rubric:: Pickering Folio 0254 (pp. 220–221) · Book VI Chromatic Apparatus
+.. rubric:: Triangles with Proportional Sides Are Equiangular · Pickering Folio 0254 (pp. 220–221) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

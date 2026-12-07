@@ -3,16 +3,17 @@
 :proposition: 4
 :order: 4
 :type: proposition
-:title: Proposition III.4 — Non-Diametral Chords Do Not Bisect Each Other
+:title: Proposition III.4 — Theorem
+:breadcrumb_title: Proposition III.4 — Theorem
 :folio: 0111
 :folios: 0111
 :page: 77
-:excerpt: If in a circle two straight lines cut one another which are not through the centre, they do not bisect one another.
+:excerpt: Non-Diametral Chords Do Not Bisect Each Other — If in a circle two straight lines cut one another which are not through the centre, they do not bisect one another.
 
 .. _byrne-iii-4:
 
-Proposition III.4 — Non-Diametral Chords Do Not Bisect Each Other
-=================================================================
+Proposition III.4 — Theorem
+===========================
 
 .. rubric:: Book III, Proposition IV. Theorem (*Pickering p. 77*)
 

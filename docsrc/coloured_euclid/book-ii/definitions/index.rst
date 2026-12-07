@@ -2,7 +2,8 @@
 :book: II
 :order: 0
 :type: definitions
-:title: Book II Definitions (I–II)
+:title: Book II Definitions
+:breadcrumb_title: Book II Definitions
 :folio: 0085
 :folios: 0085, 0086
 :page: 51
@@ -10,10 +11,10 @@
 
 .. _byrne-ii-defs:
 
-Book II Definitions (I–II)
-==========================
+Book II Definitions
+===================
 
-.. rubric:: Contained Rectangles & The Gnomon (*Pickering pp. 51–52, Leaves 85–86*)
+.. rubric:: Definitions I–II — Contained Rectangles & The Gnomon (*Pickering pp. 51–52, Leaves 85–86*)
 
 .. picture:: 0085.g1.png
    :alt: Oliver Byrne 1847 Book II Definition I solid Prussian-blue rectangle bounded by red and black sides (Leaf 85, p. 51).

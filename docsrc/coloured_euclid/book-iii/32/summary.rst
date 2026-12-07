@@ -7,8 +7,10 @@
 
 .. _byrne-iii-32-summary:
 
-Summary — Proposition III.32: Alternate Segment Theorem (Tangent-Chord Angle)
-=============================================================================
+Summary — Proposition III.32
+============================
+
+.. rubric:: Alternate Segment Theorem (Tangent-Chord Angle)
 
 Proposition ``III.32`` proves the Alternate Segment Theorem: the angle formed between a tangent to a circle and a chord drawn from the point of contact equals the inscribed angle in the alternate circular segment.
 

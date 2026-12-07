@@ -10,10 +10,10 @@
 
 .. _byrne-vi-10-commentary:
 
-Commentary on Proposition VI.10: Dividing a Line Similarly to a Given Divided Line
-==================================================================================
+Commentary — Proposition VI.10
+==============================
 
-.. rubric:: Pickering Folio 0262 (p. 228) · Book VI Chromatic Apparatus
+.. rubric:: Dividing a Line Similarly to a Given Divided Line · Pickering Folio 0262 (p. 228) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -3,16 +3,17 @@
 :proposition: 20
 :order: 20
 :type: proposition
-:title: Proposition I.20 — Triangle Inequality
+:title: Proposition I.20 — Theorem
+:breadcrumb_title: Proposition I.20 — Theorem
 :folio: 0054
 :folios: 0054
 :page: 20
-:excerpt: In any triangle two sides taken together in any manner are greater than the remaining one.
+:excerpt: Triangle Inequality — In any triangle two sides taken together in any manner are greater than the remaining one.
 
 .. _byrne-i-20:
 
-Proposition I.20 — Triangle Inequality
-======================================
+Proposition I.20 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XX. Theorem (*Pickering p. 20*)
 

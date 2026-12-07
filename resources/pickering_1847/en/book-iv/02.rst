@@ -3,16 +3,17 @@
 :proposition: 2
 :order: 2
 :type: proposition
-:title: Proposition IV.2 — Inscribing a Triangle Equiangular to a Given Triangle
+:title: Proposition IV.2 — Problem
+:breadcrumb_title: Proposition IV.2 — Problem
 :folio: 0160
 :folios: 0160
 :page: 126
-:excerpt: In a given circle to inscribe a triangle equiangular with a given triangle.
+:excerpt: Inscribing a Triangle Equiangular to a Given Triangle — In a given circle to inscribe a triangle equiangular with a given triangle.
 
 .. _byrne-iv-2:
 
-Proposition IV.2 — Inscribing a Triangle Equiangular to a Given Triangle
-========================================================================
+Proposition IV.2 — Problem
+==========================
 
 .. rubric:: Book IV, Proposition II. Problem (*Pickering p. 126*)
 

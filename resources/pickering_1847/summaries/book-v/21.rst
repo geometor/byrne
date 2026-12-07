@@ -7,8 +7,10 @@
 
 .. _byrne-v-21-summary:
 
-Summary — Proposition V.21: Ex Aequali Perturbata Order Preservation (Three Magnitudes)
-=======================================================================================
+Summary — Proposition V.21
+==========================
+
+.. rubric:: Ex Aequali Perturbata Order Preservation (Three Magnitudes)
 
 Proposition V.21 proves the cross-ordered (perturbate) analogue of ``V.20``: if two triples of magnitudes satisfy ``a : b :: e : f`` and ``b : c :: d : e``, then ``a`` exceeds, equals, or falls short of ``c`` precisely as ``d`` exceeds, equals, or falls short of ``f``. Because the shared middle terms sit in opposite ratio positions, Euclid combines ``V.7``–``V.13`` with inversion (``V.B``) to align the inequalities across all three trichotomy cases.
 

@@ -10,10 +10,10 @@
 
 .. _byrne-vi-9-commentary:
 
-Commentary on Proposition VI.9: Cutting Off Any Required Submultiple Part of a Line
-===================================================================================
+Commentary — Proposition VI.9
+=============================
 
-.. rubric:: Pickering Folio 0261 (p. 227) · Book VI Chromatic Apparatus
+.. rubric:: Cutting Off Any Required Submultiple Part of a Line · Pickering Folio 0261 (p. 227) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

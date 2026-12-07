@@ -3,16 +3,17 @@
 :proposition: 15
 :order: 15
 :type: proposition
-:title: Proposition III.15 — Diameter Greatest and Closer Chords Greater
+:title: Proposition III.15 — Theorem
+:breadcrumb_title: Proposition III.15 — Theorem
 :folio: 0128
 :folios: 0128, 0129
 :page: 94
-:excerpt: Of straight lines in a circle the diameter is greatest, and of the rest the nearer to the centre is always greater than the more remote.
+:excerpt: Diameter Greatest and Closer Chords Greater — Of straight lines in a circle the diameter is greatest, and of the rest the nearer to the centre is always greater than the more remote.
 
 .. _byrne-iii-15:
 
-Proposition III.15 — Diameter Greatest and Closer Chords Greater
-================================================================
+Proposition III.15 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XV. Theorem (*Pickering pp. 94–95*)
 

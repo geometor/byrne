@@ -1,6 +1,6 @@
 :book: VI
 :type: summary
-:title: Book VI Summary — Unifying Spatial Form and Eudoxian Ratio
+:title: Summary — Book VI
 :folio: 0245
 :folios: 0245
 :page: 211
@@ -8,10 +8,10 @@
 .. _byrne-book-vi-summary:
 .. _byrne-unit-6-summary:
 
-Book VI Summary: Unifying Spatial Form and Eudoxian Ratio
-=========================================================
+Summary — Book VI
+=================
 
-.. rubric:: How Book VI Reconnects Book V Algebra to Planar Geometry
+.. rubric:: Unifying Spatial Form and Eudoxian Ratio: How Book VI Reconnects Book V Algebra to Planar Geometry
 
 1. **Proportionality Without Commensurability**:
    Armed with Book V's general ratio calculus, Book VI proves Thales's intercept theorem (``VI.2``), AAA/SAS similarity (``VI.4``–``VI.7``), and quadratic area scaling (``VI.19``–``VI.20``) without ever assuming rational side ratios.

@@ -10,10 +10,10 @@
 
 .. _byrne-i-41-commentary:
 
-Commentary on Proposition I.41: Parallelogram Double a Triangle on Same Base
-============================================================================
+Commentary — Proposition I.41
+=============================
 
-.. rubric:: Pickering Folio 0076 (p. 42) · Book I Chromatic Apparatus
+.. rubric:: Parallelogram Double a Triangle on Same Base · Pickering Folio 0076 (p. 42) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

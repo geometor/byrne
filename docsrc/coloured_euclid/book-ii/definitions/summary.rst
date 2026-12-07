@@ -1,14 +1,16 @@
 :book: II
 :type: summary
-:title: Summary — Book II Definitions (I–II)
+:title: Summary — Book II Definitions
 :folios: 0085, 0086
 :page: 51
 :folio: 0085
 
 .. _byrne-ii-defs-summary:
 
-Summary — Book II Definitions (I–II)
-====================================
+Summary — Book II Definitions
+=============================
+
+.. rubric:: Definitions I–II — Contained Rectangles & The Gnomon
 
 Euclid opens Book II with two structural definitions that turn planar areas into an algebraic calculus: Definition I defines a right-angled parallelogram as *contained* by any two adjacent sides enclosing a right angle, and Definition II defines the L-shaped gnomon formed by either parallelogram about a diagonal together with its two complements.
 

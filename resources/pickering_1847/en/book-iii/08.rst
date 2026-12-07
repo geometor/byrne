@@ -3,16 +3,17 @@
 :proposition: 8
 :order: 8
 :type: proposition
-:title: Proposition III.8 — Secants and Tangents from an Exterior Point
+:title: Proposition III.8 — Theorem
+:breadcrumb_title: Proposition III.8 — Theorem
 :folio: 0116
 :folios: 0116, 0117, 0118
 :page: 82
-:excerpt: From an external point to a circle, the secant through the centre is greatest to the concave arc, closer secants exceed farther ones, and to the convex arc the radial segment is least.
+:excerpt: Secants and Tangents from an Exterior Point — From an external point to a circle, the secant through the centre is greatest to the concave arc, closer secants exceed farther ones, and to the convex arc the radial segment is least.
 
 .. _byrne-iii-8:
 
-Proposition III.8 — Secants and Tangents from an Exterior Point
-===============================================================
+Proposition III.8 — Theorem
+===========================
 
 .. rubric:: Book III, Proposition VIII. Theorem (*Pickering pp. 82–84*)
 

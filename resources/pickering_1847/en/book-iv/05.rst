@@ -3,16 +3,17 @@
 :proposition: 5
 :order: 5
 :type: proposition
-:title: Proposition IV.5 — Circumcircle of a Triangle
+:title: Proposition IV.5 — Problem
+:breadcrumb_title: Proposition IV.5 — Problem
 :folio: 0164
 :folios: 0164
 :page: 130
-:excerpt: About a given triangle to circumscribe a circle.
+:excerpt: Circumcircle of a Triangle — About a given triangle to circumscribe a circle.
 
 .. _byrne-iv-5:
 
-Proposition IV.5 — Circumcircle of a Triangle
-=============================================
+Proposition IV.5 — Problem
+==========================
 
 .. rubric:: Book IV, Proposition V. Problem (*Pickering p. 130*)
 

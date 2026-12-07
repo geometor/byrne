@@ -2,6 +2,13 @@
 Changelog
 =========
 
+0.3.4 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Structural Parity**: Verified all 8 book containers, 20 Foundations/Definition/Axiom leaves, and all 186 propositions (48 Problems + 138 Theorems) directly against the 1847 William Pickering / Chiswick Press 300-DPI scans, restoring authentic Euclid–Byrne structural headings (``Proposition I.1 — Problem``, ``Proposition I.4 — Theorem``, ``Proposition I.47 — Theorem``, ``Book V, Definition V``, ``Symbols and Abbreviations``), documenting 7 genuine 1847 Chiswick Press running-header pressroom typos in ``notes/`` (``I.22``, ``I.42``, ``II.1``, ``II.5``, ``III.17``, ``IV.16``, ``VI.18``), and moving all scannable modern topics into ``:excerpt:`` collection cards and ``.. rubric::`` headers inside ``summary.rst`` and ``commentary.rst``/``notes.rst``.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/byrne/assemble.py`` to emit compact ``.. container:: provenance-colophon`` blocks via ``render_provenance_colophon`` across all 214 commentary/notes tracks, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, and added ``test_primary_source_title_parity_and_provenance_colophon`` in ``tests/test_assemble.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (919/919 badges resolved), ``pytest`` (34 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.3.3 (2026-12-03)
 ------------------
 

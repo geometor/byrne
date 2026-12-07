@@ -10,10 +10,10 @@
 
 .. _byrne-vi-33-commentary:
 
-Commentary on Proposition VI.33: Angles at Centre and Circumference Are as Their Arcs
-=====================================================================================
+Commentary — Proposition VI.33
+==============================
 
-.. rubric:: Pickering Folio 0295 (pp. 261–262) · Book VI Chromatic Apparatus
+.. rubric:: Angles at Centre and Circumference Are as Their Arcs · Pickering Folio 0295 (pp. 261–262) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,26 +22,6 @@ In :ref:`Proposition VI.33 <byrne-vi-33>`, :person:`Oliver Byrne <byrne>` render
 
 **Logical Citations in Print:** :just:`III.27`, :just:`V.def.5`, :just:`III.20`, :just:`V.15`, :just:`I.4`, :just:`III.24`, :just:`III.def.9`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0295``
-     - 261
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0295.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0295.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0295.notes.rst>`_
-   * - ``0296``
-     - 262
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0296.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0296.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0296.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-vi/33 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-vi/33>`_.
+   **Archival Provenance:** Folios ``0295``–``0296`` (pp. 261–262) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-vi/33>`_.

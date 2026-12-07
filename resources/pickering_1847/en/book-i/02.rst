@@ -3,16 +3,17 @@
 :proposition: 2
 :order: 2
 :type: proposition
-:title: Proposition I.2 — Placing a Line Equal to a Given Line
+:title: Proposition I.2 — Problem
+:breadcrumb_title: Proposition I.2 — Problem
 :folio: 0036
 :folios: 0036
 :page: 2
-:excerpt: To place at a given point (as an extremity) a straight line equal to a given straight line.
+:excerpt: Placing a Line Equal to a Given Line — To place at a given point (as an extremity) a straight line equal to a given straight line.
 
 .. _byrne-i-2:
 
-Proposition I.2 — Placing a Line Equal to a Given Line
-======================================================
+Proposition I.2 — Problem
+=========================
 
 .. rubric:: Book I, Proposition II. Problem (*Pickering p. 2*)
 

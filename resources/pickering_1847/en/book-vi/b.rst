@@ -3,16 +3,17 @@
 :proposition: B
 :order: 35
 :type: proposition
-:title: Proposition VI.B — Square on Internal Angle Bisector Plus Base Segments Rectangle
+:title: Proposition VI.B — Theorem
+:breadcrumb_title: Proposition VI.B — Theorem
 :folio: 0298
 :folios: 0298, 0299
 :page: 264
-:excerpt: If an interior angle of a triangle is bisected by a line cutting the base, the rectangle of the sides equals the rectangle of the base segments plus the square on the bisector.
+:excerpt: Square on Internal Angle Bisector Plus Base Segments Rectangle — If an interior angle of a triangle is bisected by a line cutting the base, the rectangle of the sides equals the rectangle of the base segments plus the square on the bisector.
 
 .. _byrne-vi-b:
 
-Proposition VI.B — Square on Internal Angle Bisector Plus Base Segments Rectangle
-=================================================================================
+Proposition VI.B — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition B. Theorem (*Pickering pp. 264–265*)
 

@@ -3,16 +3,17 @@
 :proposition: 26
 :order: 26
 :type: proposition
-:title: Proposition VI.26 — Similar Parallelograms Sharing an Angle Share the Diagonal
+:title: Proposition VI.26 — Theorem
+:breadcrumb_title: Proposition VI.26 — Theorem
 :folio: 0287
 :folios: 0287
 :page: 253
-:excerpt: If from a parallelogram there be taken away a parallelogram similar and similarly situated to the whole and having a common angle with it, it is about the same diameter with the whole.
+:excerpt: Similar Parallelograms Sharing an Angle Share the Diagonal — If from a parallelogram there be taken away a parallelogram similar and similarly situated to the whole and having a common angle with it, it is about the same diameter with the whole.
 
 .. _byrne-vi-26:
 
-Proposition VI.26 — Similar Parallelograms Sharing an Angle Share the Diagonal
-==============================================================================
+Proposition VI.26 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XXVI. Theorem (*Pickering p. 253*)
 

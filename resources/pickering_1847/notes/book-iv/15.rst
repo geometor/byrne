@@ -10,10 +10,10 @@
 
 .. _byrne-iv-15-commentary:
 
-Commentary on Proposition IV.15: Regular Hexagon Inscribed in a Circle
-======================================================================
+Commentary — Proposition IV.15
+==============================
 
-.. rubric:: Pickering Folio 0177 (p. 143) · Book IV Chromatic Apparatus
+.. rubric:: Regular Hexagon Inscribed in a Circle · Pickering Folio 0177 (p. 143) · Book IV Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

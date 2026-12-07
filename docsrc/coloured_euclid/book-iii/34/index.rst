@@ -3,16 +3,17 @@
 :proposition: 34
 :order: 34
 :type: proposition
-:title: Proposition III.34 — Cutting Off a Segment Containing a Given Angle
+:title: Proposition III.34 — Problem
+:breadcrumb_title: Proposition III.34 — Problem
 :folio: 0153
 :folios: 0153
 :page: 119
-:excerpt: From a given circle to cut off a segment admitting an angle equal to a given rectilineal angle.
+:excerpt: Cutting Off a Segment Containing a Given Angle — From a given circle to cut off a segment admitting an angle equal to a given rectilineal angle.
 
 .. _byrne-iii-34:
 
-Proposition III.34 — Cutting Off a Segment Containing a Given Angle
-===================================================================
+Proposition III.34 — Problem
+============================
 
 .. rubric:: Book III, Proposition XXXIV. Problem (*Pickering p. 119*)
 

@@ -3,16 +3,17 @@
 :proposition: 7
 :order: 11
 :type: proposition
-:title: Proposition V.7 — Equal Magnitudes Have Same Ratio to the Same
+:title: Proposition V.7 — Theorem
+:breadcrumb_title: Proposition V.7 — Theorem
 :folio: 0199
 :folios: 0199
 :page: 165
-:excerpt: Equal magnitudes have to the same the same ratio, as also has the same to equal magnitudes.
+:excerpt: Equal Magnitudes Have Same Ratio to the Same — Equal magnitudes have to the same the same ratio, as also has the same to equal magnitudes.
 
 .. _byrne-v-7:
 
-Proposition V.7 — Equal Magnitudes Have Same Ratio to the Same
-==============================================================
+Proposition V.7 — Theorem
+=========================
 
 .. rubric:: Book V, Proposition VII. Theorem (*Pickering p. 165*)
 

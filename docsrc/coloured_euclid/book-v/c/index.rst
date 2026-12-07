@@ -3,16 +3,17 @@
 :proposition: C
 :order: 9
 :type: proposition
-:title: Proposition V.C — Equimultiple and Equisubmultiple Proportionality
+:title: Proposition V.C — Theorem
+:breadcrumb_title: Proposition V.C — Theorem
 :folio: 0194
 :folios: 0194, 0195, 0196
 :page: 160
-:excerpt: If the first magnitude is the same multiple or the same part of the second that the third is of the fourth, then the first is to the second as the third is to the fourth.
+:excerpt: Equimultiple and Equisubmultiple Proportionality — If the first magnitude is the same multiple or the same part of the second that the third is of the fourth, then the first is to the second as the third is to the fourth.
 
 .. _byrne-v-c:
 
-Proposition V.C — Equimultiple and Equisubmultiple Proportionality
-==================================================================
+Proposition V.C — Theorem
+=========================
 
 .. rubric:: Book V, Proposition C. Theorem (*Pickering pp. 160–162*)
 

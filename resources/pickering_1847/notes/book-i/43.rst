@@ -10,10 +10,10 @@
 
 .. _byrne-i-43-commentary:
 
-Commentary on Proposition I.43: Equality of Complements in a Parallelogram
-==========================================================================
+Commentary — Proposition I.43
+=============================
 
-.. rubric:: Pickering Folio 0078 (p. 44) · Book I Chromatic Apparatus
+.. rubric:: Equality of Complements in a Parallelogram · Pickering Folio 0078 (p. 44) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

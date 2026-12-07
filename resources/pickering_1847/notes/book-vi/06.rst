@@ -10,10 +10,10 @@
 
 .. _byrne-vi-6-commentary:
 
-Commentary on Proposition VI.6: SAS Similarity of Triangles
-===========================================================
+Commentary — Proposition VI.6
+=============================
 
-.. rubric:: Pickering Folio 0256 (pp. 222–223) · Book VI Chromatic Apparatus
+.. rubric:: SAS Similarity of Triangles · Pickering Folio 0256 (pp. 222–223) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

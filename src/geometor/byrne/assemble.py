@@ -12,7 +12,7 @@ deterministically from canonical primary sources under ``resources/pickering_184
   plates (``*.g1.png``, ``invert_png: false`` — **never inverted**), and 34 calibrated
   ``.euclid-graphic`` vector SVGs (``*.g1.svg``). Compiles live ``:byrne-*:`` visual
   demonstrations directly into all 165 non-showcase proposition pages and powers every
-  auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` table.
+  auditable GitHub ``.. container:: provenance-colophon`` block.
 - ``en/``: Primary English/Byrne unit sources (206 leaf units + ``visual_encoding``),
   preserving the 21 hand-wired interactive showcase plates, 7 Foundations leaves, and
   13 Book II–VI definition/axiom leaves while compiling the 165 visual demonstration
@@ -20,8 +20,8 @@ deterministically from canonical primary sources under ``resources/pickering_184
 - ``summaries/``: Universal ``summary.rst`` sources for the Book Root (``index.rst``),
   all 8 book/section containers, and all 206 leaf units (215 summaries).
 - ``notes/``: Prose-only commentary and notes sources (without duplicated provenance
-  tables) for all 8 containers and all 206 leaf units (214 notes/commentaries), into
-  which GitHub PR provenance tables are freshly injected during assembly.
+  colophons) for all 8 containers and all 206 leaf units (214 notes/commentaries), into
+  which GitHub archival provenance colophons are freshly injected during assembly.
 - ``frontmatter/``: Book-level reference apparatus (``concordance.rst``, ``glossary.rst``,
   and ``people/*.rst``).
 """
@@ -45,7 +45,7 @@ try:
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout in monorepo
     _publish_src = Path(__file__).resolve().parents[5] / "photon-platform" / "publish" / "src"
@@ -58,7 +58,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
     )
 
 EDITION_SLUG = "pickering_1847"
@@ -79,6 +79,7 @@ CONTAINER_DIRS: tuple[str, ...] = (
 )
 
 _PROVENANCE_HEADING = "Folio Audit Trail & Scholarly Provenance"
+_PROVENANCE_COLOPHON_MARKER = ".. container:: provenance-colophon"
 _DEMO_HEADING = "Pickering 1847 Visual Demonstration"
 _RECORD_HEADING = "Pickering 1847 Visual & Deductive Record"
 _INLINE_FOLIO_RE = re.compile(r"^\.\.\s+folio::\s*(\d{4})\b", re.MULTILINE)
@@ -286,14 +287,16 @@ def _inject_or_replace_demo_section(rst_text: str, demo_section: str) -> str:
 
 
 def _update_notes_provenance(notes_text: str, provenance_block: str) -> str:
-    """Replace or append the auditable GitHub PR provenance table."""
-    marker = f"\n{_PROVENANCE_HEADING}\n"
-    if marker in notes_text:
-        head = notes_text.split(marker, 1)[0].rstrip()
-        return f"{head}\n\n{provenance_block.strip()}\n"
-    if notes_text.startswith(f"{_PROVENANCE_HEADING}\n"):
-        return f"{provenance_block.strip()}\n"
-    return f"{notes_text.rstrip()}\n\n{provenance_block.strip()}\n"
+    """Replace or append the auditable GitHub archival provenance colophon."""
+    cleaned_block = provenance_block.strip()
+    for heading in (_PROVENANCE_COLOPHON_MARKER, _PROVENANCE_HEADING):
+        marker = f"\n{heading}\n"
+        if marker in notes_text:
+            head = notes_text.split(marker, 1)[0].rstrip()
+            return f"{head}\n\n{cleaned_block}\n"
+        if notes_text.startswith(f"{heading}\n"):
+            return f"{cleaned_block}\n"
+    return f"{notes_text.rstrip()}\n\n{cleaned_block}\n"
 
 
 def _count_source_files(res_dir: Path) -> dict[str, int]:
@@ -462,7 +465,7 @@ def assemble_edition(
                 _sync_file_text(sum_dst, migrated_sum, check=check, diffs=diffs, rel_root=root)
                 expected_outputs.add(sum_dst.resolve())
 
-        # Commentary track: notes/<unit_rel>.rst + generated provenance table -> commentary.rst
+        # Commentary track: notes/<unit_rel>.rst + generated provenance colophon -> commentary.rst
         comm_src = notes_dir / f"{unit_rel}.rst"
         if not comm_src.is_file():
             diffs.append(f"missing_source:{comm_src.relative_to(root).as_posix()}")
@@ -473,7 +476,7 @@ def assemble_edition(
                 explicit_folios=fids,
             )
             if records:
-                prov_table = render_provenance_table(
+                prov_colophon = render_provenance_colophon(
                     records,
                     repo_root=root,
                     gh_org=GH_ORG,
@@ -481,7 +484,7 @@ def assemble_edition(
                     gh_branch=GH_BRANCH,
                     unit_rel_docsrc=f"{BOOK_SLUG}/{unit_rel}",
                 )
-                updated_comm = _update_notes_provenance(migrated_comm, prov_table)
+                updated_comm = _update_notes_provenance(migrated_comm, prov_colophon)
             else:
                 updated_comm = migrated_comm
             comm_dst = unit_dir / "commentary.rst"
@@ -526,7 +529,7 @@ def assemble_edition(
                 _sync_file_text(c_sum_dst, migrated_c_sum, check=check, diffs=diffs, rel_root=root)
                 expected_outputs.add(c_sum_dst.resolve())
 
-        # Container notes: notes/<c_rel>.rst + generated provenance table -> <c_rel>/notes.rst
+        # Container notes: notes/<c_rel>.rst + generated provenance colophon -> <c_rel>/notes.rst
         c_notes_src = notes_dir / f"{c_rel}.rst"
         if not c_notes_src.is_file():
             diffs.append(f"missing_source:{c_notes_src.relative_to(root).as_posix()}")
@@ -542,7 +545,7 @@ def assemble_edition(
                 _get_record(fid) for fid in explicit_notes if (folios_dir / f"{fid}.rst").is_file()
             ]
             if recs:
-                prov = render_provenance_table(
+                prov = render_provenance_colophon(
                     recs,
                     repo_root=root,
                     gh_org=GH_ORG,

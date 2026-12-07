@@ -3,16 +3,17 @@
 :proposition: 2
 :order: 2
 :type: proposition
-:title: Proposition VI.2 — Parallel Line Divides Triangle Sides Proportionally
+:title: Proposition VI.2 — Theorem
+:breadcrumb_title: Proposition VI.2 — Theorem
 :folio: 0248
 :folios: 0248, 0249
 :page: 214
-:excerpt: If a straight line be drawn parallel to one of the sides of a triangle, it will cut the sides of the triangle proportionally; and, if the sides of the triangle be cut proportionally, the line joining the points of section will be parallel to the remaining side of the triangle.
+:excerpt: Parallel Line Divides Triangle Sides Proportionally — If a straight line be drawn parallel to one of the sides of a triangle, it will cut the sides of the triangle proportionally; and, if the sides of the triangle be cut proportionally, the line joining the points of section will be parallel to the remaining side of the triangle.
 
 .. _byrne-vi-2:
 
-Proposition VI.2 — Parallel Line Divides Triangle Sides Proportionally
-======================================================================
+Proposition VI.2 — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition II. Theorem (*Pickering pp. 214–215*)
 

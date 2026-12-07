@@ -10,10 +10,10 @@
 
 .. _byrne-iii-33-commentary:
 
-Commentary on Proposition III.33: Segment Containing an Angle Equal to a Given Angle
-====================================================================================
+Commentary — Proposition III.33
+===============================
 
-.. rubric:: Pickering Folio 0152 (p. 118) · Book III Chromatic Apparatus
+.. rubric:: Segment Containing an Angle Equal to a Given Angle · Pickering Folio 0152 (p. 118) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

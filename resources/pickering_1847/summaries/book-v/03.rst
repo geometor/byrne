@@ -7,8 +7,10 @@
 
 .. _byrne-v-3-summary:
 
-Summary — Proposition V.3: Equimultiples of Equimultiples Are Equimultiples
-===========================================================================
+Summary — Proposition V.3
+=========================
+
+.. rubric:: Equimultiples of Equimultiples Are Equimultiples
 
 Proposition V.3 proves associativity of integer scaling across paired magnitudes: if a first magnitude is the same multiple of a second as a third is of a fourth, and equimultiples are taken of the first and third, then those new magnitudes are equimultiples of the second and fourth—algebraically ``k(mA) = (km)A`` paired with ``k(mB) = (km)B``. Euclid reduces nested scaling to repeated addition via ``V.2``.
 

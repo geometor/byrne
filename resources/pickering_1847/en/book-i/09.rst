@@ -3,16 +3,17 @@
 :proposition: 9
 :order: 9
 :type: proposition
-:title: Proposition I.9 — Bisecting a Rectilineal Angle
+:title: Proposition I.9 — Problem
+:breadcrumb_title: Proposition I.9 — Problem
 :folio: 0043
 :folios: 0043
 :page: 9
-:excerpt: To bisect a given rectilineal angle.
+:excerpt: Bisecting a Rectilineal Angle — To bisect a given rectilineal angle.
 
 .. _byrne-i-9:
 
-Proposition I.9 — Bisecting a Rectilineal Angle
-===============================================
+Proposition I.9 — Problem
+=========================
 
 .. rubric:: Book I, Proposition IX. Problem (*Pickering p. 9*)
 

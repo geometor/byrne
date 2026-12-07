@@ -3,16 +3,17 @@
 :proposition: 14
 :order: 14
 :type: proposition
-:title: Proposition I.14 — Converse of Straight-Angle Sum
+:title: Proposition I.14 — Theorem
+:breadcrumb_title: Proposition I.14 — Theorem
 :folio: 0048
 :folios: 0048
 :page: 14
-:excerpt: If with any straight line, and at a point on it, two straight lines not lying on the same side make the adjacent angles equal to two right angles, the two straight lines will be in a straight line with one another.
+:excerpt: Converse of Straight-Angle Sum — If with any straight line, and at a point on it, two straight lines not lying on the same side make the adjacent angles equal to two right angles, the two straight lines will be in a straight line with one another.
 
 .. _byrne-i-14:
 
-Proposition I.14 — Converse of Straight-Angle Sum
-=================================================
+Proposition I.14 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XIV. Theorem (*Pickering p. 14*)
 

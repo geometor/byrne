@@ -10,10 +10,10 @@
 
 .. _byrne-i-7-commentary:
 
-Commentary on Proposition I.7: Uniqueness of Triangle Construction on a Base
-============================================================================
+Commentary — Proposition I.7
+============================
 
-.. rubric:: Pickering Folio 0041 (p. 7) · Book I Chromatic Apparatus
+.. rubric:: Uniqueness of Triangle Construction on a Base · Pickering Folio 0041 (p. 7) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

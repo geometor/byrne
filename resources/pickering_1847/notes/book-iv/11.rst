@@ -10,10 +10,10 @@
 
 .. _byrne-iv-11-commentary:
 
-Commentary on Proposition IV.11: Five Pentagon Sides in Four Inks & Exact Pentagonal Quadrances
-===============================================================================================
+Commentary — Proposition IV.11
+==============================
 
-.. rubric:: Pickering Folio 0171 (p. 137) & Pentagonal Radical Tower (IV.11 · G.224)
+.. rubric:: Regular Pentagon Inscribed in a Circle — Five Pentagon Sides in Four Inks & Exact Pentagonal Quadrances · Pickering Folio 0171 (p. 137) & Pentagonal Radical Tower (IV.11 · G.224)
 
 Register-Pressure Resolution via ``red dotted``
 -----------------------------------------------

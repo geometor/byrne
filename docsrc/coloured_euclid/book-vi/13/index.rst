@@ -3,16 +3,17 @@
 :proposition: 13
 :order: 13
 :type: proposition
-:title: Proposition VI.13 — Mean Proportional Between Two Straight Lines
+:title: Proposition VI.13 — Problem
+:breadcrumb_title: Proposition VI.13 — Problem
 :folio: 0265
 :folios: 0265
 :page: 231
-:excerpt: To two given straight lines to find a mean proportional.
+:excerpt: Mean Proportional Between Two Straight Lines — To two given straight lines to find a mean proportional.
 
 .. _byrne-vi-13:
 
-Proposition VI.13 — Mean Proportional Between Two Straight Lines
-================================================================
+Proposition VI.13 — Problem
+===========================
 
 .. rubric:: Book VI, Proposition XIII. Problem (*Pickering p. 231*)
 

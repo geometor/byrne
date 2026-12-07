@@ -10,10 +10,10 @@
 
 .. _byrne-iii-28-commentary:
 
-Commentary on Proposition III.28: Equal Chords Cut Off Equal Arcs
-=================================================================
+Commentary — Proposition III.28
+===============================
 
-.. rubric:: Pickering Folio 0146 (p. 112) · Book III Chromatic Apparatus
+.. rubric:: Equal Chords Cut Off Equal Arcs · Pickering Folio 0146 (p. 112) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

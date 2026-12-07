@@ -10,10 +10,10 @@
 
 .. _byrne-iii-35-commentary:
 
-Commentary on Proposition III.35: Intersecting Chords Power Theorem
-===================================================================
+Commentary — Proposition III.35
+===============================
 
-.. rubric:: Pickering Folio 0154 (p. 120) · Book III Chromatic Apparatus
+.. rubric:: Intersecting Chords Power Theorem · Pickering Folio 0154 (p. 120) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

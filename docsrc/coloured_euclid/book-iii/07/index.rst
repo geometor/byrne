@@ -3,16 +3,17 @@
 :proposition: 7
 :order: 7
 :type: proposition
-:title: Proposition III.7 — Segments from a Non-Central Interior Point
+:title: Proposition III.7 — Theorem
+:breadcrumb_title: Proposition III.7 — Theorem
 :folio: 0114
 :folios: 0114, 0115
 :page: 80
-:excerpt: If on the diameter of a circle a point be taken which is not the centre of the circle, and from the point straight lines fall upon the circle, that will be greatest on which the centre is, the remainder of the same diameter will be least, and of the rest the nearer to the straight line through the centre is always greater than the more remote, and only two equal straight lines will fall from the point on the circle, one on each side of the least straight line.
+:excerpt: Segments from a Non-Central Interior Point — If on the diameter of a circle a point be taken which is not the centre of the circle, and from the point straight lines fall upon the circle, that will be greatest on which the centre is, the remainder of the same diameter will be least, and of the rest the nearer to the straight line through the centre is always greater than the more remote, and only two equal straight lines will fall from the point on the circle, one on each side of the least straight line.
 
 .. _byrne-iii-7:
 
-Proposition III.7 — Segments from a Non-Central Interior Point
-==============================================================
+Proposition III.7 — Theorem
+===========================
 
 .. rubric:: Book III, Proposition VII. Theorem (*Pickering pp. 80–81*)
 

@@ -7,8 +7,10 @@
 
 .. _byrne-vi-29-summary:
 
-Summary — Proposition VI.29: Application of Areas Exceeding by a Similar Parallelogram
-======================================================================================
+Summary — Proposition VI.29
+===========================
+
+.. rubric:: Application of Areas Exceeding by a Similar Parallelogram
 
 Proposition VI.29 executes hyperbolic application of areas—stated by Byrne in the direct rectangular form solving :math:`x(x + a) = c^2`: producing a given straight line (:byrne-line:`blue solid-dotted`) so that the rectangle contained by the whole produced line and its extension equals a given square (the square on :byrne-line:`black solid`). Combining the half-line and target side as legs of a right triangle (``I.47``) and sweeping its hypotenuse onto the baseline yields the exact extension by ``II.6``.
 

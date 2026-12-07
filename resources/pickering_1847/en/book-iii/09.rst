@@ -3,16 +3,17 @@
 :proposition: 9
 :order: 9
 :type: proposition
-:title: Proposition III.9 — Point with Three Equal Segments Is the Centre
+:title: Proposition III.9 — Theorem
+:breadcrumb_title: Proposition III.9 — Theorem
 :folio: 0119
 :folios: 0119
 :page: 85
-:excerpt: If a point be taken within a circle, and more than two equal straight lines fall from the point on the circle, the point taken is the centre of the circle.
+:excerpt: Point with Three Equal Segments Is the Centre — If a point be taken within a circle, and more than two equal straight lines fall from the point on the circle, the point taken is the centre of the circle.
 
 .. _byrne-iii-9:
 
-Proposition III.9 — Point with Three Equal Segments Is the Centre
-=================================================================
+Proposition III.9 — Theorem
+===========================
 
 .. rubric:: Book III, Proposition IX. Theorem (*Pickering p. 85*)
 

@@ -3,16 +3,17 @@
 :proposition: 17
 :order: 17
 :type: proposition
-:title: Proposition III.17 — Drawing a Tangent from an Exterior Point
+:title: Proposition III.17 — Problem
+:breadcrumb_title: Proposition III.17 — Problem
 :folio: 0132
 :folios: 0132, 0133
 :page: 98
-:excerpt: From a given point to draw a straight line touching a given circle.
+:excerpt: Drawing a Tangent from an Exterior Point — From a given point to draw a straight line touching a given circle.
 
 .. _byrne-iii-17:
 
-Proposition III.17 — Drawing a Tangent from an Exterior Point
-=============================================================
+Proposition III.17 — Problem
+============================
 
 .. rubric:: Book III, Proposition XVII. Problem (*Pickering pp. 98–99*)
 

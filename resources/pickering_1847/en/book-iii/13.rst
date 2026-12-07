@@ -3,16 +3,17 @@
 :proposition: 13
 :order: 13
 :type: proposition
-:title: Proposition III.13 — Circles Touch in at Most One Point
+:title: Proposition III.13 — Theorem
+:breadcrumb_title: Proposition III.13 — Theorem
 :folio: 0124
 :folios: 0124, 0125
 :page: 90
-:excerpt: A circle does not touch a circle at more points than one, whether it touch it internally or externally.
+:excerpt: Circles Touch in at Most One Point — A circle does not touch a circle at more points than one, whether it touch it internally or externally.
 
 .. _byrne-iii-13:
 
-Proposition III.13 — Circles Touch in at Most One Point
-=======================================================
+Proposition III.13 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XIII. Theorem (*Pickering pp. 90–91*)
 

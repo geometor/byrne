@@ -10,10 +10,10 @@
 
 .. _byrne-v-2-commentary:
 
-Commentary on Proposition V.2: Sum of Equimultiples Is Same Multiple of Whole
-=============================================================================
+Commentary — Proposition V.2
+============================
 
-.. rubric:: Pickering Folio 0182 (p. 148) · Book V Chromatic Apparatus
+.. rubric:: Sum of Equimultiples Is Same Multiple of Whole · Pickering Folio 0182 (p. 148) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

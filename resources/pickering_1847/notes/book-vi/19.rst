@@ -10,10 +10,10 @@
 
 .. _byrne-vi-19-commentary:
 
-Commentary on Proposition VI.19: Ratio of Similar Triangles Is Duplicate Ratio of Sides
-=======================================================================================
+Commentary — Proposition VI.19
+==============================
 
-.. rubric:: Pickering Folio 0275 (pp. 241–242) · Book VI Chromatic Apparatus
+.. rubric:: Ratio of Similar Triangles Is Duplicate Ratio of Sides · Pickering Folio 0275 (pp. 241–242) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

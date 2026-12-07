@@ -7,8 +7,10 @@
 
 .. _byrne-iii-1-summary:
 
-Summary — Proposition III.1: Finding the Centre of a Circle
-===========================================================
+Summary — Proposition III.1
+===========================
+
+.. rubric:: Finding the Centre of a Circle
 
 Proposition ``III.1`` solves the opening constructive problem of Book III: given a circle (:byrne-circle:`blue`), locate its centre by drawing any chord, erecting its perpendicular bisector across the circle, and bisecting the resulting diameter, with uniqueness proved by reductio ad absurdum.
 

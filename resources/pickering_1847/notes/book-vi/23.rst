@@ -10,10 +10,10 @@
 
 .. _byrne-vi-23-commentary:
 
-Commentary on Proposition VI.23: Equiangular Parallelograms Have Ratio Compounded of Sides
-==========================================================================================
+Commentary — Proposition VI.23
+==============================
 
-.. rubric:: Pickering Folio 0283 (p. 249) · Book VI Chromatic Apparatus
+.. rubric:: Equiangular Parallelograms Have Ratio Compounded of Sides · Pickering Folio 0283 (p. 249) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

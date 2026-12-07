@@ -3,16 +3,17 @@
 :proposition: 29
 :order: 29
 :type: proposition
-:title: Proposition I.29 — Parallel Transversal Angle Equalities
+:title: Proposition I.29 — Theorem
+:breadcrumb_title: Proposition I.29 — Theorem
 :folio: 0064
 :folios: 0064
 :page: 30
-:excerpt: A straight line falling on parallel straight lines makes the alternate angles equal to one another, the exterior angle equal to the interior and opposite angle, and the interior angles on the same side equal to two right angles.
+:excerpt: Parallel Transversal Angle Equalities — A straight line falling on parallel straight lines makes the alternate angles equal to one another, the exterior angle equal to the interior and opposite angle, and the interior angles on the same side equal to two right angles.
 
 .. _byrne-i-29:
 
-Proposition I.29 — Parallel Transversal Angle Equalities
-========================================================
+Proposition I.29 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXIX. Theorem (*Pickering p. 30*)
 

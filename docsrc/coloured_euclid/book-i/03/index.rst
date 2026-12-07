@@ -3,16 +3,17 @@
 :proposition: 3
 :order: 3
 :type: proposition
-:title: Proposition I.3 — Cutting Off a Part Equal to a Less Line
+:title: Proposition I.3 — Problem
+:breadcrumb_title: Proposition I.3 — Problem
 :folio: 0037
 :folios: 0037
 :page: 3
-:excerpt: Given two unequal straight lines, to cut off from the greater a straight line equal to the less.
+:excerpt: Cutting Off a Part Equal to a Less Line — Given two unequal straight lines, to cut off from the greater a straight line equal to the less.
 
 .. _byrne-i-3:
 
-Proposition I.3 — Cutting Off a Part Equal to a Less Line
-=========================================================
+Proposition I.3 — Problem
+=========================
 
 .. rubric:: Book I, Proposition III. Problem (*Pickering p. 3*)
 

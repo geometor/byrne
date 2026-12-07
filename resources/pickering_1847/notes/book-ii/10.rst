@@ -10,10 +10,10 @@
 
 .. _byrne-ii-10-commentary:
 
-Commentary on Proposition II.10: Sum of Squares of Bisected and Produced Line
-=============================================================================
+Commentary — Proposition II.10
+==============================
 
-.. rubric:: Pickering Folio 0098 (pp. 64–65) · Book II Chromatic Apparatus
+.. rubric:: Sum of Squares of Bisected and Produced Line · Pickering Folio 0098 (pp. 64–65) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -3,16 +3,17 @@
 :proposition: 10
 :order: 10
 :type: proposition
-:title: Proposition III.10 — Two Circles Intersect in at Most Two Points
+:title: Proposition III.10 — Theorem
+:breadcrumb_title: Proposition III.10 — Theorem
 :folio: 0120
 :folios: 0120
 :page: 86
-:excerpt: A circle does not cut a circle at more points than two.
+:excerpt: Two Circles Intersect in at Most Two Points — A circle does not cut a circle at more points than two.
 
 .. _byrne-iii-10:
 
-Proposition III.10 — Two Circles Intersect in at Most Two Points
-================================================================
+Proposition III.10 — Theorem
+============================
 
 .. rubric:: Book III, Proposition X. Theorem (*Pickering p. 86*)
 

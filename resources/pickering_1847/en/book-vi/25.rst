@@ -3,16 +3,17 @@
 :proposition: 25
 :order: 25
 :type: proposition
-:title: Proposition VI.25 — Figure Similar to One and Equal to Another
+:title: Proposition VI.25 — Problem
+:breadcrumb_title: Proposition VI.25 — Problem
 :folio: 0285
 :folios: 0285, 0286
 :page: 251
-:excerpt: To construct one and the same figure similar to a given rectilineal figure and equal to another given rectilineal figure.
+:excerpt: Figure Similar to One and Equal to Another — To construct one and the same figure similar to a given rectilineal figure and equal to another given rectilineal figure.
 
 .. _byrne-vi-25:
 
-Proposition VI.25 — Figure Similar to One and Equal to Another
-==============================================================
+Proposition VI.25 — Problem
+===========================
 
 .. rubric:: Book VI, Proposition XXV. Problem (*Pickering pp. 251–252*)
 

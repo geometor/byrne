@@ -7,8 +7,10 @@
 
 .. _byrne-iii-7-summary:
 
-Summary — Proposition III.7: Segments from a Non-Central Interior Point
-=======================================================================
+Summary — Proposition III.7
+===========================
+
+.. rubric:: Segments from a Non-Central Interior Point
 
 Proposition ``III.7`` orders all straight segments from a non-central interior point to the circumference: the diametral ray through the centre is greatest, the complementary diameter segment is least, rays nearer the centre-line exceed more remote ones, and equal-angle pairs are unique.
 

@@ -3,16 +3,17 @@
 :proposition: 18
 :order: 18
 :type: proposition
-:title: Proposition VI.18 — Constructing a Similar Rectilineal Figure on a Given Line
+:title: Proposition VI.18 — Problem
+:breadcrumb_title: Proposition VI.18 — Problem
 :folio: 0273
 :folios: 0273, 0274
 :page: 239
-:excerpt: On a given straight line to describe a rectilinear figure similar and similarly situated to a given rectilinear figure.
+:excerpt: Constructing a Similar Rectilineal Figure on a Given Line — On a given straight line to describe a rectilinear figure similar and similarly situated to a given rectilinear figure.
 
 .. _byrne-vi-18:
 
-Proposition VI.18 — Constructing a Similar Rectilineal Figure on a Given Line
-=============================================================================
+Proposition VI.18 — Problem
+===========================
 
 .. rubric:: Book VI, Proposition XVIII. Problem (*Pickering pp. 239–240*)
 

@@ -10,10 +10,10 @@
 
 .. _byrne-iii-13-commentary:
 
-Commentary on Proposition III.13: Circles Touch in at Most One Point
-====================================================================
+Commentary — Proposition III.13
+===============================
 
-.. rubric:: Pickering Folio 0124 (pp. 90–91) · Book III Chromatic Apparatus
+.. rubric:: Circles Touch in at Most One Point · Pickering Folio 0124 (pp. 90–91) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

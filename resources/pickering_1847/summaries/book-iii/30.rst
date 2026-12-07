@@ -7,8 +7,10 @@
 
 .. _byrne-iii-30-summary:
 
-Summary — Proposition III.30: Bisecting a Given Circumference
-=============================================================
+Summary — Proposition III.30
+============================
+
+.. rubric:: Bisecting a Given Circumference
 
 Proposition ``III.30`` solves the constructive problem of bisecting any given circular arc using straightedge and compass.
 

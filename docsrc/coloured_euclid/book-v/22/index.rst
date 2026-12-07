@@ -3,16 +3,17 @@
 :proposition: 22
 :order: 27
 :type: proposition
-:title: Proposition V.22 — Ex Aequali (Equality of Distance)
+:title: Proposition V.22 — Theorem
+:breadcrumb_title: Proposition V.22 — Theorem
 :folio: 0227
 :folios: 0227, 0228
 :page: 193
-:excerpt: If there be any number of magnitudes whatever, and others equal to them in multitude, which taken two and two together are in the same ratio, they will also be in the same ratio ex aequali.
+:excerpt: Ex Aequali (Equality of Distance) — If there be any number of magnitudes whatever, and others equal to them in multitude, which taken two and two together are in the same ratio, they will also be in the same ratio ex aequali.
 
 .. _byrne-v-22:
 
-Proposition V.22 — Ex Aequali (Equality of Distance)
-====================================================
+Proposition V.22 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XXII. Theorem (*Pickering p. 193* · ``G.282``)
 

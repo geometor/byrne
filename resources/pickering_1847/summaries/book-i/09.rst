@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.9: Bisecting a Rectilineal Angle
+:title: Summary — Proposition I.9
 :folios: 0043
 :page: 9
 :folio: 0043
 
 .. _byrne-i-9-summary:
 
-Summary — Proposition I.9: Bisecting a Rectilineal Angle
-========================================================
+Summary — Proposition I.9
+=========================
+
+.. rubric:: Bisecting a Rectilineal Angle
 
 Proposition I.9 constructs the bisector of any given rectilineal angle. Taking an arbitrary point on one leg, cutting an equal segment on the other leg (I.3), joining the endpoints, and constructing an equilateral triangle on the opposite side of that chord (I.1) locates a symmetric vertex whose join to the original apex divides the angle into two equal halves.
 

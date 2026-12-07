@@ -10,10 +10,10 @@
 
 .. _byrne-i-30-commentary:
 
-Commentary on Proposition I.30: Transitivity of Parallelism
-===========================================================
+Commentary — Proposition I.30
+=============================
 
-.. rubric:: Pickering Folio 0065 (p. 31) · Book I Chromatic Apparatus
+.. rubric:: Transitivity of Parallelism · Pickering Folio 0065 (p. 31) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

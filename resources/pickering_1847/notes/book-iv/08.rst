@@ -10,10 +10,10 @@
 
 .. _byrne-iv-8-commentary:
 
-Commentary on Proposition IV.8: Inscribing a Circle in a Square
-===============================================================
+Commentary — Proposition IV.8
+=============================
 
-.. rubric:: Pickering Folio 0167 (p. 133) · Book IV Chromatic Apparatus
+.. rubric:: Inscribing a Circle in a Square · Pickering Folio 0167 (p. 133) · Book IV Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

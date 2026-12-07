@@ -3,16 +3,17 @@
 :proposition: 15
 :order: 15
 :type: proposition
-:title: Proposition VI.15 — Reciprocal Sides of Equal Triangles Sharing an Angle
+:title: Proposition VI.15 — Theorem
+:breadcrumb_title: Proposition VI.15 — Theorem
 :folio: 0268
 :folios: 0268, 0269
 :page: 234
-:excerpt: In equal triangles which have one angle equal to one angle the sides about the equal angles are reciprocally proportional; and those triangles which have one angle equal to one angle, and in which the sides about the equal angles are reciprocally proportional, are equal.
+:excerpt: Reciprocal Sides of Equal Triangles Sharing an Angle — In equal triangles which have one angle equal to one angle the sides about the equal angles are reciprocally proportional; and those triangles which have one angle equal to one angle, and in which the sides about the equal angles are reciprocally proportional, are equal.
 
 .. _byrne-vi-15:
 
-Proposition VI.15 — Reciprocal Sides of Equal Triangles Sharing an Angle
-========================================================================
+Proposition VI.15 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XV. Theorem (*Pickering pp. 234–235*)
 

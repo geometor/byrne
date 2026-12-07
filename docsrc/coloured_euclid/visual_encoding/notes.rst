@@ -2,15 +2,15 @@
 :folios: 0014
 :page: x
 :type: notes
-:title: Visual Encoding Notes
+:title: Notes — Pointer-Free Visual Pseudocode
 
 .. _byrne-visual-encoding-notes:
 .. _byrne-unit-7-notes:
 
-Visual Encoding Notes: Compiler Diagnostics & Interactive Synthesis
-===================================================================
+Notes — Pointer-Free Visual Pseudocode
+======================================
 
-.. rubric:: Static Register Checking & Future Extensions
+.. rubric:: Compiler Diagnostics, Static Register Checking & Interactive Synthesis
 
 Automated Register Auditing (:func:`~geometor.byrne.pseudocode.analyze_visual_registers`)
 -----------------------------------------------------------------------------------------
@@ -25,22 +25,6 @@ Interactive Synergy in the Browser
 
 In print (1847), a reader still locates a :byrne-rect:`yellow filled` token on the diagram by color perception alone. In ``geometor/byrne``, ``byrne_interactive.js`` and ``geometor_interactive.js`` unite Byrne's pass-by-value color tokens with GEOMETOR's exact ``data-ref`` graph—so hovering or locking any inline glyph dims unrelated ink and pulses the exact SymPy-constructed geometric entity!
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0014``
-     - x
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0014.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0014.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0014.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/visual_encoding <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/visual_encoding>`_.
+   **Archival Provenance:** Folio ``0014`` (p. x) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/visual_encoding>`_.

@@ -7,8 +7,10 @@
 
 .. _byrne-v-12-summary:
 
-Summary — Proposition V.12: Ratio of Sum of Antecedents to Sum of Consequents
-=============================================================================
+Summary — Proposition V.12
+==========================
+
+.. rubric:: Ratio of Sum of Antecedents to Sum of Consequents
 
 Proposition V.12 proves that in any chain of equal ratios among homogeneous magnitudes, the sum of all antecedents stands to the sum of all consequents in the same ratio as any single antecedent to its consequent. Taking arbitrary equimultiples of all antecedents and consequents, ``V.1`` distributes multiplication across the sums while ``V.def.5`` aligns every individual inequality in the same direction, forcing the summed multiples to share that identical order relation.
 

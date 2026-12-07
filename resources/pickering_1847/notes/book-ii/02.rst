@@ -10,10 +10,10 @@
 
 .. _byrne-ii-2-commentary:
 
-Commentary on Proposition II.2: Sum of Rectangles on Parts Equals Square
-========================================================================
+Commentary — Proposition II.2
+=============================
 
-.. rubric:: Pickering Folio 0088 (p. 54) · Book II Chromatic Apparatus
+.. rubric:: Sum of Rectangles on Parts Equals Square · Pickering Folio 0088 (p. 54) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

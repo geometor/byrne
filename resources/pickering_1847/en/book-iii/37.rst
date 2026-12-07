@@ -3,7 +3,8 @@
 :proposition: 37
 :order: 37
 :type: proposition
-:title: Proposition III.37 — Converse of Tangent-Secant Power
+:title: Proposition III.37 — Theorem
+:breadcrumb_title: Proposition III.37 — Theorem
 :folio: 0156
 :folios: 0156
 :page: 122
@@ -11,8 +12,8 @@
 
 .. _byrne-iii-37:
 
-Proposition III.37 — Converse of Tangent-Secant Power
-=====================================================
+Proposition III.37 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXXVII. Theorem (*Pickering p. 122*)
 

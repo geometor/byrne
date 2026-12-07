@@ -3,16 +3,17 @@
 :proposition: 25
 :order: 30
 :type: proposition
-:title: Proposition V.25 — Greatest and Least of Four Proportionals Exceed Middle Pair
+:title: Proposition V.25 — Theorem
+:breadcrumb_title: Proposition V.25 — Theorem
 :folio: 0233
 :folios: 0233
 :page: 199
-:excerpt: If four magnitudes be proportional, the greatest and the least are greater than the remaining two.
+:excerpt: Greatest and Least of Four Proportionals Exceed Middle Pair — If four magnitudes be proportional, the greatest and the least are greater than the remaining two.
 
 .. _byrne-v-25:
 
-Proposition V.25 — Greatest and Least of Four Proportionals Exceed Middle Pair
-==============================================================================
+Proposition V.25 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XXV. Theorem (*Pickering p. 199*)
 

@@ -10,10 +10,10 @@
 
 .. _byrne-iv-3-commentary:
 
-Commentary on Proposition IV.3: Circumscribing a Triangle Equiangular to a Given Triangle
-=========================================================================================
+Commentary — Proposition IV.3
+=============================
 
-.. rubric:: Pickering Folio 0161 (pp. 127–128) · Book IV Chromatic Apparatus
+.. rubric:: Circumscribing a Triangle Equiangular to a Given Triangle · Pickering Folio 0161 (pp. 127–128) · Book IV Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

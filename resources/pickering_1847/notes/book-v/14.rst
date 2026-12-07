@@ -10,10 +10,10 @@
 
 .. _byrne-v-14-commentary:
 
-Commentary on Proposition V.14: Order Preservation Among Proportionals of Same Kind
-===================================================================================
+Commentary — Proposition V.14
+=============================
 
-.. rubric:: Pickering Folio 0212 (p. 178) · Book V Chromatic Apparatus
+.. rubric:: Order Preservation Among Proportionals of Same Kind · Pickering Folio 0212 (p. 178) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

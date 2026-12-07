@@ -10,10 +10,10 @@
 
 .. _byrne-i-8-commentary:
 
-Commentary on Proposition I.8: Side-Side-Side Congruence
-========================================================
+Commentary — Proposition I.8
+============================
 
-.. rubric:: Pickering Folio 0042 (p. 8) · Book I Chromatic Apparatus
+.. rubric:: Side-Side-Side Congruence · Pickering Folio 0042 (p. 8) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

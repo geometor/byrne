@@ -1,6 +1,6 @@
 :book: II
 :type: notes
-:title: Book II Notes — Half-Filled Woodblocks & Q(phi) Areas
+:title: Notes — Book II
 :folio: 0085
 :folios: 0085
 :page: 51
@@ -8,10 +8,10 @@
 .. _byrne-book-ii-notes:
 .. _byrne-unit-3-notes:
 
-Book II Notes: Exact :math:`\mathbb{Q}(\phi)` Coordinates & Half-Filled Woodblocks
-==================================================================================
+Notes — Book II
+===============
 
-.. rubric:: Typographic & Symbolic Commentary on Book II
+.. rubric:: Exact Q(phi) Coordinates, Half-Filled Woodblocks & Typographic Commentary on Book II
 
 Why Byrne Invented Half-Filled Squares in ``II.4``
 --------------------------------------------------

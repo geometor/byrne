@@ -2,7 +2,8 @@
 :book: VI
 :order: 0
 :type: definitions
-:title: Book VI Definitions (I–IV)
+:title: Book VI Definitions
+:breadcrumb_title: Book VI Definitions
 :folio: 0245
 :folios: 0245
 :page: 211
@@ -10,10 +11,10 @@
 
 .. _byrne-vi-defs:
 
-Book VI Definitions (I–IV)
-==========================
+Book VI Definitions
+===================
 
-.. rubric:: Similarity, Reciprocity, Extreme & Mean Ratio and Altitude (*Pickering p. [211], Leaf 245*)
+.. rubric:: Definitions I–IV — Similarity, Reciprocity, Extreme & Mean Ratio and Altitude (*Pickering p. [211], Leaf 245*)
 
 .. picture:: 0245.g1.png
    :alt: Book VI Definitions solid blue similar triangles with golden and red comparison lines (Leaf 245, p. [211]).

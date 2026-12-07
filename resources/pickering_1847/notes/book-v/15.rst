@@ -10,10 +10,10 @@
 
 .. _byrne-v-15-commentary:
 
-Commentary on Proposition V.15: Magnitudes Have Same Ratio as Their Equimultiples
-=================================================================================
+Commentary — Proposition V.15
+=============================
 
-.. rubric:: Pickering Folio 0213 (p. 179) · Book V Chromatic Apparatus
+.. rubric:: Magnitudes Have Same Ratio as Their Equimultiples · Pickering Folio 0213 (p. 179) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

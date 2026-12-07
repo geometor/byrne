@@ -7,8 +7,10 @@
 
 .. _byrne-iii-5-summary:
 
-Summary — Proposition III.5: Intersecting Circles Are Not Concentric
-====================================================================
+Summary — Proposition III.5
+===========================
+
+.. rubric:: Intersecting Circles Are Not Concentric
 
 Proposition ``III.5`` opens Euclid's analysis of two-circle configurations by proving that two circles which intersect cannot share a common centre.
 

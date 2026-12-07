@@ -10,10 +10,10 @@
 
 .. _byrne-iii-5-commentary:
 
-Commentary on Proposition III.5: Intersecting Circles Are Not Concentric
-========================================================================
+Commentary — Proposition III.5
+==============================
 
-.. rubric:: Pickering Folio 0112 (p. 78) · Book III Chromatic Apparatus
+.. rubric:: Intersecting Circles Are Not Concentric · Pickering Folio 0112 (p. 78) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

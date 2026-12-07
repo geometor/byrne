@@ -1,16 +1,16 @@
 :book: IV
 :type: notes
-:title: Book IV Notes — Five-Edge Pentagon Overflow & Cyclotomic Radicals
+:title: Notes — Book IV
 :folio: 0157
 :folios: 0157
 :page: 123
 
 .. _byrne-book-iv-notes:
 
-Book IV Notes: Five-Color Overflow in ``IV.11`` & Heronian Integer Incircle
-===========================================================================
+Notes — Book IV
+===============
 
-.. rubric:: Chromatic Register Analysis & Exact Cyclotomic Algebra
+.. rubric:: Five-Color Overflow in IV.11, Heronian Integer Incircle & Exact Cyclotomic Algebra
 
 Solving the Five-Edge Pentagon Paradox on a Four-Ink Press
 ----------------------------------------------------------

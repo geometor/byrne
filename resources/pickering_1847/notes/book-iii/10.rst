@@ -10,10 +10,10 @@
 
 .. _byrne-iii-10-commentary:
 
-Commentary on Proposition III.10: Two Circles Intersect in at Most Two Points
-=============================================================================
+Commentary — Proposition III.10
+===============================
 
-.. rubric:: Pickering Folio 0120 (p. 86) · Book III Chromatic Apparatus
+.. rubric:: Two Circles Intersect in at Most Two Points · Pickering Folio 0120 (p. 86) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

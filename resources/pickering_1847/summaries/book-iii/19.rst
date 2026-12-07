@@ -7,8 +7,10 @@
 
 .. _byrne-iii-19-summary:
 
-Summary — Proposition III.19: Perpendicular to Tangent Passes Through Centre
-============================================================================
+Summary — Proposition III.19
+============================
+
+.. rubric:: Perpendicular to Tangent Passes Through Centre
 
 Proposition ``III.19`` completes Euclid's tangent-radius triad (``III.16``, ``III.18``, ``III.19``): the straight line erected perpendicular to a tangent at its point of contact necessarily passes through the centre of the circle.
 

@@ -1,6 +1,6 @@
 :book: III
 :type: summary
-:title: Book III Summary — Cyclic Angles & Power of a Point
+:title: Summary — Book III
 :folio: 0105
 :folios: 0105
 :page: 71
@@ -8,10 +8,10 @@
 .. _byrne-book-iii-summary:
 .. _byrne-unit-4-summary:
 
-Book III Summary: Cyclic Angles & Power of a Point
-==================================================
+Summary — Book III
+==================
 
-.. rubric:: How Book I Triangle Laws & Book II Algebra Unlock the Circle
+.. rubric:: Cyclic Angles & Power of a Point: How Book I Triangle Laws & Book II Algebra Unlock the Circle
 
 1. **Inscribed & Semicircular Angles (:ref:`III.20 <byrne-iii-20>`, :ref:`III.31 <byrne-iii-31>`)**:
    Combining isosceles radius triangles (:ref:`I.5 <byrne-i-5>`) with the exterior-angle theorem (:ref:`I.32 <byrne-i-32>`) proves that central angles double inscribed angles (:ref:`III.20 <byrne-iii-20>`) and that every angle inscribed in a semicircle is a right angle (:ref:`III.31 <byrne-iii-31>`).

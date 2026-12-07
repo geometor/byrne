@@ -3,16 +3,17 @@
 :proposition: 2
 :order: 2
 :type: proposition
-:title: Proposition III.2 — Chord Lies Wholly Within the Circle
+:title: Proposition III.2 — Theorem
+:breadcrumb_title: Proposition III.2 — Theorem
 :folio: 0109
 :folios: 0109
 :page: 75
-:excerpt: If on the circumference of a circle two points be taken at random, the straight line joining the points will fall within the circle.
+:excerpt: Chord Lies Wholly Within the Circle — If on the circumference of a circle two points be taken at random, the straight line joining the points will fall within the circle.
 
 .. _byrne-iii-2:
 
-Proposition III.2 — Chord Lies Wholly Within the Circle
-=======================================================
+Proposition III.2 — Theorem
+===========================
 
 .. rubric:: Book III, Proposition II. Theorem (*Pickering p. 75*)
 

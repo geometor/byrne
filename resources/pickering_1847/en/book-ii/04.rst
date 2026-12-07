@@ -3,17 +3,18 @@
 :proposition: 4
 :order: 4
 :type: proposition
-:title: Proposition II.4 — Binomial Square
+:title: Proposition II.4 — Theorem
+:breadcrumb_title: Proposition II.4 — Theorem
 :folio: 0090
 :folios: 0090, 0091
 :page: 56
 :featured_image: /_static/figures/ii4.svg
-:excerpt: If a straight line be cut at random, the square on the whole is equal to the squares on the segments and twice the rectangle contained by the segments.
+:excerpt: Binomial Square — If a straight line be cut at random, the square on the whole is equal to the squares on the segments and twice the rectangle contained by the segments.
 
 .. _byrne-ii-4:
 
-Proposition II.4 — Binomial Square
-==================================
+Proposition II.4 — Theorem
+==========================
 
 .. rubric:: Book II, Proposition IV. Theorem (*Pickering p. 56* · ``G.147``)
 

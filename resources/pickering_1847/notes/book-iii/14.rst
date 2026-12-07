@@ -10,10 +10,10 @@
 
 .. _byrne-iii-14-commentary:
 
-Commentary on Proposition III.14: Equal Chords Are Equidistant from the Centre
-==============================================================================
+Commentary — Proposition III.14
+===============================
 
-.. rubric:: Pickering Folio 0126 (pp. 92–93) · Book III Chromatic Apparatus
+.. rubric:: Equal Chords Are Equidistant from the Centre · Pickering Folio 0126 (pp. 92–93) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

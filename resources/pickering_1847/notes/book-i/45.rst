@@ -10,10 +10,10 @@
 
 .. _byrne-i-45-commentary:
 
-Commentary on Proposition I.45: Parallelogram Equal to Any Rectilineal Figure
-=============================================================================
+Commentary — Proposition I.45
+=============================
 
-.. rubric:: Pickering Folio 0080 (p. 46) · Book I Chromatic Apparatus
+.. rubric:: Parallelogram Equal to Any Rectilineal Figure · Pickering Folio 0080 (p. 46) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

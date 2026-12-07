@@ -3,16 +3,17 @@
 :proposition: 13
 :order: 13
 :type: proposition
-:title: Proposition I.13 — Adjacent Angles Equal Two Right Angles
+:title: Proposition I.13 — Theorem
+:breadcrumb_title: Proposition I.13 — Theorem
 :folio: 0047
 :folios: 0047
 :page: 13
-:excerpt: If a straight line set up on a straight line make angles, it will make either two right angles or angles equal to two right angles.
+:excerpt: Adjacent Angles Equal Two Right Angles — If a straight line set up on a straight line make angles, it will make either two right angles or angles equal to two right angles.
 
 .. _byrne-i-13:
 
-Proposition I.13 — Adjacent Angles Equal Two Right Angles
-=========================================================
+Proposition I.13 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XIII. Theorem (*Pickering p. 13*)
 

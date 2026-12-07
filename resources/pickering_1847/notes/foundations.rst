@@ -2,15 +2,15 @@
 :folios: 0011
 :page: vii
 :type: notes
-:title: Foundations Notes
+:title: Notes — Preliminaries
 
 .. _byrne-foundations-notes:
 .. _byrne-unit-1-notes:
 
-Foundations Notes: Chiswick Press Printing, Simson Numbering & Reception
-========================================================================
+Notes — Preliminaries
+=====================
 
-.. rubric:: Historical, Typographic & Epistemological Commentary
+.. rubric:: Chiswick Press Printing, Simson Numbering & Reception · Historical, Typographic & Epistemological Commentary
 
 Chiswick Press Four-Run Relief Registration
 -------------------------------------------

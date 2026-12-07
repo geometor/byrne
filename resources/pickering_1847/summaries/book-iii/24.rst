@@ -7,8 +7,10 @@
 
 .. _byrne-iii-24-summary:
 
-Summary — Proposition III.24: Similar Segments on Equal Chords Are Equal
-========================================================================
+Summary — Proposition III.24
+============================
+
+.. rubric:: Similar Segments on Equal Chords Are Equal
 
 Proposition ``III.24`` translates the uniqueness of ``III.23`` into segment congruence: similar circular segments standing upon equal straight chords are equal to one another in area and arc.
 

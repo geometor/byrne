@@ -3,16 +3,17 @@
 :proposition: 1
 :order: 1
 :type: proposition
-:title: Proposition IV.1 — Placing a Chord Equal to a Given Line
+:title: Proposition IV.1 — Problem
+:breadcrumb_title: Proposition IV.1 — Problem
 :folio: 0159
 :folios: 0159
 :page: 125
-:excerpt: Into a given circle to fit a straight line equal to a given straight line which is not greater than the diameter of the circle.
+:excerpt: Placing a Chord Equal to a Given Line — Into a given circle to fit a straight line equal to a given straight line which is not greater than the diameter of the circle.
 
 .. _byrne-iv-1:
 
-Proposition IV.1 — Placing a Chord Equal to a Given Line
-========================================================
+Proposition IV.1 — Problem
+==========================
 
 .. rubric:: Book IV, Proposition I. Problem (*Pickering p. 125*)
 

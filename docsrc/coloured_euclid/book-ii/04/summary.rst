@@ -7,8 +7,10 @@
 
 .. _byrne-ii-4-summary:
 
-Summary — Proposition II.4: Binomial Square
-===========================================
+Summary — Proposition II.4
+==========================
+
+.. rubric:: Binomial Square
 
 Proposition ``II.4`` establishes the binomial square identity :math:`(a + b)^2 = a^2 + b^2 + 2ab`: the square on a divided line equals the squares on its two segments (:byrne-line:`blue solid`, :byrne-line:`red solid`) plus twice the rectangle they contain.
 

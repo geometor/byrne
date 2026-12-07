@@ -3,16 +3,17 @@
 :proposition: 11
 :order: 11
 :type: proposition
-:title: Proposition VI.11 — Third Proportional to Two Straight Lines
+:title: Proposition VI.11 — Problem
+:breadcrumb_title: Proposition VI.11 — Problem
 :folio: 0263
 :folios: 0263
 :page: 229
-:excerpt: To two given straight lines to find a third proportional.
+:excerpt: Third Proportional to Two Straight Lines — To two given straight lines to find a third proportional.
 
 .. _byrne-vi-11:
 
-Proposition VI.11 — Third Proportional to Two Straight Lines
-============================================================
+Proposition VI.11 — Problem
+===========================
 
 .. rubric:: Book VI, Proposition XI. Problem (*Pickering p. 229*)
 

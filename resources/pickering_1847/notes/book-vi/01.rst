@@ -10,10 +10,10 @@
 
 .. _byrne-vi-1-commentary:
 
-Commentary on Proposition VI.1: Triangles and Parallelograms of Equal Altitude Are as Bases
-===========================================================================================
+Commentary — Proposition VI.1
+=============================
 
-.. rubric:: Pickering Folio 0246 (pp. 212–213) · Book VI Chromatic Apparatus
+.. rubric:: Triangles and Parallelograms of Equal Altitude Are as Bases · Pickering Folio 0246 (pp. 212–213) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -3,16 +3,17 @@
 :proposition: 45
 :order: 45
 :type: proposition
-:title: Proposition I.45 — Parallelogram Equal to Any Rectilineal Figure
+:title: Proposition I.45 — Problem
+:breadcrumb_title: Proposition I.45 — Problem
 :folio: 0080
 :folios: 0080
 :page: 46
-:excerpt: To construct, in a given rectilineal angle, a parallelogram equal to a given rectilineal figure.
+:excerpt: Parallelogram Equal to Any Rectilineal Figure — To construct, in a given rectilineal angle, a parallelogram equal to a given rectilineal figure.
 
 .. _byrne-i-45:
 
-Proposition I.45 — Parallelogram Equal to Any Rectilineal Figure
-================================================================
+Proposition I.45 — Problem
+==========================
 
 .. rubric:: Book I, Proposition XLV. Problem (*Pickering p. 46*)
 

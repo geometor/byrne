@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.47: The Pythagorean Theorem
+:title: Summary — Proposition I.47
 :folios: 0082, 0083
 :page: 48
 :folio: 0082
 
 .. _byrne-i-47-summary:
 
-Summary — Proposition I.47: The Pythagorean Theorem
-===================================================
+Summary — Proposition I.47
+==========================
+
+.. rubric:: The Pythagorean Theorem
 
 Spanning Pickering pages 48–49 (Leaves 82–83), Proposition I.47 crowns Book I with the Pythagorean Theorem: in any right-angled triangle, the square on the hypotenuse (:byrne-line:`red solid`) equals the sum of the squares on the two legs (:byrne-line:`yellow solid` and :byrne-line:`blue solid`). Constructing squares on all three sides (I.46) and dropping a :byrne-line:`black dotted` altitude parallel (I.31) splits the hypotenuse square into :byrne-rect:`yellow filled` and :byrne-rect:`blue filled` rectangles.
 

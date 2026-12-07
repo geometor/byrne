@@ -10,10 +10,10 @@
 
 .. _byrne-i-39-commentary:
 
-Commentary on Proposition I.39: Equal Triangles on the Same Base Share Parallels
-================================================================================
+Commentary — Proposition I.39
+=============================
 
-.. rubric:: Pickering Folio 0074 (p. 40) · Book I Chromatic Apparatus
+.. rubric:: Equal Triangles on the Same Base Share Parallels · Pickering Folio 0074 (p. 40) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

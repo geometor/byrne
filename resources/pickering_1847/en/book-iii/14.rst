@@ -3,16 +3,17 @@
 :proposition: 14
 :order: 14
 :type: proposition
-:title: Proposition III.14 — Equal Chords Are Equidistant from the Centre
+:title: Proposition III.14 — Theorem
+:breadcrumb_title: Proposition III.14 — Theorem
 :folio: 0126
 :folios: 0126, 0127
 :page: 92
-:excerpt: In a circle equal straight lines are equally distant from the centre, and those which are equally distant from the centre are equal to one another.
+:excerpt: Equal Chords Are Equidistant from the Centre — In a circle equal straight lines are equally distant from the centre, and those which are equally distant from the centre are equal to one another.
 
 .. _byrne-iii-14:
 
-Proposition III.14 — Equal Chords Are Equidistant from the Centre
-=================================================================
+Proposition III.14 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XIV. Theorem (*Pickering pp. 92–93*)
 

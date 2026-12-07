@@ -7,8 +7,10 @@
 
 .. _byrne-ii-3-summary:
 
-Summary — Proposition II.3: Rectangle on Whole and Part Equals Square Plus Part Rectangle
-=========================================================================================
+Summary — Proposition II.3
+==========================
+
+.. rubric:: Rectangle on Whole and Part Equals Square Plus Part Rectangle
 
 Proposition ``II.3`` proves that for any divided straight line, the rectangle contained by the whole line and either part equals the square on that part plus the rectangle contained by the two parts—the geometric form of :math:`(a + b)a = a^2 + ab`.
 

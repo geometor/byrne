@@ -10,10 +10,10 @@
 
 .. _byrne-i-32-commentary:
 
-Commentary on Proposition I.32: Parallel Transport of Angles & Euclid's Fifth Postulate Horizon
-===============================================================================================
+Commentary — Proposition I.32
+=============================
 
-.. rubric:: Composite Angle Wedges & Rational Spread Identities (I.32 · G.125)
+.. rubric:: Exterior Angle & Angle Sum of a Triangle — Parallel Transport of Angles & Euclid's Fifth Postulate Horizon · Composite Angle Wedges & Rational Spread Identities (I.32 · G.125)
 
 Composite Bicolor Wedges on Pickering p. 33
 -------------------------------------------

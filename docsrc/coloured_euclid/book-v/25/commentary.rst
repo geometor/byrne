@@ -10,10 +10,10 @@
 
 .. _byrne-v-25-commentary:
 
-Commentary on Proposition V.25: Greatest and Least of Four Proportionals Exceed Middle Pair
-===========================================================================================
+Commentary — Proposition V.25
+=============================
 
-.. rubric:: Pickering Folio 0233 (p. 199) · Book V Chromatic Apparatus
+.. rubric:: Greatest and Least of Four Proportionals Exceed Middle Pair · Pickering Folio 0233 (p. 199) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,22 +22,6 @@ In :ref:`Proposition V.25 <byrne-v-25>`, :person:`Oliver Byrne <byrne>` renders 
 
 **Logical Citations in Print:** :just:`[V.A] <byrne-v-a>`, :just:`[V.14] <euclid:V.14>`, :just:`V.19`, *hyp*, :just:`[V.A] <byrne-v-a>`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0233``
-     - 199
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0233.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0233.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0233.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-v/25 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-v/25>`_.
+   **Archival Provenance:** Folio ``0233`` (p. 199) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-v/25>`_.

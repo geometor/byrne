@@ -10,10 +10,10 @@
 
 .. _byrne-v-3-commentary:
 
-Commentary on Proposition V.3: Equimultiples of Equimultiples Are Equimultiples
-===============================================================================
+Commentary — Proposition V.3
+============================
 
-.. rubric:: Pickering Folio 0183 (pp. 149–150) · Book V Chromatic Apparatus
+.. rubric:: Equimultiples of Equimultiples Are Equimultiples · Pickering Folio 0183 (pp. 149–150) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

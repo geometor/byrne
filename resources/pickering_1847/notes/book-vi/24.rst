@@ -10,10 +10,10 @@
 
 .. _byrne-vi-24-commentary:
 
-Commentary on Proposition VI.24: Parallelograms About a Diagonal Are Similar to the Whole
-=========================================================================================
+Commentary — Proposition VI.24
+==============================
 
-.. rubric:: Pickering Folio 0284 (p. 250) · Book VI Chromatic Apparatus
+.. rubric:: Parallelograms About a Diagonal Are Similar to the Whole · Pickering Folio 0284 (p. 250) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

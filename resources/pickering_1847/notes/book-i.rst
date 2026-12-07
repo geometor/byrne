@@ -1,6 +1,6 @@
 :book: I
 :type: notes
-:title: Book I Notes — Windmill Geometry & Chromatic Registers
+:title: Notes — Book I
 :folio: 0035
 :folios: 0035
 :page: 1
@@ -8,10 +8,10 @@
 .. _byrne-book-i-notes:
 .. _byrne-unit-2-notes:
 
-Book I Notes: Windmill Geometry, Stroke Disambiguation & The 1847 Title-Page Anomaly
-====================================================================================
+Notes — Book I
+==============
 
-.. rubric:: Archival & Symbolic Commentary on Book I
+.. rubric:: Windmill Geometry, Stroke Disambiguation & The 1847 Title-Page Anomaly · Archival & Symbolic Commentary
 
 Archival Note: The 1847 Title-Page Transposition of ``I.47``
 ------------------------------------------------------------

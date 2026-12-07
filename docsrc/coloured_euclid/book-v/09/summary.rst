@@ -7,8 +7,10 @@
 
 .. _byrne-v-9-summary:
 
-Summary — Proposition V.9: Magnitudes Having Same Ratio to the Same Are Equal
-=============================================================================
+Summary — Proposition V.9
+=========================
+
+.. rubric:: Magnitudes Having Same Ratio to the Same Are Equal
 
 Proposition V.9 proves the converse of ``V.7``—cancellation of a common consequent or common antecedent: magnitudes having the same ratio to the same magnitude are equal (``a : c :: b : c`` implies ``a = b``), and magnitudes to which the same has the same ratio are equal (``c : a :: c : b`` implies ``a = b``). Euclid proves both by *reductio ad absurdum*, since any inequality would trigger a strict ratio inequality via ``V.8`` and inversion.
 

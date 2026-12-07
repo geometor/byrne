@@ -7,8 +7,10 @@
 
 .. _byrne-iii-28-summary:
 
-Summary — Proposition III.28: Equal Chords Cut Off Equal Arcs
-=============================================================
+Summary — Proposition III.28
+============================
+
+.. rubric:: Equal Chords Cut Off Equal Arcs
 
 Proposition ``III.28`` links straight chords to curved arcs: in equal circles, equal chords cut off equal arcs, matching the greater arc to the greater and the lesser to the lesser.
 

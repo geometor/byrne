@@ -10,10 +10,10 @@
 
 .. _byrne-vi-4-commentary:
 
-Commentary on Proposition VI.4: Equiangular Triangles Have Proportional Sides
-=============================================================================
+Commentary — Proposition VI.4
+=============================
 
-.. rubric:: Pickering Folio 0252 (pp. 218–219) · Book VI Chromatic Apparatus
+.. rubric:: Equiangular Triangles Have Proportional Sides · Pickering Folio 0252 (pp. 218–219) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

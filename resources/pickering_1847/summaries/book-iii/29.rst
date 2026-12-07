@@ -7,8 +7,10 @@
 
 .. _byrne-iii-29-summary:
 
-Summary — Proposition III.29: Equal Arcs Are Subtended by Equal Chords
-======================================================================
+Summary — Proposition III.29
+============================
+
+.. rubric:: Equal Arcs Are Subtended by Equal Chords
 
 Proposition ``III.29`` proves the converse of ``III.28``: in equal circles, equal arcs are subtended by equal straight chords, sealing the full bidirectional bridge between angles, arcs, and chords across ``III.26``–``III.29``.
 

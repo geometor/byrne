@@ -3,17 +3,18 @@
 :proposition: 31
 :order: 31
 :type: proposition
-:title: Proposition III.31 — Angle in a Semicircle (Thales's Theorem)
+:title: Proposition III.31 — Theorem
+:breadcrumb_title: Proposition III.31 — Theorem
 :folio: 0149
 :folios: 0149, 0150
 :page: 115
 :featured_image: /_static/figures/iii31.svg
-:excerpt: In a circle the angle in the semicircle is right, that in a greater segment less than a right angle, and that in a less segment greater than a right angle; and further the angle of the greater segment is greater than a right angle, and the angle of the less segment less than a right angle.
+:excerpt: Angle in a Semicircle (Thales's Theorem) — In a circle the angle in the semicircle is right, that in a greater segment less than a right angle, and that in a less segment greater than a right angle; and further the angle of the greater segment is greater than a right angle, and the angle of the less segment less than a right angle.
 
 .. _byrne-iii-31:
 
-Proposition III.31 — Angle in a Semicircle (Thales's Theorem)
-=============================================================
+Proposition III.31 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXXI. Theorem (*Pickering p. 115* · ``G.196``)
 

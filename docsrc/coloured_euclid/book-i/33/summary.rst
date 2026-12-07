@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.33: Lines Joining Equal and Parallel Extremities
+:title: Summary — Proposition I.33
 :folios: 0068
 :page: 34
 :folio: 0068
 
 .. _byrne-i-33-summary:
 
-Summary — Proposition I.33: Lines Joining Equal and Parallel Extremities
-========================================================================
+Summary — Proposition I.33
+==========================
+
+.. rubric:: Lines Joining Equal and Parallel Extremities
 
 Proposition I.33 bridges the theory of parallel lines to the geometry of parallelograms: straight lines (:byrne-line:`blue solid` and :byrne-line:`yellow solid`) joining adjacent extremities of two equal and parallel segments (:byrne-line:`red solid` and :byrne-line:`red dotted`) are themselves equal and parallel. Drawing a :byrne-line:`black solid` diagonal splits the quadrilateral into two triangles that share the diagonal, equal red edges, and equal alternate angles (I.29).
 

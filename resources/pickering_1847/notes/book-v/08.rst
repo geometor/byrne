@@ -10,10 +10,10 @@
 
 .. _byrne-v-8-commentary:
 
-Commentary on Proposition V.8: Greater Magnitude Has Greater Ratio
-==================================================================
+Commentary — Proposition V.8
+============================
 
-.. rubric:: Pickering Folio 0203 (pp. 169–172) · Book V Chromatic Apparatus
+.. rubric:: Greater Magnitude Has Greater Ratio · Pickering Folio 0203 (pp. 169–172) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

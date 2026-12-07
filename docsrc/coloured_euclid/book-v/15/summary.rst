@@ -7,8 +7,10 @@
 
 .. _byrne-v-15-summary:
 
-Summary — Proposition V.15: Magnitudes Have Same Ratio as Their Equimultiples
-=============================================================================
+Summary — Proposition V.15
+==========================
+
+.. rubric:: Magnitudes Have Same Ratio as Their Equimultiples
 
 Proposition V.15 proves scale cancellation for a single homogeneous pair: any two magnitudes stand in the same ratio as their equimultiples (``a : b :: ma : mb``). Viewing ``ma`` and ``mb`` as sums of ``m`` identical copies of ``a`` and ``b`` reduces the claim in a single step to ``V.12`` (the sum of antecedents to the sum of consequents equals any single ratio in the chain).
 

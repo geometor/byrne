@@ -10,10 +10,10 @@
 
 .. _byrne-iii-22-commentary:
 
-Commentary on Proposition III.22: Opposite Angles of a Cyclic Quadrilateral
-===========================================================================
+Commentary — Proposition III.22
+===============================
 
-.. rubric:: Pickering Folio 0139 (p. 105) · Book III Chromatic Apparatus
+.. rubric:: Opposite Angles of a Cyclic Quadrilateral · Pickering Folio 0139 (p. 105) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

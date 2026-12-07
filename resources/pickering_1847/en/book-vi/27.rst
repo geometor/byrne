@@ -3,16 +3,17 @@
 :proposition: 27
 :order: 27
 :type: proposition
-:title: Proposition VI.27 — Greatest Parallelogram Applied Deficient by a Similar Figure
+:title: Proposition VI.27 — Theorem
+:breadcrumb_title: Proposition VI.27 — Theorem
 :folio: 0288
 :folios: 0288
 :page: 254
-:excerpt: Of all the parallelograms applied to the same straight line and deficient by parallelogrammic figures similar and similarly situated to that described on the half of the straight line, that parallelogram is greatest which is applied to the half of the straight line and is similar to the defect.
+:excerpt: Greatest Parallelogram Applied Deficient by a Similar Figure — Of all the parallelograms applied to the same straight line and deficient by parallelogrammic figures similar and similarly situated to that described on the half of the straight line, that parallelogram is greatest which is applied to the half of the straight line and is similar to the defect.
 
 .. _byrne-vi-27:
 
-Proposition VI.27 — Greatest Parallelogram Applied Deficient by a Similar Figure
-================================================================================
+Proposition VI.27 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XXVII. Theorem (*Pickering p. 254*)
 

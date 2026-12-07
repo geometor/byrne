@@ -10,10 +10,10 @@
 
 .. _byrne-v-6-commentary:
 
-Commentary on Proposition V.6: Subtraction of Multiples Leaves Multiple or Equality
-===================================================================================
+Commentary — Proposition V.6
+============================
 
-.. rubric:: Pickering Folio 0191 (p. 157) · Book V Chromatic Apparatus
+.. rubric:: Subtraction of Multiples Leaves Multiple or Equality · Pickering Folio 0191 (p. 157) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

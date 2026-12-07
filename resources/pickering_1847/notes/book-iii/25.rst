@@ -10,10 +10,10 @@
 
 .. _byrne-iii-25-commentary:
 
-Commentary on Proposition III.25: Completing a Circle from a Given Segment
-==========================================================================
+Commentary — Proposition III.25
+===============================
 
-.. rubric:: Pickering Folio 0142 (p. 108) · Book III Chromatic Apparatus
+.. rubric:: Completing a Circle from a Given Segment · Pickering Folio 0142 (p. 108) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -3,16 +3,17 @@
 :proposition: 9
 :order: 9
 :type: proposition
-:title: Proposition VI.9 — Cutting Off Any Required Submultiple Part of a Line
+:title: Proposition VI.9 — Problem
+:breadcrumb_title: Proposition VI.9 — Problem
 :folio: 0261
 :folios: 0261
 :page: 227
-:excerpt: From a given straight line to cut off a prescribed part.
+:excerpt: Cutting Off Any Required Submultiple Part of a Line — From a given straight line to cut off a prescribed part.
 
 .. _byrne-vi-9:
 
-Proposition VI.9 — Cutting Off Any Required Submultiple Part of a Line
-======================================================================
+Proposition VI.9 — Problem
+==========================
 
 .. rubric:: Book VI, Proposition IX. Problem (*Pickering p. 227*)
 

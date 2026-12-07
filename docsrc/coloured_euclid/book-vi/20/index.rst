@@ -3,16 +3,17 @@
 :proposition: 20
 :order: 20
 :type: proposition
-:title: Proposition VI.20 — Similar Polygons Divide into Similar Triangles (Duplicate Ratio)
+:title: Proposition VI.20 — Theorem
+:breadcrumb_title: Proposition VI.20 — Theorem
 :folio: 0277
 :folios: 0277, 0278, 0279
 :page: 243
-:excerpt: Similar polygons are divided into similar triangles, and into triangles equal in multitude and in the same ratio as the wholes, and the polygon has to the polygon a ratio duplicate of that which the corresponding side has to the corresponding side.
+:excerpt: Similar Polygons Divide into Similar Triangles (Duplicate Ratio) — Similar polygons are divided into similar triangles, and into triangles equal in multitude and in the same ratio as the wholes, and the polygon has to the polygon a ratio duplicate of that which the corresponding side has to the corresponding side.
 
 .. _byrne-vi-20:
 
-Proposition VI.20 — Similar Polygons Divide into Similar Triangles (Duplicate Ratio)
-====================================================================================
+Proposition VI.20 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XX. Theorem (*Pickering pp. 243–245*)
 

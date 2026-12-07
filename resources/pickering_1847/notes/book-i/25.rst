@@ -10,10 +10,10 @@
 
 .. _byrne-i-25-commentary:
 
-Commentary on Proposition I.25: Converse of the Hinge Theorem
-=============================================================
+Commentary — Proposition I.25
+=============================
 
-.. rubric:: Pickering Folio 0059 (p. 25) · Book I Chromatic Apparatus
+.. rubric:: Converse of the Hinge Theorem · Pickering Folio 0059 (p. 25) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -10,10 +10,10 @@
 
 .. _byrne-ii-11-commentary:
 
-Commentary on Proposition II.11: Exact Q(phi) Area Cancellation & Gateway to the Pentagon
-=========================================================================================
+Commentary — Proposition II.11
+==============================
 
-.. rubric:: Pickering Folio 0100 (p. 66) & Symbolic Golden Ratio Identity (II.11 · G.154)
+.. rubric:: The Golden Section by Colored Areas — Exact Q(phi) Area Cancellation & Gateway to the Pentagon · Pickering Folio 0100 (p. 66) & Symbolic Golden Ratio Identity (II.11 · G.154)
 
 Symbolic Verification in :math:`\mathbb{Q}(\phi)`
 -------------------------------------------------

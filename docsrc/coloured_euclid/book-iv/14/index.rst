@@ -3,16 +3,17 @@
 :proposition: 14
 :order: 14
 :type: proposition
-:title: Proposition IV.14 — Circumscribing a Circle About a Regular Pentagon
+:title: Proposition IV.14 — Problem
+:breadcrumb_title: Proposition IV.14 — Problem
 :folio: 0176
 :folios: 0176
 :page: 142
-:excerpt: About a given pentagon, which is equilateral and equiangular, to circumscribe a circle.
+:excerpt: Circumscribing a Circle About a Regular Pentagon — About a given pentagon, which is equilateral and equiangular, to circumscribe a circle.
 
 .. _byrne-iv-14:
 
-Proposition IV.14 — Circumscribing a Circle About a Regular Pentagon
-====================================================================
+Proposition IV.14 — Problem
+===========================
 
 .. rubric:: Book IV, Proposition XIV. Problem (*Pickering p. 142*)
 

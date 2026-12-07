@@ -3,16 +3,17 @@
 :proposition: 12
 :order: 12
 :type: proposition
-:title: Proposition VI.12 — Fourth Proportional to Three Straight Lines
+:title: Proposition VI.12 — Problem
+:breadcrumb_title: Proposition VI.12 — Problem
 :folio: 0264
 :folios: 0264
 :page: 230
-:excerpt: To three given straight lines to find a fourth proportional.
+:excerpt: Fourth Proportional to Three Straight Lines — To three given straight lines to find a fourth proportional.
 
 .. _byrne-vi-12:
 
-Proposition VI.12 — Fourth Proportional to Three Straight Lines
-===============================================================
+Proposition VI.12 — Problem
+===========================
 
 .. rubric:: Book VI, Proposition XII. Problem (*Pickering p. 230*)
 

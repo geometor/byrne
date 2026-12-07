@@ -10,10 +10,10 @@
 
 .. _byrne-iii-20-commentary:
 
-Commentary on Proposition III.20: Double-Angle Spread Law & Isosceles Radius Triangles
-======================================================================================
+Commentary — Proposition III.20
+===============================
 
-.. rubric:: Pickering Folio 0136 (p. 102) & Rational Spread Verification (III.20 · G.185)
+.. rubric:: Central & Inscribed Angles — Double-Angle Spread Law & Isosceles Radius Triangles · Pickering Folio 0136 (p. 102) & Rational Spread Verification (III.20 · G.185)
 
 Visual Clarity of Pickering p. 102
 ----------------------------------

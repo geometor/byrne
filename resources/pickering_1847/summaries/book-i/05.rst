@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.5: Pons Asinorum
+:title: Summary — Proposition I.5
 :folios: 0039
 :page: 5
 :folio: 0039
 
 .. _byrne-i-5-summary:
 
-Summary — Proposition I.5: Pons Asinorum
-========================================
+Summary — Proposition I.5
+=========================
+
+.. rubric:: Pons Asinorum
 
 Celebrated historically as the *Pons Asinorum*, Proposition I.5 proves that the base angles of any isosceles triangle are equal—and likewise the exterior angles formed beneath the base when the equal sides are produced. Euclid extends the equal legs by equal lengths (I.3), draws two crossing diagonals, applies SAS congruence (I.4) twice to overlapping pairs of triangles, and subtracts equal parts from equal wholes.
 

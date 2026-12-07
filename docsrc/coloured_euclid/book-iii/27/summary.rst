@@ -7,8 +7,10 @@
 
 .. _byrne-iii-27-summary:
 
-Summary — Proposition III.27: Angles Standing on Equal Arcs Are Equal
-=====================================================================
+Summary — Proposition III.27
+============================
+
+.. rubric:: Angles Standing on Equal Arcs Are Equal
 
 Proposition ``III.27`` establishes the exact converse of ``III.26``: in equal circles, angles standing upon equal arcs are equal, whether positioned at the centres or on the circumferences.
 

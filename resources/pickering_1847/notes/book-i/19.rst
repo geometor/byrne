@@ -10,10 +10,10 @@
 
 .. _byrne-i-19-commentary:
 
-Commentary on Proposition I.19: Greater Angle Subtended by Greater Side
-=======================================================================
+Commentary — Proposition I.19
+=============================
 
-.. rubric:: Pickering Folio 0053 (p. 19) · Book I Chromatic Apparatus
+.. rubric:: Greater Angle Subtended by Greater Side · Pickering Folio 0053 (p. 19) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -7,8 +7,10 @@
 
 .. _byrne-iii-4-summary:
 
-Summary — Proposition III.4: Non-Diametral Chords Do Not Bisect Each Other
-==========================================================================
+Summary — Proposition III.4
+===========================
+
+.. rubric:: Non-Diametral Chords Do Not Bisect Each Other
 
 Proposition ``III.4`` proves that two chords intersecting inside a circle cannot bisect one another unless both pass through the centre, characterizing diameters as the unique mutually bisecting chords.
 

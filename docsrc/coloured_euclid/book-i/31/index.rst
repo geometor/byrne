@@ -3,16 +3,17 @@
 :proposition: 31
 :order: 31
 :type: proposition
-:title: Proposition I.31 — Drawing a Parallel Through a Given Point
+:title: Proposition I.31 — Problem
+:breadcrumb_title: Proposition I.31 — Problem
 :folio: 0066
 :folios: 0066
 :page: 32
-:excerpt: Through a given point to draw a straight line parallel to a given straight line.
+:excerpt: Drawing a Parallel Through a Given Point — Through a given point to draw a straight line parallel to a given straight line.
 
 .. _byrne-i-31:
 
-Proposition I.31 — Drawing a Parallel Through a Given Point
-===========================================================
+Proposition I.31 — Problem
+==========================
 
 .. rubric:: Book I, Proposition XXXI. Problem (*Pickering p. 32*)
 

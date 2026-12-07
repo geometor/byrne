@@ -7,8 +7,10 @@
 
 .. _byrne-iv-11-summary:
 
-Summary — Proposition IV.11: Regular Pentagon Inscribed in a Circle
-===================================================================
+Summary — Proposition IV.11
+===========================
+
+.. rubric:: Regular Pentagon Inscribed in a Circle
 
 Proposition IV.11 inscribes a regular pentagon in a given circle :byrne-circle:`blue`. Constructing a Golden Triangle (``IV.10``), inscribing an equiangular copy inside the circle (``IV.2``), and bisecting both ``72°`` base angles (``I.9``) yields five equal ``36°`` inscribed angles. Equal angles intercept five equal arcs (``III.26``), producing five equal chords (``III.29``) and five equal interior angles standing on equal three-fifths arcs (``III.27``).
 

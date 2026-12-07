@@ -10,10 +10,10 @@
 
 .. _byrne-v-11-commentary:
 
-Commentary on Proposition V.11: Equivalence Relation of Eudoxian Ratios Across Heterogeneous Kinds
-==================================================================================================
+Commentary — Proposition V.11
+=============================
 
-.. rubric:: Pickering Folio 0209 (p. 175) & Trichotomy Composition (V.11 · G.271)
+.. rubric:: Transitivity of Ratios — Equivalence Relation of Eudoxian Ratios Across Heterogeneous Kinds · Pickering Folio 0209 (p. 175) & Trichotomy Composition (V.11 · G.271)
 
 Six Magnitude Tokens Across Three Homogeneous Ranks
 ---------------------------------------------------

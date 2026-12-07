@@ -3,7 +3,8 @@
 :proposition: B
 :order: 8
 :type: proposition
-:title: Proposition V.B — Invertendo (Inverted Proportion)
+:title: Proposition V.B — Theorem
+:breadcrumb_title: Proposition V.B — Theorem
 :folio: 0193
 :folios: 0193
 :page: 159
@@ -11,8 +12,8 @@
 
 .. _byrne-v-b:
 
-Proposition V.B — Invertendo (Inverted Proportion)
-==================================================
+Proposition V.B — Theorem
+=========================
 
 .. rubric:: Book V, Proposition B. Theorem (*Pickering p. 159*)
 

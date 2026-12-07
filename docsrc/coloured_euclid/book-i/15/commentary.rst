@@ -10,10 +10,10 @@
 
 .. _byrne-i-15-commentary:
 
-Commentary on Proposition I.15: Four-Sector Partition & Algebraic Cancellation of Supplementary Angles
-======================================================================================================
+Commentary — Proposition I.15
+=============================
 
-.. rubric:: Pickering Folio 0049 Verification & Spread Invariants (I.15 · G.104)
+.. rubric:: Equality of Vertical Angles — Four-Sector Partition & Algebraic Cancellation of Supplementary Angles · Pickering Folio 0049 Verification & Spread Invariants (I.15 · G.104)
 
 Pickering p. 15: Pure Visual Equations
 --------------------------------------
@@ -25,22 +25,6 @@ Symbolic Verification over :math:`\mathbb{Q}`
 
 In :func:`geometor.byrne.constructions.build_i15`, intersecting rational lines :math:`AB` and :math:`CD` at :math:`E = (0, 0)` yields exact equality of opposite spreads :math:`s(EB, EC) = s(EA, ED)` and :math:`s(EC, EA) = s(ED, EB)` over :math:`\mathbb{Q}`—reflecting the projective fact that in Rational Trigonometry two lines define a single well-defined spread independent of ray orientation.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0049``
-     - 15
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0049.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0049.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0049.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0049.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-i/15 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-i/15>`_.
+   **Archival Provenance:** Folio ``0049`` (p. 15) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-i/15>`_.
