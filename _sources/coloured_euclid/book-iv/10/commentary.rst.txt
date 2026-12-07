@@ -10,10 +10,10 @@
 
 .. _byrne-iv-10-commentary:
 
-Commentary on Proposition IV.10: Golden Ratio Meets Tangent-Chord Geometry in Q(phi, sqrt(10 - 2*sqrt(5)))
-==========================================================================================================
+Commentary — Proposition IV.10
+==============================
 
-.. rubric:: Pickering Folios 0169–0170 (pp. 135–136) & Cyclotomic Field Verification (IV.10 · G.223)
+.. rubric:: Isosceles Golden Triangle — Golden Ratio Meets Tangent-Chord Geometry in Q(phi, sqrt(10 - 2*sqrt(5))) · Pickering Folios 0169–0170 (pp. 135–136) & Cyclotomic Field Verification (IV.10 · G.223)
 
 Architectural Keystone of Books I–IV
 ------------------------------------
@@ -29,26 +29,6 @@ Exact Symbolic Field in ``geometor.byrne``
 
 In :func:`geometor.byrne.constructions.build_iv10`, unit legs :math:`|AB| = |AD| = 1` and base :math:`|BD| = \phi^{-1} = \frac{\sqrt{5}-1}{2}` lie in :math:`\mathbb{Q}(\phi, \sqrt{10 - 2\sqrt{5}})`, with apex spread :math:`s_{36^\circ} = \frac{5 - \sqrt{5}}{8}` and base spread :math:`s_{72^\circ} = \frac{5 + \sqrt{5}}{8} = 4 s_{36^\circ}(1 - s_{36^\circ})`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0169``
-     - 135
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0169.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0169.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0169.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0169.json>`_
-   * - ``0170``
-     - 136
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0170.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0170.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0170.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-iv/10 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-iv/10>`_.
+   **Archival Provenance:** Folios ``0169``–``0170`` (pp. 135–136) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-iv/10>`_.

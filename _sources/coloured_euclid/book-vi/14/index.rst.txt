@@ -3,16 +3,17 @@
 :proposition: 14
 :order: 14
 :type: proposition
-:title: Proposition VI.14 — Reciprocal Sides of Equal Equiangular Parallelograms
+:title: Proposition VI.14 — Theorem
+:breadcrumb_title: Proposition VI.14 — Theorem
 :folio: 0266
 :folios: 0266, 0267
 :page: 232
-:excerpt: In equal and equiangular parallelograms the sides about the equal angles are reciprocally proportional; and equiangular parallelograms in which the sides about the equal angles are reciprocally proportional are equal.
+:excerpt: Reciprocal Sides of Equal Equiangular Parallelograms — In equal and equiangular parallelograms the sides about the equal angles are reciprocally proportional; and equiangular parallelograms in which the sides about the equal angles are reciprocally proportional are equal.
 
 .. _byrne-vi-14:
 
-Proposition VI.14 — Reciprocal Sides of Equal Equiangular Parallelograms
-========================================================================
+Proposition VI.14 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XIV. Theorem (*Pickering pp. 232–233*)
 

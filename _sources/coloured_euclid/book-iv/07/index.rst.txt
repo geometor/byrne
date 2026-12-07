@@ -3,16 +3,17 @@
 :proposition: 7
 :order: 7
 :type: proposition
-:title: Proposition IV.7 — Circumscribing a Square About a Circle
+:title: Proposition IV.7 — Problem
+:breadcrumb_title: Proposition IV.7 — Problem
 :folio: 0166
 :folios: 0166
 :page: 132
-:excerpt: About a given circle to circumscribe a square.
+:excerpt: Circumscribing a Square About a Circle — About a given circle to circumscribe a square.
 
 .. _byrne-iv-7:
 
-Proposition IV.7 — Circumscribing a Square About a Circle
-=========================================================
+Proposition IV.7 — Problem
+==========================
 
 .. rubric:: Book IV, Proposition VII. Problem (*Pickering p. 132*)
 

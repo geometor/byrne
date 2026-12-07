@@ -3,16 +3,17 @@
 :proposition: 9
 :order: 13
 :type: proposition
-:title: Proposition V.9 — Magnitudes Having Same Ratio to the Same Are Equal
+:title: Proposition V.9 — Theorem
+:breadcrumb_title: Proposition V.9 — Theorem
 :folio: 0207
 :folios: 0207
 :page: 173
-:excerpt: Magnitudes which have the same ratio to the same are equal to one another; and magnitudes to which the same has the same ratio are equal.
+:excerpt: Magnitudes Having Same Ratio to the Same Are Equal — Magnitudes which have the same ratio to the same are equal to one another; and magnitudes to which the same has the same ratio are equal.
 
 .. _byrne-v-9:
 
-Proposition V.9 — Magnitudes Having Same Ratio to the Same Are Equal
-====================================================================
+Proposition V.9 — Theorem
+=========================
 
 .. rubric:: Book V, Proposition IX. Theorem (*Pickering p. 173*)
 

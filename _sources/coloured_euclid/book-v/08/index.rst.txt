@@ -3,16 +3,17 @@
 :proposition: 8
 :order: 12
 :type: proposition
-:title: Proposition V.8 — Greater Magnitude Has Greater Ratio
+:title: Proposition V.8 — Theorem
+:breadcrumb_title: Proposition V.8 — Theorem
 :folio: 0203
 :folios: 0203, 0204, 0205, 0206
 :page: 169
-:excerpt: Of unequal magnitudes, the greater has to the same a greater ratio than the less has; and the same has to the less a greater ratio than it has to the greater.
+:excerpt: Greater Magnitude Has Greater Ratio — Of unequal magnitudes, the greater has to the same a greater ratio than the less has; and the same has to the less a greater ratio than it has to the greater.
 
 .. _byrne-v-8:
 
-Proposition V.8 — Greater Magnitude Has Greater Ratio
-=====================================================
+Proposition V.8 — Theorem
+=========================
 
 .. rubric:: Book V, Proposition VIII. Theorem (*Pickering pp. 169–172*)
 

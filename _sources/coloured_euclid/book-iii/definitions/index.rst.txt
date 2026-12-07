@@ -2,7 +2,8 @@
 :book: III
 :order: 0
 :type: definitions
-:title: Book III Definitions (I–X)
+:title: Book III Definitions
+:breadcrumb_title: Book III Definitions
 :folio: 0105
 :folios: 0105, 0106, 0107
 :page: 71
@@ -10,10 +11,10 @@
 
 .. _byrne-iii-defs:
 
-Book III Definitions (I–X)
-==========================
+Book III Definitions
+====================
 
-.. rubric:: Equal Circles, Tangency, Chords & Circular Segments (*Pickering pp. [71]–73, Leaves 105–107*)
+.. rubric:: Definitions I–X — Equal Circles, Tangency, Chords & Circular Segments (*Pickering pp. [71]–73, Leaves 105–107*)
 
 .. picture:: 0105.g1.png
    :alt: Book III Definitions polychrome woodblock diagrams: tangent circle, internal/external touching circles, and angle in a segment (Leaf 105, p. [71]).

@@ -7,8 +7,10 @@
 
 .. _byrne-vi-23-summary:
 
-Summary — Proposition VI.23: Equiangular Parallelograms Have Ratio Compounded of Sides
-======================================================================================
+Summary — Proposition VI.23
+===========================
+
+.. rubric:: Equiangular Parallelograms Have Ratio Compounded of Sides
 
 Proposition VI.23 establishes the classical law of compound ratio for planar areas: two equiangular parallelograms (:byrne-rect:`yellow filled` and :byrne-rect:`blue filled`) stand to one another in the ratio compounded of the ratios of their containing sides. Placing the parallelograms vertex-to-vertex with collinear sides (``I.14``) and completing an intermediate parallelogram lets ``VI.1`` express the first-to-intermediate and intermediate-to-second area ratios directly as the two side ratios, whose composition yields the overall area ratio.
 

@@ -7,8 +7,10 @@
 
 .. _byrne-vi-2-summary:
 
-Summary — Proposition VI.2: Parallel Line Divides Triangle Sides Proportionally
-===============================================================================
+Summary — Proposition VI.2
+==========================
+
+.. rubric:: Parallel Line Divides Triangle Sides Proportionally
 
 Proposition VI.2 proves Thales's intercept theorem and its converse: a straight line (:byrne-line:`black solid`) parallel to one side (:byrne-line:`black dotted`) of a triangle cuts the remaining sides, or their extensions, into proportional segments, and conversely proportional division implies parallelism. Joining cross-diagonals produces equal-area triangles on the parallel base (``I.37``), which ``VI.1`` and Book V ratio transitivity (``V.7``, ``V.11``, ``V.9``, ``I.39``) translate directly into equal segment ratios.
 

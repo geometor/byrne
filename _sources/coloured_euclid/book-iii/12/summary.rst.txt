@@ -7,8 +7,10 @@
 
 .. _byrne-iii-12-summary:
 
-Summary — Proposition III.12: Line of Centres Passes Through External Contact
-=============================================================================
+Summary — Proposition III.12
+============================
+
+.. rubric:: Line of Centres Passes Through External Contact
 
 Proposition ``III.12`` supplies the external counterpart to ``III.11``: when two circles touch one another externally, the straight line joining their centres passes directly through the point of contact.
 

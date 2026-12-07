@@ -7,8 +7,10 @@
 
 .. _byrne-v-20-summary:
 
-Summary — Proposition V.20: Ex Aequali Order Preservation (Three Magnitudes)
-============================================================================
+Summary — Proposition V.20
+==========================
+
+.. rubric:: Ex Aequali Order Preservation (Three Magnitudes)
 
 Proposition V.20 supplies the three-magnitude order lemma behind ordinate *ex aequali*: if two triples of homogeneous magnitudes have pairwise equal consecutive ratios in direct order (``a : b :: d : e`` and ``b : c :: e : f``), then ``a`` is greater than, equal to, or less than ``c`` according as ``d`` is greater than, equal to, or less than ``f``. Comparing ``a`` and ``c`` against the middle term ``b`` and substituting through *alternando*, ``V.11``, and ``V.14`` transfers the order relation directly to ``d`` and ``f``.
 

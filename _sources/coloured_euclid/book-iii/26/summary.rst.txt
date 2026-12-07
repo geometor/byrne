@@ -7,8 +7,10 @@
 
 .. _byrne-iii-26-summary:
 
-Summary — Proposition III.26: Equal Angles Stand on Equal Arcs
-==============================================================
+Summary — Proposition III.26
+============================
+
+.. rubric:: Equal Angles Stand on Equal Arcs
 
 Proposition ``III.26`` opens Book III's four-theorem equivalence linking angles, arcs, and chords: in equal circles, equal angles—whether at the centres or at the circumferences—stand upon equal arcs.
 

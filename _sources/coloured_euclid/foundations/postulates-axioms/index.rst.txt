@@ -1,6 +1,7 @@
 :type: section
 :order: 4
-:title: Postulates (I–III) & Axioms (I–XII)
+:title: Postulates & Axioms
+:breadcrumb_title: Postulates & Axioms
 :folio: 0026
 :folios: 0026, 0027
 :page: xxii
@@ -8,10 +9,10 @@
 
 .. _byrne-foundations-postulates:
 
-Postulates (I–III) & Axioms (I–XII)
-====================================
+Postulates & Axioms
+===================
 
-.. rubric:: Constructive Grants & Common Notions (pp. xxii–xxiii, Leaves 26–27)
+.. rubric:: Postulates I–III & Axioms I–XII — Constructive Grants & Common Notions (pp. xxii–xxiii, Leaves 26–27)
 
 **Postulates (Leaf 26, p. xxii)**
 

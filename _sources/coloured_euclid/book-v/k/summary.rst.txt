@@ -7,8 +7,10 @@
 
 .. _byrne-v-k-summary:
 
-Summary — Proposition V.K: Factoring and Reordering Compound Ratios
-===================================================================
+Summary — Proposition V.K
+=========================
+
+.. rubric:: Factoring and Reordering Compound Ratios
 
 Proposition V.K concludes Book V with Simson's most comprehensive compound-ratio theorem, combining substitution, factoring, and cancellation across arbitrary sequences of ratios: whenever two ratios compounded from representatives of two ratio collections are equal, and matching individual ratios or sub-compounds are equal across the two sides, the remaining ratios—or their compounds—are likewise equal. It unifies Definition A, ``V.F``–``V.H``, and ``V.22`` into a full commutative-cancellation algebra for ratios.
 

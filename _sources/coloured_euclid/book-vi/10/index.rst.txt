@@ -3,16 +3,17 @@
 :proposition: 10
 :order: 10
 :type: proposition
-:title: Proposition VI.10 — Dividing a Line Similarly to a Given Divided Line
+:title: Proposition VI.10 — Problem
+:breadcrumb_title: Proposition VI.10 — Problem
 :folio: 0262
 :folios: 0262
 :page: 228
-:excerpt: To cut a given uncut straight line similarly to a given cut straight line.
+:excerpt: Dividing a Line Similarly to a Given Divided Line — To cut a given uncut straight line similarly to a given cut straight line.
 
 .. _byrne-vi-10:
 
-Proposition VI.10 — Dividing a Line Similarly to a Given Divided Line
-=====================================================================
+Proposition VI.10 — Problem
+===========================
 
 .. rubric:: Book VI, Proposition X. Problem (*Pickering p. 228*)
 

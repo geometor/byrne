@@ -3,17 +3,18 @@
 :proposition: 20
 :order: 20
 :type: proposition
-:title: Proposition III.20 — Central & Inscribed Angles
+:title: Proposition III.20 — Theorem
+:breadcrumb_title: Proposition III.20 — Theorem
 :folio: 0136
 :folios: 0136, 0137
 :page: 102
 :featured_image: /_static/figures/iii20.svg
-:excerpt: In a circle the angle at the centre is double of the angle at the circumference, when the angles have the same circumference as base.
+:excerpt: Central & Inscribed Angles — In a circle the angle at the centre is double of the angle at the circumference, when the angles have the same circumference as base.
 
 .. _byrne-iii-20:
 
-Proposition III.20 — Central & Inscribed Angles
-===============================================
+Proposition III.20 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XX. Theorem (*Pickering p. 102* · ``G.185``)
 

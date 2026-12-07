@@ -1,14 +1,16 @@
 :book: V
 :type: summary
-:title: Summary — Book V Axioms (I–III)
+:title: Summary — Book V Axioms
 :folios: 0180
 :page: 146
 :folio: 0180
 
 .. _byrne-v-axioms-summary:
 
-Summary — Book V Axioms (I–III, Simson Numbering)
-=================================================
+Summary — Book V Axioms
+=======================
+
+.. rubric:: Axioms I–III (Simson Numbering) — Equimultiple & Submultiple Equality
 
 Following Robert Simson's 1756 edition, Byrne collects three explicit axioms for Book V on Pickering p. 146 before proving any proportion theorems. Axiom I asserts that equimultiples or equisubmultiples of the same or equal magnitudes are equal; Axiom II asserts that a multiple of a greater magnitude exceeds the same multiple of a lesser; and Axiom III states the converse, that if a multiple of one magnitude exceeds the same multiple of another, the first magnitude itself is greater.
 

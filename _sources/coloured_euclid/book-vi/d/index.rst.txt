@@ -3,7 +3,8 @@
 :proposition: D
 :order: 37
 :type: proposition
-:title: Proposition VI.D — Ptolemy's Theorem (Cyclic Quadrilateral Diagonals)
+:title: Proposition VI.D — Theorem
+:breadcrumb_title: Proposition VI.D — Theorem
 :folio: 0301
 :folios: 0301, 0302
 :page: 267
@@ -11,8 +12,8 @@
 
 .. _byrne-vi-d:
 
-Proposition VI.D — Ptolemy's Theorem (Cyclic Quadrilateral Diagonals)
-=====================================================================
+Proposition VI.D — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition D. Theorem (*Pickering pp. 267–268*)
 

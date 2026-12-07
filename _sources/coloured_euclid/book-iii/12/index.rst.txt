@@ -3,16 +3,17 @@
 :proposition: 12
 :order: 12
 :type: proposition
-:title: Proposition III.12 — Line of Centres Passes Through External Contact
+:title: Proposition III.12 — Theorem
+:breadcrumb_title: Proposition III.12 — Theorem
 :folio: 0123
 :folios: 0123
 :page: 89
-:excerpt: If two circles touch one another externally, the straight line joining their centres will pass through the point of contact.
+:excerpt: Line of Centres Passes Through External Contact — If two circles touch one another externally, the straight line joining their centres will pass through the point of contact.
 
 .. _byrne-iii-12:
 
-Proposition III.12 — Line of Centres Passes Through External Contact
-====================================================================
+Proposition III.12 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XII. Theorem (*Pickering p. 89*)
 

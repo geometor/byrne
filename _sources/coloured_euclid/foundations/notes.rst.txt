@@ -2,15 +2,15 @@
 :folios: 0011
 :page: vii
 :type: notes
-:title: Foundations Notes
+:title: Notes — Preliminaries
 
 .. _byrne-foundations-notes:
 .. _byrne-unit-1-notes:
 
-Foundations Notes: Chiswick Press Printing, Simson Numbering & Reception
-========================================================================
+Notes — Preliminaries
+=====================
 
-.. rubric:: Historical, Typographic & Epistemological Commentary
+.. rubric:: Chiswick Press Printing, Simson Numbering & Reception · Historical, Typographic & Epistemological Commentary
 
 Chiswick Press Four-Run Relief Registration
 -------------------------------------------
@@ -41,22 +41,6 @@ While :person:`Augustus De Morgan <demorgan>` (:cite:`1872 <demorgan:1872>`) dis
 * :person:`Edward Tufte <tufte>` (:cite:`*Envisioning Information*, 1990 <tufte:1990>`) demonstrated how inline colored nouns eliminate eye-movement indirection between legend and diagram.
 * In December 2018, :person:`Nicholas Rougeux <rougeux>` (:cite:`c82.net/euclid <rougeux:2018>`; :cite:`Making of Byrne's Euclid <rougeux:2018-making>`) created a celebrated interactive web edition bringing clickable diagram highlighting to every proposition. ``geometor/byrne`` honors Rougeux's design milestone while coupling inline vector glyphs to **100% exact symbolic SymPy constructions** (:mod:`geometor.byrne.constructions`) derived strictly from the public-domain 1847 Pickering witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0011``
-     - vii
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0011.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0011.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0011.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/foundations <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/foundations>`_.
+   **Archival Provenance:** Folio ``0011`` (p. vii) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/foundations>`_.

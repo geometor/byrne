@@ -3,16 +3,17 @@
 :proposition: 14
 :order: 14
 :type: proposition
-:title: Proposition II.14 — Squaring Any Rectilineal Figure
+:title: Proposition II.14 — Problem
+:breadcrumb_title: Proposition II.14 — Problem
 :folio: 0104
 :folios: 0104
 :page: 70
-:excerpt: To construct a square equal to a given rectilineal figure.
+:excerpt: Squaring Any Rectilineal Figure — To construct a square equal to a given rectilineal figure.
 
 .. _byrne-ii-14:
 
-Proposition II.14 — Squaring Any Rectilineal Figure
-===================================================
+Proposition II.14 — Problem
+===========================
 
 .. rubric:: Book II, Proposition XIV. Problem (*Pickering p. 70*)
 

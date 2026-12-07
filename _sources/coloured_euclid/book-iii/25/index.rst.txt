@@ -3,16 +3,17 @@
 :proposition: 25
 :order: 25
 :type: proposition
-:title: Proposition III.25 — Completing a Circle from a Given Segment
+:title: Proposition III.25 — Problem
+:breadcrumb_title: Proposition III.25 — Problem
 :folio: 0142
 :folios: 0142
 :page: 108
-:excerpt: Given a segment of a circle, to describe the complete circle of which it is a segment.
+:excerpt: Completing a Circle from a Given Segment — Given a segment of a circle, to describe the complete circle of which it is a segment.
 
 .. _byrne-iii-25:
 
-Proposition III.25 — Completing a Circle from a Given Segment
-=============================================================
+Proposition III.25 — Problem
+============================
 
 .. rubric:: Book III, Proposition XXV. Problem (*Pickering p. 108*)
 

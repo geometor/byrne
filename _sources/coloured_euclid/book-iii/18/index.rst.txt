@@ -3,16 +3,17 @@
 :proposition: 18
 :order: 18
 :type: proposition
-:title: Proposition III.18 — Radius to Point of Contact Is Perpendicular
+:title: Proposition III.18 — Theorem
+:breadcrumb_title: Proposition III.18 — Theorem
 :folio: 0134
 :folios: 0134
 :page: 100
-:excerpt: If a straight line touch a circle, and a straight line be joined from the centre to the point of contact, the straight line so joined will be perpendicular to the tangent.
+:excerpt: Radius to Point of Contact Is Perpendicular — If a straight line touch a circle, and a straight line be joined from the centre to the point of contact, the straight line so joined will be perpendicular to the tangent.
 
 .. _byrne-iii-18:
 
-Proposition III.18 — Radius to Point of Contact Is Perpendicular
-================================================================
+Proposition III.18 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XVIII. Theorem (*Pickering p. 100*)
 

@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.46: Construction of the Square
+:title: Summary — Proposition I.46
 :folios: 0081
 :page: 47
 :folio: 0081
 
 .. _byrne-i-46-summary:
 
-Summary — Proposition I.46: Construction of the Square
-======================================================
+Summary — Proposition I.46
+==========================
+
+.. rubric:: Construction of the Square
 
 Proposition I.46 constructs the metric unit of Euclidean area—a square upon a given finite straight line (:byrne-line:`black solid`). Erecting a perpendicular :byrne-line:`blue solid` leg equal in length to the base (I.11, I.3) and closing the quadrilateral with parallel :byrne-line:`red solid` and :byrne-line:`yellow solid` edges (I.31) creates a parallelogram whose equal opposite sides (I.34) make it equilateral, while supplementary parallel angles (I.29) force all four corners to equal :byrne-op:`right-angle`.
 

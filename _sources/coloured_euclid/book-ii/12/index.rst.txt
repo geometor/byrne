@@ -3,16 +3,17 @@
 :proposition: 12
 :order: 12
 :type: proposition
-:title: Proposition II.12 — Obtuse-Triangle Law of Cosines
+:title: Proposition II.12 — Theorem
+:breadcrumb_title: Proposition II.12 — Theorem
 :folio: 0101
 :folios: 0101
 :page: 67
-:excerpt: In obtuse-angled triangles, the square on the side subtending the obtuse angle exceeds the squares on the containing sides by twice the rectangle of one side and its produced projection to the altitude.
+:excerpt: Obtuse-Triangle Law of Cosines — In obtuse-angled triangles, the square on the side subtending the obtuse angle exceeds the squares on the containing sides by twice the rectangle of one side and its produced projection to the altitude.
 
 .. _byrne-ii-12:
 
-Proposition II.12 — Obtuse-Triangle Law of Cosines
-==================================================
+Proposition II.12 — Theorem
+===========================
 
 .. rubric:: Book II, Proposition XII. Theorem (*Pickering p. 67*)
 

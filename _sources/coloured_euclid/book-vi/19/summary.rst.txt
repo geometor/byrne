@@ -7,8 +7,10 @@
 
 .. _byrne-vi-19-summary:
 
-Summary — Proposition VI.19: Ratio of Similar Triangles Is Duplicate Ratio of Sides
-===================================================================================
+Summary — Proposition VI.19
+===========================
+
+.. rubric:: Ratio of Similar Triangles Is Duplicate Ratio of Sides
 
 Proposition VI.19 proves the quadratic area-scaling law for similar triangles: their areas stand in the duplicate ratio (``V.def.11``) of their homologous sides. Constructing a third proportional along the larger triangle's homologous side creates an internal subtriangle whose sides about the shared angle are reciprocally proportional to the smaller triangle's sides (``VI.4``, ``V.16``); ``VI.15`` equates those two triangles, and ``VI.1`` plus ``V.7`` identify the area ratio with the first-to-third linear ratio.
 

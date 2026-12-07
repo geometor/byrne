@@ -7,8 +7,10 @@
 
 .. _byrne-vi-21-summary:
 
-Summary — Proposition VI.21: Similarity to the Same Figure Is Transitive
-========================================================================
+Summary — Proposition VI.21
+===========================
+
+.. rubric:: Similarity to the Same Figure Is Transitive
 
 Proposition VI.21 establishes the transitivity of geometric similarity: rectilineal figures (:byrne-tri:`red filled` and :byrne-tri:`blue filled`) that are each similar to the same third figure (:byrne-tri:`yellow filled`) are similar to one another. Because each shares both the angles and the side proportions of the common intermediary (``VI.def.1``), equality of angles and transitivity of equal ratios (``V.11``) immediately verify similarity between the first two figures.
 

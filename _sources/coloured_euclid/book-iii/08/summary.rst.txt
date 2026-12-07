@@ -7,8 +7,10 @@
 
 .. _byrne-iii-8-summary:
 
-Summary — Proposition III.8: Secants and Tangents from an Exterior Point
-========================================================================
+Summary — Proposition III.8
+===========================
+
+.. rubric:: Secants and Tangents from an Exterior Point
 
 Proposition ``III.8`` extends ``III.7`` to an exterior point: rays to the far concave arc decrease strictly away from the diametral maximum, rays to the near convex arc increase strictly away from the diametral minimum, and symmetric rays occur in unique equal pairs.
 

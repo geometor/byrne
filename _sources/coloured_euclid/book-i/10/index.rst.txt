@@ -3,16 +3,17 @@
 :proposition: 10
 :order: 10
 :type: proposition
-:title: Proposition I.10 — Bisecting a Finite Straight Line
+:title: Proposition I.10 — Problem
+:breadcrumb_title: Proposition I.10 — Problem
 :folio: 0044
 :folios: 0044
 :page: 10
-:excerpt: To bisect a given finite straight line.
+:excerpt: Bisecting a Finite Straight Line — To bisect a given finite straight line.
 
 .. _byrne-i-10:
 
-Proposition I.10 — Bisecting a Finite Straight Line
-===================================================
+Proposition I.10 — Problem
+==========================
 
 .. rubric:: Book I, Proposition X. Problem (*Pickering p. 10*)
 

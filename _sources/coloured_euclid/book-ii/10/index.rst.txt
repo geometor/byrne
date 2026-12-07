@@ -3,16 +3,17 @@
 :proposition: 10
 :order: 10
 :type: proposition
-:title: Proposition II.10 — Sum of Squares of Bisected and Produced Line
+:title: Proposition II.10 — Theorem
+:breadcrumb_title: Proposition II.10 — Theorem
 :folio: 0098
 :folios: 0098, 0099
 :page: 64
-:excerpt: If a straight line be bisected, and a straight line be added to it in a straight line, the square on the whole with the added straight line and the square on the added straight line both together are double of the square on the half and of the square described on the straight line made up of the half and the added straight line as on one straight line.
+:excerpt: Sum of Squares of Bisected and Produced Line — If a straight line be bisected, and a straight line be added to it in a straight line, the square on the whole with the added straight line and the square on the added straight line both together are double of the square on the half and of the square described on the straight line made up of the half and the added straight line as on one straight line.
 
 .. _byrne-ii-10:
 
-Proposition II.10 — Sum of Squares of Bisected and Produced Line
-================================================================
+Proposition II.10 — Theorem
+===========================
 
 .. rubric:: Book II, Proposition X. Theorem (*Pickering pp. 64–65*)
 

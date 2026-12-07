@@ -7,8 +7,10 @@
 
 .. _byrne-ii-11-summary:
 
-Summary — Proposition II.11: The Golden Section by Colored Areas
-================================================================
+Summary — Proposition II.11
+===========================
+
+.. rubric:: The Golden Section by Colored Areas
 
 Proposition ``II.11`` solves the quadratic construction :math:`x^2 + ax = a^2`—cutting a segment in extreme and mean ratio so the rectangle of whole and lesser part equals the square on the greater part (:math:`x = a / \phi`)—entirely by planar areas prior to Book V proportions.
 

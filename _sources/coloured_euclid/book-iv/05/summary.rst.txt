@@ -7,8 +7,10 @@
 
 .. _byrne-iv-5-summary:
 
-Summary — Proposition IV.5: Circumcircle of a Triangle
-======================================================
+Summary — Proposition IV.5
+==========================
+
+.. rubric:: Circumcircle of a Triangle
 
 Proposition IV.5 circumscribes a circle about any given triangle, locating the circumcenter (Kimberling ``X(3)``). Bisecting two sides (``I.10``) and erecting perpendiculars at their midpoints (``I.11``) determines a center equidistant from all three vertices by side-angle-side congruence (``I.4``). Euclid distinguishes three cases: center inside an acute triangle, on a right triangle's hypotenuse, and outside an obtuse triangle.
 

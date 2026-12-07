@@ -10,10 +10,10 @@
 
 .. _byrne-i-22-commentary:
 
-Commentary on Proposition I.22: Constructing a Triangle from Three Given Lines
-==============================================================================
+Commentary — Proposition I.22
+=============================
 
-.. rubric:: Pickering Folio 0056 (p. 22) · Book I Chromatic Apparatus
+.. rubric:: Constructing a Triangle from Three Given Lines · Pickering Folio 0056 (p. 22) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,22 +22,8 @@ In :ref:`Proposition I.22 <byrne-i-22>`, :person:`Oliver Byrne <byrne>` renders 
 
 **Logical Citations in Print:** :just:`I.3`, :just:`I.2`, :just:`I.post.3`, *const*.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+1847 Pressroom Note: The Chiswick Press running header on p. 22 (Leaf 56) misprints ``BOOK I. PROP. XXII. THEOR.`` for a constructive Problem (*to construct a triangle*).
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+.. container:: provenance-colophon
 
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0056``
-     - 22
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0056.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0056.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0056.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-i/22 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-i/22>`_.
+   **Archival Provenance:** Folio ``0056`` (p. 22) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-i/22>`_.

@@ -3,17 +3,18 @@
 :proposition: 5
 :order: 5
 :type: proposition
-:title: Proposition I.5 — Pons Asinorum
+:title: Proposition I.5 — Theorem
+:breadcrumb_title: Proposition I.5 — Theorem
 :folio: 0039
 :folios: 0039
 :page: 5
 :featured_image: /_static/figures/i5.svg
-:excerpt: In isosceles triangles the angles at the base are equal to one another, and, if the equal straight lines be produced further, the angles under the base will be equal to one another.
+:excerpt: Pons Asinorum — In isosceles triangles the angles at the base are equal to one another, and, if the equal straight lines be produced further, the angles under the base will be equal to one another.
 
 .. _byrne-i-5:
 
-Proposition I.5 — Pons Asinorum
-===============================
+Proposition I.5 — Theorem
+=========================
 
 .. rubric:: Book I, Proposition V. Theorem (*Pickering p. 5* · ``G.91``)
 

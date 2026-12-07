@@ -19,7 +19,7 @@ geometor.byrne.assemble
      plates (``*.g1.png``, ``invert_png: false`` — **never inverted**), and 34 calibrated
      ``.euclid-graphic`` vector SVGs (``*.g1.svg``). Compiles live ``:byrne-*:`` visual
      demonstrations directly into all 165 non-showcase proposition pages and powers every
-     auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` table.
+     auditable GitHub ``.. container:: provenance-colophon`` block.
    - ``en/``: Primary English/Byrne unit sources (206 leaf units + ``visual_encoding``),
      preserving the 21 hand-wired interactive showcase plates, 7 Foundations leaves, and
      13 Book II–VI definition/axiom leaves while compiling the 165 visual demonstration
@@ -27,8 +27,8 @@ geometor.byrne.assemble
    - ``summaries/``: Universal ``summary.rst`` sources for the Book Root (``index.rst``),
      all 8 book/section containers, and all 206 leaf units (215 summaries).
    - ``notes/``: Prose-only commentary and notes sources (without duplicated provenance
-     tables) for all 8 containers and all 206 leaf units (214 notes/commentaries), into
-     which GitHub PR provenance tables are freshly injected during assembly.
+     colophons) for all 8 containers and all 206 leaf units (214 notes/commentaries), into
+     which GitHub archival provenance colophons are freshly injected during assembly.
    - ``frontmatter/``: Book-level reference apparatus (``concordance.rst``, ``glossary.rst``,
      and ``people/*.rst``).
 

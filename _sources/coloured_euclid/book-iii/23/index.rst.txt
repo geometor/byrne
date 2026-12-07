@@ -3,16 +3,17 @@
 :proposition: 23
 :order: 23
 :type: proposition
-:title: Proposition III.23 — Similar Unequal Segments Cannot Stand on Same Chord
+:title: Proposition III.23 — Theorem
+:breadcrumb_title: Proposition III.23 — Theorem
 :folio: 0140
 :folios: 0140
 :page: 106
-:excerpt: On the same straight line there cannot be constructed two similar and unequal segments of circles on the same side.
+:excerpt: Similar Unequal Segments Cannot Stand on Same Chord — On the same straight line there cannot be constructed two similar and unequal segments of circles on the same side.
 
 .. _byrne-iii-23:
 
-Proposition III.23 — Similar Unequal Segments Cannot Stand on Same Chord
-========================================================================
+Proposition III.23 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXIII. Theorem (*Pickering p. 106*)
 

@@ -3,16 +3,17 @@
 :proposition: 19
 :order: 23
 :type: proposition
-:title: Proposition V.19 — Remainder of Wholes Is to Remainder as Whole to Whole
+:title: Proposition V.19 — Theorem
+:breadcrumb_title: Proposition V.19 — Theorem
 :folio: 0220
 :folios: 0220
 :page: 186
-:excerpt: If, as a whole is to a whole, so is a part subtracted to a part subtracted, the remainder will also be to the remainder as whole to whole.
+:excerpt: Remainder of Wholes Is to Remainder as Whole to Whole — If, as a whole is to a whole, so is a part subtracted to a part subtracted, the remainder will also be to the remainder as whole to whole.
 
 .. _byrne-v-19:
 
-Proposition V.19 — Remainder of Wholes Is to Remainder as Whole to Whole
-========================================================================
+Proposition V.19 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XIX. Theorem (*Pickering p. 186*)
 

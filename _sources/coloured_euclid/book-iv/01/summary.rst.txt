@@ -7,8 +7,10 @@
 
 .. _byrne-iv-1-summary:
 
-Summary — Proposition IV.1: Placing a Chord Equal to a Given Line
-=================================================================
+Summary — Proposition IV.1
+==========================
+
+.. rubric:: Placing a Chord Equal to a Given Line
 
 Proposition IV.1 solves Book IV's foundational fitting problem: placing inside a given circle :byrne-circle:`yellow` a chord equal to a given straight line :byrne-line:`blue solid` not exceeding the diameter. Cutting off a segment equal to the given length along a diameter (``I.3``) and sweeping an auxiliary circle from its endpoint produces a radius-equal chord (``I.def.15``) inscribed in the circumference.
 

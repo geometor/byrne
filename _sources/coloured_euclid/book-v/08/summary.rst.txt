@@ -7,8 +7,10 @@
 
 .. _byrne-v-8-summary:
 
-Summary — Proposition V.8: Greater Magnitude Has Greater Ratio
-==============================================================
+Summary — Proposition V.8
+=========================
+
+.. rubric:: Greater Magnitude Has Greater Ratio
 
 Proposition V.8 proves strict monotonicity of ratios: of two unequal homogeneous magnitudes, the greater has a greater ratio to a third magnitude than the lesser does (``a > b`` implies ``a : c > b : c``), and the third has a greater ratio to the lesser than to the greater (``c : b > c : a``). Applying the Archimedean condition (``V.def.4``) to ``a - b`` produces explicit integer multiples satisfying ``V.def.7``.
 

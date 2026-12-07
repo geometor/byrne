@@ -3,16 +3,17 @@
 :proposition: 35
 :order: 35
 :type: proposition
-:title: Proposition I.35 — Parallelograms on the Same Base and Parallels
+:title: Proposition I.35 — Theorem
+:breadcrumb_title: Proposition I.35 — Theorem
 :folio: 0070
 :folios: 0070
 :page: 36
-:excerpt: Parallelograms which are on the same base and in the same parallels are equal to one another.
+:excerpt: Parallelograms on the Same Base and Parallels — Parallelograms which are on the same base and in the same parallels are equal to one another.
 
 .. _byrne-i-35:
 
-Proposition I.35 — Parallelograms on the Same Base and Parallels
-================================================================
+Proposition I.35 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXXV. Theorem (*Pickering p. 36*)
 

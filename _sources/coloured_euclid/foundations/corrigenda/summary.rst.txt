@@ -1,13 +1,15 @@
 :type: summary
-:title: Summary — Corrigenda (Faults to Be Corrected)
+:title: Summary — Corrigenda
 :folios: 0033
 :page: xxix
 :folio: 0033
 
 .. _byrne-foundations-corrigenda-summary:
 
-Summary — Corrigenda (Faults to Be Corrected)
-=============================================
+Summary — Corrigenda
+====================
+
+.. rubric:: Faults to Be Corrected Before Reading This Volume (p. xxix)
 
 Occupying the final preliminary recto (page xxix), Byrne's *Faults to be corrected before reading this Volume* lists eleven press errata distributed across Books I through V (pages 13–196). Two corrections fix proposition and definition citations (``def. 7`` to ``def. 10`` on pages 13 and 76; ``pr. 19`` to ``pr. 29`` on page 45), while the remaining entries repair typographical slips in the visual formulas.
 

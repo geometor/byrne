@@ -1,7 +1,8 @@
 :layout: book
 :type: book
 :order: 4
-:title: Book IV — Inscribed Circles, The Golden Triangle & Regular Pentagon
+:breadcrumb_title: Book IV
+:title: Book IV
 :folios: 0157
 :folio: 0157
 :page: 123
@@ -11,10 +12,10 @@
 
 .. _byrne-book-iv:
 
-Book IV — Inscribed Circles, The Golden Triangle & Regular Pentagon
-===================================================================
+Book IV
+=======
 
-.. rubric:: Incircles, Cyclotomic Symmetry & Chromatic Register Mastery (*Pickering pp. 123–144, Leaves 157–178*)
+.. rubric:: Inscribed Circles, The Golden Triangle & Regular Pentagon (*Pickering pp. 123–144, Leaves 157–178*)
 
 Book IV unites the triangle congruence of Book I, the golden-section area algebra of Book II (:ref:`II.11 <byrne-ii-11>`), and the tangent-chord circle theorems of Book III (:ref:`III.36 <byrne-iii-36>`–``III.37``) to construct inscribed circles (:ref:`IV.4 <byrne-iv-4>`), the :math:`36^\circ\text{–}72^\circ\text{–}72^\circ` Golden Triangle (:ref:`IV.10 <byrne-iv-10>`), and the regular pentagon (:ref:`IV.11 <byrne-iv-11>`).
 

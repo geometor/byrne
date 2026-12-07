@@ -10,10 +10,10 @@
 
 .. _byrne-iii-27-commentary:
 
-Commentary on Proposition III.27: Angles Standing on Equal Arcs Are Equal
-=========================================================================
+Commentary — Proposition III.27
+===============================
 
-.. rubric:: Pickering Folio 0145 (p. 111) · Book III Chromatic Apparatus
+.. rubric:: Angles Standing on Equal Arcs Are Equal · Pickering Folio 0145 (p. 111) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,22 +22,6 @@ In :ref:`Proposition III.27 <byrne-iii-27>`, :person:`Oliver Byrne <byrne>` rend
 
 **Logical Citations in Print:** :just:`III.26`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0145``
-     - 111
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0145.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0145.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0145.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-iii/27 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-iii/27>`_.
+   **Archival Provenance:** Folio ``0145`` (p. 111) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-iii/27>`_.

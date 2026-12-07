@@ -1,6 +1,7 @@
 :type: section
 :order: 1
 :title: Title Page & Dedication
+:breadcrumb_title: Title Page & Dedication
 :folio: 0005
 :folios: 0005, 0007, 0009
 :page: title

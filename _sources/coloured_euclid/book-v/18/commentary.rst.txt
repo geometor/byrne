@@ -10,10 +10,10 @@
 
 .. _byrne-v-18-commentary:
 
-Commentary on Proposition V.18: Componendo, Existence of the Fourth Proportional & Golden Ratio Recurrence
-==========================================================================================================
+Commentary — Proposition V.18
+=============================
 
-.. rubric:: Pickering Folio 0219 (p. 185) & Axiom of Completeness Note (V.18 · G.278)
+.. rubric:: Componendo, Existence of the Fourth Proportional & Golden Ratio Recurrence · Pickering Folio 0219 (p. 185) & Axiom of Completeness Note (V.18 · G.278)
 
 Historical & Logical Commentary on ``V.18``
 -------------------------------------------
@@ -22,22 +22,6 @@ Pickering **p. 185 (Leaf 219)** preserves Euclid's indirect *reductio* proof of 
 
 In Golden Ratio algebra, *componendo* transforms :math:`1 : \phi^{-1} \mathrel{∷} \phi^{-1} : \phi^{-2}` immediately into :math:`\phi : 1 \mathrel{∷} 1 : \phi^{-1}` (:math:`\phi = 1 + \phi^{-1}`).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0219``
-     - 185
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0219.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0219.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0219.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0219.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-v/18 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-v/18>`_.
+   **Archival Provenance:** Folio ``0219`` (p. 185) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-v/18>`_.

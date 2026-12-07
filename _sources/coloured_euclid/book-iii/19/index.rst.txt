@@ -3,16 +3,17 @@
 :proposition: 19
 :order: 19
 :type: proposition
-:title: Proposition III.19 — Perpendicular to Tangent Passes Through Centre
+:title: Proposition III.19 — Theorem
+:breadcrumb_title: Proposition III.19 — Theorem
 :folio: 0135
 :folios: 0135
 :page: 101
-:excerpt: If a straight line touch a circle, and from the point of contact a straight line be drawn at right angles to the tangent, the centre of the circle will be on the straight line so drawn.
+:excerpt: Perpendicular to Tangent Passes Through Centre — If a straight line touch a circle, and from the point of contact a straight line be drawn at right angles to the tangent, the centre of the circle will be on the straight line so drawn.
 
 .. _byrne-iii-19:
 
-Proposition III.19 — Perpendicular to Tangent Passes Through Centre
-===================================================================
+Proposition III.19 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XIX. Theorem (*Pickering p. 101*)
 

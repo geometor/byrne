@@ -3,17 +3,18 @@
 :proposition: 1
 :order: 1
 :type: proposition
-:title: Proposition I.1 — Equilateral Triangle
+:title: Proposition I.1 — Problem
+:breadcrumb_title: Proposition I.1 — Problem
 :folio: 0035
 :folios: 0035
 :page: 1
 :featured_image: /_static/figures/i1.svg
-:excerpt: On a given finite straight line to construct an equilateral triangle.
+:excerpt: Equilateral Triangle — On a given finite straight line to construct an equilateral triangle.
 
 .. _byrne-i-1:
 
-Proposition I.1 — Equilateral Triangle
-======================================
+Proposition I.1 — Problem
+=========================
 
 .. rubric:: Book I, Proposition I. Problem (*Pickering p. 1* · ``G.84``)
 

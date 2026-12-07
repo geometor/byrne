@@ -7,8 +7,10 @@
 
 .. _byrne-iv-9-summary:
 
-Summary — Proposition IV.9: Circumscribing a Circle About a Square
-==================================================================
+Summary — Proposition IV.9
+==========================
+
+.. rubric:: Circumscribing a Circle About a Square
 
 Proposition IV.9 completes the square-and-circle quartet by circumscribing a circle about a given square. Drawing both diagonals partitions the square into congruent isosceles right triangles; side-side-side congruence (``I.8``) shows the diagonals bisect each right corner angle into equal ``45°`` halves, whence the converse of the isosceles triangle theorem (``I.6``) forces all four half-diagonals radiating from the intersection to be equal radii of the circumcircle.
 

@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.10: Bisecting a Finite Straight Line
+:title: Summary — Proposition I.10
 :folios: 0044
 :page: 10
 :folio: 0044
 
 .. _byrne-i-10-summary:
 
-Summary — Proposition I.10: Bisecting a Finite Straight Line
-============================================================
+Summary — Proposition I.10
+==========================
+
+.. rubric:: Bisecting a Finite Straight Line
 
 Proposition I.10 solves the dual construction of bisecting a given finite straight line (:byrne-line:`black solid-dotted`). Constructing an equilateral triangle upon the given line via Proposition I.1 and bisecting its apex angle via Proposition I.9 produces a median that strikes the base cleanly at its midpoint, proved equal on both sides by SAS congruence (I.4).
 

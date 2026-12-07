@@ -7,8 +7,10 @@
 
 .. _byrne-iii-22-summary:
 
-Summary — Proposition III.22: Opposite Angles of a Cyclic Quadrilateral
-=======================================================================
+Summary — Proposition III.22
+============================
+
+.. rubric:: Opposite Angles of a Cyclic Quadrilateral
 
 Proposition ``III.22`` establishes the defining angle invariant of cyclic quadrilaterals: the opposite angles of any four-sided figure inscribed in a circle sum together to two right angles (:byrne-op:`two-right-angles`).
 

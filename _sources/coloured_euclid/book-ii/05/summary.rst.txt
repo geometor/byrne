@@ -7,8 +7,10 @@
 
 .. _byrne-ii-5-summary:
 
-Summary — Proposition II.5: Equal & Unequal Division of a Line
-==============================================================
+Summary — Proposition II.5
+==========================
+
+.. rubric:: Equal & Unequal Division of a Line
 
 Proposition ``II.5`` proves that when a straight line is cut into equal and unequal parts, the rectangle of the unequal parts plus the square on the segment between the cuts equals the square on half the line, expressing :math:`(a + x)(a - x) + x^2 = a^2`.
 

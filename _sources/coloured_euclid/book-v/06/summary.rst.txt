@@ -7,8 +7,10 @@
 
 .. _byrne-v-6-summary:
 
-Summary — Proposition V.6: Subtraction of Multiples Leaves Multiple or Equality
-===============================================================================
+Summary — Proposition V.6
+=========================
+
+.. rubric:: Subtraction of Multiples Leaves Multiple or Equality
 
 Proposition V.6 gives the subtractive counterpart to ``V.2``: if two magnitudes are equimultiples of two others and smaller equimultiples of those same base magnitudes are subtracted from them, the remainders are either equal to the base magnitudes (when the multiplier difference is ``1``) or are equimultiples of them (when ``M - m > 1``). Both cases are verified by reconstituting the original multiples through addition.
 

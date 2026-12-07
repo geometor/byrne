@@ -7,8 +7,10 @@
 
 .. _byrne-iii-31-summary:
 
-Summary — Proposition III.31: Angle in a Semicircle (Thales's Theorem)
-======================================================================
+Summary — Proposition III.31
+============================
+
+.. rubric:: Angle in a Semicircle (Thales's Theorem)
 
 Proposition ``III.31`` establishes Thales's Theorem and the circular angle trichotomy: an angle inscribed in a semicircle is right (:byrne-op:`right-angle`), in a greater segment acute, and in a lesser segment obtuse.
 

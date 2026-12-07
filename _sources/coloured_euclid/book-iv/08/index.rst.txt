@@ -3,16 +3,17 @@
 :proposition: 8
 :order: 8
 :type: proposition
-:title: Proposition IV.8 — Inscribing a Circle in a Square
+:title: Proposition IV.8 — Problem
+:breadcrumb_title: Proposition IV.8 — Problem
 :folio: 0167
 :folios: 0167
 :page: 133
-:excerpt: In a given square to inscribe a circle.
+:excerpt: Inscribing a Circle in a Square — In a given square to inscribe a circle.
 
 .. _byrne-iv-8:
 
-Proposition IV.8 — Inscribing a Circle in a Square
-==================================================
+Proposition IV.8 — Problem
+==========================
 
 .. rubric:: Book IV, Proposition VIII. Problem (*Pickering p. 133*)
 

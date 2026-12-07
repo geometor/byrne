@@ -7,8 +7,10 @@
 
 .. _byrne-iv-4-summary:
 
-Summary — Proposition IV.4: Incircle of a Triangle
-==================================================
+Summary — Proposition IV.4
+==========================
+
+.. rubric:: Incircle of a Triangle
 
 Proposition IV.4 inscribes a circle inside any given triangle :byrne-tri:`yellow/red/black`, locating the incenter (Kimberling ``X(1)``). Bisecting two interior angles (``I.9``) fixes their intersection, from which three perpendiculars drop to the sides (``I.12``). Angle-angle-side congruence (``I.26``) along each bisector proves all three perpendiculars equal, so a circle centered there touches every side tangentially (``III.16``).
 

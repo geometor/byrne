@@ -3,16 +3,17 @@
 :proposition: 5
 :order: 5
 :type: proposition
-:title: Proposition V.5 — Difference of Equimultiples Equals Equimultiple of Difference
+:title: Proposition V.5 — Theorem
+:breadcrumb_title: Proposition V.5 — Theorem
 :folio: 0190
 :folios: 0190
 :page: 156
-:excerpt: If a magnitude be the same multiple of a magnitude that a part subtracted is of a part subtracted, the remainder will also be the same multiple of the remainder that the whole is of the whole.
+:excerpt: Difference of Equimultiples Equals Equimultiple of Difference — If a magnitude be the same multiple of a magnitude that a part subtracted is of a part subtracted, the remainder will also be the same multiple of the remainder that the whole is of the whole.
 
 .. _byrne-v-5:
 
-Proposition V.5 — Difference of Equimultiples Equals Equimultiple of Difference
-===============================================================================
+Proposition V.5 — Theorem
+=========================
 
 .. rubric:: Book V, Proposition V. Theorem (*Pickering p. 156*)
 

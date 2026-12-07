@@ -7,8 +7,10 @@
 
 .. _byrne-v-14-summary:
 
-Summary — Proposition V.14: Order Preservation Among Proportionals of Same Kind
-===============================================================================
+Summary — Proposition V.14
+==========================
+
+.. rubric:: Order Preservation Among Proportionals of Same Kind
 
 Proposition V.14 proves cross-pair order preservation for four homogeneous proportionals: if ``a : b :: c : d`` and ``a`` is greater than, equal to, or less than ``c``, then ``b`` is correspondingly greater than, equal to, or less than ``d``. Comparing ``a`` and ``c`` against the common consequent ``b`` via ``V.7`` and ``V.8``, substituting via ``V.11`` and ``V.13``, and inverting through ``V.9`` and ``V.10`` locks the order of ``b`` and ``d``.
 

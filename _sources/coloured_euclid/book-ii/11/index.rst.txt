@@ -3,17 +3,18 @@
 :proposition: 11
 :order: 11
 :type: proposition
-:title: Proposition II.11 — The Golden Section by Colored Areas
+:title: Proposition II.11 — Problem
+:breadcrumb_title: Proposition II.11 — Problem
 :folio: 0100
 :folios: 0100
 :page: 66
 :featured_image: /_static/figures/ii11.svg
-:excerpt: To cut a given straight line so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment.
+:excerpt: The Golden Section by Colored Areas — To cut a given straight line so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment.
 
 .. _byrne-ii-11:
 
-Proposition II.11 — The Golden Section by Colored Areas
-=======================================================
+Proposition II.11 — Problem
+===========================
 
 .. rubric:: Book II, Proposition XI. Problem (*Pickering p. 66* · ``G.154``)
 

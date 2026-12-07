@@ -7,8 +7,10 @@
 
 .. _byrne-iv-7-summary:
 
-Summary — Proposition IV.7: Circumscribing a Square About a Circle
-==================================================================
+Summary — Proposition IV.7
+==========================
+
+.. rubric:: Circumscribing a Square About a Circle
 
 Proposition IV.7 circumscribes a square about a given circle :byrne-circle:`blue`. Drawing two perpendicular diameters and erecting tangents at their four extremities (``III.18``) yields opposite pairs of sides parallel to the two diameters and perpendicular to one another. Parallelogram properties (``I.34``) transfer the diameter lengths directly to all four bounding edges and propagate right angles into every corner, proving the circumscribed figure equilateral and right-angled.
 

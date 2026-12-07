@@ -10,10 +10,10 @@
 
 .. _byrne-i-32-commentary:
 
-Commentary on Proposition I.32: Parallel Transport of Angles & Euclid's Fifth Postulate Horizon
-===============================================================================================
+Commentary — Proposition I.32
+=============================
 
-.. rubric:: Composite Angle Wedges & Rational Spread Identities (I.32 · G.125)
+.. rubric:: Exterior Angle & Angle Sum of a Triangle — Parallel Transport of Angles & Euclid's Fifth Postulate Horizon · Composite Angle Wedges & Rational Spread Identities (I.32 · G.125)
 
 Composite Bicolor Wedges on Pickering p. 33
 -------------------------------------------
@@ -25,22 +25,6 @@ Symbolic Verification & The Triple Spread Formula
 
 In :func:`geometor.byrne.constructions.build_i32`, setting :math:`E = C + (A - B)` over :math:`\mathbb{Q}` enforces exact parallelism :math:`(E - C) \times (A - B) = 0`, verifying alternate-angle spread equality :math:`s(AB, AC) = s(CA, CE)` and corresponding-angle spread equality :math:`s(BA, BC) = s(CE, CD)`. In Rational Trigonometry (``geometor/wildberger``), Euclid's angle-sum law ``I.32`` translates algebraically into the polynomial **Triple Spread Formula** :math:`(s_1 + s_2 + s_3)^2 = 2(s_1^2 + s_2^2 + s_3^2) + 4 s_1 s_2 s_3`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0067``
-     - 33
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0067.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0067.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0067.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0067.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-i/32 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-i/32>`_.
+   **Archival Provenance:** Folio ``0067`` (p. 33) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-i/32>`_.

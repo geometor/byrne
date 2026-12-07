@@ -7,8 +7,10 @@
 
 .. _byrne-iii-21-summary:
 
-Summary — Proposition III.21: Angles in the Same Segment Are Equal
-==================================================================
+Summary — Proposition III.21
+============================
+
+.. rubric:: Angles in the Same Segment Are Equal
 
 Proposition ``III.21`` proves cyclic angle invariance: all angles inscribed in the same circular segment are equal, regardless of whether the segment is larger or smaller than a semicircle.
 

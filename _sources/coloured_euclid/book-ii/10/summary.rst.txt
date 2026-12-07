@@ -7,8 +7,10 @@
 
 .. _byrne-ii-10-summary:
 
-Summary — Proposition II.10: Sum of Squares of Bisected and Produced Line
-=========================================================================
+Summary — Proposition II.10
+===========================
+
+.. rubric:: Sum of Squares of Bisected and Produced Line
 
 Proposition ``II.10`` provides the external counterpart of ``II.9``: when a bisected line is produced, the squares on the whole extended line and the produced part together double the squares on the half and on the composite of half plus extension, giving :math:`(2a + b)^2 + b^2 = 2a^2 + 2(a + b)^2`.
 

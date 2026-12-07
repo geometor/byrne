@@ -3,16 +3,17 @@
 :proposition: 19
 :order: 19
 :type: proposition
-:title: Proposition VI.19 — Ratio of Similar Triangles Is Duplicate Ratio of Sides
+:title: Proposition VI.19 — Theorem
+:breadcrumb_title: Proposition VI.19 — Theorem
 :folio: 0275
 :folios: 0275, 0276
 :page: 241
-:excerpt: Similar triangles are to one another in the duplicate ratio of the corresponding sides.
+:excerpt: Ratio of Similar Triangles Is Duplicate Ratio of Sides — Similar triangles are to one another in the duplicate ratio of the corresponding sides.
 
 .. _byrne-vi-19:
 
-Proposition VI.19 — Ratio of Similar Triangles Is Duplicate Ratio of Sides
-==========================================================================
+Proposition VI.19 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XIX. Theorem (*Pickering pp. 241–242*)
 

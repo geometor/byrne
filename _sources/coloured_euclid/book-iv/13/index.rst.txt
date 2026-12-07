@@ -3,16 +3,17 @@
 :proposition: 13
 :order: 13
 :type: proposition
-:title: Proposition IV.13 — Inscribing a Circle in a Regular Pentagon
+:title: Proposition IV.13 — Problem
+:breadcrumb_title: Proposition IV.13 — Problem
 :folio: 0174
 :folios: 0174, 0175
 :page: 140
-:excerpt: In a given pentagon, which is equilateral and equiangular, to inscribe a circle.
+:excerpt: Inscribing a Circle in a Regular Pentagon — In a given pentagon, which is equilateral and equiangular, to inscribe a circle.
 
 .. _byrne-iv-13:
 
-Proposition IV.13 — Inscribing a Circle in a Regular Pentagon
-=============================================================
+Proposition IV.13 — Problem
+===========================
 
 .. rubric:: Book IV, Proposition XIII. Problem (*Pickering pp. 140–141*)
 

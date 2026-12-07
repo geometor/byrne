@@ -2,7 +2,8 @@
 :book: V
 :order: 34
 :type: definitions
-:title: Book V Definitions XIX–XX — Ex Aequali
+:title: Book V, Definitions XIX–XX
+:breadcrumb_title: Book V, Definitions XIX–XX
 :folio: 0222
 :folios: 0222, 0223
 :page: 188
@@ -10,10 +11,10 @@
 
 .. _byrne-v-def-19-20:
 
-Book V Definitions XIX–XX — Ex Aequali
-======================================
+Book V, Definitions XIX–XX
+==========================
 
-.. rubric:: Ordinate and Perturbate Ratio Equality (*Pickering pp. 188–189, Leaves 222–223*)
+.. rubric:: Ex Aequali — Ordinate and Perturbate Ratio Equality (*Pickering pp. 188–189, Leaves 222–223*)
 
 * **Definition XIX (p. 188):** *Ex æquali* (from equality of distance) used simply by itself, when the first magnitude is to the last of the first rank as the first is to the last of the second rank (:ref:`Prop. V.22 <byrne-v-22>`).
 

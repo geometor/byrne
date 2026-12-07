@@ -10,10 +10,10 @@
 
 .. _byrne-ii-10-commentary:
 
-Commentary on Proposition II.10: Sum of Squares of Bisected and Produced Line
-=============================================================================
+Commentary — Proposition II.10
+==============================
 
-.. rubric:: Pickering Folio 0098 (pp. 64–65) · Book II Chromatic Apparatus
+.. rubric:: Sum of Squares of Bisected and Produced Line · Pickering Folio 0098 (pp. 64–65) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,26 +22,6 @@ In :ref:`Proposition II.10 <byrne-ii-10>`, :person:`Oliver Byrne <byrne>` render
 
 **Logical Citations in Print:** :just:`[I.31] <euclid:I.31>`, :just:`[I.5] <euclid:I.5>`, :just:`[I.32 cor.] <euclid:I.32>`, :just:`[I.5] <euclid:I.5>`, :just:`[I.32] <euclid:I.32>`, :just:`[I.29] <euclid:I.29>`, :just:`[I.34] <euclid:I.34>`, :just:`[I.6] <euclid:I.6>`, :just:`[I.34] <euclid:I.34>`, :just:`[I.47] <euclid:I.47>`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0098``
-     - 64
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0098.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0098.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0098.notes.rst>`_
-   * - ``0099``
-     - 65
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0099.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0099.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0099.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-ii/10 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-ii/10>`_.
+   **Archival Provenance:** Folios ``0098``–``0099`` (pp. 64–65) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-ii/10>`_.

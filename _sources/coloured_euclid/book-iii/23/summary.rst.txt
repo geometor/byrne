@@ -7,8 +7,10 @@
 
 .. _byrne-iii-23-summary:
 
-Summary — Proposition III.23: Similar Unequal Segments Cannot Stand on Same Chord
-=================================================================================
+Summary — Proposition III.23
+============================
+
+.. rubric:: Similar Unequal Segments Cannot Stand on Same Chord
 
 Proposition ``III.23`` proves the uniqueness of similar circular segments on a fixed base: upon the same straight line and on the same side of it, two similar segments of circles cannot be constructed unless they coincide.
 

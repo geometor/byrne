@@ -3,16 +3,17 @@
 :proposition: 40
 :order: 40
 :type: proposition
-:title: Proposition I.40 — Equal Triangles on Equal Bases Share Parallels
+:title: Proposition I.40 — Theorem
+:breadcrumb_title: Proposition I.40 — Theorem
 :folio: 0075
 :folios: 0075
 :page: 41
-:excerpt: Equal triangles which are on equal bases and on the same side are also in the same parallels.
+:excerpt: Equal Triangles on Equal Bases Share Parallels — Equal triangles which are on equal bases and on the same side are also in the same parallels.
 
 .. _byrne-i-40:
 
-Proposition I.40 — Equal Triangles on Equal Bases Share Parallels
-=================================================================
+Proposition I.40 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XL. Theorem (*Pickering p. 41*)
 

@@ -3,16 +3,17 @@
 :proposition: 18
 :order: 18
 :type: proposition
-:title: Proposition I.18 — Greater Side Subtends Greater Angle
+:title: Proposition I.18 — Theorem
+:breadcrumb_title: Proposition I.18 — Theorem
 :folio: 0052
 :folios: 0052
 :page: 18
-:excerpt: In any triangle the greater side subtends the greater angle.
+:excerpt: Greater Side Subtends Greater Angle — In any triangle the greater side subtends the greater angle.
 
 .. _byrne-i-18:
 
-Proposition I.18 — Greater Side Subtends Greater Angle
-======================================================
+Proposition I.18 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XVIII. Theorem (*Pickering p. 18*)
 

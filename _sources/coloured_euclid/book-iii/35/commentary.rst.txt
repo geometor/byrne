@@ -10,10 +10,10 @@
 
 .. _byrne-iii-35-commentary:
 
-Commentary on Proposition III.35: Intersecting Chords Power Theorem
-===================================================================
+Commentary — Proposition III.35
+===============================
 
-.. rubric:: Pickering Folio 0154 (p. 120) · Book III Chromatic Apparatus
+.. rubric:: Intersecting Chords Power Theorem · Pickering Folio 0154 (p. 120) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,22 +22,6 @@ In :ref:`Proposition III.35 <byrne-iii-35>`, :person:`Oliver Byrne <byrne>` rend
 
 **Logical Citations in Print:** :just:`II.6`, :just:`II.5`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0154``
-     - 120
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0154.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0154.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0154.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-iii/35 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-iii/35>`_.
+   **Archival Provenance:** Folio ``0154`` (p. 120) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-iii/35>`_.

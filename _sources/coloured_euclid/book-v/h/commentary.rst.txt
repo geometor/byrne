@@ -10,10 +10,10 @@
 
 .. _byrne-v-h-commentary:
 
-Commentary on Proposition V.H: Cancelation in Compounded Ratios
-===============================================================
+Commentary — Proposition V.H
+============================
 
-.. rubric:: Pickering Folio 0240 (pp. 206–207) · Book V Chromatic Apparatus
+.. rubric:: Cancelation in Compounded Ratios · Pickering Folio 0240 (pp. 206–207) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,26 +22,6 @@ In :ref:`Proposition V.H <byrne-v-h>`, :person:`Oliver Byrne <byrne>` renders :p
 
 **Logical Citations in Print:** *Direct inspection of Byrne's 1847 plate.*.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0240``
-     - 206
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0240.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0240.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0240.notes.rst>`_
-   * - ``0241``
-     - 207
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0241.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0241.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0241.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-v/h <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-v/h>`_.
+   **Archival Provenance:** Folios ``0240``–``0241`` (pp. 206–207) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-v/h>`_.

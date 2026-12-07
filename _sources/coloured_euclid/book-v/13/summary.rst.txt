@@ -7,8 +7,10 @@
 
 .. _byrne-v-13-summary:
 
-Summary — Proposition V.13: Substitution Preserves Greater Ratio
-================================================================
+Summary — Proposition V.13
+==========================
+
+.. rubric:: Substitution Preserves Greater Ratio
 
 Proposition V.13 guarantees that replacing a ratio by an equal ratio preserves strict inequality: if the first is to the second as the third to the fourth, and the third has to the fourth a greater ratio than the fifth to the sixth, then the first also has a greater ratio to the second than the fifth to the sixth. Witness equimultiples from ``V.def.7`` transfer directly to the first pair via ``V.def.5``.
 

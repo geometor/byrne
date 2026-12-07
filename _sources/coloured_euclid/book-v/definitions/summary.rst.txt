@@ -1,14 +1,16 @@
 :book: V
 :type: summary
-:title: Summary — Book V Definitions I–IV
+:title: Summary — Book V Definitions
 :folios: 0179
 :page: 145
 :folio: 0179
 
 .. _byrne-v-defs-summary:
 
-Summary — Book V Definitions I–IV: Part, Multiple & Ratio
-=========================================================
+Summary — Book V Definitions
+============================
+
+.. rubric:: Definitions I–IV — Part, Multiple & Ratio
 
 Book V opens with four foundational definitions introducing Euclid's general theory of proportion for abstract continuous magnitudes—lengths, areas, volumes, angles, or times. Definitions I–II characterize a *part* (aliquot submultiple) and a *multiple* through exact integer measurement, Definition III describes *ratio* as a mutual quantitative relation between two magnitudes of the same kind, and Definition IV states the Archimedean condition: two homogeneous magnitudes have a ratio precisely when a finite multiple of the lesser can exceed the greater.
 

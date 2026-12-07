@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.13: Adjacent Angles Equal Two Right Angles
+:title: Summary — Proposition I.13
 :folios: 0047
 :page: 13
 :folio: 0047
 
 .. _byrne-i-13-summary:
 
-Summary — Proposition I.13: Adjacent Angles Equal Two Right Angles
-==================================================================
+Summary — Proposition I.13
+==========================
+
+.. rubric:: Adjacent Angles Equal Two Right Angles
 
 Proposition I.13 proves that whenever one straight line (:byrne-line:`yellow solid`) stands upon another (:byrne-line:`red solid`), the adjacent angles formed are either two right angles or together equal to :byrne-op:`two-right-angles`. In the oblique case, Euclid erects a perpendicular at the vertex (I.11) and regroups the three resulting angles via equal addition (Common Notion 2) to equate the oblique pair to two right angles.
 
