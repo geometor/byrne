@@ -10,10 +10,10 @@
 
 .. _byrne-vi-28-commentary:
 
-Commentary on Proposition VI.28: Application of Areas Deficient by a Similar Parallelogram
-==========================================================================================
+Commentary — Proposition VI.28
+==============================
 
-.. rubric:: Pickering Folio 0289 (pp. 255–256) · Book VI Chromatic Apparatus
+.. rubric:: Application of Areas Deficient by a Similar Parallelogram · Pickering Folio 0289 (pp. 255–256) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

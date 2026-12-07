@@ -7,8 +7,10 @@
 
 .. _byrne-v-10-summary:
 
-Summary — Proposition V.10: Magnitude Having Greater Ratio Is Greater
-=====================================================================
+Summary — Proposition V.10
+==========================
+
+.. rubric:: Magnitude Having Greater Ratio Is Greater
 
 Proposition V.10 supplies the converse of ``V.8``: if one magnitude has a greater ratio than another to the same third magnitude, the first is greater (``a : c > b : c`` implies ``a > b``); and if the same magnitude has a greater ratio to one than to another, the first is lesser (``c : a > c : b`` implies ``a < b``). Both clauses follow by trichotomy, ruling out equality via ``V.7`` and the opposite inequality via ``V.8`` and inversion.
 

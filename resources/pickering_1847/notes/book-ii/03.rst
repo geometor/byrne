@@ -10,10 +10,10 @@
 
 .. _byrne-ii-3-commentary:
 
-Commentary on Proposition II.3: Rectangle on Whole and Part Equals Square Plus Part Rectangle
-=============================================================================================
+Commentary — Proposition II.3
+=============================
 
-.. rubric:: Pickering Folio 0089 (p. 55) · Book II Chromatic Apparatus
+.. rubric:: Rectangle on Whole and Part Equals Square Plus Part Rectangle · Pickering Folio 0089 (p. 55) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

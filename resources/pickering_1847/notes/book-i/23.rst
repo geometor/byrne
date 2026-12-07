@@ -10,10 +10,10 @@
 
 .. _byrne-i-23-commentary:
 
-Commentary on Proposition I.23: Copying a Rectilineal Angle
-===========================================================
+Commentary — Proposition I.23
+=============================
 
-.. rubric:: Pickering Folio 0057 (p. 23) · Book I Chromatic Apparatus
+.. rubric:: Copying a Rectilineal Angle · Pickering Folio 0057 (p. 23) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

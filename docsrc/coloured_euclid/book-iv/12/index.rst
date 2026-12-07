@@ -3,16 +3,17 @@
 :proposition: 12
 :order: 12
 :type: proposition
-:title: Proposition IV.12 — Regular Pentagon Circumscribed About a Circle
+:title: Proposition IV.12 — Problem
+:breadcrumb_title: Proposition IV.12 — Problem
 :folio: 0172
 :folios: 0172, 0173
 :page: 138
-:excerpt: About a given circle to circumscribe an equilateral and equiangular pentagon.
+:excerpt: Regular Pentagon Circumscribed About a Circle — About a given circle to circumscribe an equilateral and equiangular pentagon.
 
 .. _byrne-iv-12:
 
-Proposition IV.12 — Regular Pentagon Circumscribed About a Circle
-=================================================================
+Proposition IV.12 — Problem
+===========================
 
 .. rubric:: Book IV, Proposition XII. Problem (*Pickering pp. 138–139*)
 

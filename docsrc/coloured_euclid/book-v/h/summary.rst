@@ -7,8 +7,10 @@
 
 .. _byrne-v-h-summary:
 
-Summary — Proposition V.H: Cancelation in Compounded Ratios
-===========================================================
+Summary — Proposition V.H
+=========================
+
+.. rubric:: Cancelation in Compounded Ratios
 
 Proposition V.H proves cancellation within equal compounded ratios: if a ratio compounded of several ratios equals a ratio compounded of several others, and one constituent ratio (or a contiguous sub-compound) from the first equals one from the second, then the remaining ratio—or the ratio compounded of the remaining ratios—from the first equals that from the second. Applying inversion (``V.B``) and ordinate *ex aequali* (``V.22``) strips away the matching factor.
 

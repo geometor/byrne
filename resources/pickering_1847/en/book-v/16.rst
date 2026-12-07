@@ -3,16 +3,17 @@
 :proposition: 16
 :order: 20
 :type: proposition
-:title: Proposition V.16 — Alternando (Alternate Proportion)
+:title: Proposition V.16 — Theorem
+:breadcrumb_title: Proposition V.16 — Theorem
 :folio: 0215
 :folios: 0215
 :page: 181
-:excerpt: If four magnitudes be proportional, they will also be proportional alternately.
+:excerpt: Alternando (Alternate Proportion) — If four magnitudes be proportional, they will also be proportional alternately.
 
 .. _byrne-v-16:
 
-Proposition V.16 — Alternando (Alternate Proportion)
-====================================================
+Proposition V.16 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XVI. Theorem (*Pickering p. 181* · ``G.276``)
 

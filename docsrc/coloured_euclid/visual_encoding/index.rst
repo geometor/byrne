@@ -1,7 +1,8 @@
 :layout: book
 :type: book
 :order: 7
-:title: Pointer-Free Visual Pseudocode — 3-Way Rosetta Analysis
+:title: Pointer-Free Visual Pseudocode
+:breadcrumb_title: Visual Pseudocode
 :folio: 0014
 :folios: 0014
 :page: x
@@ -13,10 +14,10 @@
 .. _byrne-visual-encoding-en:
 .. _byrne-unit-7-en:
 
-Pointer-Free Visual Pseudocode — 3-Way Rosetta Analysis
-=======================================================
+Pointer-Free Visual Pseudocode
+==============================
 
-.. rubric:: Side-by-Side Formalism Alignment: Heath (1908) · Byrne (1847) · GEOMETOR DAG
+.. rubric:: 3-Way Rosetta Analysis: Heath (1908) · Byrne (1847) · GEOMETOR DAG
 
 Side-by-side compiler and visual-register comparison across :person:`Heath's <heath>` classical alphabetic Euclid (*pass-by-reference* vertex pointers), :person:`Oliver Byrne's <byrne>` 1847 colored glyph equations (*pass-by-value* visual literals with zero pointer dereferences), and exact ``geometor.model`` SymPy algebraic constructions.
 

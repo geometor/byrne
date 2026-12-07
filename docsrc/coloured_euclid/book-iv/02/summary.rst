@@ -7,8 +7,10 @@
 
 .. _byrne-iv-2-summary:
 
-Summary — Proposition IV.2: Inscribing a Triangle Equiangular to a Given Triangle
-=================================================================================
+Summary — Proposition IV.2
+==========================
+
+.. rubric:: Inscribing a Triangle Equiangular to a Given Triangle
 
 Proposition IV.2 inscribes within a given circle :byrne-circle:`black` a triangle equiangular to any given triangle. Drawing a tangent at a chosen point on the circumference (``III.17``) and copying two angles of the given triangle onto opposite sides of that point (``I.23``) produces two chords whose endpoints close the inscribed triangle; the alternate-segment theorem (``III.32``) transfers those tangent-chord angles to the opposite interior angles, and the triangle angle-sum theorem (``I.32``) forces the third angle to match.
 

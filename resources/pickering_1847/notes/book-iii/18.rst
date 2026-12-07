@@ -10,10 +10,10 @@
 
 .. _byrne-iii-18-commentary:
 
-Commentary on Proposition III.18: Radius to Point of Contact Is Perpendicular
-=============================================================================
+Commentary — Proposition III.18
+===============================
 
-.. rubric:: Pickering Folio 0134 (p. 100) · Book III Chromatic Apparatus
+.. rubric:: Radius to Point of Contact Is Perpendicular · Pickering Folio 0134 (p. 100) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

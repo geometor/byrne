@@ -7,8 +7,10 @@
 
 .. _byrne-ii-12-summary:
 
-Summary — Proposition II.12: Obtuse-Triangle Law of Cosines
-===========================================================
+Summary — Proposition II.12
+===========================
+
+.. rubric:: Obtuse-Triangle Law of Cosines
 
 Proposition ``II.12`` generalizes the Pythagorean theorem to obtuse triangles: the square on the side opposite an obtuse angle exceeds the sum of the squares on the containing sides by twice the rectangle of either containing side and the external projection dropped from the opposite acute vertex.
 

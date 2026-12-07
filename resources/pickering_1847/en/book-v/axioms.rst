@@ -2,7 +2,8 @@
 :book: V
 :order: 2
 :type: definitions
-:title: Book V Axioms (I–III, Simson Numbering)
+:title: Book V Axioms
+:breadcrumb_title: Book V Axioms
 :folio: 0180
 :folios: 0180
 :page: 146
@@ -10,10 +11,10 @@
 
 .. _byrne-v-axioms:
 
-Book V Axioms (I–III, Simson Numbering)
-=======================================
+Book V Axioms
+=============
 
-.. rubric:: Equimultiple & Submultiple Equality Axioms (*Pickering p. 146, Leaf 180*)
+.. rubric:: Axioms I–III (Simson Numbering) — Equimultiple & Submultiple Equality Axioms (*Pickering p. 146, Leaf 180*)
 
 * **I.** Equimultiples or equisubmultiples of the same, or of equal magnitudes, are equal to one another.
 * **II.** A multiple of a greater magnitude is greater than the same multiple of a less.

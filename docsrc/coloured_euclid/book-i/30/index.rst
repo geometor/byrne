@@ -3,16 +3,17 @@
 :proposition: 30
 :order: 30
 :type: proposition
-:title: Proposition I.30 — Transitivity of Parallelism
+:title: Proposition I.30 — Theorem
+:breadcrumb_title: Proposition I.30 — Theorem
 :folio: 0065
 :folios: 0065
 :page: 31
-:excerpt: Straight lines parallel to the same straight line are also parallel to one another.
+:excerpt: Transitivity of Parallelism — Straight lines parallel to the same straight line are also parallel to one another.
 
 .. _byrne-i-30:
 
-Proposition I.30 — Transitivity of Parallelism
-==============================================
+Proposition I.30 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXX. Theorem (*Pickering p. 31*)
 

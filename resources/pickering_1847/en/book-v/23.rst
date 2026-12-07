@@ -3,16 +3,17 @@
 :proposition: 23
 :order: 28
 :type: proposition
-:title: Proposition V.23 — Ex Aequali in Perturbate Proportion
+:title: Proposition V.23 — Theorem
+:breadcrumb_title: Proposition V.23 — Theorem
 :folio: 0229
 :folios: 0229, 0230, 0231
 :page: 195
-:excerpt: If there be three magnitudes, and others equal to them in multitude, which taken two and two together are in the same ratio, and the proportion of them be perturbed, they will also be in the same ratio ex aequali.
+:excerpt: Ex Aequali in Perturbate Proportion — If there be three magnitudes, and others equal to them in multitude, which taken two and two together are in the same ratio, and the proportion of them be perturbed, they will also be in the same ratio ex aequali.
 
 .. _byrne-v-23:
 
-Proposition V.23 — Ex Aequali in Perturbate Proportion
-======================================================
+Proposition V.23 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XXIII. Theorem (*Pickering pp. 195–197*)
 

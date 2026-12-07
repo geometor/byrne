@@ -3,17 +3,18 @@
 :proposition: 4
 :order: 4
 :type: proposition
-:title: Proposition I.4 — Side-Angle-Side Congruence
+:title: Proposition I.4 — Theorem
+:breadcrumb_title: Proposition I.4 — Theorem
 :folio: 0038
 :folios: 0038
 :page: 4
 :featured_image: /_static/figures/i4.svg
-:excerpt: If two triangles have the two sides equal to two sides respectively, and have the angles contained by the equal straight lines equal, they will also have the base equal to the base, the triangle will be equal to the triangle, and the remaining angles will be equal to the remaining angles respectively, namely those which the equal sides subtend.
+:excerpt: Side-Angle-Side Congruence — If two triangles have the two sides equal to two sides respectively, and have the angles contained by the equal straight lines equal, they will also have the base equal to the base, the triangle will be equal to the triangle, and the remaining angles will be equal to the remaining angles respectively, namely those which the equal sides subtend.
 
 .. _byrne-i-4:
 
-Proposition I.4 — Side-Angle-Side Congruence
-============================================
+Proposition I.4 — Theorem
+=========================
 
 .. rubric:: Book I, Proposition IV. Theorem (*Pickering p. 4* · ``G.90``)
 

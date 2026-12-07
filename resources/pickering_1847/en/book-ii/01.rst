@@ -3,16 +3,17 @@
 :proposition: 1
 :order: 1
 :type: proposition
-:title: Proposition II.1 — Distributive Law of Rectangles
+:title: Proposition II.1 — Theorem
+:breadcrumb_title: Proposition II.1 — Theorem
 :folio: 0087
 :folios: 0087
 :page: 53
-:excerpt: If there be two straight lines, and one of them be cut into any number of segments whatever, the rectangle contained by the two straight lines is equal to the rectangles contained by the uncut straight line and each of the segments.
+:excerpt: Distributive Law of Rectangles — If there be two straight lines, and one of them be cut into any number of segments whatever, the rectangle contained by the two straight lines is equal to the rectangles contained by the uncut straight line and each of the segments.
 
 .. _byrne-ii-1:
 
-Proposition II.1 — Distributive Law of Rectangles
-=================================================
+Proposition II.1 — Theorem
+==========================
 
 .. rubric:: Book II, Proposition I. Theorem (*Pickering p. 53*)
 

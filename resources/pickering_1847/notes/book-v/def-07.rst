@@ -2,16 +2,16 @@
 :book: V
 :order: 16
 :type: commentary
-:title: Commentary — Book V Definition VII — Criterion of Greater Ratio
+:title: Commentary — Book V, Definition VII
 :folio: 0200
 :folios: 0200, 0201, 0202
 :page: 166
 
 .. _byrne-v-def-7-commentary:
 
-Commentary on Book V Definition VII — Criterion of Greater Ratio
-================================================================
+Commentary — Book V, Definition VII
+===================================
 
-.. rubric:: Pickering Leaf 200 (p. 166)
+.. rubric:: Criterion of Greater Ratio · Pickering Leaves 200–202 (pp. 166–168)
 
 Byrne interleaves Book V's technical definitions directly adjacent to the theorems that invoke them, turning Euclid's prose nomenclature (*Alternando*, *Dividendo*, *Componendo*, *Ex æquali*, *Duplicate/Compound Ratio*) into an inline visual-symbolic toolkit.

@@ -3,16 +3,17 @@
 :proposition: 16
 :order: 16
 :type: proposition
-:title: Proposition I.16 — Exterior Angle Exceeds Either Remote Interior
+:title: Proposition I.16 — Theorem
+:breadcrumb_title: Proposition I.16 — Theorem
 :folio: 0050
 :folios: 0050
 :page: 16
-:excerpt: In any triangle, if one of the sides be produced, the exterior angle is greater than either of the interior and opposite angles.
+:excerpt: Exterior Angle Exceeds Either Remote Interior — In any triangle, if one of the sides be produced, the exterior angle is greater than either of the interior and opposite angles.
 
 .. _byrne-i-16:
 
-Proposition I.16 — Exterior Angle Exceeds Either Remote Interior
-================================================================
+Proposition I.16 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XVI. Theorem (*Pickering p. 16*)
 

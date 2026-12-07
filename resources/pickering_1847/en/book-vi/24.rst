@@ -3,16 +3,17 @@
 :proposition: 24
 :order: 24
 :type: proposition
-:title: Proposition VI.24 — Parallelograms About a Diagonal Are Similar to the Whole
+:title: Proposition VI.24 — Theorem
+:breadcrumb_title: Proposition VI.24 — Theorem
 :folio: 0284
 :folios: 0284
 :page: 250
-:excerpt: In any parallelogram the parallelograms about the diameter are similar both to the whole and to one another.
+:excerpt: Parallelograms About a Diagonal Are Similar to the Whole — In any parallelogram the parallelograms about the diameter are similar both to the whole and to one another.
 
 .. _byrne-vi-24:
 
-Proposition VI.24 — Parallelograms About a Diagonal Are Similar to the Whole
-============================================================================
+Proposition VI.24 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XXIV. Theorem (*Pickering p. 250*)
 

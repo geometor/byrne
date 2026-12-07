@@ -10,10 +10,10 @@
 
 .. _byrne-i-10-commentary:
 
-Commentary on Proposition I.10: Bisecting a Finite Straight Line
-================================================================
+Commentary — Proposition I.10
+=============================
 
-.. rubric:: Pickering Folio 0044 (p. 10) · Book I Chromatic Apparatus
+.. rubric:: Bisecting a Finite Straight Line · Pickering Folio 0044 (p. 10) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

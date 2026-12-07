@@ -3,16 +3,17 @@
 :proposition: 36
 :order: 36
 :type: proposition
-:title: Proposition I.36 — Parallelograms on Equal Bases and Parallels
+:title: Proposition I.36 — Theorem
+:breadcrumb_title: Proposition I.36 — Theorem
 :folio: 0071
 :folios: 0071
 :page: 37
-:excerpt: Parallelograms which are on equal bases and in the same parallels are equal to one another.
+:excerpt: Parallelograms on Equal Bases and Parallels — Parallelograms which are on equal bases and in the same parallels are equal to one another.
 
 .. _byrne-i-36:
 
-Proposition I.36 — Parallelograms on Equal Bases and Parallels
-==============================================================
+Proposition I.36 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXXVI. Theorem (*Pickering p. 37*)
 

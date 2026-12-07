@@ -3,16 +3,17 @@
 :proposition: 7
 :order: 7
 :type: proposition
-:title: Proposition I.7 — Uniqueness of Triangle Construction on a Base
+:title: Proposition I.7 — Theorem
+:breadcrumb_title: Proposition I.7 — Theorem
 :folio: 0041
 :folios: 0041
 :page: 7
-:excerpt: Given two straight lines constructed on a straight line (from its extremities) and meeting in a point, there cannot be constructed on the same straight line (from its extremities), and on the same side of it, two other straight lines meeting in another point and equal to the former two respectively, namely each to that which has the same extremity with it.
+:excerpt: Uniqueness of Triangle Construction on a Base — Given two straight lines constructed on a straight line (from its extremities) and meeting in a point, there cannot be constructed on the same straight line (from its extremities), and on the same side of it, two other straight lines meeting in another point and equal to the former two respectively, namely each to that which has the same extremity with it.
 
 .. _byrne-i-7:
 
-Proposition I.7 — Uniqueness of Triangle Construction on a Base
-===============================================================
+Proposition I.7 — Theorem
+=========================
 
 .. rubric:: Book I, Proposition VII. Theorem (*Pickering p. 7*)
 

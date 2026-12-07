@@ -7,8 +7,10 @@
 
 .. _byrne-iii-13-summary:
 
-Summary — Proposition III.13: Circles Touch in at Most One Point
-================================================================
+Summary — Proposition III.13
+============================
+
+.. rubric:: Circles Touch in at Most One Point
 
 Proposition ``III.13`` completes Euclid's two-circle incidence sequence by proving that one circle cannot touch another, either internally or externally, at more than a single point.
 

@@ -10,10 +10,10 @@
 
 .. _byrne-v-19-commentary:
 
-Commentary on Proposition V.19: Remainder of Wholes Is to Remainder as Whole to Whole
-=====================================================================================
+Commentary — Proposition V.19
+=============================
 
-.. rubric:: Pickering Folio 0220 (p. 186) · Book V Chromatic Apparatus
+.. rubric:: Remainder of Wholes Is to Remainder as Whole to Whole · Pickering Folio 0220 (p. 186) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

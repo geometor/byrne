@@ -10,7 +10,7 @@
   "units": [
     {
       "id": "foundations",
-      "title": "Preliminaries — Introduction, Definitions, Postulates, Axioms & Symbols",
+      "title": "Preliminaries",
       "pickering_pages": "pp. i–xxix (leaves 5–33)",
       "propositions": [],
       "plates": [
@@ -28,7 +28,7 @@
     },
     {
       "id": "book-i",
-      "title": "Book I — Congruence, Parallels & The Pythagorean Theorem",
+      "title": "Book I",
       "pickering_pages": "pp. 1–50 (leaves 35–84)",
       "propositions": [
         "I.1",
@@ -93,7 +93,7 @@
     },
     {
       "id": "book-ii",
-      "title": "Book II — Geometric Algebra & The Golden Section by Colored Areas",
+      "title": "Book II",
       "pickering_pages": "pp. 51–70 (leaves 85–104)",
       "propositions": [
         "II.1",
@@ -122,7 +122,7 @@
     },
     {
       "id": "book-iii",
-      "title": "Book III — Circles, Inscribed Angles & Tangent-Secant Power",
+      "title": "Book III",
       "pickering_pages": "pp. 71–122 (leaves 105–156)",
       "propositions": [
         "III.1",
@@ -174,7 +174,7 @@
     },
     {
       "id": "book-iv",
-      "title": "Book IV — Inscribed Circles, The Golden Triangle & Regular Pentagon",
+      "title": "Book IV",
       "pickering_pages": "pp. 123–144 (leaves 157–178)",
       "propositions": [
         "IV.1",
@@ -205,7 +205,7 @@
     },
     {
       "id": "book-v",
-      "title": "Book V — Color-Coded Symbolic Algebra of Eudoxian Proportions",
+      "title": "Book V",
       "pickering_pages": "pp. 145–210 (leaves 179–244)",
       "propositions": [
         "V.1",
@@ -270,7 +270,7 @@
     },
     {
       "id": "book-vi",
-      "title": "Book VI — Similar Figures, Mean Proportionals & Extreme and Mean Ratio",
+      "title": "Book VI",
       "pickering_pages": "pp. 211–268 (leaves 245–302)",
       "propositions": [
         "VI.1",
@@ -320,7 +320,7 @@
     },
     {
       "id": "visual_encoding",
-      "title": "Pointer-Free Visual Pseudocode — 3-Way Rosetta Analysis",
+      "title": "Pointer-Free Visual Pseudocode",
       "pickering_pages": "Analytical Synthesis",
       "propositions": [],
       "plates": [
@@ -2480,7 +2480,8 @@
         "layout": "book",
         "type": "book",
         "order": "1",
-        "title": "Book I — Congruence, Parallels & The Pythagorean Theorem",
+        "title": "Book I",
+        "breadcrumb_title": "Book I",
         "folios": "0035",
         "folio": "0035",
         "page": "1",
@@ -2492,8 +2493,8 @@
         "byrne-book-i",
         "byrne-unit-2-en"
       ],
-      "title": "Book I — Congruence, Parallels & The Pythagorean Theorem",
-      "rubric": "Showcase Propositions of Book I (*Pickering pp. 1–50, Leaves 35–84*)",
+      "title": "Book I",
+      "rubric": "Congruence, Parallels & The Pythagorean Theorem (*Pickering pp. 1–50, Leaves 35–84*)",
       "intro": "Book I ascends from elementary compass-and-straightedge construction (:ref:`I.1 <byrne-i-1>`) through triangle congruence (:ref:`I.4 <byrne-i-4>`, :ref:`I.5 <byrne-i-5>`), vertical angles (:ref:`I.15 <byrne-i-15>`), and parallel transport (:ref:`I.32 <byrne-i-32>`) to square construction (:ref:`I.46 <byrne-i-46>`) and :person:`Oliver Byrne's <byrne>` four-color Pythagorean climax (:ref:`I.47 <byrne-i-47>`).\n\n.. picture:: /_static/figures/i47.svg\n   :alt: Book I Featured Plate — Oliver Byrne's four-color Pythagorean Windmill (Proposition I.47).\n   :caption: **Book I Climax — Proposition I.47 (pp. 48–49 · G.140).** :byrne-rect:`yellow filled <i47:< B L M D >>` + :byrne-rect:`blue filled <i47:< C L M E >>` = :byrne-sq:`black filled <i47:< A B F G >>` + :byrne-sq:`red filled <i47:< A C K H >>`.",
       "separator_before_collection": false,
       "collection_heading": "Propositions in Book I",
@@ -2511,7 +2512,8 @@
         "layout": "book",
         "type": "book",
         "order": "2",
-        "title": "Book II — Geometric Algebra & The Golden Section",
+        "title": "Book II",
+        "breadcrumb_title": "Book II",
         "folios": "0085",
         "folio": "0085",
         "page": "51",
@@ -2523,8 +2525,8 @@
         "byrne-book-ii",
         "byrne-unit-3-en"
       ],
-      "title": "Book II — Geometric Algebra & The Golden Section",
-      "rubric": "Coloured Rectangles, Gnomons & Extreme and Mean Ratio (*Pickering pp. 51–70, Leaves 85–104*)",
+      "title": "Book II",
+      "rubric": "Geometric Algebra, Coloured Rectangles, Gnomons & The Golden Section (*Pickering pp. 51–70, Leaves 85–104*)",
       "separator_before_collection": false,
       "collection": false,
       "extra_blocks": [
@@ -2537,7 +2539,8 @@
         "layout": "book",
         "type": "book",
         "order": "3",
-        "title": "Book III — Circles, Inscribed Angles & Tangent-Secant Power",
+        "title": "Book III",
+        "breadcrumb_title": "Book III",
         "folios": "0105",
         "folio": "0105",
         "page": "71",
@@ -2549,8 +2552,8 @@
         "byrne-book-iii",
         "byrne-unit-4-en"
       ],
-      "title": "Book III — Circles, Inscribed Angles & Tangent-Secant Power",
-      "rubric": "Cyclic Angles, Semicircular Right Angles & Power of a Point (*Pickering pp. 71–122, Leaves 105–156*)",
+      "title": "Book III",
+      "rubric": "Circles, Inscribed Angles & Tangent-Secant Power (*Pickering pp. 71–122, Leaves 105–156*)",
       "separator_before_collection": false,
       "collection": false,
       "extra_blocks": [
@@ -2563,7 +2566,8 @@
         "layout": "book",
         "type": "book",
         "order": "4",
-        "title": "Book IV — Inscribed Circles, The Golden Triangle & Regular Pentagon",
+        "title": "Book IV",
+        "breadcrumb_title": "Book IV",
         "folios": "0157",
         "folio": "0157",
         "page": "123",
@@ -2574,8 +2578,8 @@
       "anchors": [
         "byrne-book-iv"
       ],
-      "title": "Book IV — Inscribed Circles, The Golden Triangle & Regular Pentagon",
-      "rubric": "Incircles, Cyclotomic Symmetry & Chromatic Register Mastery (*Pickering pp. 123–144, Leaves 157–178*)",
+      "title": "Book IV",
+      "rubric": "Inscribed Circles, The Golden Triangle & Regular Pentagon (*Pickering pp. 123–144, Leaves 157–178*)",
       "separator_before_collection": false,
       "collection": false,
       "extra_blocks": [
@@ -2588,7 +2592,8 @@
         "layout": "book",
         "type": "book",
         "order": "5",
-        "title": "Book V — Color-Coded Symbolic Algebra of Eudoxian Proportions",
+        "title": "Book V",
+        "breadcrumb_title": "Book V",
         "folios": "0179",
         "folio": "0179",
         "page": "145",
@@ -2600,8 +2605,8 @@
         "byrne-book-v",
         "byrne-unit-5-en"
       ],
-      "title": "Book V — Color-Coded Symbolic Algebra of Eudoxian Proportions",
-      "rubric": "Abstract Magnitude Tokens & Equimultiple Calculus (*Pickering pp. 145–210, Leaves 179–244*)",
+      "title": "Book V",
+      "rubric": "Color-Coded Symbolic Algebra of Eudoxian Proportions (*Pickering pp. 145–210, Leaves 179–244*)",
       "separator_before_collection": false,
       "collection": false,
       "extra_blocks": [
@@ -2614,7 +2619,8 @@
         "layout": "book",
         "type": "book",
         "order": "6",
-        "title": "Book VI — Similar Figures & Extreme and Mean Ratio",
+        "title": "Book VI",
+        "breadcrumb_title": "Book VI",
         "folios": "0245",
         "folio": "0245",
         "page": "211",
@@ -2626,8 +2632,8 @@
         "byrne-book-vi",
         "byrne-unit-6-en"
       ],
-      "title": "Book VI — Similar Figures & Extreme and Mean Ratio",
-      "rubric": "Proportional Geometry & Application of Areas (*Pickering pp. 211–268, Leaves 245–302*)",
+      "title": "Book VI",
+      "rubric": "Similar Figures, Mean Proportionals & Extreme and Mean Ratio (*Pickering pp. 211–268, Leaves 245–302*)",
       "separator_before_collection": false,
       "collection": false,
       "extra_blocks": [
@@ -2640,7 +2646,8 @@
         "layout": "book",
         "type": "book",
         "order": "0",
-        "title": "Preliminaries — Introduction, Definitions, Postulates, Axioms & Symbols",
+        "title": "Preliminaries",
+        "breadcrumb_title": "Preliminaries",
         "folios": "0007",
         "folio": "0007",
         "page": "title",
@@ -2653,8 +2660,8 @@
         "byrne-foundations-en",
         "byrne-unit-1-en"
       ],
-      "title": "Preliminaries — Introduction, Definitions, Postulates, Axioms & Symbols",
-      "rubric": "Oliver Byrne — *Pickering Edition* (pp. i–xxix, Leaves 5–33)",
+      "title": "Preliminaries",
+      "rubric": "Introduction, Definitions, Postulates, Axioms, Elucidations & Symbols (*Pickering pp. i–xxix, Leaves 5–33*)",
       "intro": ":person:`Oliver Byrne's <byrne>` 1847 preliminary apparatus spans leaves ``0005``–``0033``: half-title, main polychrome title page, dedication to Earl Fitzwilliam, the ocular pedagogy *Introduction* (pp. vii–xvii), :person:`Robert Simson's <simson>` 35 Book I Definitions, 3 Postulates, and 12 Axioms, Byrne's *Elucidations*, complete operator *Symbols and Abbreviations*, and *Corrigenda*.\n\n.. picture:: /_static/figures/preliminaries.svg\n   :alt: Oliver Byrne 1847 Preliminaries plate showing the self-naming colored right triangle (pp. x–xi), Definition IX angle, Definition XXXIII rhomboid, parallel lines, and Postulates I–III circles.\n   :caption: **Preliminaries Synthesis (pp. x–xxiii).** Self-naming right triangle, definitions, parallels, and compass postulates in Chiswick Press register.",
       "separator_before_collection": false,
       "collection_heading": "Sections in Preliminaries",

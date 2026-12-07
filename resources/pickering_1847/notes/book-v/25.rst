@@ -10,10 +10,10 @@
 
 .. _byrne-v-25-commentary:
 
-Commentary on Proposition V.25: Greatest and Least of Four Proportionals Exceed Middle Pair
-===========================================================================================
+Commentary — Proposition V.25
+=============================
 
-.. rubric:: Pickering Folio 0233 (p. 199) · Book V Chromatic Apparatus
+.. rubric:: Greatest and Least of Four Proportionals Exceed Middle Pair · Pickering Folio 0233 (p. 199) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

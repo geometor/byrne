@@ -3,16 +3,17 @@
 :proposition: 48
 :order: 48
 :type: proposition
-:title: Proposition I.48 — Converse of the Pythagorean Theorem
+:title: Proposition I.48 — Theorem
+:breadcrumb_title: Proposition I.48 — Theorem
 :folio: 0084
 :folios: 0084
 :page: 50
-:excerpt: If in a triangle the square on one of the sides be equal to the squares on the remaining two sides of the triangle, the angle contained by the remaining two sides of the triangle is right.
+:excerpt: Converse of the Pythagorean Theorem — If in a triangle the square on one of the sides be equal to the squares on the remaining two sides of the triangle, the angle contained by the remaining two sides of the triangle is right.
 
 .. _byrne-i-48:
 
-Proposition I.48 — Converse of the Pythagorean Theorem
-======================================================
+Proposition I.48 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XLVIII. Theorem (*Pickering p. 50*)
 

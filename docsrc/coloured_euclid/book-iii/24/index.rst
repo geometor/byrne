@@ -3,16 +3,17 @@
 :proposition: 24
 :order: 24
 :type: proposition
-:title: Proposition III.24 — Similar Segments on Equal Chords Are Equal
+:title: Proposition III.24 — Theorem
+:breadcrumb_title: Proposition III.24 — Theorem
 :folio: 0141
 :folios: 0141
 :page: 107
-:excerpt: Similar segments of circles on equal straight lines are equal to one another.
+:excerpt: Similar Segments on Equal Chords Are Equal — Similar segments of circles on equal straight lines are equal to one another.
 
 .. _byrne-iii-24:
 
-Proposition III.24 — Similar Segments on Equal Chords Are Equal
-===============================================================
+Proposition III.24 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXIV. Theorem (*Pickering p. 107*)
 

@@ -10,10 +10,10 @@
 
 .. _byrne-vi-30-commentary:
 
-Commentary on Proposition VI.30: Reciprocal Sides (VI.14) & Fulfilling the Golden Proportion
-============================================================================================
+Commentary — Proposition VI.30
+==============================
 
-.. rubric:: Pickering Folio 0292 (p. 258) & Exact Q(phi) Proportionality (VI.30 · G.328)
+.. rubric:: Extreme & Mean Ratio by Application of Areas — Reciprocal Sides (VI.14) & Fulfilling the Golden Proportion · Pickering Folio 0292 (p. 258) & Exact Q(phi) Proportionality (VI.30 · G.328)
 
 Pickering p. 258: Visual Subtraction of Shared Rectangles
 ---------------------------------------------------------

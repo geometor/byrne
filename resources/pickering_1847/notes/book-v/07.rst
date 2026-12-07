@@ -10,10 +10,10 @@
 
 .. _byrne-v-7-commentary:
 
-Commentary on Proposition V.7: Equal Magnitudes Have Same Ratio to the Same
-===========================================================================
+Commentary — Proposition V.7
+============================
 
-.. rubric:: Pickering Folio 0199 (p. 165) · Book V Chromatic Apparatus
+.. rubric:: Equal Magnitudes Have Same Ratio to the Same · Pickering Folio 0199 (p. 165) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

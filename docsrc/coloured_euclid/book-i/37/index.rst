@@ -3,16 +3,17 @@
 :proposition: 37
 :order: 37
 :type: proposition
-:title: Proposition I.37 — Triangles on the Same Base and Parallels
+:title: Proposition I.37 — Theorem
+:breadcrumb_title: Proposition I.37 — Theorem
 :folio: 0072
 :folios: 0072
 :page: 38
-:excerpt: Triangles which are on the same base and in the same parallels are equal to one another.
+:excerpt: Triangles on the Same Base and Parallels — Triangles which are on the same base and in the same parallels are equal to one another.
 
 .. _byrne-i-37:
 
-Proposition I.37 — Triangles on the Same Base and Parallels
-===========================================================
+Proposition I.37 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXXVII. Theorem (*Pickering p. 38*)
 

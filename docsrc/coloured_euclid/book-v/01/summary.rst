@@ -7,8 +7,10 @@
 
 .. _byrne-v-1-summary:
 
-Summary — Proposition V.1: Distributivity of Equimultiples Over Addition
-========================================================================
+Summary — Proposition V.1
+=========================
+
+.. rubric:: Distributivity of Equimultiples Over Addition
 
 Proposition V.1 proves left distributivity of positive integer multiplication over addition of magnitudes: if several magnitudes are equimultiples of as many corresponding parts, then the sum of all the multiples is that same multiple of the sum of all the parts, expressed algebraically as ``mA + mB + mC = m(A + B + C)``. Euclid proves it by partitioning each multiple into its constituent unit parts and regrouping one part from each column into identical full sums.
 

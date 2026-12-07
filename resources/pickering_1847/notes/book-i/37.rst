@@ -10,10 +10,10 @@
 
 .. _byrne-i-37-commentary:
 
-Commentary on Proposition I.37: Triangles on the Same Base and Parallels
-========================================================================
+Commentary — Proposition I.37
+=============================
 
-.. rubric:: Pickering Folio 0072 (p. 38) · Book I Chromatic Apparatus
+.. rubric:: Triangles on the Same Base and Parallels · Pickering Folio 0072 (p. 38) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

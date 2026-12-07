@@ -10,10 +10,10 @@
 
 .. _byrne-iii-19-commentary:
 
-Commentary on Proposition III.19: Perpendicular to Tangent Passes Through Centre
-================================================================================
+Commentary — Proposition III.19
+===============================
 
-.. rubric:: Pickering Folio 0135 (p. 101) · Book III Chromatic Apparatus
+.. rubric:: Perpendicular to Tangent Passes Through Centre · Pickering Folio 0135 (p. 101) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

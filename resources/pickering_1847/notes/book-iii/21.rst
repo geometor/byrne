@@ -10,10 +10,10 @@
 
 .. _byrne-iii-21-commentary:
 
-Commentary on Proposition III.21: Angles in the Same Segment Are Equal
-======================================================================
+Commentary — Proposition III.21
+===============================
 
-.. rubric:: Pickering Folio 0138 (p. 104) · Book III Chromatic Apparatus
+.. rubric:: Angles in the Same Segment Are Equal · Pickering Folio 0138 (p. 104) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

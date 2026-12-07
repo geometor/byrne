@@ -10,10 +10,10 @@
 
 .. _byrne-vi-b-commentary:
 
-Commentary on Proposition VI.B: Square on Internal Angle Bisector Plus Base Segments Rectangle
-==============================================================================================
+Commentary — Proposition VI.B
+=============================
 
-.. rubric:: Pickering Folio 0298 (pp. 264–265) · Book VI Chromatic Apparatus
+.. rubric:: Square on Internal Angle Bisector Plus Base Segments Rectangle · Pickering Folio 0298 (pp. 264–265) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

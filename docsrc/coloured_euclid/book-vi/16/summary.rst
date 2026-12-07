@@ -7,8 +7,10 @@
 
 .. _byrne-vi-16-summary:
 
-Summary — Proposition VI.16: Rectangle of Extremes Equals Rectangle of Means
-============================================================================
+Summary — Proposition VI.16
+===========================
+
+.. rubric:: Rectangle of Extremes Equals Rectangle of Means
 
 Proposition VI.16 proves the geometric equivalent of algebraic cross-multiplication: four straight lines are proportional (:byrne-line:`yellow solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red dotted` : :byrne-line:`black dotted`) if and only if the rectangle contained by the extremes equals the rectangle contained by the means. Because rectangles are right-angled equiangular parallelograms, the biconditional follows directly from ``VI.14`` and equal-ratio substitution (``V.7``) without leaving pure synthetic geometry.
 

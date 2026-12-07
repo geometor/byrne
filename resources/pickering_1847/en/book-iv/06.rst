@@ -3,16 +3,17 @@
 :proposition: 6
 :order: 6
 :type: proposition
-:title: Proposition IV.6 — Inscribing a Square in a Circle
+:title: Proposition IV.6 — Problem
+:breadcrumb_title: Proposition IV.6 — Problem
 :folio: 0165
 :folios: 0165
 :page: 131
-:excerpt: In a given circle to inscribe a square.
+:excerpt: Inscribing a Square in a Circle — In a given circle to inscribe a square.
 
 .. _byrne-iv-6:
 
-Proposition IV.6 — Inscribing a Square in a Circle
-==================================================
+Proposition IV.6 — Problem
+==========================
 
 .. rubric:: Book IV, Proposition VI. Problem (*Pickering p. 131*)
 

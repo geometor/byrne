@@ -3,16 +3,17 @@
 :proposition: 32
 :order: 32
 :type: proposition
-:title: Proposition VI.32 — Angle-Linked Proportional Sides Align into Collinearity
+:title: Proposition VI.32 — Theorem
+:breadcrumb_title: Proposition VI.32 — Theorem
 :folio: 0294
 :folios: 0294
 :page: 260
-:excerpt: If two triangles having two sides proportional to two sides be placed together at one angle so that their corresponding sides are also parallel, the remaining sides of the triangles will be in a straight line.
+:excerpt: Angle-Linked Proportional Sides Align into Collinearity — If two triangles having two sides proportional to two sides be placed together at one angle so that their corresponding sides are also parallel, the remaining sides of the triangles will be in a straight line.
 
 .. _byrne-vi-32:
 
-Proposition VI.32 — Angle-Linked Proportional Sides Align into Collinearity
-===========================================================================
+Proposition VI.32 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XXXII. Theorem (*Pickering p. 260*)
 

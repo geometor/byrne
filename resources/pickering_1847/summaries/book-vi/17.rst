@@ -7,8 +7,10 @@
 
 .. _byrne-vi-17-summary:
 
-Summary — Proposition VI.17: Rectangle of Extremes Equals Square of Mean Proportional
-=====================================================================================
+Summary — Proposition VI.17
+===========================
+
+.. rubric:: Rectangle of Extremes Equals Square of Mean Proportional
 
 Proposition VI.17 specializes ``VI.16`` to three lines in continuous proportion (:byrne-line:`red solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid`): the three segments are proportional if and only if the rectangle contained by the extremes equals the square described on the mean. Setting a fourth segment equal to the mean converts continuous proportion directly into ``VI.16``, grounding the geometric identity :math:`a \cdot c = b^2` in pure Eudoxian ratio theory.
 

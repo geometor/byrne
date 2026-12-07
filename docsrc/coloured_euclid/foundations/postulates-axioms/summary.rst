@@ -1,13 +1,15 @@
 :type: summary
-:title: Summary — Postulates (I–III) & Axioms (I–XII)
+:title: Summary — Postulates & Axioms
 :folios: 0026, 0027
 :page: xxii
 :folio: 0026
 
 .. _byrne-foundations-postulates-summary:
 
-Summary — Postulates (I–III) & Axioms (I–XII)
-=============================================
+Summary — Postulates & Axioms
+=============================
+
+.. rubric:: Postulates I–III & Axioms I–XII (pp. xxii–xxiii)
 
 Pages xxii–xxiii assemble the constructive grants and deductive axioms upon which all proofs in Book I rest. The three Postulates restrict plane constructions exclusively to an unmarked straightedge—joining two points (:byrne-line:`red solid`) and extending a finite line (:byrne-line:`red solid-dotted`)—and a compass describing a circle (:byrne-circle:`blue`) from any centre and radius.
 

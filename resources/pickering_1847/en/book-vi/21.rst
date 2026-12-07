@@ -3,16 +3,17 @@
 :proposition: 21
 :order: 21
 :type: proposition
-:title: Proposition VI.21 — Similarity to the Same Figure Is Transitive
+:title: Proposition VI.21 — Theorem
+:breadcrumb_title: Proposition VI.21 — Theorem
 :folio: 0280
 :folios: 0280
 :page: 246
-:excerpt: Figures which are similar to the same rectilineal figure are also similar to one another.
+:excerpt: Similarity to the Same Figure Is Transitive — Figures which are similar to the same rectilineal figure are also similar to one another.
 
 .. _byrne-vi-21:
 
-Proposition VI.21 — Similarity to the Same Figure Is Transitive
-===============================================================
+Proposition VI.21 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XXI. Theorem (*Pickering p. 246*)
 

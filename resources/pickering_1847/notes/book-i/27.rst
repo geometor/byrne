@@ -10,10 +10,10 @@
 
 .. _byrne-i-27-commentary:
 
-Commentary on Proposition I.27: Equal Alternate Angles Imply Parallels
-======================================================================
+Commentary — Proposition I.27
+=============================
 
-.. rubric:: Pickering Folio 0062 (p. 28) · Book I Chromatic Apparatus
+.. rubric:: Equal Alternate Angles Imply Parallels · Pickering Folio 0062 (p. 28) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

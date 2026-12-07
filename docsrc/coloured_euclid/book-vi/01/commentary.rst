@@ -10,10 +10,10 @@
 
 .. _byrne-vi-1-commentary:
 
-Commentary on Proposition VI.1: Triangles and Parallelograms of Equal Altitude Are as Bases
-===========================================================================================
+Commentary — Proposition VI.1
+=============================
 
-.. rubric:: Pickering Folio 0246 (pp. 212–213) · Book VI Chromatic Apparatus
+.. rubric:: Triangles and Parallelograms of Equal Altitude Are as Bases · Pickering Folio 0246 (pp. 212–213) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,26 +22,6 @@ In :ref:`Proposition VI.1 <byrne-vi-1>`, :person:`Oliver Byrne <byrne>` renders 
 
 **Logical Citations in Print:** :just:`I.38`, :just:`V.def.5`, :just:`V.15`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0246``
-     - 212
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0246.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0246.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0246.notes.rst>`_
-   * - ``0247``
-     - 213
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0247.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0247.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0247.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-vi/01 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-vi/01>`_.
+   **Archival Provenance:** Folios ``0246``–``0247`` (pp. 212–213) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-vi/01>`_.

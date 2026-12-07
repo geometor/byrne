@@ -10,10 +10,10 @@
 
 .. _byrne-v-23-commentary:
 
-Commentary on Proposition V.23: Ex Aequali in Perturbate Proportion
-===================================================================
+Commentary — Proposition V.23
+=============================
 
-.. rubric:: Pickering Folio 0229 (pp. 195–197) · Book V Chromatic Apparatus
+.. rubric:: Ex Aequali in Perturbate Proportion · Pickering Folio 0229 (pp. 195–197) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

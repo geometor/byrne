@@ -3,16 +3,17 @@
 :proposition: 15
 :order: 15
 :type: proposition
-:title: Proposition IV.15 — Regular Hexagon Inscribed in a Circle
+:title: Proposition IV.15 — Problem
+:breadcrumb_title: Proposition IV.15 — Problem
 :folio: 0177
 :folios: 0177
 :page: 143
-:excerpt: In a given circle to inscribe an equilateral and equiangular hexagon.
+:excerpt: Regular Hexagon Inscribed in a Circle — In a given circle to inscribe an equilateral and equiangular hexagon.
 
 .. _byrne-iv-15:
 
-Proposition IV.15 — Regular Hexagon Inscribed in a Circle
-=========================================================
+Proposition IV.15 — Problem
+===========================
 
 .. rubric:: Book IV, Proposition XV. Problem (*Pickering p. 143*)
 

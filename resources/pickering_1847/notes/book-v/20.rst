@@ -10,10 +10,10 @@
 
 .. _byrne-v-20-commentary:
 
-Commentary on Proposition V.20: Ex Aequali Order Preservation (Three Magnitudes)
-================================================================================
+Commentary — Proposition V.20
+=============================
 
-.. rubric:: Pickering Folio 0224 (p. 190) · Book V Chromatic Apparatus
+.. rubric:: Ex Aequali Order Preservation (Three Magnitudes) · Pickering Folio 0224 (p. 190) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

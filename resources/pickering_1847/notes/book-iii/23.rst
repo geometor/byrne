@@ -10,10 +10,10 @@
 
 .. _byrne-iii-23-commentary:
 
-Commentary on Proposition III.23: Similar Unequal Segments Cannot Stand on Same Chord
-=====================================================================================
+Commentary — Proposition III.23
+===============================
 
-.. rubric:: Pickering Folio 0140 (p. 106) · Book III Chromatic Apparatus
+.. rubric:: Similar Unequal Segments Cannot Stand on Same Chord · Pickering Folio 0140 (p. 106) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

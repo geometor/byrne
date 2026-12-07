@@ -3,16 +3,17 @@
 :proposition: 16
 :order: 16
 :type: proposition
-:title: Proposition III.16 — Perpendicular at Diameter Extremity Is Tangent
+:title: Proposition III.16 — Theorem
+:breadcrumb_title: Proposition III.16 — Theorem
 :folio: 0130
 :folios: 0130, 0131
 :page: 96
-:excerpt: The straight line drawn at right angles to the diameter of a circle from its extremity will fall outside the circle, and into the space between the straight line and the circumference another straight line cannot be interposed; further the angle of the semicircle is greater, and the remaining angle less, than any acute rectilineal angle.
+:excerpt: Perpendicular at Diameter Extremity Is Tangent — The straight line drawn at right angles to the diameter of a circle from its extremity will fall outside the circle, and into the space between the straight line and the circumference another straight line cannot be interposed; further the angle of the semicircle is greater, and the remaining angle less, than any acute rectilineal angle.
 
 .. _byrne-iii-16:
 
-Proposition III.16 — Perpendicular at Diameter Extremity Is Tangent
-===================================================================
+Proposition III.16 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XVI. Theorem (*Pickering pp. 96–97*)
 

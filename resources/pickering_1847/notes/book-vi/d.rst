@@ -10,10 +10,10 @@
 
 .. _byrne-vi-d-commentary:
 
-Commentary on Proposition VI.D: Ptolemy's Theorem (Cyclic Quadrilateral Diagonals)
-==================================================================================
+Commentary — Proposition VI.D
+=============================
 
-.. rubric:: Pickering Folio 0301 (pp. 267–268) · Book VI Chromatic Apparatus
+.. rubric:: Ptolemy's Theorem (Cyclic Quadrilateral Diagonals) · Pickering Folio 0301 (pp. 267–268) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

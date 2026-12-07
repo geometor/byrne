@@ -1,6 +1,7 @@
 :type: section
 :order: 7
-:title: Corrigenda — Faults to Be Corrected
+:title: Corrigenda
+:breadcrumb_title: Corrigenda
 :folio: 0033
 :folios: 0033
 :page: xxix
@@ -8,10 +9,10 @@
 
 .. _byrne-foundations-corrigenda:
 
-Corrigenda — Faults to Be Corrected
-===================================
+Corrigenda
+==========
 
-.. rubric:: Pickering 1847 Errata List (p. xxix, Leaf 33)
+.. rubric:: Faults to Be Corrected Before Reading This Volume (p. xxix, Leaf 33)
 
 On the final preliminary recto (**p. xxix, Leaf 33**, signature ``f``), Byrne lists eleven press corrections under the heading *Faults to be corrected before reading this Volume*:
 

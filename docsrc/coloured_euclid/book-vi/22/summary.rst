@@ -7,8 +7,10 @@
 
 .. _byrne-vi-22-summary:
 
-Summary — Proposition VI.22: Proportionality of Similar Figures on Four Proportional Lines
-==========================================================================================
+Summary — Proposition VI.22
+===========================
+
+.. rubric:: Proportionality of Similar Figures on Four Proportional Lines
 
 Proposition VI.22 proves that similarity scaling preserves proportion both ways: four straight lines are proportional (:byrne-line:`black solid` : :byrne-line:`blue solid` :byrne-op:`prop` :byrne-line:`red solid` : :byrne-line:`yellow solid`) if and only if any two pairs of similar, similarly situated rectilineal figures erected on them are proportional. Constructing third proportionals for each line pair (``VI.11``) lets ``VI.20`` equate each figure ratio to a first-to-third linear ratio, which ``V.11`` links across both pairs.
 

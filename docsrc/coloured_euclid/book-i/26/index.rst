@@ -3,16 +3,17 @@
 :proposition: 26
 :order: 26
 :type: proposition
-:title: Proposition I.26 — Angle-Side-Angle and Angle-Angle-Side Congruence
+:title: Proposition I.26 — Theorem
+:breadcrumb_title: Proposition I.26 — Theorem
 :folio: 0060
 :folios: 0060, 0061
 :page: 26
-:excerpt: If two triangles have the two angles equal to two angles respectively, and one side equal to one side, namely, either the side adjoining the equal angles, or that subtending one of the equal angles, they will also have the remaining sides equal to the remaining sides and the remaining angle to the remaining angle.
+:excerpt: Angle-Side-Angle and Angle-Angle-Side Congruence — If two triangles have the two angles equal to two angles respectively, and one side equal to one side, namely, either the side adjoining the equal angles, or that subtending one of the equal angles, they will also have the remaining sides equal to the remaining sides and the remaining angle to the remaining angle.
 
 .. _byrne-i-26:
 
-Proposition I.26 — Angle-Side-Angle and Angle-Angle-Side Congruence
-===================================================================
+Proposition I.26 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXVI. Theorem (*Pickering pp. 26–27*)
 

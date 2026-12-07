@@ -3,17 +3,18 @@
 :proposition: 32
 :order: 32
 :type: proposition
-:title: Proposition I.32 — Exterior Angle & Angle Sum of a Triangle
+:title: Proposition I.32 — Theorem
+:breadcrumb_title: Proposition I.32 — Theorem
 :folio: 0067
 :folios: 0067
 :page: 33
 :featured_image: /_static/figures/i32.svg
-:excerpt: In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to two right angles.
+:excerpt: Exterior Angle & Angle Sum of a Triangle — In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to two right angles.
 
 .. _byrne-i-32:
 
-Proposition I.32 — Exterior Angle & Angle Sum of a Triangle
-===========================================================
+Proposition I.32 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXXII. Theorem (*Pickering p. 33* · ``G.125``)
 

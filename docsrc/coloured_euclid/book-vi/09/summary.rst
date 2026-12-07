@@ -7,8 +7,10 @@
 
 .. _byrne-vi-9-summary:
 
-Summary — Proposition VI.9: Cutting Off Any Required Submultiple Part of a Line
-===============================================================================
+Summary — Proposition VI.9
+==========================
+
+.. rubric:: Cutting Off Any Required Submultiple Part of a Line
 
 Proposition VI.9 solves the basic linear-subdivision problem: cutting off any prescribed submultiple part from a given straight line (:byrne-line:`yellow solid-dotted`). Stepping off the required number of equal units along an auxiliary ray, closing the triangle, and drawing a parallel through the first mark converts equal unit counts into proportional linear division via ``VI.2`` and *componendo* (``V.18``).
 

@@ -2,15 +2,15 @@
 :folios: 0014
 :page: x
 :type: notes
-:title: Visual Encoding Notes
+:title: Notes — Pointer-Free Visual Pseudocode
 
 .. _byrne-visual-encoding-notes:
 .. _byrne-unit-7-notes:
 
-Visual Encoding Notes: Compiler Diagnostics & Interactive Synthesis
-===================================================================
+Notes — Pointer-Free Visual Pseudocode
+======================================
 
-.. rubric:: Static Register Checking & Future Extensions
+.. rubric:: Compiler Diagnostics, Static Register Checking & Interactive Synthesis
 
 Automated Register Auditing (:func:`~geometor.byrne.pseudocode.analyze_visual_registers`)
 -----------------------------------------------------------------------------------------

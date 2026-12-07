@@ -3,16 +3,17 @@
 :proposition: 19
 :order: 19
 :type: proposition
-:title: Proposition I.19 — Greater Angle Subtended by Greater Side
+:title: Proposition I.19 — Theorem
+:breadcrumb_title: Proposition I.19 — Theorem
 :folio: 0053
 :folios: 0053
 :page: 19
-:excerpt: In any triangle the greater angle is subtended by the greater side.
+:excerpt: Greater Angle Subtended by Greater Side — In any triangle the greater angle is subtended by the greater side.
 
 .. _byrne-i-19:
 
-Proposition I.19 — Greater Angle Subtended by Greater Side
-==========================================================
+Proposition I.19 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XIX. Theorem (*Pickering p. 19*)
 

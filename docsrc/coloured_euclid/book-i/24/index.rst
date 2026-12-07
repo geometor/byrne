@@ -3,16 +3,17 @@
 :proposition: 24
 :order: 24
 :type: proposition
-:title: Proposition I.24 — Hinge Theorem (Greater Contained Angle)
+:title: Proposition I.24 — Theorem
+:breadcrumb_title: Proposition I.24 — Theorem
 :folio: 0058
 :folios: 0058
 :page: 24
-:excerpt: If two triangles have the two sides equal to two sides respectively, but have the one of the angles contained by the equal straight lines greater than the other, they will also have the base greater than the base.
+:excerpt: Hinge Theorem (Greater Contained Angle) — If two triangles have the two sides equal to two sides respectively, but have the one of the angles contained by the equal straight lines greater than the other, they will also have the base greater than the base.
 
 .. _byrne-i-24:
 
-Proposition I.24 — Hinge Theorem (Greater Contained Angle)
-==========================================================
+Proposition I.24 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXIV. Theorem (*Pickering p. 24*)
 

@@ -3,16 +3,17 @@
 :proposition: 30
 :order: 30
 :type: proposition
-:title: Proposition III.30 — Bisecting a Given Circumference
+:title: Proposition III.30 — Problem
+:breadcrumb_title: Proposition III.30 — Problem
 :folio: 0148
 :folios: 0148
 :page: 114
-:excerpt: To bisect a given circumference.
+:excerpt: Bisecting a Given Circumference — To bisect a given circumference.
 
 .. _byrne-iii-30:
 
-Proposition III.30 — Bisecting a Given Circumference
-====================================================
+Proposition III.30 — Problem
+============================
 
 .. rubric:: Book III, Proposition XXX. Problem (*Pickering p. 114*)
 

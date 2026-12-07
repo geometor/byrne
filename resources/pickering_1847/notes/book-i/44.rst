@@ -10,10 +10,10 @@
 
 .. _byrne-i-44-commentary:
 
-Commentary on Proposition I.44: Applying a Parallelogram Equal to a Triangle
-============================================================================
+Commentary — Proposition I.44
+=============================
 
-.. rubric:: Pickering Folio 0079 (p. 45) · Book I Chromatic Apparatus
+.. rubric:: Applying a Parallelogram Equal to a Triangle · Pickering Folio 0079 (p. 45) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

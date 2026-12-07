@@ -10,10 +10,10 @@
 
 .. _byrne-i-18-commentary:
 
-Commentary on Proposition I.18: Greater Side Subtends Greater Angle
-===================================================================
+Commentary — Proposition I.18
+=============================
 
-.. rubric:: Pickering Folio 0052 (p. 18) · Book I Chromatic Apparatus
+.. rubric:: Greater Side Subtends Greater Angle · Pickering Folio 0052 (p. 18) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

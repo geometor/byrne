@@ -10,10 +10,10 @@
 
 .. _byrne-iii-3-commentary:
 
-Commentary on Proposition III.3: Diameter Bisects a Chord Perpendicularly
-=========================================================================
+Commentary — Proposition III.3
+==============================
 
-.. rubric:: Pickering Folio 0110 (p. 76) · Book III Chromatic Apparatus
+.. rubric:: Diameter Bisects a Chord Perpendicularly · Pickering Folio 0110 (p. 76) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

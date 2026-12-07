@@ -10,10 +10,10 @@
 
 .. _byrne-iii-9-commentary:
 
-Commentary on Proposition III.9: Point with Three Equal Segments Is the Centre
-==============================================================================
+Commentary — Proposition III.9
+==============================
 
-.. rubric:: Pickering Folio 0119 (p. 85) · Book III Chromatic Apparatus
+.. rubric:: Point with Three Equal Segments Is the Centre · Pickering Folio 0119 (p. 85) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

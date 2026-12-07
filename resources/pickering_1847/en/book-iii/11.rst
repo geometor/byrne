@@ -3,16 +3,17 @@
 :proposition: 11
 :order: 11
 :type: proposition
-:title: Proposition III.11 — Line of Centres Passes Through Internal Contact
+:title: Proposition III.11 — Theorem
+:breadcrumb_title: Proposition III.11 — Theorem
 :folio: 0121
 :folios: 0121, 0122
 :page: 87
-:excerpt: If two circles touch one another internally, and their centres be taken, the straight line joining their centres, if it be also produced, will fall on the point of contact of the circles.
+:excerpt: Line of Centres Passes Through Internal Contact — If two circles touch one another internally, and their centres be taken, the straight line joining their centres, if it be also produced, will fall on the point of contact of the circles.
 
 .. _byrne-iii-11:
 
-Proposition III.11 — Line of Centres Passes Through Internal Contact
-====================================================================
+Proposition III.11 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XI. Theorem (*Pickering pp. 87–88*)
 

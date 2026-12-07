@@ -10,10 +10,10 @@
 
 .. _byrne-v-4-commentary:
 
-Commentary on Proposition V.4: Same Ratio Preserved Under Equimultiples
-=======================================================================
+Commentary — Proposition V.4
+============================
 
-.. rubric:: Pickering Folio 0189 (p. 155) · Book V Chromatic Apparatus
+.. rubric:: Same Ratio Preserved Under Equimultiples · Pickering Folio 0189 (p. 155) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

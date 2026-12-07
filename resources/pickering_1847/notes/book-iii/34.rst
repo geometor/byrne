@@ -10,10 +10,10 @@
 
 .. _byrne-iii-34-commentary:
 
-Commentary on Proposition III.34: Cutting Off a Segment Containing a Given Angle
-================================================================================
+Commentary — Proposition III.34
+===============================
 
-.. rubric:: Pickering Folio 0153 (p. 119) · Book III Chromatic Apparatus
+.. rubric:: Cutting Off a Segment Containing a Given Angle · Pickering Folio 0153 (p. 119) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

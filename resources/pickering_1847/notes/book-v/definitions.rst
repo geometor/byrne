@@ -2,16 +2,16 @@
 :book: V
 :order: 1
 :type: commentary
-:title: Commentary — Book V Definitions I–IV (Part, Multiple & Ratio)
+:title: Commentary — Book V Definitions
 :folio: 0179
 :folios: 0179
 :page: 145
 
 .. _byrne-v-defs-commentary:
 
-Commentary on Book V Definitions I–IV (Part, Multiple & Ratio)
-==============================================================
+Commentary — Book V Definitions
+===============================
 
-.. rubric:: Pickering Leaf 179 (p. 145)
+.. rubric:: Definitions I–IV — Part, Multiple & Ratio · Pickering Leaf 179 (p. [145])
 
 Byrne interleaves Book V's technical definitions directly adjacent to the theorems that invoke them, turning Euclid's prose nomenclature (*Alternando*, *Dividendo*, *Componendo*, *Ex æquali*, *Duplicate/Compound Ratio*) into an inline visual-symbolic toolkit.

@@ -10,10 +10,10 @@
 
 .. _byrne-iii-6-commentary:
 
-Commentary on Proposition III.6: Internally Touching Circles Are Not Concentric
-===============================================================================
+Commentary — Proposition III.6
+==============================
 
-.. rubric:: Pickering Folio 0113 (p. 79) · Book III Chromatic Apparatus
+.. rubric:: Internally Touching Circles Are Not Concentric · Pickering Folio 0113 (p. 79) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -10,10 +10,10 @@
 
 .. _byrne-vi-2-commentary:
 
-Commentary on Proposition VI.2: Parallel Line Divides Triangle Sides Proportionally
-===================================================================================
+Commentary — Proposition VI.2
+=============================
 
-.. rubric:: Pickering Folio 0248 (pp. 214–215) · Book VI Chromatic Apparatus
+.. rubric:: Parallel Line Divides Triangle Sides Proportionally · Pickering Folio 0248 (pp. 214–215) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

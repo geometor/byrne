@@ -10,10 +10,10 @@
 
 .. _byrne-v-b-commentary:
 
-Commentary on Proposition V.B: Invertendo (Inverted Proportion)
-===============================================================
+Commentary — Proposition V.B
+============================
 
-.. rubric:: Pickering Folio 0193 (p. 159) · Book V Chromatic Apparatus
+.. rubric:: Invertendo (Inverted Proportion) · Pickering Folio 0193 (p. 159) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

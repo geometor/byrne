@@ -10,10 +10,10 @@
 
 .. _byrne-iii-29-commentary:
 
-Commentary on Proposition III.29: Equal Arcs Are Subtended by Equal Chords
-==========================================================================
+Commentary — Proposition III.29
+===============================
 
-.. rubric:: Pickering Folio 0147 (p. 113) · Book III Chromatic Apparatus
+.. rubric:: Equal Arcs Are Subtended by Equal Chords · Pickering Folio 0147 (p. 113) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

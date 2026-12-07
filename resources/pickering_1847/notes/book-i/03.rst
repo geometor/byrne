@@ -10,10 +10,10 @@
 
 .. _byrne-i-3-commentary:
 
-Commentary on Proposition I.3: Cutting Off a Part Equal to a Less Line
-======================================================================
+Commentary — Proposition I.3
+============================
 
-.. rubric:: Pickering Folio 0037 (p. 3) · Book I Chromatic Apparatus
+.. rubric:: Cutting Off a Part Equal to a Less Line · Pickering Folio 0037 (p. 3) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

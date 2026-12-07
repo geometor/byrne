@@ -3,16 +3,17 @@
 :proposition: 22
 :order: 22
 :type: proposition
-:title: Proposition VI.22 — Proportionality of Similar Figures on Four Proportional Lines
+:title: Proposition VI.22 — Theorem
+:breadcrumb_title: Proposition VI.22 — Theorem
 :folio: 0281
 :folios: 0281, 0282
 :page: 247
-:excerpt: If four straight lines be proportional, the rectilineal figures similar and similarly described upon them will also be proportional; and, if the rectilineal figures similar and similarly described upon them be proportional, the straight lines will themselves also be proportional.
+:excerpt: Proportionality of Similar Figures on Four Proportional Lines — If four straight lines be proportional, the rectilineal figures similar and similarly described upon them will also be proportional; and, if the rectilineal figures similar and similarly described upon them be proportional, the straight lines will themselves also be proportional.
 
 .. _byrne-vi-22:
 
-Proposition VI.22 — Proportionality of Similar Figures on Four Proportional Lines
-=================================================================================
+Proposition VI.22 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XXII. Theorem (*Pickering pp. 247–248*)
 

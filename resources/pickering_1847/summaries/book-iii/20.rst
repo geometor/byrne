@@ -7,8 +7,10 @@
 
 .. _byrne-iii-20-summary:
 
-Summary — Proposition III.20: Central & Inscribed Angles
-========================================================
+Summary — Proposition III.20
+============================
+
+.. rubric:: Central & Inscribed Angles
 
 Proposition ``III.20`` proves the master angle theorem of circle geometry: the central angle is double any inscribed angle standing on the same circular arc, across all three placements of the centre relative to the angle's sides.
 

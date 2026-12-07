@@ -10,10 +10,10 @@
 
 .. _byrne-vi-26-commentary:
 
-Commentary on Proposition VI.26: Similar Parallelograms Sharing an Angle Share the Diagonal
-===========================================================================================
+Commentary — Proposition VI.26
+==============================
 
-.. rubric:: Pickering Folio 0287 (p. 253) · Book VI Chromatic Apparatus
+.. rubric:: Similar Parallelograms Sharing an Angle Share the Diagonal · Pickering Folio 0287 (p. 253) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

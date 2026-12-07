@@ -10,10 +10,10 @@
 
 .. _byrne-vi-15-commentary:
 
-Commentary on Proposition VI.15: Reciprocal Sides of Equal Triangles Sharing an Angle
-=====================================================================================
+Commentary — Proposition VI.15
+==============================
 
-.. rubric:: Pickering Folio 0268 (pp. 234–235) · Book VI Chromatic Apparatus
+.. rubric:: Reciprocal Sides of Equal Triangles Sharing an Angle · Pickering Folio 0268 (pp. 234–235) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -10,10 +10,10 @@
 
 .. _byrne-iii-36-commentary:
 
-Commentary on Proposition III.36: Three-Part Secant Encoding & Tangent Power Invariant
-======================================================================================
+Commentary — Proposition III.36
+===============================
 
-.. rubric:: Pickering Folio 0155 (p. 121) & Exact Rational Secant-Tangent Power (III.36 · G.201)
+.. rubric:: Tangent-Secant Power of a Point — Three-Part Secant Encoding & Tangent Power Invariant · Pickering Folio 0155 (p. 121) & Exact Rational Secant-Tangent Power (III.36 · G.201)
 
 Tripartite Line Token on Pickering p. 121
 -----------------------------------------
@@ -29,22 +29,6 @@ Exact Symbolic Verification over :math:`\mathbb{Q}`
 
 In :func:`geometor.byrne.constructions.build_iii36`, circle radius :math:`r = 3`, external point :math:`D` at distance :math:`|OD| = 5`, external segment :math:`|DC| = 2`, whole secant :math:`|DA| = 8`, and rational contact point :math:`T = (\frac{9}{5}, \frac{12}{5})` satisfy :math:`|DT|^2 = Q(D, T) = 16 = 8 \times 2 = |DA| \cdot |DC|` identically over :math:`\mathbb{Q}`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0155``
-     - 121
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0155.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0155.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0155.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0155.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-iii/36 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-iii/36>`_.
+   **Archival Provenance:** Folio ``0155`` (p. 121) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-iii/36>`_.

@@ -7,8 +7,10 @@
 
 .. _byrne-ii-9-summary:
 
-Summary — Proposition II.9: Sum of Squares of Equal and Unequal Segments
-========================================================================
+Summary — Proposition II.9
+==========================
+
+.. rubric:: Sum of Squares of Equal and Unequal Segments
 
 Proposition ``II.9`` establishes that when a straight line is cut into equal and unequal segments, the sum of the squares on the unequal parts equals double the sum of the squares on half the line and on the interval between cuts: :math:`(a + x)^2 + (a - x)^2 = 2a^2 + 2x^2`.
 

@@ -3,16 +3,17 @@
 :proposition: 6
 :order: 6
 :type: proposition
-:title: Proposition I.6 — Converse of Isosceles Base Angles
+:title: Proposition I.6 — Theorem
+:breadcrumb_title: Proposition I.6 — Theorem
 :folio: 0040
 :folios: 0040
 :page: 6
-:excerpt: If in a triangle two angles be equal to one another, the sides which subtend the equal angles will also be equal to one another.
+:excerpt: Converse of Isosceles Base Angles — If in a triangle two angles be equal to one another, the sides which subtend the equal angles will also be equal to one another.
 
 .. _byrne-i-6:
 
-Proposition I.6 — Converse of Isosceles Base Angles
-===================================================
+Proposition I.6 — Theorem
+=========================
 
 .. rubric:: Book I, Proposition VI. Theorem (*Pickering p. 6*)
 

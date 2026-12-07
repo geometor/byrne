@@ -3,16 +3,17 @@
 :proposition: 11
 :order: 11
 :type: proposition
-:title: Proposition I.11 — Perpendicular from a Point on a Line
+:title: Proposition I.11 — Problem
+:breadcrumb_title: Proposition I.11 — Problem
 :folio: 0045
 :folios: 0045
 :page: 11
-:excerpt: To draw a straight line at right angles to a given straight line from a given point on it.
+:excerpt: Perpendicular from a Point on a Line — To draw a straight line at right angles to a given straight line from a given point on it.
 
 .. _byrne-i-11:
 
-Proposition I.11 — Perpendicular from a Point on a Line
-=======================================================
+Proposition I.11 — Problem
+==========================
 
 .. rubric:: Book I, Proposition XI. Problem (*Pickering p. 11*)
 

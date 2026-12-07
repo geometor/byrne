@@ -3,16 +3,17 @@
 :proposition: F
 :order: 31
 :type: proposition
-:title: Proposition V.F — Ratios Compounded of Equal Ratios Are Equal
+:title: Proposition V.F — Theorem
+:breadcrumb_title: Proposition V.F — Theorem
 :folio: 0237
 :folios: 0237, 0238
 :page: 203
-:excerpt: Ratios which are compounded of the same component ratios are the same to one another.
+:excerpt: Ratios Compounded of Equal Ratios Are Equal — Ratios which are compounded of the same component ratios are the same to one another.
 
 .. _byrne-v-f:
 
-Proposition V.F — Ratios Compounded of Equal Ratios Are Equal
-=============================================================
+Proposition V.F — Theorem
+=========================
 
 .. rubric:: Book V, Proposition F. Theorem (*Pickering pp. 203–204*)
 

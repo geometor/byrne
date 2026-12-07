@@ -1,7 +1,8 @@
 :layout: book
 :type: book
 :order: 0
-:title: Preliminaries — Introduction, Definitions, Postulates, Axioms & Symbols
+:breadcrumb_title: Preliminaries
+:title: Preliminaries
 :folios: 0007
 :folio: 0007
 :page: title
@@ -13,10 +14,10 @@
 .. _byrne-foundations-en:
 .. _byrne-unit-1-en:
 
-Preliminaries — Introduction, Definitions, Postulates, Axioms & Symbols
-=======================================================================
+Preliminaries
+=============
 
-.. rubric:: Oliver Byrne — *Pickering Edition* (pp. i–xxix, Leaves 5–33)
+.. rubric:: Introduction, Definitions, Postulates, Axioms, Elucidations & Symbols (*Pickering pp. i–xxix, Leaves 5–33*)
 
 :person:`Oliver Byrne's <byrne>` 1847 preliminary apparatus spans leaves ``0005``–``0033``: half-title, main polychrome title page, dedication to Earl Fitzwilliam, the ocular pedagogy *Introduction* (pp. vii–xvii), :person:`Robert Simson's <simson>` 35 Book I Definitions, 3 Postulates, and 12 Axioms, Byrne's *Elucidations*, complete operator *Symbols and Abbreviations*, and *Corrigenda*.
 

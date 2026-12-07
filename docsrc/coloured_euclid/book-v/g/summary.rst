@@ -7,8 +7,10 @@
 
 .. _byrne-v-g-summary:
 
-Summary — Proposition V.G: Composition of Multiple Equal Ratios
-===============================================================
+Summary — Proposition V.G
+=========================
+
+.. rubric:: Composition of Multiple Equal Ratios
 
 Proposition V.G extends ``V.F`` to arbitrary substitutions across multiple equal ratios: if several ratios equal several other ratios each to each, then a ratio compounded of ratios equal to the first collection equals any ratio compounded of ratios equal to the second collection. Combining transitivity of ratio equality (``V.11``) with ``V.F`` and ``V.22`` verifies that ratio compounding respects equivalence classes of ratios unconditionally.
 

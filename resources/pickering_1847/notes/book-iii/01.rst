@@ -10,10 +10,10 @@
 
 .. _byrne-iii-1-commentary:
 
-Commentary on Proposition III.1: Finding the Centre of a Circle
-===============================================================
+Commentary — Proposition III.1
+==============================
 
-.. rubric:: Pickering Folio 0108 (p. 74) · Book III Chromatic Apparatus
+.. rubric:: Finding the Centre of a Circle · Pickering Folio 0108 (p. 74) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

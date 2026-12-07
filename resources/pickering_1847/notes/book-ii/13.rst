@@ -10,10 +10,10 @@
 
 .. _byrne-ii-13-commentary:
 
-Commentary on Proposition II.13: Acute-Triangle Law of Cosines
-==============================================================
+Commentary — Proposition II.13
+==============================
 
-.. rubric:: Pickering Folio 0102 (pp. 68–69) · Book II Chromatic Apparatus
+.. rubric:: Acute-Triangle Law of Cosines · Pickering Folio 0102 (pp. 68–69) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

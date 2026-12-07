@@ -3,16 +3,17 @@
 :proposition: 29
 :order: 29
 :type: proposition
-:title: Proposition VI.29 — Application of Areas Exceeding by a Similar Parallelogram
+:title: Proposition VI.29 — Problem
+:breadcrumb_title: Proposition VI.29 — Problem
 :folio: 0291
 :folios: 0291
 :page: 257
-:excerpt: To a given straight line to apply a parallelogram equal to a given rectilineal figure and exceeding by a parallelogrammic figure similar to a given one.
+:excerpt: Application of Areas Exceeding by a Similar Parallelogram — To a given straight line to apply a parallelogram equal to a given rectilineal figure and exceeding by a parallelogrammic figure similar to a given one.
 
 .. _byrne-vi-29:
 
-Proposition VI.29 — Application of Areas Exceeding by a Similar Parallelogram
-=============================================================================
+Proposition VI.29 — Problem
+===========================
 
 .. rubric:: Book VI, Proposition XXIX. Problem (*Pickering p. 257*)
 

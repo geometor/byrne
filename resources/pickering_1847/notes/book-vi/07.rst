@@ -10,10 +10,10 @@
 
 .. _byrne-vi-7-commentary:
 
-Commentary on Proposition VI.7: SSA Similarity with Equal Remaining Angles
-==========================================================================
+Commentary — Proposition VI.7
+=============================
 
-.. rubric:: Pickering Folio 0258 (pp. 224–225) · Book VI Chromatic Apparatus
+.. rubric:: SSA Similarity with Equal Remaining Angles · Pickering Folio 0258 (pp. 224–225) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

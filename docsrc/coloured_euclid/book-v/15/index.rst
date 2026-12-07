@@ -3,16 +3,17 @@
 :proposition: 15
 :order: 19
 :type: proposition
-:title: Proposition V.15 — Magnitudes Have Same Ratio as Their Equimultiples
+:title: Proposition V.15 — Theorem
+:breadcrumb_title: Proposition V.15 — Theorem
 :folio: 0213
 :folios: 0213
 :page: 179
-:excerpt: Parts have the same ratio as the same multiples of them taken in corresponding order.
+:excerpt: Magnitudes Have Same Ratio as Their Equimultiples — Parts have the same ratio as the same multiples of them taken in corresponding order.
 
 .. _byrne-v-15:
 
-Proposition V.15 — Magnitudes Have Same Ratio as Their Equimultiples
-====================================================================
+Proposition V.15 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XV. Theorem (*Pickering p. 179*)
 

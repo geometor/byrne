@@ -7,8 +7,10 @@
 
 .. _byrne-iii-34-summary:
 
-Summary — Proposition III.34: Cutting Off a Segment Containing a Given Angle
-============================================================================
+Summary — Proposition III.34
+============================
+
+.. rubric:: Cutting Off a Segment Containing a Given Angle
 
 Proposition ``III.34`` presents the dual construction to ``III.33``: from a given circle (:byrne-circle:`blue`), cut off a circular segment containing an angle equal to a given rectilinear angle (:byrne-angle:`red`).
 

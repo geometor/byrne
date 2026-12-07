@@ -7,8 +7,10 @@
 
 .. _byrne-iii-17-summary:
 
-Summary — Proposition III.17: Drawing a Tangent from an Exterior Point
-======================================================================
+Summary — Proposition III.17
+============================
+
+.. rubric:: Drawing a Tangent from an Exterior Point
 
 Proposition ``III.17`` solves the classical compass-and-straightedge tangent problem: from a given point on or outside a circle (:byrne-circle:`red`), construct a straight line touching the circle.
 

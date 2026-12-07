@@ -10,10 +10,10 @@
 
 .. _byrne-v-16-commentary:
 
-Commentary on Proposition V.16: Why Alternando Requires Homogeneous Magnitudes (Pickering pp. 180–181)
-======================================================================================================
+Commentary — Proposition V.16
+=============================
 
-.. rubric:: Pickering Folio 0215 (p. 181) & Dimensional Typing Analysis (V.16 · G.276)
+.. rubric:: Why Alternando Requires Homogeneous Magnitudes (Pickering pp. 180–181) · Pickering Folio 0215 (p. 181) & Dimensional Typing Analysis (V.16 · G.276)
 
 Dimensional Type Safety in Euclid & Byrne
 -----------------------------------------

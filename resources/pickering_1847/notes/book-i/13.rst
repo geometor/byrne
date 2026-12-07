@@ -10,10 +10,10 @@
 
 .. _byrne-i-13-commentary:
 
-Commentary on Proposition I.13: Adjacent Angles Equal Two Right Angles
-======================================================================
+Commentary — Proposition I.13
+=============================
 
-.. rubric:: Pickering Folio 0047 (p. 13) · Book I Chromatic Apparatus
+.. rubric:: Adjacent Angles Equal Two Right Angles · Pickering Folio 0047 (p. 13) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

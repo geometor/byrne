@@ -10,10 +10,10 @@
 
 .. _byrne-vi-17-commentary:
 
-Commentary on Proposition VI.17: Rectangle of Extremes Equals Square of Mean Proportional
-=========================================================================================
+Commentary — Proposition VI.17
+==============================
 
-.. rubric:: Pickering Folio 0272 (p. 238) · Book VI Chromatic Apparatus
+.. rubric:: Rectangle of Extremes Equals Square of Mean Proportional · Pickering Folio 0272 (p. 238) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

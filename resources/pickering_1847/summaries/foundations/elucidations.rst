@@ -1,13 +1,15 @@
 :type: summary
-:title: Summary — Elucidations (Angles & Proclean Structure)
+:title: Summary — Elucidations
 :folios: 0028, 0029, 0030
 :page: xxiv
 :folio: 0028
 
 .. _byrne-foundations-elucidations-summary:
 
-Summary — Elucidations (Angles & Proclean Structure)
-====================================================
+Summary — Elucidations
+======================
+
+.. rubric:: Angles & Proclean Structure (pp. xxiv–xxvi)
 
 Positioned between the axioms and the operator table on pages xxiv–xxvi, Byrne's *Elucidations* equip learners with the conceptual vocabulary needed to read formal Euclidean proofs. Opening with three equivalent formulations of Axiom XII—including the unique-parallel statement—Byrne clarifies linear, superficial, and solid magnitude before treating angles as an independent species of quantity invariant under ray extension.
 

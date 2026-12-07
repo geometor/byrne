@@ -3,16 +3,17 @@
 :proposition: 39
 :order: 39
 :type: proposition
-:title: Proposition I.39 — Equal Triangles on the Same Base Share Parallels
+:title: Proposition I.39 — Theorem
+:breadcrumb_title: Proposition I.39 — Theorem
 :folio: 0074
 :folios: 0074
 :page: 40
-:excerpt: Equal triangles which are on the same base and on the same side are also in the same parallels.
+:excerpt: Equal Triangles on the Same Base Share Parallels — Equal triangles which are on the same base and on the same side are also in the same parallels.
 
 .. _byrne-i-39:
 
-Proposition I.39 — Equal Triangles on the Same Base Share Parallels
-===================================================================
+Proposition I.39 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXXIX. Theorem (*Pickering p. 40*)
 

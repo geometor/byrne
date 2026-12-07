@@ -10,10 +10,10 @@
 
 .. _byrne-i-9-commentary:
 
-Commentary on Proposition I.9: Bisecting a Rectilineal Angle
-============================================================
+Commentary — Proposition I.9
+============================
 
-.. rubric:: Pickering Folio 0043 (p. 9) · Book I Chromatic Apparatus
+.. rubric:: Bisecting a Rectilineal Angle · Pickering Folio 0043 (p. 9) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

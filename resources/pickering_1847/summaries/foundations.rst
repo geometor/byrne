@@ -2,15 +2,15 @@
 :folios: 0011
 :page: vii
 :type: summary
-:title: Foundations Summary
+:title: Summary — Preliminaries
 
 .. _byrne-foundations-summary:
 .. _byrne-unit-1-summary:
 
-Foundations Summary: Foundations & Ocular Grammar
-=================================================
+Summary — Preliminaries
+=======================
 
-.. rubric:: Executive Synthesis of Byrne's Preliminary Apparatus (pp. vii–xxix)
+.. rubric:: Foundations, Ocular Grammar & Preliminary Apparatus (pp. i–xxix)
 
 1. **The Pedagogical Thesis (pp. vii–xvi)**:
    :person:`Oliver Byrne <byrne>` argues that Euclidean geometry appears arduous to beginners not because its spatial reasoning is obscure, but because *alphabetic vertex naming* interposes an artificial verbal cipher between eye and diagram. By making colored lines, angles, and planar regions *name themselves*, deductive inference operates directly on visual primitives.

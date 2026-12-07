@@ -10,10 +10,10 @@
 
 .. _byrne-iv-11-commentary:
 
-Commentary on Proposition IV.11: Five Pentagon Sides in Four Inks & Exact Pentagonal Quadrances
-===============================================================================================
+Commentary — Proposition IV.11
+==============================
 
-.. rubric:: Pickering Folio 0171 (p. 137) & Pentagonal Radical Tower (IV.11 · G.224)
+.. rubric:: Regular Pentagon Inscribed in a Circle — Five Pentagon Sides in Four Inks & Exact Pentagonal Quadrances · Pickering Folio 0171 (p. 137) & Pentagonal Radical Tower (IV.11 · G.224)
 
 Register-Pressure Resolution via ``red dotted``
 -----------------------------------------------
@@ -33,22 +33,6 @@ In :func:`geometor.byrne.constructions.build_iv11`, all five vertices lie exactl
 
 preparing the direct lift to the regular icosahedron and dodecahedron in Book XIII (and :person:`Pacioli's <byrne>` *De Divina Proportione* in ``geometor/pacioli``).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0171``
-     - 137
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0171.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0171.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0171.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0171.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-iv/11 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-iv/11>`_.
+   **Archival Provenance:** Folio ``0171`` (p. 137) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-iv/11>`_.

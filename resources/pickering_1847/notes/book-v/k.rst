@@ -10,10 +10,10 @@
 
 .. _byrne-v-k-commentary:
 
-Commentary on Proposition V.K: Factoring and Reordering Compound Ratios
-=======================================================================
+Commentary — Proposition V.K
+============================
 
-.. rubric:: Pickering Folio 0242 (pp. 208–210) · Book V Chromatic Apparatus
+.. rubric:: Factoring and Reordering Compound Ratios · Pickering Folio 0242 (pp. 208–210) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

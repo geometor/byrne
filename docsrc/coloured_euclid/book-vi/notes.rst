@@ -1,6 +1,6 @@
 :book: VI
 :type: notes
-:title: Book VI Notes — Application of Areas & Conic Ancestors
+:title: Notes — Book VI
 :folio: 0245
 :folios: 0245
 :page: 211
@@ -8,10 +8,10 @@
 .. _byrne-book-vi-notes:
 .. _byrne-unit-6-notes:
 
-Book VI Notes: Application of Areas & Projective Cross-Repository Links
-=======================================================================
+Notes — Book VI
+===============
 
-.. rubric:: Historical & Symbolic Commentary on Book VI
+.. rubric:: Application of Areas, Conic Ancestors & Projective Cross-Repository Links
 
 Hyperbolic Application of Areas (``VI.29`` → ``VI.30``)
 -------------------------------------------------------
@@ -23,22 +23,6 @@ Connections to ``geometor/pappus`` & ``geometor/divine``
 
 Book VI's intercept and angle-bisector proportions (``VI.2``–``VI.3``) form the metric gateway to projective cross-ratios, harmonic conjugates, and golden-section chains explored in ``geometor/pappus`` and ``geometor/divine``.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0245``
-     - 211
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0245.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0245.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0245.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0245.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-vi <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-vi>`_.
+   **Archival Provenance:** Folio ``0245`` (p. 211) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-vi>`_.

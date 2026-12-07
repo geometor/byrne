@@ -10,10 +10,10 @@
 
 .. _byrne-ii-6-commentary:
 
-Commentary on Proposition II.6: Bisected Line Produced (Difference of Squares)
-==============================================================================
+Commentary — Proposition II.6
+=============================
 
-.. rubric:: Pickering Folio 0094 (p. 60) · Book II Chromatic Apparatus
+.. rubric:: Bisected Line Produced (Difference of Squares) · Pickering Folio 0094 (p. 60) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

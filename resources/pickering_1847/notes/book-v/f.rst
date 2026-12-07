@@ -10,10 +10,10 @@
 
 .. _byrne-v-f-commentary:
 
-Commentary on Proposition V.F: Ratios Compounded of Equal Ratios Are Equal
-==========================================================================
+Commentary — Proposition V.F
+============================
 
-.. rubric:: Pickering Folio 0237 (pp. 203–204) · Book V Chromatic Apparatus
+.. rubric:: Ratios Compounded of Equal Ratios Are Equal · Pickering Folio 0237 (pp. 203–204) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

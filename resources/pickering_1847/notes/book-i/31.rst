@@ -10,10 +10,10 @@
 
 .. _byrne-i-31-commentary:
 
-Commentary on Proposition I.31: Drawing a Parallel Through a Given Point
-========================================================================
+Commentary — Proposition I.31
+=============================
 
-.. rubric:: Pickering Folio 0066 (p. 32) · Book I Chromatic Apparatus
+.. rubric:: Drawing a Parallel Through a Given Point · Pickering Folio 0066 (p. 32) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

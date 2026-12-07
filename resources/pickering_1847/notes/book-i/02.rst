@@ -10,10 +10,10 @@
 
 .. _byrne-i-2-commentary:
 
-Commentary on Proposition I.2: Placing a Line Equal to a Given Line
-===================================================================
+Commentary — Proposition I.2
+============================
 
-.. rubric:: Pickering Folio 0036 (p. 2) · Book I Chromatic Apparatus
+.. rubric:: Placing a Line Equal to a Given Line · Pickering Folio 0036 (p. 2) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

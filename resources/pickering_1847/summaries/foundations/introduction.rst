@@ -1,13 +1,15 @@
 :type: summary
-:title: Summary — Introduction (The Ocular Manifesto)
+:title: Summary — Introduction
 :folios: 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021
 :page: vii
 :folio: 0011
 
 .. _byrne-foundations-intro-summary:
 
-Summary — Introduction (The Ocular Manifesto)
-=============================================
+Summary — Introduction
+======================
+
+.. rubric:: The Ocular Manifesto (pp. vii–xvii)
 
 Across pages vii–xvii, Oliver Byrne lays out the pedagogical thesis behind his four-color Euclidean notation. Grounding his argument in Horace's maxim that impressions received through the faithful eye strike the mind far more vividly than words heard by the ear, Byrne contends that classical alphabetic vertex labels force beginners into tedious mental pointer lookups that obscure geometric truth.
 

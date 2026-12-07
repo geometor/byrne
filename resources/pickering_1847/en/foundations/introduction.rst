@@ -1,6 +1,7 @@
 :type: section
 :order: 2
-:title: Introduction — The Ocular Manifesto
+:title: Introduction
+:breadcrumb_title: Introduction
 :folio: 0011
 :folios: 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021
 :page: vii
@@ -8,10 +9,10 @@
 
 .. _byrne-foundations-intro:
 
-Introduction — The Ocular Manifesto
-===================================
+Introduction
+============
 
-.. rubric:: Pedagogy of Self-Naming Coloured Forms (pp. vii–xvii, Leaves 11–21)
+.. rubric:: The Ocular Manifesto & Pedagogy of Self-Naming Coloured Forms (pp. vii–xvii, Leaves 11–21)
 
 The arts and sciences have become so extensive, that to facilitate their acquirement is of as much importance as to extend their boundaries. Illustration, if it does not shorten the time of study, will at least make it more agreeable. This Work has a greater aim than mere illustration; we do not introduce colours for the purpose of entertainment, or to amuse by certain combinations of tint and form, but **to assist the mind in its researches after truth**, to increase the facilities of instruction, and to diffuse permanent knowledge.
 

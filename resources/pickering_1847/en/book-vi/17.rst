@@ -3,16 +3,17 @@
 :proposition: 17
 :order: 17
 :type: proposition
-:title: Proposition VI.17 — Rectangle of Extremes Equals Square of Mean Proportional
+:title: Proposition VI.17 — Theorem
+:breadcrumb_title: Proposition VI.17 — Theorem
 :folio: 0272
 :folios: 0272
 :page: 238
-:excerpt: If three straight lines be proportional, the rectangle contained by the extremes is equal to the square on the mean; and, if the rectangle contained by the extremes be equal to the square on the mean, the three straight lines will be proportional.
+:excerpt: Rectangle of Extremes Equals Square of Mean Proportional — If three straight lines be proportional, the rectangle contained by the extremes is equal to the square on the mean; and, if the rectangle contained by the extremes be equal to the square on the mean, the three straight lines will be proportional.
 
 .. _byrne-vi-17:
 
-Proposition VI.17 — Rectangle of Extremes Equals Square of Mean Proportional
-============================================================================
+Proposition VI.17 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XVII. Theorem (*Pickering p. 238*)
 

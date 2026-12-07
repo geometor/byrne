@@ -10,10 +10,10 @@
 
 .. _byrne-vi-11-commentary:
 
-Commentary on Proposition VI.11: Third Proportional to Two Straight Lines
-=========================================================================
+Commentary — Proposition VI.11
+==============================
 
-.. rubric:: Pickering Folio 0263 (p. 229) · Book VI Chromatic Apparatus
+.. rubric:: Third Proportional to Two Straight Lines · Pickering Folio 0263 (p. 229) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

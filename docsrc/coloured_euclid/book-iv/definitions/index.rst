@@ -2,7 +2,8 @@
 :book: IV
 :order: 0
 :type: definitions
-:title: Book IV Definitions (I–VII)
+:title: Book IV Definitions
+:breadcrumb_title: Book IV Definitions
 :folio: 0157
 :folios: 0157, 0158
 :page: 123
@@ -10,10 +11,10 @@
 
 .. _byrne-iv-defs:
 
-Book IV Definitions (I–VII)
-===========================
+Book IV Definitions
+===================
 
-.. rubric:: Inscribed & Circumscribed Rectilineal Figures and Circles (*Pickering pp. 123–124, Leaves 157–158*)
+.. rubric:: Definitions I–VII — Inscribed & Circumscribed Rectilinear Figures and Circles (*Pickering pp. 123–124, Leaves 157–158*)
 
 .. picture:: 0157.g1.png
    :alt: Book IV Definition inscribed triangle inside blue circle (Leaf 157, p. 123).

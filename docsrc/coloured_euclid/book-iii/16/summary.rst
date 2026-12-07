@@ -7,8 +7,10 @@
 
 .. _byrne-iii-16-summary:
 
-Summary — Proposition III.16: Perpendicular at Diameter Extremity Is Tangent
-============================================================================
+Summary — Proposition III.16
+============================
+
+.. rubric:: Perpendicular at Diameter Extremity Is Tangent
 
 Proposition ``III.16`` establishes Euclid's foundational tangency theorem: the line drawn perpendicular to a diameter at its extremity falls wholly outside the circle, and any line interposed between that perpendicular and the arc must cut the circle.
 

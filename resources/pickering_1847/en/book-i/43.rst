@@ -3,16 +3,17 @@
 :proposition: 43
 :order: 43
 :type: proposition
-:title: Proposition I.43 — Equality of Complements in a Parallelogram
+:title: Proposition I.43 — Theorem
+:breadcrumb_title: Proposition I.43 — Theorem
 :folio: 0078
 :folios: 0078
 :page: 44
-:excerpt: In any parallelogram the complements of the parallelograms about the diameter are equal to one another.
+:excerpt: Equality of Complements in a Parallelogram — In any parallelogram the complements of the parallelograms about the diameter are equal to one another.
 
 .. _byrne-i-43:
 
-Proposition I.43 — Equality of Complements in a Parallelogram
-=============================================================
+Proposition I.43 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XLIII. Theorem (*Pickering p. 44*)
 

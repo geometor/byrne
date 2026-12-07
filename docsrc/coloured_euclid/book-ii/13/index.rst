@@ -3,16 +3,17 @@
 :proposition: 13
 :order: 13
 :type: proposition
-:title: Proposition II.13 — Acute-Triangle Law of Cosines
+:title: Proposition II.13 — Theorem
+:breadcrumb_title: Proposition II.13 — Theorem
 :folio: 0102
 :folios: 0102, 0103
 :page: 68
-:excerpt: In acute-angled triangles, the square on the side subtending an acute angle is less than the squares on the containing sides by twice the rectangle of one side and the segment cut off by the altitude.
+:excerpt: Acute-Triangle Law of Cosines — In acute-angled triangles, the square on the side subtending an acute angle is less than the squares on the containing sides by twice the rectangle of one side and the segment cut off by the altitude.
 
 .. _byrne-ii-13:
 
-Proposition II.13 — Acute-Triangle Law of Cosines
-=================================================
+Proposition II.13 — Theorem
+===========================
 
 .. rubric:: Book II, Proposition XIII. Theorem (*Pickering pp. 68–69*)
 

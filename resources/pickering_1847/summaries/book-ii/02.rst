@@ -7,8 +7,10 @@
 
 .. _byrne-ii-2-summary:
 
-Summary — Proposition II.2: Sum of Rectangles on Parts Equals Square
-====================================================================
+Summary — Proposition II.2
+==========================
+
+.. rubric:: Sum of Rectangles on Parts Equals Square
 
 Proposition ``II.2`` specializes the distributive law to a square: when a straight line is cut into any two segments, the square on the whole line equals the sum of the rectangles contained by the whole line and each part, encoding :math:`(a + b)^2 = (a + b)a + (a + b)b`.
 

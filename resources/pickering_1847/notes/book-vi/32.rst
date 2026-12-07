@@ -10,10 +10,10 @@
 
 .. _byrne-vi-32-commentary:
 
-Commentary on Proposition VI.32: Angle-Linked Proportional Sides Align into Collinearity
-========================================================================================
+Commentary — Proposition VI.32
+==============================
 
-.. rubric:: Pickering Folio 0294 (p. 260) · Book VI Chromatic Apparatus
+.. rubric:: Angle-Linked Proportional Sides Align into Collinearity · Pickering Folio 0294 (p. 260) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -3,16 +3,17 @@
 :proposition: 5
 :order: 5
 :type: proposition
-:title: Proposition III.5 — Intersecting Circles Are Not Concentric
+:title: Proposition III.5 — Theorem
+:breadcrumb_title: Proposition III.5 — Theorem
 :folio: 0112
 :folios: 0112
 :page: 78
-:excerpt: If two circles cut one another, they will not have the same centre.
+:excerpt: Intersecting Circles Are Not Concentric — If two circles cut one another, they will not have the same centre.
 
 .. _byrne-iii-5:
 
-Proposition III.5 — Intersecting Circles Are Not Concentric
-===========================================================
+Proposition III.5 — Theorem
+===========================
 
 .. rubric:: Book III, Proposition V. Theorem (*Pickering p. 78*)
 

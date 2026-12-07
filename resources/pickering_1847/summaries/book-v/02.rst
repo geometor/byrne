@@ -7,8 +7,10 @@
 
 .. _byrne-v-2-summary:
 
-Summary — Proposition V.2: Sum of Equimultiples Is Same Multiple of Whole
-=========================================================================
+Summary — Proposition V.2
+=========================
+
+.. rubric:: Sum of Equimultiples Is Same Multiple of Whole
 
 Proposition V.2 proves right distributivity for equimultiples sharing common base magnitudes: if a first magnitude is the same multiple of a second as a third is of a fourth, and a fifth is the same multiple of the second as a sixth is of the fourth, then first plus fifth is the same multiple of the second as third plus sixth is of the fourth (``mA + nA = (m + n)A`` matched across both pairs).
 

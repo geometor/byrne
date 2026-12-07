@@ -3,16 +3,17 @@
 :proposition: 20
 :order: 25
 :type: proposition
-:title: Proposition V.20 — Ex Aequali Order Preservation (Three Magnitudes)
+:title: Proposition V.20 — Theorem
+:breadcrumb_title: Proposition V.20 — Theorem
 :folio: 0224
 :folios: 0224
 :page: 190
-:excerpt: If there be three magnitudes, and others equal to them in multitude, which taken two and two are in the same ratio, and if ex aequali the first be greater than the third, the fourth will also be greater than the sixth; if equal, equal; and, if less, less.
+:excerpt: Ex Aequali Order Preservation (Three Magnitudes) — If there be three magnitudes, and others equal to them in multitude, which taken two and two are in the same ratio, and if ex aequali the first be greater than the third, the fourth will also be greater than the sixth; if equal, equal; and, if less, less.
 
 .. _byrne-v-20:
 
-Proposition V.20 — Ex Aequali Order Preservation (Three Magnitudes)
-===================================================================
+Proposition V.20 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XX. Theorem (*Pickering p. 190*)
 

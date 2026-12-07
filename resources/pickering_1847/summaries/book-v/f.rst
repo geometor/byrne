@@ -7,8 +7,10 @@
 
 .. _byrne-v-f-summary:
 
-Summary — Proposition V.F: Ratios Compounded of Equal Ratios Are Equal
-======================================================================
+Summary — Proposition V.F
+=========================
+
+.. rubric:: Ratios Compounded of Equal Ratios Are Equal
 
 Proposition V.F opens Robert Simson's four-theorem finale on compound ratios (``V.F``–``V.K``), proving well-definedness of ratio composition: ratios compounded of the same ratios (even when represented by different pairs of homogeneous magnitudes) are equal to one another. Linking the two chains of equal constituent ratios reduces their compounded first-to-last ratios directly via ordinate *ex aequali* (``V.22``).
 

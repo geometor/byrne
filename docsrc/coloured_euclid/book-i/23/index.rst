@@ -3,16 +3,17 @@
 :proposition: 23
 :order: 23
 :type: proposition
-:title: Proposition I.23 — Copying a Rectilineal Angle
+:title: Proposition I.23 — Problem
+:breadcrumb_title: Proposition I.23 — Problem
 :folio: 0057
 :folios: 0057
 :page: 23
-:excerpt: On a given straight line and at a point on it to construct a rectilineal angle equal to a given rectilineal angle.
+:excerpt: Copying a Rectilineal Angle — On a given straight line and at a point on it to construct a rectilineal angle equal to a given rectilineal angle.
 
 .. _byrne-i-23:
 
-Proposition I.23 — Copying a Rectilineal Angle
-==============================================
+Proposition I.23 — Problem
+==========================
 
 .. rubric:: Book I, Proposition XXIII. Problem (*Pickering p. 23*)
 

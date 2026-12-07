@@ -7,8 +7,10 @@
 
 .. _byrne-iii-14-summary:
 
-Summary — Proposition III.14: Equal Chords Are Equidistant from the Centre
-==========================================================================
+Summary — Proposition III.14
+============================
+
+.. rubric:: Equal Chords Are Equidistant from the Centre
 
 Proposition ``III.14`` establishes the exact equivalence between chord length and central distance: equal chords in a circle are equally distant from the centre, and chords equally distant from the centre are equal.
 

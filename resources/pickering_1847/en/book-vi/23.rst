@@ -3,16 +3,17 @@
 :proposition: 23
 :order: 23
 :type: proposition
-:title: Proposition VI.23 — Equiangular Parallelograms Have Ratio Compounded of Sides
+:title: Proposition VI.23 — Theorem
+:breadcrumb_title: Proposition VI.23 — Theorem
 :folio: 0283
 :folios: 0283
 :page: 249
-:excerpt: Equiangular parallelograms have to one another the ratio compounded of the ratios of their sides.
+:excerpt: Equiangular Parallelograms Have Ratio Compounded of Sides — Equiangular parallelograms have to one another the ratio compounded of the ratios of their sides.
 
 .. _byrne-vi-23:
 
-Proposition VI.23 — Equiangular Parallelograms Have Ratio Compounded of Sides
-=============================================================================
+Proposition VI.23 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XXIII. Theorem (*Pickering p. 249*)
 

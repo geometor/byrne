@@ -10,10 +10,10 @@
 
 .. _byrne-vi-27-commentary:
 
-Commentary on Proposition VI.27: Greatest Parallelogram Applied Deficient by a Similar Figure
-=============================================================================================
+Commentary — Proposition VI.27
+==============================
 
-.. rubric:: Pickering Folio 0288 (p. 254) · Book VI Chromatic Apparatus
+.. rubric:: Greatest Parallelogram Applied Deficient by a Similar Figure · Pickering Folio 0288 (p. 254) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

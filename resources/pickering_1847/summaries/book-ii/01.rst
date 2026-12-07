@@ -7,8 +7,10 @@
 
 .. _byrne-ii-1-summary:
 
-Summary — Proposition II.1: Distributive Law of Rectangles
-==========================================================
+Summary — Proposition II.1
+==========================
+
+.. rubric:: Distributive Law of Rectangles
 
 Proposition ``II.1`` proves the geometric distributive law: the rectangle contained by an undivided line and a segmented line equals the sum of the rectangles contained by the undivided line and each separate part, expressing :math:`a(b + c + d) = ab + ac + ad` purely by planar composition.
 

@@ -10,10 +10,10 @@
 
 .. _byrne-i-34-commentary:
 
-Commentary on Proposition I.34: Opposite Sides, Angles, and Diagonal of a Parallelogram
-=======================================================================================
+Commentary — Proposition I.34
+=============================
 
-.. rubric:: Pickering Folio 0069 (p. 35) · Book I Chromatic Apparatus
+.. rubric:: Opposite Sides, Angles, and Diagonal of a Parallelogram · Pickering Folio 0069 (p. 35) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

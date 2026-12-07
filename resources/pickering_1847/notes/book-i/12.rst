@@ -10,10 +10,10 @@
 
 .. _byrne-i-12-commentary:
 
-Commentary on Proposition I.12: Perpendicular from an External Point
-====================================================================
+Commentary — Proposition I.12
+=============================
 
-.. rubric:: Pickering Folio 0046 (p. 12) · Book I Chromatic Apparatus
+.. rubric:: Perpendicular from an External Point · Pickering Folio 0046 (p. 12) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

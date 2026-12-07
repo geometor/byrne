@@ -10,10 +10,10 @@
 
 .. _byrne-ii-7-commentary:
 
-Commentary on Proposition II.7: Square on Whole Plus Square on Part
-===================================================================
+Commentary — Proposition II.7
+=============================
 
-.. rubric:: Pickering Folio 0095 (p. 61) · Book II Chromatic Apparatus
+.. rubric:: Square on Whole Plus Square on Part · Pickering Folio 0095 (p. 61) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,22 +22,6 @@ In :ref:`Proposition II.7 <byrne-ii-7>`, :person:`Oliver Byrne <byrne>` renders 
 
 **Logical Citations in Print:** :just:`[I.46] <euclid:I.46>`, :just:`I.post.1`, :just:`[I.31] <euclid:I.31>`, :just:`[I.43] <euclid:I.43>`, :just:`[II.4 cor.] <euclid:II.4>`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0095``
-     - 61
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0095.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0095.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0095.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-ii/07 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-ii/07>`_.
+   **Archival Provenance:** Folio ``0095`` (p. 61) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-ii/07>`_.

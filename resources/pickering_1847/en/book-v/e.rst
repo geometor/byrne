@@ -3,7 +3,8 @@
 :proposition: E
 :order: 24
 :type: proposition
-:title: Proposition V.E — Convertendo (Proportion by Conversion)
+:title: Proposition V.E — Theorem
+:breadcrumb_title: Proposition V.E — Theorem
 :folio: 0221
 :folios: 0221
 :page: 187
@@ -11,8 +12,8 @@
 
 .. _byrne-v-e:
 
-Proposition V.E — Convertendo (Proportion by Conversion)
-========================================================
+Proposition V.E — Theorem
+=========================
 
 .. rubric:: Book V, Proposition E. Theorem (*Pickering p. 187*)
 

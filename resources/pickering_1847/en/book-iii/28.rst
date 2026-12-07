@@ -3,16 +3,17 @@
 :proposition: 28
 :order: 28
 :type: proposition
-:title: Proposition III.28 — Equal Chords Cut Off Equal Arcs
+:title: Proposition III.28 — Theorem
+:breadcrumb_title: Proposition III.28 — Theorem
 :folio: 0146
 :folios: 0146
 :page: 112
-:excerpt: In equal circles equal straight lines cut off equal circumferences, the greater equal to the greater and the less to the less.
+:excerpt: Equal Chords Cut Off Equal Arcs — In equal circles equal straight lines cut off equal circumferences, the greater equal to the greater and the less to the less.
 
 .. _byrne-iii-28:
 
-Proposition III.28 — Equal Chords Cut Off Equal Arcs
-====================================================
+Proposition III.28 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXVIII. Theorem (*Pickering p. 112*)
 

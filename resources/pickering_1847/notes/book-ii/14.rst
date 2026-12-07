@@ -10,10 +10,10 @@
 
 .. _byrne-ii-14-commentary:
 
-Commentary on Proposition II.14: Squaring Any Rectilineal Figure
-================================================================
+Commentary — Proposition II.14
+==============================
 
-.. rubric:: Pickering Folio 0104 (p. 70) · Book II Chromatic Apparatus
+.. rubric:: Squaring Any Rectilineal Figure · Pickering Folio 0104 (p. 70) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

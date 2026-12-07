@@ -3,17 +3,18 @@
 :proposition: 5
 :order: 5
 :type: proposition
-:title: Proposition II.5 — Equal & Unequal Division of a Line
+:title: Proposition II.5 — Theorem
+:breadcrumb_title: Proposition II.5 — Theorem
 :folio: 0092
 :folios: 0092, 0093
 :page: 58
 :featured_image: /_static/figures/ii5.svg
-:excerpt: If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.
+:excerpt: Equal & Unequal Division of a Line — If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.
 
 .. _byrne-ii-5:
 
-Proposition II.5 — Equal & Unequal Division of a Line
-=====================================================
+Proposition II.5 — Theorem
+==========================
 
 .. rubric:: Book II, Proposition V. Theorem (*Pickering p. 58* · ``G.148``)
 

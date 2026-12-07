@@ -7,8 +7,10 @@
 
 .. _byrne-iii-3-summary:
 
-Summary — Proposition III.3: Diameter Bisects a Chord Perpendicularly
-=====================================================================
+Summary — Proposition III.3
+===========================
+
+.. rubric:: Diameter Bisects a Chord Perpendicularly
 
 Proposition ``III.3`` establishes the fundamental biconditional of chord symmetry: a straight line through a circle's centre bisects a non-diametral chord if and only if it meets that chord at right angles.
 

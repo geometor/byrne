@@ -10,10 +10,10 @@
 
 .. _byrne-vi-21-commentary:
 
-Commentary on Proposition VI.21: Similarity to the Same Figure Is Transitive
-============================================================================
+Commentary — Proposition VI.21
+==============================
 
-.. rubric:: Pickering Folio 0280 (p. 246) · Book VI Chromatic Apparatus
+.. rubric:: Similarity to the Same Figure Is Transitive · Pickering Folio 0280 (p. 246) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

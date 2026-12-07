@@ -10,10 +10,10 @@
 
 .. _byrne-vi-24-commentary:
 
-Commentary on Proposition VI.24: Parallelograms About a Diagonal Are Similar to the Whole
-=========================================================================================
+Commentary — Proposition VI.24
+==============================
 
-.. rubric:: Pickering Folio 0284 (p. 250) · Book VI Chromatic Apparatus
+.. rubric:: Parallelograms About a Diagonal Are Similar to the Whole · Pickering Folio 0284 (p. 250) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------
@@ -22,22 +22,6 @@ In :ref:`Proposition VI.24 <byrne-vi-24>`, :person:`Oliver Byrne <byrne>` render
 
 **Logical Citations in Print:** :just:`VI.4`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0284``
-     - 250
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0284.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0284.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0284.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-vi/24 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-vi/24>`_.
+   **Archival Provenance:** Folio ``0284`` (p. 250) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-vi/24>`_.

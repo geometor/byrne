@@ -10,10 +10,10 @@
 
 .. _byrne-iii-2-commentary:
 
-Commentary on Proposition III.2: Chord Lies Wholly Within the Circle
-====================================================================
+Commentary — Proposition III.2
+==============================
 
-.. rubric:: Pickering Folio 0109 (p. 75) · Book III Chromatic Apparatus
+.. rubric:: Chord Lies Wholly Within the Circle · Pickering Folio 0109 (p. 75) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

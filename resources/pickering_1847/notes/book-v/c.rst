@@ -10,10 +10,10 @@
 
 .. _byrne-v-c-commentary:
 
-Commentary on Proposition V.C: Equimultiple and Equisubmultiple Proportionality
-===============================================================================
+Commentary — Proposition V.C
+============================
 
-.. rubric:: Pickering Folio 0194 (pp. 160–162) · Book V Chromatic Apparatus
+.. rubric:: Equimultiple and Equisubmultiple Proportionality · Pickering Folio 0194 (pp. 160–162) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -10,10 +10,10 @@
 
 .. _byrne-iii-12-commentary:
 
-Commentary on Proposition III.12: Line of Centres Passes Through External Contact
-=================================================================================
+Commentary — Proposition III.12
+===============================
 
-.. rubric:: Pickering Folio 0123 (p. 89) · Book III Chromatic Apparatus
+.. rubric:: Line of Centres Passes Through External Contact · Pickering Folio 0123 (p. 89) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -10,10 +10,10 @@
 
 .. _byrne-iii-37-commentary:
 
-Commentary on Proposition III.37: Converse of Tangent-Secant Power
-==================================================================
+Commentary — Proposition III.37
+===============================
 
-.. rubric:: Pickering Folio 0156 (p. 122) · Book III Chromatic Apparatus
+.. rubric:: Converse of Tangent-Secant Power · Pickering Folio 0156 (p. 122) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

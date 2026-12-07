@@ -10,10 +10,10 @@
 
 .. _byrne-i-15-commentary:
 
-Commentary on Proposition I.15: Four-Sector Partition & Algebraic Cancellation of Supplementary Angles
-======================================================================================================
+Commentary — Proposition I.15
+=============================
 
-.. rubric:: Pickering Folio 0049 Verification & Spread Invariants (I.15 · G.104)
+.. rubric:: Equality of Vertical Angles — Four-Sector Partition & Algebraic Cancellation of Supplementary Angles · Pickering Folio 0049 Verification & Spread Invariants (I.15 · G.104)
 
 Pickering p. 15: Pure Visual Equations
 --------------------------------------

@@ -7,8 +7,10 @@
 
 .. _byrne-iii-6-summary:
 
-Summary — Proposition III.6: Internally Touching Circles Are Not Concentric
-===========================================================================
+Summary — Proposition III.6
+===========================
+
+.. rubric:: Internally Touching Circles Are Not Concentric
 
 Proposition ``III.6`` parallels ``III.5`` for tangency: two circles that touch one another internally cannot have the same centre.
 

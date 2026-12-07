@@ -3,16 +3,17 @@
 :proposition: 41
 :order: 41
 :type: proposition
-:title: Proposition I.41 — Parallelogram Double a Triangle on Same Base
+:title: Proposition I.41 — Theorem
+:breadcrumb_title: Proposition I.41 — Theorem
 :folio: 0076
 :folios: 0076
 :page: 42
-:excerpt: If a parallelogram have the same base with a triangle and be in the same parallels, the parallelogram is double of the triangle.
+:excerpt: Parallelogram Double a Triangle on Same Base — If a parallelogram have the same base with a triangle and be in the same parallels, the parallelogram is double of the triangle.
 
 .. _byrne-i-41:
 
-Proposition I.41 — Parallelogram Double a Triangle on Same Base
-===============================================================
+Proposition I.41 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XLI. Theorem (*Pickering p. 42*)
 

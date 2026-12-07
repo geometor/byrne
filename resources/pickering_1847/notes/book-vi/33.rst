@@ -10,10 +10,10 @@
 
 .. _byrne-vi-33-commentary:
 
-Commentary on Proposition VI.33: Angles at Centre and Circumference Are as Their Arcs
-=====================================================================================
+Commentary — Proposition VI.33
+==============================
 
-.. rubric:: Pickering Folio 0295 (pp. 261–262) · Book VI Chromatic Apparatus
+.. rubric:: Angles at Centre and Circumference Are as Their Arcs · Pickering Folio 0295 (pp. 261–262) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

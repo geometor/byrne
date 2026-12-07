@@ -10,10 +10,10 @@
 
 .. _byrne-i-17-commentary:
 
-Commentary on Proposition I.17: Sum of Two Angles Less Than Two Right Angles
-============================================================================
+Commentary — Proposition I.17
+=============================
 
-.. rubric:: Pickering Folio 0051 (p. 17) · Book I Chromatic Apparatus
+.. rubric:: Sum of Two Angles Less Than Two Right Angles · Pickering Folio 0051 (p. 17) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

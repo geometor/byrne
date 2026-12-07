@@ -10,10 +10,10 @@
 
 .. _byrne-vi-a-commentary:
 
-Commentary on Proposition VI.A: External Angle Bisector Divides Base Externally Proportionally
-==============================================================================================
+Commentary — Proposition VI.A
+=============================
 
-.. rubric:: Pickering Folio 0297 (p. 263) · Book VI Chromatic Apparatus
+.. rubric:: External Angle Bisector Divides Base Externally Proportionally · Pickering Folio 0297 (p. 263) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

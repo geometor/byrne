@@ -10,10 +10,10 @@
 
 .. _byrne-i-5-commentary:
 
-Commentary on Proposition I.5: Untangling the Bridge of Asses via Symmetric Color Twins
-=======================================================================================
+Commentary — Proposition I.5
+============================
 
-.. rubric:: Mirror-Symmetric Register Analysis & Rational Quadrances (I.5 · G.91)
+.. rubric:: Pons Asinorum — Untangling the Bridge of Asses via Symmetric Color Twins · Mirror-Symmetric Register Analysis & Rational Quadrances (I.5 · G.91)
 
 Why ``I.5`` Earned the Name *Pons Asinorum*—and How Byrne Tames It
 ------------------------------------------------------------------

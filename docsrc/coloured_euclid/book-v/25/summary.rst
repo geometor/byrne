@@ -7,8 +7,10 @@
 
 .. _byrne-v-25-summary:
 
-Summary — Proposition V.25: Greatest and Least of Four Proportionals Exceed Middle Pair
-=======================================================================================
+Summary — Proposition V.25
+==========================
+
+.. rubric:: Greatest and Least of Four Proportionals Exceed Middle Pair
 
 Proposition V.25 closes Euclid's classical Book V sequence with an elegant additive inequality: if four homogeneous magnitudes are proportionals, the sum of the greatest and the least exceeds the sum of the remaining two. Assuming the first term is greatest, ``V.A`` and ``V.14`` force the fourth term to be least; applying ``V.19`` yields ``(a - b) : (c - d) :: a : c``, whence ``a > c`` implies ``a - b > c - d`` and therefore ``a + d > b + c``.
 

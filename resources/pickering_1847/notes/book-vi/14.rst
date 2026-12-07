@@ -10,10 +10,10 @@
 
 .. _byrne-vi-14-commentary:
 
-Commentary on Proposition VI.14: Reciprocal Sides of Equal Equiangular Parallelograms
-=====================================================================================
+Commentary — Proposition VI.14
+==============================
 
-.. rubric:: Pickering Folio 0266 (pp. 232–233) · Book VI Chromatic Apparatus
+.. rubric:: Reciprocal Sides of Equal Equiangular Parallelograms · Pickering Folio 0266 (pp. 232–233) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

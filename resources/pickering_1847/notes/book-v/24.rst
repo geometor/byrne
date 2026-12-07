@@ -10,10 +10,10 @@
 
 .. _byrne-v-24-commentary:
 
-Commentary on Proposition V.24: Sum of First and Fifth Proportionals
-====================================================================
+Commentary — Proposition V.24
+=============================
 
-.. rubric:: Pickering Folio 0232 (p. 198) · Book V Chromatic Apparatus
+.. rubric:: Sum of First and Fifth Proportionals · Pickering Folio 0232 (p. 198) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

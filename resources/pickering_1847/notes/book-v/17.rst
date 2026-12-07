@@ -10,10 +10,10 @@
 
 .. _byrne-v-17-commentary:
 
-Commentary on Proposition V.17: Dividendo (Proportion by Division)
-==================================================================
+Commentary — Proposition V.17
+=============================
 
-.. rubric:: Pickering Folio 0217 (p. 183) · Book V Chromatic Apparatus
+.. rubric:: Dividendo (Proportion by Division) · Pickering Folio 0217 (p. 183) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

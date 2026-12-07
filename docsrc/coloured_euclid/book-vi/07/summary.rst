@@ -7,8 +7,10 @@
 
 .. _byrne-vi-7-summary:
 
-Summary — Proposition VI.7: SSA Similarity with Equal Remaining Angles
-======================================================================
+Summary — Proposition VI.7
+==========================
+
+.. rubric:: SSA Similarity with Equal Remaining Angles
 
 Proposition VI.7 settles the conditional SSA similarity case: if two triangles have one equal angle, proportional sides about a second pair of angles (:byrne-line:`red solid` : :byrne-line:`yellow solid` :byrne-op:`prop` :byrne-line:`red dotted` : :byrne-line:`yellow dotted`), and both remaining angles either acute or non-acute, the triangles are equiangular. Proof by contradiction introduces an internal ray matching the target angle (``I.32``), derives an isosceles triangle via ``VI.4``, ``V.9``, and ``I.5``, and contradicts the supplementary-angle bound (``I.13``).
 

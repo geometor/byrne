@@ -3,16 +3,17 @@
 :proposition: 27
 :order: 27
 :type: proposition
-:title: Proposition I.27 — Equal Alternate Angles Imply Parallels
+:title: Proposition I.27 — Theorem
+:breadcrumb_title: Proposition I.27 — Theorem
 :folio: 0062
 :folios: 0062
 :page: 28
-:excerpt: If a straight line falling on two straight lines make the alternate angles equal to one another, the straight lines will be parallel to one another.
+:excerpt: Equal Alternate Angles Imply Parallels — If a straight line falling on two straight lines make the alternate angles equal to one another, the straight lines will be parallel to one another.
 
 .. _byrne-i-27:
 
-Proposition I.27 — Equal Alternate Angles Imply Parallels
-=========================================================
+Proposition I.27 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXVII. Theorem (*Pickering p. 28*)
 

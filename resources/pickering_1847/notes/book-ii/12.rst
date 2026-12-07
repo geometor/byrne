@@ -10,10 +10,10 @@
 
 .. _byrne-ii-12-commentary:
 
-Commentary on Proposition II.12: Obtuse-Triangle Law of Cosines
-===============================================================
+Commentary — Proposition II.12
+==============================
 
-.. rubric:: Pickering Folio 0101 (p. 67) · Book II Chromatic Apparatus
+.. rubric:: Obtuse-Triangle Law of Cosines · Pickering Folio 0101 (p. 67) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

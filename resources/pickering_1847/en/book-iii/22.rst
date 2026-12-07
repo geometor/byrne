@@ -3,16 +3,17 @@
 :proposition: 22
 :order: 22
 :type: proposition
-:title: Proposition III.22 — Opposite Angles of a Cyclic Quadrilateral
+:title: Proposition III.22 — Theorem
+:breadcrumb_title: Proposition III.22 — Theorem
 :folio: 0139
 :folios: 0139
 :page: 105
-:excerpt: The opposite angles of quadrilaterals in circles are equal to two right angles.
+:excerpt: Opposite Angles of a Cyclic Quadrilateral — The opposite angles of quadrilaterals in circles are equal to two right angles.
 
 .. _byrne-iii-22:
 
-Proposition III.22 — Opposite Angles of a Cyclic Quadrilateral
-==============================================================
+Proposition III.22 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXII. Theorem (*Pickering p. 105*)
 

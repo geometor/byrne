@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.27: Equal Alternate Angles Imply Parallels
+:title: Summary — Proposition I.27
 :folios: 0062
 :page: 28
 :folio: 0062
 
 .. _byrne-i-27-summary:
 
-Summary — Proposition I.27: Equal Alternate Angles Imply Parallels
-==================================================================
+Summary — Proposition I.27
+==========================
+
+.. rubric:: Equal Alternate Angles Imply Parallels
 
 Proposition I.27 inaugurates Book I's theory of parallel lines by proving that if a :byrne-line:`black solid` transversal crossing :byrne-line:`red solid` and :byrne-line:`blue solid` lines makes alternate angles equal (:byrne-angle:`blue` with :byrne-angle:`red`, or twin :byrne-angle:`yellow` wedges), then the two lines are parallel. Arguing indirectly, if the lines ever met on either side they would enclose a triangle whose exterior angle equals a remote interior angle, contradicting Proposition I.16.
 

@@ -3,16 +3,17 @@
 :proposition: 28
 :order: 28
 :type: proposition
-:title: Proposition I.28 — Exterior or Supplementary Interior Angles Imply Parallels
+:title: Proposition I.28 — Theorem
+:breadcrumb_title: Proposition I.28 — Theorem
 :folio: 0063
 :folios: 0063
 :page: 29
-:excerpt: If a straight line falling on two straight lines make the exterior angle equal to the interior and opposite angle on the same side, or the interior angles on the same side equal to two right angles, the straight lines will be parallel to one another.
+:excerpt: Exterior or Supplementary Interior Angles Imply Parallels — If a straight line falling on two straight lines make the exterior angle equal to the interior and opposite angle on the same side, or the interior angles on the same side equal to two right angles, the straight lines will be parallel to one another.
 
 .. _byrne-i-28:
 
-Proposition I.28 — Exterior or Supplementary Interior Angles Imply Parallels
-============================================================================
+Proposition I.28 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXVIII. Theorem (*Pickering p. 29*)
 

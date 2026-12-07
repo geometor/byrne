@@ -7,8 +7,10 @@
 
 .. _byrne-v-18-summary:
 
-Summary — Proposition V.18: Componendo (Joint Proportion)
-=========================================================
+Summary — Proposition V.18
+==========================
+
+.. rubric:: Componendo (Joint Proportion)
 
 Proposition V.18 proves *componendo*, the exact converse of ``V.17``: if magnitudes taken separately are proportionals (``a : b :: c : d``), they remain proportionals when composed jointly, ``(a + b) : b :: (c + d) : d``. Following Euclid, Byrne proves it by *reductio*: supposing a distinct fourth proportional makes the composed ratio hold, applying *dividendo* (``V.17``) and transitivity (``V.11``) forces that hypothetical magnitude to equal the fourth term by ``V.9``, contradicting the supposition.
 

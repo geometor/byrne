@@ -3,16 +3,17 @@
 :proposition: 3
 :order: 3
 :type: proposition
-:title: Proposition IV.3 — Circumscribing a Triangle Equiangular to a Given Triangle
+:title: Proposition IV.3 — Problem
+:breadcrumb_title: Proposition IV.3 — Problem
 :folio: 0161
 :folios: 0161, 0162
 :page: 127
-:excerpt: About a given circle to circumscribe a triangle equiangular with a given triangle.
+:excerpt: Circumscribing a Triangle Equiangular to a Given Triangle — About a given circle to circumscribe a triangle equiangular with a given triangle.
 
 .. _byrne-iv-3:
 
-Proposition IV.3 — Circumscribing a Triangle Equiangular to a Given Triangle
-============================================================================
+Proposition IV.3 — Problem
+==========================
 
 .. rubric:: Book IV, Proposition III. Problem (*Pickering pp. 127–128*)
 

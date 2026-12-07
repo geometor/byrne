@@ -10,10 +10,10 @@
 
 .. _byrne-vi-3-commentary:
 
-Commentary on Proposition VI.3: Internal Angle Bisector Divides Opposite Side Proportionally
-============================================================================================
+Commentary — Proposition VI.3
+=============================
 
-.. rubric:: Pickering Folio 0250 (pp. 216–217) · Book VI Chromatic Apparatus
+.. rubric:: Internal Angle Bisector Divides Opposite Side Proportionally · Pickering Folio 0250 (pp. 216–217) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

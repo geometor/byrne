@@ -10,10 +10,10 @@
 
 .. _byrne-vi-c-commentary:
 
-Commentary on Proposition VI.C: Rectangle of Sides Equals Altitude by Circumdiameter
-====================================================================================
+Commentary — Proposition VI.C
+=============================
 
-.. rubric:: Pickering Folio 0300 (p. 266) · Book VI Chromatic Apparatus
+.. rubric:: Rectangle of Sides Equals Altitude by Circumdiameter · Pickering Folio 0300 (p. 266) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

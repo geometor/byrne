@@ -7,8 +7,10 @@
 
 .. _byrne-v-16-summary:
 
-Summary — Proposition V.16: Alternando (Alternate Proportion)
-=============================================================
+Summary — Proposition V.16
+==========================
+
+.. rubric:: Alternando (Alternate Proportion)
 
 Proposition V.16 proves *alternando*: four homogeneous proportionals (``a : b :: c : d``) remain proportionals when taken alternately (``a : c :: b : d``). Scaling the pairs by ``M`` and ``m`` via ``V.15`` and transitivity (``V.11``) gives ``Ma : Mb :: mc : md``; applying ``V.14`` aligns the order of ``Ma, mc`` with ``Mb, md``, establishing ``a : c :: b : d`` by ``V.def.5``.
 

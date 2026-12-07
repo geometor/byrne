@@ -7,8 +7,10 @@
 
 .. _byrne-ii-14-summary:
 
-Summary — Proposition II.14: Squaring Any Rectilineal Figure
-============================================================
+Summary — Proposition II.14
+===========================
+
+.. rubric:: Squaring Any Rectilineal Figure
 
 Proposition ``II.14`` culminates Book II by solving general polygonal quadrature: given any rectilineal figure, construct a straight line whose square equals its area.
 

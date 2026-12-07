@@ -3,16 +3,17 @@
 :proposition: 1
 :order: 1
 :type: proposition
-:title: Proposition III.1 — Finding the Centre of a Circle
+:title: Proposition III.1 — Problem
+:breadcrumb_title: Proposition III.1 — Problem
 :folio: 0108
 :folios: 0108
 :page: 74
-:excerpt: To find the centre of a given circle.
+:excerpt: Finding the Centre of a Circle — To find the centre of a given circle.
 
 .. _byrne-iii-1:
 
-Proposition III.1 — Finding the Centre of a Circle
-==================================================
+Proposition III.1 — Problem
+===========================
 
 .. rubric:: Book III, Proposition I. Problem (*Pickering p. 74*)
 

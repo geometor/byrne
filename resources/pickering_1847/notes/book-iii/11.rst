@@ -10,10 +10,10 @@
 
 .. _byrne-iii-11-commentary:
 
-Commentary on Proposition III.11: Line of Centres Passes Through Internal Contact
-=================================================================================
+Commentary — Proposition III.11
+===============================
 
-.. rubric:: Pickering Folio 0121 (pp. 87–88) · Book III Chromatic Apparatus
+.. rubric:: Line of Centres Passes Through Internal Contact · Pickering Folio 0121 (pp. 87–88) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

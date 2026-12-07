@@ -3,17 +3,18 @@
 :proposition: 4
 :order: 4
 :type: proposition
-:title: Proposition IV.4 — Incircle of a Triangle
+:title: Proposition IV.4 — Problem
+:breadcrumb_title: Proposition IV.4 — Problem
 :folio: 0163
 :folios: 0163
 :page: 129
 :featured_image: /_static/figures/iv4.svg
-:excerpt: In a given triangle to inscribe a circle.
+:excerpt: Incircle of a Triangle — In a given triangle to inscribe a circle.
 
 .. _byrne-iv-4:
 
-Proposition IV.4 — Incircle of a Triangle
-=========================================
+Proposition IV.4 — Problem
+==========================
 
 .. rubric:: Book IV, Proposition IV. Problem (*Pickering p. 129* · ``G.217``)
 

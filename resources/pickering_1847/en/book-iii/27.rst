@@ -3,16 +3,17 @@
 :proposition: 27
 :order: 27
 :type: proposition
-:title: Proposition III.27 — Angles Standing on Equal Arcs Are Equal
+:title: Proposition III.27 — Theorem
+:breadcrumb_title: Proposition III.27 — Theorem
 :folio: 0145
 :folios: 0145
 :page: 111
-:excerpt: In equal circles angles standing on equal circumferences are equal to one another, whether they stand at the centres or at the circumferences.
+:excerpt: Angles Standing on Equal Arcs Are Equal — In equal circles angles standing on equal circumferences are equal to one another, whether they stand at the centres or at the circumferences.
 
 .. _byrne-iii-27:
 
-Proposition III.27 — Angles Standing on Equal Arcs Are Equal
-============================================================
+Proposition III.27 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXVII. Theorem (*Pickering p. 111*)
 

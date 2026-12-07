@@ -3,17 +3,18 @@
 :proposition: 47
 :order: 47
 :type: proposition
-:title: Proposition I.47 — The Pythagorean Theorem
+:title: Proposition I.47 — Theorem
+:breadcrumb_title: Proposition I.47 — Theorem
 :folio: 0082
 :folios: 0082, 0083
 :page: 48
 :featured_image: /_static/figures/i47.svg
-:excerpt: In right-angled triangles the square on the side subtending the right angle is equal to the squares on the sides containing the right angle.
+:excerpt: The Pythagorean Theorem — In right-angled triangles the square on the side subtending the right angle is equal to the squares on the sides containing the right angle.
 
 .. _byrne-i-47:
 
-Proposition I.47 — The Pythagorean Theorem
-==========================================
+Proposition I.47 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XLVII. Theorem (*Pickering p. 48* · ``G.140``)
 

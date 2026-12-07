@@ -3,16 +3,17 @@
 :proposition: H
 :order: 33
 :type: proposition
-:title: Proposition V.H — Cancelation in Compounded Ratios
+:title: Proposition V.H — Theorem
+:breadcrumb_title: Proposition V.H — Theorem
 :folio: 0240
 :folios: 0240, 0241
 :page: 206
-:excerpt: If two compounded ratios are equal and a component ratio or sub-compound from one equals a component from the other, the remaining ratios or compounds are equal.
+:excerpt: Cancelation in Compounded Ratios — If two compounded ratios are equal and a component ratio or sub-compound from one equals a component from the other, the remaining ratios or compounds are equal.
 
 .. _byrne-v-h:
 
-Proposition V.H — Cancelation in Compounded Ratios
-==================================================
+Proposition V.H — Theorem
+=========================
 
 .. rubric:: Book V, Proposition H. Theorem (*Pickering pp. 206–207*)
 

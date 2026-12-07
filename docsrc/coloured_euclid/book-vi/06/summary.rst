@@ -7,8 +7,10 @@
 
 .. _byrne-vi-6-summary:
 
-Summary — Proposition VI.6: SAS Similarity of Triangles
-=======================================================
+Summary — Proposition VI.6
+==========================
+
+.. rubric:: SAS Similarity of Triangles
 
 Proposition VI.6 proves the SAS similarity theorem: if two triangles have one equal angle and proportional sides containing that angle, they are equiangular with equal angles opposite homologous sides. Mirroring the auxiliary-construction method of ``VI.5``, Euclid erects an equiangular copy of the smaller triangle on the homologous side of the larger (``I.32``), deduces equal corresponding sides through ``VI.4``, ``V.11``, and ``V.9``, and establishes congruence via SAS (``I.4``).
 

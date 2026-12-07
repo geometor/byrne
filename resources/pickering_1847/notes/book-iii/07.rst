@@ -10,10 +10,10 @@
 
 .. _byrne-iii-7-commentary:
 
-Commentary on Proposition III.7: Segments from a Non-Central Interior Point
-===========================================================================
+Commentary — Proposition III.7
+==============================
 
-.. rubric:: Pickering Folio 0114 (pp. 80–81) · Book III Chromatic Apparatus
+.. rubric:: Segments from a Non-Central Interior Point · Pickering Folio 0114 (pp. 80–81) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

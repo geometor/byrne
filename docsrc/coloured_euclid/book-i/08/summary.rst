@@ -1,14 +1,16 @@
 :book: I
 :type: summary
-:title: Summary — Proposition I.8: Side-Side-Side Congruence
+:title: Summary — Proposition I.8
 :folios: 0042
 :page: 8
 :folio: 0042
 
 .. _byrne-i-8-summary:
 
-Summary — Proposition I.8: Side-Side-Side Congruence
-====================================================
+Summary — Proposition I.8
+=========================
+
+.. rubric:: Side-Side-Side Congruence
 
 Proposition I.8 establishes Side-Side-Side (SSS) congruence: if two triangles have all three pairs of sides respectively equal (:byrne-line:`red solid`, :byrne-line:`blue solid`, and :byrne-line:`black solid`), then the angles (:byrne-angle:`black`) contained by corresponding equal sides are equal. Superposing the equal black bases forces the opposite vertices to coincide as well, because any separation would construct two distinct triangles with matching conterminous sides on the same side of the base—violating Proposition I.7.
 

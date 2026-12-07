@@ -3,16 +3,17 @@
 :proposition: 44
 :order: 44
 :type: proposition
-:title: Proposition I.44 — Applying a Parallelogram Equal to a Triangle
+:title: Proposition I.44 — Problem
+:breadcrumb_title: Proposition I.44 — Problem
 :folio: 0079
 :folios: 0079
 :page: 45
-:excerpt: To a given straight line to apply, in a given rectilineal angle, a parallelogram equal to a given triangle.
+:excerpt: Applying a Parallelogram Equal to a Triangle — To a given straight line to apply, in a given rectilineal angle, a parallelogram equal to a given triangle.
 
 .. _byrne-i-44:
 
-Proposition I.44 — Applying a Parallelogram Equal to a Triangle
-===============================================================
+Proposition I.44 — Problem
+==========================
 
 .. rubric:: Book I, Proposition XLIV. Problem (*Pickering p. 45*)
 

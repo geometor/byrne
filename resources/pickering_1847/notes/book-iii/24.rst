@@ -10,10 +10,10 @@
 
 .. _byrne-iii-24-commentary:
 
-Commentary on Proposition III.24: Similar Segments on Equal Chords Are Equal
-============================================================================
+Commentary — Proposition III.24
+===============================
 
-.. rubric:: Pickering Folio 0141 (p. 107) · Book III Chromatic Apparatus
+.. rubric:: Similar Segments on Equal Chords Are Equal · Pickering Folio 0141 (p. 107) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

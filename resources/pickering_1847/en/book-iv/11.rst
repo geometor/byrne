@@ -3,17 +3,18 @@
 :proposition: 11
 :order: 11
 :type: proposition
-:title: Proposition IV.11 — Regular Pentagon Inscribed in a Circle
+:title: Proposition IV.11 — Problem
+:breadcrumb_title: Proposition IV.11 — Problem
 :folio: 0171
 :folios: 0171
 :page: 137
 :featured_image: /_static/figures/iv11.svg
-:excerpt: In a given circle to inscribe an equilateral and equiangular pentagon.
+:excerpt: Regular Pentagon Inscribed in a Circle — In a given circle to inscribe an equilateral and equiangular pentagon.
 
 .. _byrne-iv-11:
 
-Proposition IV.11 — Regular Pentagon Inscribed in a Circle
-==========================================================
+Proposition IV.11 — Problem
+===========================
 
 .. rubric:: Book IV, Proposition XI. Problem (*Pickering p. 137* · ``G.224``)
 

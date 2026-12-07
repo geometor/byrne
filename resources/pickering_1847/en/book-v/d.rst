@@ -3,16 +3,17 @@
 :proposition: D
 :order: 10
 :type: proposition
-:title: Proposition V.D — Submultiple Proportionality from Same Ratio
+:title: Proposition V.D — Theorem
+:breadcrumb_title: Proposition V.D — Theorem
 :folio: 0197
 :folios: 0197, 0198
 :page: 163
-:excerpt: If the first magnitude is to the second as the third to the fourth, and the first is a multiple or part of the second, then the third is the same multiple or part of the fourth.
+:excerpt: Submultiple Proportionality from Same Ratio — If the first magnitude is to the second as the third to the fourth, and the first is a multiple or part of the second, then the third is the same multiple or part of the fourth.
 
 .. _byrne-v-d:
 
-Proposition V.D — Submultiple Proportionality from Same Ratio
-=============================================================
+Proposition V.D — Theorem
+=========================
 
 .. rubric:: Book V, Proposition D. Theorem (*Pickering pp. 163–164*)
 

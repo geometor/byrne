@@ -3,16 +3,17 @@
 :proposition: 3
 :order: 3
 :type: proposition
-:title: Proposition II.3 — Rectangle on Whole and Part Equals Square Plus Part Rectangle
+:title: Proposition II.3 — Theorem
+:breadcrumb_title: Proposition II.3 — Theorem
 :folio: 0089
 :folios: 0089
 :page: 55
-:excerpt: If a straight line be cut at random, the rectangle contained by the whole and one of the segments is equal to the rectangle contained by the segments and the square on the aforesaid segment.
+:excerpt: Rectangle on Whole and Part Equals Square Plus Part Rectangle — If a straight line be cut at random, the rectangle contained by the whole and one of the segments is equal to the rectangle contained by the segments and the square on the aforesaid segment.
 
 .. _byrne-ii-3:
 
-Proposition II.3 — Rectangle on Whole and Part Equals Square Plus Part Rectangle
-================================================================================
+Proposition II.3 — Theorem
+==========================
 
 .. rubric:: Book II, Proposition III. Theorem (*Pickering p. 55*)
 

@@ -10,10 +10,10 @@
 
 .. _byrne-v-5-commentary:
 
-Commentary on Proposition V.5: Difference of Equimultiples Equals Equimultiple of Difference
-============================================================================================
+Commentary — Proposition V.5
+============================
 
-.. rubric:: Pickering Folio 0190 (p. 156) · Book V Chromatic Apparatus
+.. rubric:: Difference of Equimultiples Equals Equimultiple of Difference · Pickering Folio 0190 (p. 156) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

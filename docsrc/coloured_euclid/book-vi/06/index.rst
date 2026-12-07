@@ -3,16 +3,17 @@
 :proposition: 6
 :order: 6
 :type: proposition
-:title: Proposition VI.6 — SAS Similarity of Triangles
+:title: Proposition VI.6 — Theorem
+:breadcrumb_title: Proposition VI.6 — Theorem
 :folio: 0256
 :folios: 0256, 0257
 :page: 222
-:excerpt: If two triangles have one angle equal to one angle and the sides about the equal angles proportional, the triangles will be equiangular and will have those angles equal which the corresponding sides subtend.
+:excerpt: SAS Similarity of Triangles — If two triangles have one angle equal to one angle and the sides about the equal angles proportional, the triangles will be equiangular and will have those angles equal which the corresponding sides subtend.
 
 .. _byrne-vi-6:
 
-Proposition VI.6 — SAS Similarity of Triangles
-==============================================
+Proposition VI.6 — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition VI. Theorem (*Pickering pp. 222–223*)
 

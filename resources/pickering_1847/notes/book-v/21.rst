@@ -10,10 +10,10 @@
 
 .. _byrne-v-21-commentary:
 
-Commentary on Proposition V.21: Ex Aequali Perturbata Order Preservation (Three Magnitudes)
-===========================================================================================
+Commentary — Proposition V.21
+=============================
 
-.. rubric:: Pickering Folio 0225 (pp. 191–192) · Book V Chromatic Apparatus
+.. rubric:: Ex Aequali Perturbata Order Preservation (Three Magnitudes) · Pickering Folio 0225 (pp. 191–192) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -7,8 +7,10 @@
 
 .. _byrne-iii-2-summary:
 
-Summary — Proposition III.2: Chord Lies Wholly Within the Circle
-================================================================
+Summary — Proposition III.2
+===========================
+
+.. rubric:: Chord Lies Wholly Within the Circle
 
 Proposition ``III.2`` proves circular convexity: any straight line joining two points on the circumference of a circle lies entirely inside the circle rather than on or beyond its boundary.
 

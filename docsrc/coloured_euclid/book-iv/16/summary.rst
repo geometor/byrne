@@ -7,8 +7,10 @@
 
 .. _byrne-iv-16-summary:
 
-Summary — Proposition IV.16: Regular Quindecagon Inscribed in a Circle
-======================================================================
+Summary — Proposition IV.16
+===========================
+
+.. rubric:: Regular Quindecagon Inscribed in a Circle
 
 Proposition IV.16 closes Book IV by inscribing a regular fifteen-sided quindecagon in a given circle :byrne-circle:`blue`. From a common vertex, Euclid inscribes an equilateral triangle (``1/3 = 5/15`` of the circumference) and a regular pentagon (``IV.11``, ``1/5 = 3/15``). Bisecting their ``2/15`` arc difference isolates a ``1/15`` chord, which ``IV.1`` steps consecutively around the circumference to complete all fifteen equal sides and angles.
 

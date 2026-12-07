@@ -3,16 +3,17 @@
 :proposition: 28
 :order: 28
 :type: proposition
-:title: Proposition VI.28 — Application of Areas Deficient by a Similar Parallelogram
+:title: Proposition VI.28 — Problem
+:breadcrumb_title: Proposition VI.28 — Problem
 :folio: 0289
 :folios: 0289, 0290
 :page: 255
-:excerpt: To a given straight line to apply a parallelogram equal to a given rectilineal figure and deficient by a parallelogrammic figure similar to a given one: thus the given rectilineal figure must not be greater than the parallelogram described on the half of the straight line and similar to the defect.
+:excerpt: Application of Areas Deficient by a Similar Parallelogram — To a given straight line to apply a parallelogram equal to a given rectilineal figure and deficient by a parallelogrammic figure similar to a given one: thus the given rectilineal figure must not be greater than the parallelogram described on the half of the straight line and similar to the defect.
 
 .. _byrne-vi-28:
 
-Proposition VI.28 — Application of Areas Deficient by a Similar Parallelogram
-=============================================================================
+Proposition VI.28 — Problem
+===========================
 
 .. rubric:: Book VI, Proposition XXVIII. Problem (*Pickering pp. 255–256*)
 

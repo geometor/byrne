@@ -3,16 +3,17 @@
 :proposition: 6
 :order: 6
 :type: proposition
-:title: Proposition II.6 — Bisected Line Produced (Difference of Squares)
+:title: Proposition II.6 — Theorem
+:breadcrumb_title: Proposition II.6 — Theorem
 :folio: 0094
 :folios: 0094
 :page: 60
-:excerpt: If a straight line be bisected and a straight line be added to it in a straight line, the rectangle contained by the whole with the added straight line and the added straight line together with the square on the half is equal to the square on the straight line made up of the half and the added straight line.
+:excerpt: Bisected Line Produced (Difference of Squares) — If a straight line be bisected and a straight line be added to it in a straight line, the rectangle contained by the whole with the added straight line and the added straight line together with the square on the half is equal to the square on the straight line made up of the half and the added straight line.
 
 .. _byrne-ii-6:
 
-Proposition II.6 — Bisected Line Produced (Difference of Squares)
-=================================================================
+Proposition II.6 — Theorem
+==========================
 
 .. rubric:: Book II, Proposition VI. Theorem (*Pickering p. 60*)
 

@@ -1,6 +1,6 @@
 :book: VI
 :type: notes
-:title: Book VI Notes — Application of Areas & Conic Ancestors
+:title: Notes — Book VI
 :folio: 0245
 :folios: 0245
 :page: 211
@@ -8,10 +8,10 @@
 .. _byrne-book-vi-notes:
 .. _byrne-unit-6-notes:
 
-Book VI Notes: Application of Areas & Projective Cross-Repository Links
-=======================================================================
+Notes — Book VI
+===============
 
-.. rubric:: Historical & Symbolic Commentary on Book VI
+.. rubric:: Application of Areas, Conic Ancestors & Projective Cross-Repository Links
 
 Hyperbolic Application of Areas (``VI.29`` → ``VI.30``)
 -------------------------------------------------------

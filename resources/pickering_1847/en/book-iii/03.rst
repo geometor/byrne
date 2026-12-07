@@ -3,16 +3,17 @@
 :proposition: 3
 :order: 3
 :type: proposition
-:title: Proposition III.3 — Diameter Bisects a Chord Perpendicularly
+:title: Proposition III.3 — Theorem
+:breadcrumb_title: Proposition III.3 — Theorem
 :folio: 0110
 :folios: 0110
 :page: 76
-:excerpt: If in a circle a straight line through the centre bisect a straight line not through the centre, it also cuts it at right angles; and if it cut it at right angles, it also bisects it.
+:excerpt: Diameter Bisects a Chord Perpendicularly — If in a circle a straight line through the centre bisect a straight line not through the centre, it also cuts it at right angles; and if it cut it at right angles, it also bisects it.
 
 .. _byrne-iii-3:
 
-Proposition III.3 — Diameter Bisects a Chord Perpendicularly
-============================================================
+Proposition III.3 — Theorem
+===========================
 
 .. rubric:: Book III, Proposition III. Theorem (*Pickering p. 76*)
 

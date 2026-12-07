@@ -10,10 +10,10 @@
 
 .. _byrne-vi-31-commentary:
 
-Commentary on Proposition VI.31: Generalized Pythagorean Theorem (Similar Figures)
-==================================================================================
+Commentary — Proposition VI.31
+==============================
 
-.. rubric:: Pickering Folio 0293 (p. 259) · Book VI Chromatic Apparatus
+.. rubric:: Generalized Pythagorean Theorem (Similar Figures) · Pickering Folio 0293 (p. 259) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

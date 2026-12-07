@@ -10,10 +10,10 @@
 
 .. _byrne-v-13-commentary:
 
-Commentary on Proposition V.13: Substitution Preserves Greater Ratio
-====================================================================
+Commentary — Proposition V.13
+=============================
 
-.. rubric:: Pickering Folio 0211 (p. 177) · Book V Chromatic Apparatus
+.. rubric:: Substitution Preserves Greater Ratio · Pickering Folio 0211 (p. 177) · Book V Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

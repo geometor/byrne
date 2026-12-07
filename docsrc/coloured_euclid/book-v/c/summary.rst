@@ -7,8 +7,10 @@
 
 .. _byrne-v-c-summary:
 
-Summary — Proposition V.C: Equimultiple and Equisubmultiple Proportionality
-===========================================================================
+Summary — Proposition V.C
+=========================
+
+.. rubric:: Equimultiple and Equisubmultiple Proportionality
 
 Proposition V.C, Simson's third early lemma, bridges discrete integer measurement and continuous Eudoxian proportion: if a first magnitude is the same multiple—or the same aliquot part (submultiple)—of a second as a third is of a fourth, then the first is to the second as the third is to the fourth (``mA : A :: mB : B`` and ``A : mA :: B : mB``). The multiple case follows from ``V.3`` and ``V.def.5``, while the submultiple case follows immediately by *invertendo* (``V.B``).
 

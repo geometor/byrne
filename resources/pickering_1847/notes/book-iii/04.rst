@@ -10,10 +10,10 @@
 
 .. _byrne-iii-4-commentary:
 
-Commentary on Proposition III.4: Non-Diametral Chords Do Not Bisect Each Other
-==============================================================================
+Commentary — Proposition III.4
+==============================
 
-.. rubric:: Pickering Folio 0111 (p. 77) · Book III Chromatic Apparatus
+.. rubric:: Non-Diametral Chords Do Not Bisect Each Other · Pickering Folio 0111 (p. 77) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

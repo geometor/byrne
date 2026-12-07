@@ -3,16 +3,17 @@
 :proposition: 6
 :order: 6
 :type: proposition
-:title: Proposition V.6 — Subtraction of Multiples Leaves Multiple or Equality
+:title: Proposition V.6 — Theorem
+:breadcrumb_title: Proposition V.6 — Theorem
 :folio: 0191
 :folios: 0191
 :page: 157
-:excerpt: If two magnitudes be equimultiples of two magnitudes, and any magnitudes subtracted from them be equimultiples of the same, the remainders also are either equal to the same or equimultiples of them.
+:excerpt: Subtraction of Multiples Leaves Multiple or Equality — If two magnitudes be equimultiples of two magnitudes, and any magnitudes subtracted from them be equimultiples of the same, the remainders also are either equal to the same or equimultiples of them.
 
 .. _byrne-v-6:
 
-Proposition V.6 — Subtraction of Multiples Leaves Multiple or Equality
-======================================================================
+Proposition V.6 — Theorem
+=========================
 
 .. rubric:: Book V, Proposition VI. Theorem (*Pickering p. 157*)
 

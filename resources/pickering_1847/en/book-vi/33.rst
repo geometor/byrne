@@ -3,16 +3,17 @@
 :proposition: 33
 :order: 33
 :type: proposition
-:title: Proposition VI.33 — Angles at Centre and Circumference Are as Their Arcs
+:title: Proposition VI.33 — Theorem
+:breadcrumb_title: Proposition VI.33 — Theorem
 :folio: 0295
 :folios: 0295, 0296
 :page: 261
-:excerpt: In equal circles angles have the same ratio as the circumferences on which they stand, whether they stand at the centres or at the circumferences.
+:excerpt: Angles at Centre and Circumference Are as Their Arcs — In equal circles angles have the same ratio as the circumferences on which they stand, whether they stand at the centres or at the circumferences.
 
 .. _byrne-vi-33:
 
-Proposition VI.33 — Angles at Centre and Circumference Are as Their Arcs
-========================================================================
+Proposition VI.33 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XXXIII. Theorem (*Pickering pp. 261–262*)
 

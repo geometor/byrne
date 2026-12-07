@@ -10,10 +10,10 @@
 
 .. _byrne-iv-4-commentary:
 
-Commentary on Proposition IV.4: Color-Matched Dotted Inradii & Heronian 13-14-15 Integer Coordinates
-====================================================================================================
+Commentary — Proposition IV.4
+=============================
 
-.. rubric:: Pickering Folio 0163 (p. 129) & Kimberling X(1) Incenter over Q (IV.4 · G.217)
+.. rubric:: Incircle of a Triangle — Color-Matched Dotted Inradii & Heronian 13-14-15 Integer Coordinates · Pickering Folio 0163 (p. 129) & Kimberling X(1) Incenter over Q (IV.4 · G.217)
 
 Color-Matched Solid Sides & Dotted Perpendiculars
 -------------------------------------------------

@@ -7,8 +7,10 @@
 
 .. _byrne-vi-5-summary:
 
-Summary — Proposition VI.5: Triangles with Proportional Sides Are Equiangular
-=============================================================================
+Summary — Proposition VI.5
+==========================
+
+.. rubric:: Triangles with Proportional Sides Are Equiangular
 
 Proposition VI.5 establishes the SSS similarity criterion, the direct converse of ``VI.4``: two triangles whose sides stand in equal ratios (:byrne-line:`blue dotted` : :byrne-line:`black dotted` :byrne-op:`prop` :byrne-line:`blue solid` : :byrne-line:`black solid` and :byrne-line:`black dotted` : :byrne-line:`red dotted` :byrne-op:`prop` :byrne-line:`black solid` : :byrne-line:`red solid`) are equiangular, with equal angles subtended by homologous sides. Copying two angles onto the larger triangle's base (``I.23``, ``I.32``) creates an equiangular auxiliary triangle whose sides match by ``VI.4`` and ``V.9``, forcing congruence by ``I.8``.
 

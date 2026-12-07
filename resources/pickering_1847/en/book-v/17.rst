@@ -3,16 +3,17 @@
 :proposition: 17
 :order: 21
 :type: proposition
-:title: Proposition V.17 — Dividendo (Proportion by Division)
+:title: Proposition V.17 — Theorem
+:breadcrumb_title: Proposition V.17 — Theorem
 :folio: 0217
 :folios: 0217
 :page: 183
-:excerpt: If magnitudes be proportional componendo, they will also be proportional separando.
+:excerpt: Dividendo (Proportion by Division) — If magnitudes be proportional componendo, they will also be proportional separando.
 
 .. _byrne-v-17:
 
-Proposition V.17 — Dividendo (Proportion by Division)
-=====================================================
+Proposition V.17 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XVII. Theorem (*Pickering p. 183*)
 

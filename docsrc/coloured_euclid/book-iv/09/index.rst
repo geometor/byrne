@@ -3,16 +3,17 @@
 :proposition: 9
 :order: 9
 :type: proposition
-:title: Proposition IV.9 — Circumscribing a Circle About a Square
+:title: Proposition IV.9 — Problem
+:breadcrumb_title: Proposition IV.9 — Problem
 :folio: 0168
 :folios: 0168
 :page: 134
-:excerpt: About a given square to circumscribe a circle.
+:excerpt: Circumscribing a Circle About a Square — About a given square to circumscribe a circle.
 
 .. _byrne-iv-9:
 
-Proposition IV.9 — Circumscribing a Circle About a Square
-=========================================================
+Proposition IV.9 — Problem
+==========================
 
 .. rubric:: Book IV, Proposition IX. Problem (*Pickering p. 134*)
 

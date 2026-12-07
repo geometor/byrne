@@ -2,7 +2,8 @@
 :book: V
 :order: 6
 :type: definitions
-:title: Book V Definition V — Criterion of Same Ratio
+:title: Book V, Definition V
+:breadcrumb_title: Book V, Definition V
 :folio: 0185
 :folios: 0185, 0186, 0187, 0188
 :page: 151
@@ -10,10 +11,10 @@
 
 .. _byrne-v-def-5:
 
-Book V Definition V — Criterion of Same Ratio
-=============================================
+Book V, Definition V
+====================
 
-.. rubric:: Eudoxus's Equimultiple Criterion in Coloured Magnitude Arrays (*Pickering pp. 151–154, Leaves 185–188*)
+.. rubric:: Criterion of Same Ratio — Eudoxus's Equimultiple Criterion in Coloured Magnitude Arrays (*Pickering pp. 151–154, Leaves 185–188*)
 
 .. picture:: 0185.g1.png
    :alt: Book V Definition V colored equimultiple arrays of red circles, blue diamonds, yellow squares, and black shields (Leaf 185, p. 151).

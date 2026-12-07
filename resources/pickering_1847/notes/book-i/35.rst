@@ -10,10 +10,10 @@
 
 .. _byrne-i-35-commentary:
 
-Commentary on Proposition I.35: Parallelograms on the Same Base and Parallels
-=============================================================================
+Commentary — Proposition I.35
+=============================
 
-.. rubric:: Pickering Folio 0070 (p. 36) · Book I Chromatic Apparatus
+.. rubric:: Parallelograms on the Same Base and Parallels · Pickering Folio 0070 (p. 36) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

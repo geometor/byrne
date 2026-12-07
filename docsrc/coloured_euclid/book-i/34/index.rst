@@ -3,16 +3,17 @@
 :proposition: 34
 :order: 34
 :type: proposition
-:title: Proposition I.34 — Opposite Sides, Angles, and Diagonal of a Parallelogram
+:title: Proposition I.34 — Theorem
+:breadcrumb_title: Proposition I.34 — Theorem
 :folio: 0069
 :folios: 0069
 :page: 35
-:excerpt: In parallelogrammic areas the opposite sides and angles are equal to one another, and the diameter bisects the areas.
+:excerpt: Opposite Sides, Angles, and Diagonal of a Parallelogram — In parallelogrammic areas the opposite sides and angles are equal to one another, and the diameter bisects the areas.
 
 .. _byrne-i-34:
 
-Proposition I.34 — Opposite Sides, Angles, and Diagonal of a Parallelogram
-==========================================================================
+Proposition I.34 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXXIV. Theorem (*Pickering p. 35*)
 

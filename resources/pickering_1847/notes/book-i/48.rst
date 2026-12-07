@@ -10,10 +10,10 @@
 
 .. _byrne-i-48-commentary:
 
-Commentary on Proposition I.48: Converse of the Pythagorean Theorem
-===================================================================
+Commentary — Proposition I.48
+=============================
 
-.. rubric:: Pickering Folio 0084 (p. 50) · Book I Chromatic Apparatus
+.. rubric:: Converse of the Pythagorean Theorem · Pickering Folio 0084 (p. 50) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

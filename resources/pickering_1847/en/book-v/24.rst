@@ -3,16 +3,17 @@
 :proposition: 24
 :order: 29
 :type: proposition
-:title: Proposition V.24 — Sum of First and Fifth Proportionals
+:title: Proposition V.24 — Theorem
+:breadcrumb_title: Proposition V.24 — Theorem
 :folio: 0232
 :folios: 0232
 :page: 198
-:excerpt: If a first magnitude have to a second the same ratio as a third has to a fourth, and also a fifth have to the second the same ratio as a sixth to the fourth, the first and fifth added together will have to the second the same ratio as the third and sixth have to the fourth.
+:excerpt: Sum of First and Fifth Proportionals — If a first magnitude have to a second the same ratio as a third has to a fourth, and also a fifth have to the second the same ratio as a sixth to the fourth, the first and fifth added together will have to the second the same ratio as the third and sixth have to the fourth.
 
 .. _byrne-v-24:
 
-Proposition V.24 — Sum of First and Fifth Proportionals
-=======================================================
+Proposition V.24 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XXIV. Theorem (*Pickering p. 198*)
 

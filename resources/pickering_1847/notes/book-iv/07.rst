@@ -10,10 +10,10 @@
 
 .. _byrne-iv-7-commentary:
 
-Commentary on Proposition IV.7: Circumscribing a Square About a Circle
-======================================================================
+Commentary — Proposition IV.7
+=============================
 
-.. rubric:: Pickering Folio 0166 (p. 132) · Book IV Chromatic Apparatus
+.. rubric:: Circumscribing a Square About a Circle · Pickering Folio 0166 (p. 132) · Book IV Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

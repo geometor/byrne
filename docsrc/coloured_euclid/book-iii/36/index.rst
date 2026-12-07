@@ -3,7 +3,8 @@
 :proposition: 36
 :order: 36
 :type: proposition
-:title: Proposition III.36 — Tangent-Secant Power of a Point
+:title: Proposition III.36 — Theorem
+:breadcrumb_title: Proposition III.36 — Theorem
 :folio: 0155
 :folios: 0155
 :page: 121
@@ -12,8 +13,8 @@
 
 .. _byrne-iii-36:
 
-Proposition III.36 — Tangent-Secant Power of a Point
-====================================================
+Proposition III.36 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXXVI. Theorem (*Pickering p. 121* · ``G.201``)
 

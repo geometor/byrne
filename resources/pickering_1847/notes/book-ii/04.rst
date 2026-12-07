@@ -10,10 +10,10 @@
 
 .. _byrne-ii-4-commentary:
 
-Commentary on Proposition II.4: Diagonal Half-Filled Squares & Visual Binomial Expansion
-========================================================================================
+Commentary — Proposition II.4
+=============================
 
-.. rubric:: Pickering Folios 0090–0091 (pp. 56–57) & Exact Q Area Identity (II.4 · G.147)
+.. rubric:: Binomial Square — Diagonal Half-Filled Squares & Visual Binomial Expansion · Pickering Folios 0090–0091 (pp. 56–57) & Exact Q Area Identity (II.4 · G.147)
 
 Dual-Role Diagonal Woodblocks
 -----------------------------

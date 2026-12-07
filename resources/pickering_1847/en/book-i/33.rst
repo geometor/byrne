@@ -3,16 +3,17 @@
 :proposition: 33
 :order: 33
 :type: proposition
-:title: Proposition I.33 — Lines Joining Equal and Parallel Extremities
+:title: Proposition I.33 — Theorem
+:breadcrumb_title: Proposition I.33 — Theorem
 :folio: 0068
 :folios: 0068
 :page: 34
-:excerpt: The straight lines joining equal and parallel straight lines (at the extremities which are) in the same directions (respectively) are themselves also equal and parallel.
+:excerpt: Lines Joining Equal and Parallel Extremities — The straight lines joining equal and parallel straight lines (at the extremities which are) in the same directions (respectively) are themselves also equal and parallel.
 
 .. _byrne-i-33:
 
-Proposition I.33 — Lines Joining Equal and Parallel Extremities
-===============================================================
+Proposition I.33 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXXIII. Theorem (*Pickering p. 34*)
 

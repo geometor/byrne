@@ -10,10 +10,10 @@
 
 .. _byrne-ii-9-commentary:
 
-Commentary on Proposition II.9: Sum of Squares of Equal and Unequal Segments
-============================================================================
+Commentary — Proposition II.9
+=============================
 
-.. rubric:: Pickering Folio 0097 (p. 63) · Book II Chromatic Apparatus
+.. rubric:: Sum of Squares of Equal and Unequal Segments · Pickering Folio 0097 (p. 63) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

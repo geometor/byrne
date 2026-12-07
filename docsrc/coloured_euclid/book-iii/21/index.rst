@@ -3,16 +3,17 @@
 :proposition: 21
 :order: 21
 :type: proposition
-:title: Proposition III.21 — Angles in the Same Segment Are Equal
+:title: Proposition III.21 — Theorem
+:breadcrumb_title: Proposition III.21 — Theorem
 :folio: 0138
 :folios: 0138
 :page: 104
-:excerpt: In a circle the angles in the same segment are equal to one another.
+:excerpt: Angles in the Same Segment Are Equal — In a circle the angles in the same segment are equal to one another.
 
 .. _byrne-iii-21:
 
-Proposition III.21 — Angles in the Same Segment Are Equal
-=========================================================
+Proposition III.21 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXI. Theorem (*Pickering p. 104*)
 

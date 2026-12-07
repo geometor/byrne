@@ -3,16 +3,17 @@
 :proposition: 21
 :order: 26
 :type: proposition
-:title: Proposition V.21 — Ex Aequali Perturbata Order Preservation (Three Magnitudes)
+:title: Proposition V.21 — Theorem
+:breadcrumb_title: Proposition V.21 — Theorem
 :folio: 0225
 :folios: 0225, 0226
 :page: 191
-:excerpt: If there be three magnitudes, and others equal to them in multitude, which taken two and two together are in the same ratio, and the proportion of them be perturbed, then, if ex aequali the first magnitude is greater than the third, the fourth will also be greater than the sixth; if equal, equal; and if less, less.
+:excerpt: Ex Aequali Perturbata Order Preservation (Three Magnitudes) — If there be three magnitudes, and others equal to them in multitude, which taken two and two together are in the same ratio, and the proportion of them be perturbed, then, if ex aequali the first magnitude is greater than the third, the fourth will also be greater than the sixth; if equal, equal; and if less, less.
 
 .. _byrne-v-21:
 
-Proposition V.21 — Ex Aequali Perturbata Order Preservation (Three Magnitudes)
-==============================================================================
+Proposition V.21 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition XXI. Theorem (*Pickering pp. 191–192*)
 

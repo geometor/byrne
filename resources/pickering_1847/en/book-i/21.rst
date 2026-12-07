@@ -3,16 +3,17 @@
 :proposition: 21
 :order: 21
 :type: proposition
-:title: Proposition I.21 — Interior Cevian Triangle Inequality and Greater Angle
+:title: Proposition I.21 — Theorem
+:breadcrumb_title: Proposition I.21 — Theorem
 :folio: 0055
 :folios: 0055
 :page: 21
-:excerpt: If on one of the sides of a triangle, from its extremities, there be constructed two straight lines meeting within the triangle, the straight lines so constructed will be less than the remaining two sides of the triangle, but will contain a greater angle.
+:excerpt: Interior Cevian Triangle Inequality and Greater Angle — If on one of the sides of a triangle, from its extremities, there be constructed two straight lines meeting within the triangle, the straight lines so constructed will be less than the remaining two sides of the triangle, but will contain a greater angle.
 
 .. _byrne-i-21:
 
-Proposition I.21 — Interior Cevian Triangle Inequality and Greater Angle
-========================================================================
+Proposition I.21 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XXI. Theorem (*Pickering p. 21*)
 

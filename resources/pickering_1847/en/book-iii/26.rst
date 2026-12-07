@@ -3,16 +3,17 @@
 :proposition: 26
 :order: 26
 :type: proposition
-:title: Proposition III.26 — Equal Angles Stand on Equal Arcs
+:title: Proposition III.26 — Theorem
+:breadcrumb_title: Proposition III.26 — Theorem
 :folio: 0143
 :folios: 0143, 0144
 :page: 109
-:excerpt: In equal circles equal angles stand on equal circumferences, whether they stand at the centres or at the circumferences.
+:excerpt: Equal Angles Stand on Equal Arcs — In equal circles equal angles stand on equal circumferences, whether they stand at the centres or at the circumferences.
 
 .. _byrne-iii-26:
 
-Proposition III.26 — Equal Angles Stand on Equal Arcs
-=====================================================
+Proposition III.26 — Theorem
+============================
 
 .. rubric:: Book III, Proposition XXVI. Theorem (*Pickering pp. 109–110*)
 

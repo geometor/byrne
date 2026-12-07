@@ -7,8 +7,10 @@
 
 .. _byrne-iii-25-summary:
 
-Summary — Proposition III.25: Completing a Circle from a Given Segment
-======================================================================
+Summary — Proposition III.25
+============================
+
+.. rubric:: Completing a Circle from a Given Segment
 
 Proposition ``III.25`` solves the inverse problem of ``III.1``: given only a circular segment or arc, reconstruct the full circle of which it is a part.
 

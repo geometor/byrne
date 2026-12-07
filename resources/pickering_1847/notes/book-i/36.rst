@@ -10,10 +10,10 @@
 
 .. _byrne-i-36-commentary:
 
-Commentary on Proposition I.36: Parallelograms on Equal Bases and Parallels
-===========================================================================
+Commentary — Proposition I.36
+=============================
 
-.. rubric:: Pickering Folio 0071 (p. 37) · Book I Chromatic Apparatus
+.. rubric:: Parallelograms on Equal Bases and Parallels · Pickering Folio 0071 (p. 37) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

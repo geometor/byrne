@@ -3,16 +3,17 @@
 :proposition: 8
 :order: 8
 :type: proposition
-:title: Proposition II.8 — Four Times Rectangle Plus Square on Remainder
+:title: Proposition II.8 — Theorem
+:breadcrumb_title: Proposition II.8 — Theorem
 :folio: 0096
 :folios: 0096
 :page: 62
-:excerpt: If a straight line be cut at random, four times the rectangle contained by the whole and one of the segments together with the square on the remaining segment is equal to the square described on the whole and the aforesaid segment as on one straight line.
+:excerpt: Four Times Rectangle Plus Square on Remainder — If a straight line be cut at random, four times the rectangle contained by the whole and one of the segments together with the square on the remaining segment is equal to the square described on the whole and the aforesaid segment as on one straight line.
 
 .. _byrne-ii-8:
 
-Proposition II.8 — Four Times Rectangle Plus Square on Remainder
-================================================================
+Proposition II.8 — Theorem
+==========================
 
 .. rubric:: Book II, Proposition VIII. Theorem (*Pickering p. 62*)
 

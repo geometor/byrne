@@ -3,16 +3,17 @@
 :proposition: 31
 :order: 31
 :type: proposition
-:title: Proposition VI.31 — Generalized Pythagorean Theorem (Similar Figures)
+:title: Proposition VI.31 — Theorem
+:breadcrumb_title: Proposition VI.31 — Theorem
 :folio: 0293
 :folios: 0293
 :page: 259
-:excerpt: In right-angled triangles the figure on the side subtending the right angle is equal to the similar and similarly described figures on the sides containing the right angle.
+:excerpt: Generalized Pythagorean Theorem (Similar Figures) — In right-angled triangles the figure on the side subtending the right angle is equal to the similar and similarly described figures on the sides containing the right angle.
 
 .. _byrne-vi-31:
 
-Proposition VI.31 — Generalized Pythagorean Theorem (Similar Figures)
-=====================================================================
+Proposition VI.31 — Theorem
+===========================
 
 .. rubric:: Book VI, Proposition XXXI. Theorem (*Pickering p. 259*)
 

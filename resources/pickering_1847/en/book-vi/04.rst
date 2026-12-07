@@ -3,16 +3,17 @@
 :proposition: 4
 :order: 4
 :type: proposition
-:title: Proposition VI.4 — Equiangular Triangles Have Proportional Sides
+:title: Proposition VI.4 — Theorem
+:breadcrumb_title: Proposition VI.4 — Theorem
 :folio: 0252
 :folios: 0252, 0253
 :page: 218
-:excerpt: In equiangular triangles the sides about the equal angles are proportional, and those are corresponding sides which subtend the equal angles.
+:excerpt: Equiangular Triangles Have Proportional Sides — In equiangular triangles the sides about the equal angles are proportional, and those are corresponding sides which subtend the equal angles.
 
 .. _byrne-vi-4:
 
-Proposition VI.4 — Equiangular Triangles Have Proportional Sides
-================================================================
+Proposition VI.4 — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition IV. Theorem (*Pickering pp. 218–219*)
 

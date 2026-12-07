@@ -10,10 +10,10 @@
 
 .. _byrne-i-38-commentary:
 
-Commentary on Proposition I.38: Triangles on Equal Bases and Parallels
-======================================================================
+Commentary — Proposition I.38
+=============================
 
-.. rubric:: Pickering Folio 0073 (p. 39) · Book I Chromatic Apparatus
+.. rubric:: Triangles on Equal Bases and Parallels · Pickering Folio 0073 (p. 39) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

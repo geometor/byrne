@@ -10,10 +10,10 @@
 
 .. _byrne-vi-29-commentary:
 
-Commentary on Proposition VI.29: Application of Areas Exceeding by a Similar Parallelogram
-==========================================================================================
+Commentary — Proposition VI.29
+==============================
 
-.. rubric:: Pickering Folio 0291 (p. 257) · Book VI Chromatic Apparatus
+.. rubric:: Application of Areas Exceeding by a Similar Parallelogram · Pickering Folio 0291 (p. 257) · Book VI Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -3,16 +3,17 @@
 :proposition: A
 :order: 34
 :type: proposition
-:title: Proposition VI.A — External Angle Bisector Divides Base Externally Proportionally
+:title: Proposition VI.A — Theorem
+:breadcrumb_title: Proposition VI.A — Theorem
 :folio: 0297
 :folios: 0297
 :page: 263
-:excerpt: A straight line bisecting an exterior angle of a triangle divides the produced opposite base externally in the ratio of the sides containing the adjacent interior angle.
+:excerpt: External Angle Bisector Divides Base Externally Proportionally — A straight line bisecting an exterior angle of a triangle divides the produced opposite base externally in the ratio of the sides containing the adjacent interior angle.
 
 .. _byrne-vi-a:
 
-Proposition VI.A — External Angle Bisector Divides Base Externally Proportionally
-=================================================================================
+Proposition VI.A — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition A. Theorem (*Pickering p. 263*)
 

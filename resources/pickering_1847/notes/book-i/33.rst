@@ -10,10 +10,10 @@
 
 .. _byrne-i-33-commentary:
 
-Commentary on Proposition I.33: Lines Joining Equal and Parallel Extremities
-============================================================================
+Commentary — Proposition I.33
+=============================
 
-.. rubric:: Pickering Folio 0068 (p. 34) · Book I Chromatic Apparatus
+.. rubric:: Lines Joining Equal and Parallel Extremities · Pickering Folio 0068 (p. 34) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -7,8 +7,10 @@
 
 .. _byrne-ii-8-summary:
 
-Summary — Proposition II.8: Four Times Rectangle Plus Square on Remainder
-=========================================================================
+Summary — Proposition II.8
+==========================
+
+.. rubric:: Four Times Rectangle Plus Square on Remainder
 
 Proposition ``II.8`` proves that the square on a line increased by one of its own segments equals four times the rectangle of the original line and that segment plus the square on the other segment, realizing :math:`(a + 2b)^2 = 4(a + b)b + a^2`.
 

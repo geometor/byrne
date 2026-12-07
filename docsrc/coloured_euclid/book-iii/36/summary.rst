@@ -7,8 +7,10 @@
 
 .. _byrne-iii-36-summary:
 
-Summary — Proposition III.36: Tangent-Secant Power of a Point
-=============================================================
+Summary — Proposition III.36
+============================
+
+.. rubric:: Tangent-Secant Power of a Point
 
 Proposition ``III.36`` proves the exterior Power of a Point theorem: from an exterior point, the square on a tangent (:byrne-line:`blue solid`) equals the rectangle contained by any whole secant and its external segment (:byrne-line:`red solid`).
 

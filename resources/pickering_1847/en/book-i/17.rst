@@ -3,16 +3,17 @@
 :proposition: 17
 :order: 17
 :type: proposition
-:title: Proposition I.17 — Sum of Two Angles Less Than Two Right Angles
+:title: Proposition I.17 — Theorem
+:breadcrumb_title: Proposition I.17 — Theorem
 :folio: 0051
 :folios: 0051
 :page: 17
-:excerpt: In any triangle two angles taken together in any manner are less than two right angles.
+:excerpt: Sum of Two Angles Less Than Two Right Angles — In any triangle two angles taken together in any manner are less than two right angles.
 
 .. _byrne-i-17:
 
-Proposition I.17 — Sum of Two Angles Less Than Two Right Angles
-===============================================================
+Proposition I.17 — Theorem
+==========================
 
 .. rubric:: Book I, Proposition XVII. Theorem (*Pickering p. 17*)
 

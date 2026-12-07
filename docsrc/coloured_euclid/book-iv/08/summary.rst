@@ -7,8 +7,10 @@
 
 .. _byrne-iv-8-summary:
 
-Summary — Proposition IV.8: Inscribing a Circle in a Square
-===========================================================
+Summary — Proposition IV.8
+==========================
+
+.. rubric:: Inscribing a Circle in a Square
 
 Proposition IV.8 inscribes a circle inside a given square. Bisecting two adjacent sides and drawing lines through the midpoints parallel to the sides (``I.31``) partitions the square into four congruent sub-squares meeting at its center. Parallelogram opposite-side equality (``I.34``) proves all four half-midlines equal and perpendicular to the outer edges, so the circle centered at their intersection touches every side tangentially (``III.16``).
 

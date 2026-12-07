@@ -10,10 +10,10 @@
 
 .. _byrne-iii-16-commentary:
 
-Commentary on Proposition III.16: Perpendicular at Diameter Extremity Is Tangent
-================================================================================
+Commentary — Proposition III.16
+===============================
 
-.. rubric:: Pickering Folio 0130 (pp. 96–97) · Book III Chromatic Apparatus
+.. rubric:: Perpendicular at Diameter Extremity Is Tangent · Pickering Folio 0130 (pp. 96–97) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

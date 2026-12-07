@@ -10,10 +10,10 @@
 
 .. _byrne-ii-7-commentary:
 
-Commentary on Proposition II.7: Square on Whole Plus Square on Part
-===================================================================
+Commentary — Proposition II.7
+=============================
 
-.. rubric:: Pickering Folio 0095 (p. 61) · Book II Chromatic Apparatus
+.. rubric:: Square on Whole Plus Square on Part · Pickering Folio 0095 (p. 61) · Book II Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -10,10 +10,10 @@
 
 .. _byrne-i-14-commentary:
 
-Commentary on Proposition I.14: Converse of Straight-Angle Sum
-==============================================================
+Commentary — Proposition I.14
+=============================
 
-.. rubric:: Pickering Folio 0048 (p. 14) · Book I Chromatic Apparatus
+.. rubric:: Converse of Straight-Angle Sum · Pickering Folio 0048 (p. 14) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

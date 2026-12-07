@@ -10,10 +10,10 @@
 
 .. _byrne-i-47-commentary:
 
-Commentary on Proposition I.47: Euclid's Windmill, Boundary Stroke Modulation & Rational Coordinates
-====================================================================================================
+Commentary — Proposition I.47
+=============================
 
-.. rubric:: Pickering Folios 0082–0083 (pp. 48–49) & Exact Q Invariants (I.47 · G.140)
+.. rubric:: The Pythagorean Theorem — Euclid's Windmill, Boundary Stroke Modulation & Rational Coordinates · Pickering Folios 0082–0083 (pp. 48–49) & Exact Q Invariants (I.47 · G.140)
 
 Boundary Stroke Modulation Under Register Pressure
 --------------------------------------------------
@@ -31,26 +31,6 @@ In :func:`geometor.byrne.constructions.build_i47`, ``I.47`` is modeled over pure
 
 perpendicular spread :math:`s(AB, AC) = 1`, altitude foot :math:`L = (\frac{9}{5}, 0)` partitioning the hypotenuse square into area :math:`5 \times \frac{9}{5} = 9` (:byrne-rect:`yellow filled <i47:< B L M D >>`) and area :math:`5 \times \frac{16}{5} = 16` (:byrne-rect:`blue filled <i47:< C L M E >>`), and equal windmill-chord quadrances :math:`Q(A, D) = Q(F, C) = 58`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0082``
-     - 48
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0082.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0082.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0082.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0082.json>`_
-   * - ``0083``
-     - 49
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/byrne/main/resources/pickering_1847/folios/0083.png>`_ · `Transcription (.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0083.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/byrne/blob/main/resources/pickering_1847/folios/0083.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `coloured_euclid/book-i/47 <https://github.com/geometor/byrne/blob/main/docsrc/coloured_euclid/book-i/47>`_.
+   **Archival Provenance:** Folios ``0082``–``0083`` (pp. 48–49) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/byrne/tree/main/resources/pickering_1847/folios>`_ · `Edit this unit <https://github.com/geometor/byrne/tree/main/docsrc/coloured_euclid/book-i/47>`_.

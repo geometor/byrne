@@ -7,8 +7,10 @@
 
 .. _byrne-vi-24-summary:
 
-Summary — Proposition VI.24: Parallelograms About a Diagonal Are Similar to the Whole
-=====================================================================================
+Summary — Proposition VI.24
+===========================
+
+.. rubric:: Parallelograms About a Diagonal Are Similar to the Whole
 
 Proposition VI.24 proves that in any parallelogram, the smaller parallelograms situated about its diagonal are similar both to the whole parallelogram and to one another. Parallel transversals through an interior diagonal point preserve all interior angles and subdivide each half along the diagonal into equiangular triangles; ``VI.4`` then forces proportional adjacent sides across the nested parallelograms, securing similarity by ``VI.def.1``.
 

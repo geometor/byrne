@@ -3,16 +3,17 @@
 :proposition: 10
 :order: 14
 :type: proposition
-:title: Proposition V.10 — Magnitude Having Greater Ratio Is Greater
+:title: Proposition V.10 — Theorem
+:breadcrumb_title: Proposition V.10 — Theorem
 :folio: 0208
 :folios: 0208
 :page: 174
-:excerpt: Of magnitudes which have a ratio to the same, that which has a greater ratio is greater; and that to which the same has a greater ratio is less.
+:excerpt: Magnitude Having Greater Ratio Is Greater — Of magnitudes which have a ratio to the same, that which has a greater ratio is greater; and that to which the same has a greater ratio is less.
 
 .. _byrne-v-10:
 
-Proposition V.10 — Magnitude Having Greater Ratio Is Greater
-============================================================
+Proposition V.10 — Theorem
+==========================
 
 .. rubric:: Book V, Proposition X. Theorem (*Pickering p. 174*)
 

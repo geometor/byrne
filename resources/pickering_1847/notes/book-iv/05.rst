@@ -10,10 +10,10 @@
 
 .. _byrne-iv-5-commentary:
 
-Commentary on Proposition IV.5: Circumcircle of a Triangle
-==========================================================
+Commentary — Proposition IV.5
+=============================
 
-.. rubric:: Pickering Folio 0164 (p. 130) · Book IV Chromatic Apparatus
+.. rubric:: Circumcircle of a Triangle · Pickering Folio 0164 (p. 130) · Book IV Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

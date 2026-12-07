@@ -10,10 +10,10 @@
 
 .. _byrne-i-20-commentary:
 
-Commentary on Proposition I.20: Triangle Inequality
-===================================================
+Commentary — Proposition I.20
+=============================
 
-.. rubric:: Pickering Folio 0054 (p. 20) · Book I Chromatic Apparatus
+.. rubric:: Triangle Inequality · Pickering Folio 0054 (p. 20) · Book I Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

@@ -3,16 +3,17 @@
 :proposition: 3
 :order: 3
 :type: proposition
-:title: Proposition VI.3 — Internal Angle Bisector Divides Opposite Side Proportionally
+:title: Proposition VI.3 — Theorem
+:breadcrumb_title: Proposition VI.3 — Theorem
 :folio: 0250
 :folios: 0250, 0251
 :page: 216
-:excerpt: Angle Bisector Theorem: a straight line bisecting an interior angle of a triangle divides the opposite base in the ratio of the remaining two sides, and conversely.
+:excerpt: Internal Angle Bisector Divides Opposite Side Proportionally — Angle Bisector Theorem: a straight line bisecting an interior angle of a triangle divides the opposite base in the ratio of the remaining two sides, and conversely.
 
 .. _byrne-vi-3:
 
-Proposition VI.3 — Internal Angle Bisector Divides Opposite Side Proportionally
-===============================================================================
+Proposition VI.3 — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition III. Theorem (*Pickering pp. 216–217*)
 

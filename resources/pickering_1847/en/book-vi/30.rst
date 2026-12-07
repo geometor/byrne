@@ -3,17 +3,18 @@
 :proposition: 30
 :order: 30
 :type: proposition
-:title: Proposition VI.30 — Extreme & Mean Ratio by Application of Areas
+:title: Proposition VI.30 — Problem
+:breadcrumb_title: Proposition VI.30 — Problem
 :folio: 0292
 :folios: 0292
 :page: 258
 :featured_image: /_static/figures/vi30.svg
-:excerpt: To cut a given finite straight line in extreme and mean ratio.
+:excerpt: Extreme & Mean Ratio by Application of Areas — To cut a given finite straight line in extreme and mean ratio.
 
 .. _byrne-vi-30:
 
-Proposition VI.30 — Extreme & Mean Ratio by Application of Areas
-================================================================
+Proposition VI.30 — Problem
+===========================
 
 .. rubric:: Book VI, Proposition XXX. Problem (*Pickering p. 258* · ``G.328``)
 

@@ -3,16 +3,17 @@
 :proposition: 5
 :order: 5
 :type: proposition
-:title: Proposition VI.5 — Triangles with Proportional Sides Are Equiangular
+:title: Proposition VI.5 — Theorem
+:breadcrumb_title: Proposition VI.5 — Theorem
 :folio: 0254
 :folios: 0254, 0255
 :page: 220
-:excerpt: If two triangles have their sides proportional, the triangles will be equiangular and will have those angles equal which the corresponding sides subtend.
+:excerpt: Triangles with Proportional Sides Are Equiangular — If two triangles have their sides proportional, the triangles will be equiangular and will have those angles equal which the corresponding sides subtend.
 
 .. _byrne-vi-5:
 
-Proposition VI.5 — Triangles with Proportional Sides Are Equiangular
-====================================================================
+Proposition VI.5 — Theorem
+==========================
 
 .. rubric:: Book VI, Proposition V. Theorem (*Pickering pp. 220–221*)
 

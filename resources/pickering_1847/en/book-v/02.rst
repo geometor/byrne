@@ -3,16 +3,17 @@
 :proposition: 2
 :order: 2
 :type: proposition
-:title: Proposition V.2 — Sum of Equimultiples Is Same Multiple of Whole
+:title: Proposition V.2 — Theorem
+:breadcrumb_title: Proposition V.2 — Theorem
 :folio: 0182
 :folios: 0182
 :page: 148
-:excerpt: If a first magnitude be the same multiple of a second that a third is of a fourth, and a fifth also be the same multiple of the second that a sixth is of the fourth, the sum of the first and fifth will also be the same multiple of the second that the sum of the third and sixth is of the fourth.
+:excerpt: Sum of Equimultiples Is Same Multiple of Whole — If a first magnitude be the same multiple of a second that a third is of a fourth, and a fifth also be the same multiple of the second that a sixth is of the fourth, the sum of the first and fifth will also be the same multiple of the second that the sum of the third and sixth is of the fourth.
 
 .. _byrne-v-2:
 
-Proposition V.2 — Sum of Equimultiples Is Same Multiple of Whole
-================================================================
+Proposition V.2 — Theorem
+=========================
 
 .. rubric:: Book V, Proposition II. Theorem (*Pickering p. 148*)
 

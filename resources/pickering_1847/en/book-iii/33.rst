@@ -3,16 +3,17 @@
 :proposition: 33
 :order: 33
 :type: proposition
-:title: Proposition III.33 — Segment Containing an Angle Equal to a Given Angle
+:title: Proposition III.33 — Problem
+:breadcrumb_title: Proposition III.33 — Problem
 :folio: 0152
 :folios: 0152
 :page: 118
-:excerpt: On a given straight line to describe a segment of a circle admitting an angle equal to a given rectilineal angle.
+:excerpt: Segment Containing an Angle Equal to a Given Angle — On a given straight line to describe a segment of a circle admitting an angle equal to a given rectilineal angle.
 
 .. _byrne-iii-33:
 
-Proposition III.33 — Segment Containing an Angle Equal to a Given Angle
-=======================================================================
+Proposition III.33 — Problem
+============================
 
 .. rubric:: Book III, Proposition XXXIII. Problem (*Pickering p. 118*)
 

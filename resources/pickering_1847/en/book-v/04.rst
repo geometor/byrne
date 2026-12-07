@@ -3,16 +3,17 @@
 :proposition: 4
 :order: 4
 :type: proposition
-:title: Proposition V.4 — Same Ratio Preserved Under Equimultiples
+:title: Proposition V.4 — Theorem
+:breadcrumb_title: Proposition V.4 — Theorem
 :folio: 0189
 :folios: 0189
 :page: 155
-:excerpt: If a first magnitude have to a second the same ratio as a third to a fourth, any equimultiples whatever of the first and third will also have the same ratio to any equimultiples whatever of the second and fourth respectively, taken in corresponding order.
+:excerpt: Same Ratio Preserved Under Equimultiples — If a first magnitude have to a second the same ratio as a third to a fourth, any equimultiples whatever of the first and third will also have the same ratio to any equimultiples whatever of the second and fourth respectively, taken in corresponding order.
 
 .. _byrne-v-4:
 
-Proposition V.4 — Same Ratio Preserved Under Equimultiples
-==========================================================
+Proposition V.4 — Theorem
+=========================
 
 .. rubric:: Book V, Proposition IV. Theorem (*Pickering p. 155*)
 

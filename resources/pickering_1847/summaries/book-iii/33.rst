@@ -7,8 +7,10 @@
 
 .. _byrne-iii-33-summary:
 
-Summary — Proposition III.33: Segment Containing an Angle Equal to a Given Angle
-================================================================================
+Summary — Proposition III.33
+============================
+
+.. rubric:: Segment Containing an Angle Equal to a Given Angle
 
 Proposition ``III.33`` solves the locus problem of constant inscribed angle: upon a given straight line (:byrne-line:`black solid`), construct a circular segment containing an angle equal to a given right, obtuse, or acute rectilinear angle.
 

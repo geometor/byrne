@@ -10,10 +10,10 @@
 
 .. _byrne-iii-32-commentary:
 
-Commentary on Proposition III.32: Alternate Segment Theorem (Tangent-Chord Angle)
-=================================================================================
+Commentary — Proposition III.32
+===============================
 
-.. rubric:: Pickering Folio 0151 (p. 117) · Book III Chromatic Apparatus
+.. rubric:: Alternate Segment Theorem (Tangent-Chord Angle) · Pickering Folio 0151 (p. 117) · Book III Chromatic Apparatus
 
 Pointer-Free Proof Structure
 ----------------------------

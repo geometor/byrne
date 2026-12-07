@@ -7,8 +7,10 @@
 
 .. _byrne-v-e-summary:
 
-Summary — Proposition V.E: Convertendo (Proportion by Conversion)
-=================================================================
+Summary — Proposition V.E
+=========================
+
+.. rubric:: Convertendo (Proportion by Conversion)
 
 Proposition V.E establishes *convertendo* (proportion by conversion), added by Simson right after ``V.19``: if four magnitudes are proportionals with antecedents exceeding consequents (``a : b :: c : d``), then each antecedent stands to its excess over its consequent in the same ratio, ``a : (a - b) :: c : (c - d)``. The proof composes three established Book V operators in rapid succession—*dividendo* (``V.17``), *invertendo* (``V.B``), and *componendo* (``V.18``)—followed by a final inversion.
 
