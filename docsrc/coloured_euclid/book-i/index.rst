@@ -1,5 +1,5 @@
 :layout: book
-:type: book
+:type: section
 :order: 1
 :breadcrumb_title: Book I
 :title: Book I

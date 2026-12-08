@@ -1,5 +1,5 @@
 :layout: book
-:type: book
+:type: section
 :order: 4
 :breadcrumb_title: Book IV
 :title: Book IV

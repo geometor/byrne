@@ -1,5 +1,5 @@
 :layout: book
-:type: book
+:type: section
 :order: 5
 :breadcrumb_title: Book V
 :title: Book V

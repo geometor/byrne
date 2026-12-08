@@ -1,5 +1,5 @@
 :layout: book
-:type: book
+:type: section
 :order: 6
 :breadcrumb_title: Book VI
 :title: Book VI
