@@ -1,3 +1,6 @@
+:navigation: header
+:order: 14
+:nav_title: Concordance
 :folio: 0022
 :folios: 0022
 :page: xviii

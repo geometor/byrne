@@ -1,5 +1,5 @@
 :layout: book
-:type: section
+:type: book
 :order: 7
 :title: Pointer-Free Visual Pseudocode
 :breadcrumb_title: Visual Pseudocode
