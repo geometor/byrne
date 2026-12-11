@@ -1,5 +1,5 @@
 :layout: book
-:type: section
+:type: book
 :order: 0
 :breadcrumb_title: Preliminaries
 :title: Preliminaries

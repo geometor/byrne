@@ -6,7 +6,7 @@
 :breadcrumb_title: The First Six Books of Euclid
 :title: The First Six Books of the Elements of Euclid
 :book_title: The First Six Books of the Elements of Euclid
-:book_subtitle: In Which Coloured Diagrams and Symbols Are Used Instead of Letters — Oliver Byrne (1847)
+:book_subtitle: In Which Coloured Diagrams and Symbols Are Used Instead of Letters
 :author: Oliver Byrne
 :year: 1847
 :folios: 0007
